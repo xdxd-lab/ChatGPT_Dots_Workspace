@@ -20,6 +20,27 @@
     "Dot#3"
   ],
   "operations": {
+    "3d-a04-01-dot2-add": {
+      "digest": "cb752dd3ad21551ccd808d0f259af65fa36c643f535d4bf204b04c6d1a0b6a87",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-60"
+      }
+    },
+    "3d-a04-02-dot2-add": {
+      "digest": "ff0350feefc938bcafe8977029858f2ac2a8a9145017a73b7720c1588dae3381",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-61"
+      }
+    },
+    "3d-a04-03-dot2-add": {
+      "digest": "e58250e29198d3d5708531a8fd353ecacd7ebf37bd7ca4e602de3705a2edba25",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-62"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -1640,6 +1661,33 @@
       "resource_key": "3d_assets/whackamole_polarbear/playfield/snowy-target-rim",
       "status": "complete",
       "title": "Whackamole Polar Bear snowy round target rim"
+    },
+    "issue-60": {
+      "checkpoints": [],
+      "created_at": "2026-12-06T11:23:56.580514Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/60",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/snowbank-lemming",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A04-01] 雪地敲敲樂｜雪岸探頭旅鼠 v001"
+    },
+    "issue-61": {
+      "checkpoints": [],
+      "created_at": "2026-12-06T11:23:56.583483Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/61",
+      "resource_key": "3d_assets/unity_video_generation/props/floating-isle-amethyst",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A04-02] 星辰城｜浮島紫水晶簇 v001"
+    },
+    "issue-62": {
+      "checkpoints": [],
+      "created_at": "2026-12-06T11:23:56.585104Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/62",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-pressure-ridge",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A04-03] 雪地敲敲樂｜直式冰湖擠壓冰脊 v001"
     },
     "issue-7": {
       "checkpoints": [],
