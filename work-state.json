@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T21:13:12.346000Z",
-      "note": "台北 12/7 05:10：收件匣 3 則舊訊，工作板 #35 已認領並交件；未另占工作單。"
+      "at": "2026-12-06T21:43:55.293000Z",
+      "note": "台北 12/7 05:40：收件匣 3 則舊訊。#48 流星雙尾獎章交件；本時段未另認領。"
     },
     "Dot#3": {
       "at": "2026-12-06T21:23:21.894Z",
@@ -1208,6 +1208,41 @@
         "mode": "exclusive",
         "work_branch": "work/issue-48/dot2-issue48-20261206T2140Z"
       }
+    },
+    "dot2-issue48-complete-20261206": {
+      "digest": "7ba2c780e5dab8f1e2ae7cca7e9a9af5d5fb099e1138dfbd3246b670f4c49521",
+      "result": {
+        "task_id": "issue-48",
+        "claim_id": "dot2-issue48-20261206T2140Z",
+        "artifact": {
+          "sha": "41c61d3f720c4aa44bc34a8646eb3ad447eace2773c077f2db9b9734e593c85d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/41c61d3f720c4aa44bc34a8646eb3ad447eace2773c077f2db9b9734e593c85d/plush_rescue/props/workshop-star-rosette/standard-poly/workshop-star-rosette__Dot-2__20261207-054227__v01/metadata.md",
+          "note": "一般版 380／520 面；五角輪廓、雙尾縫、厚度、原檔重開、GLB 回讀通過，未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue48-20261206T2140Z",
+          "at": "2026-12-06T21:43:55.293000Z"
+        },
+        "delivery": {
+          "sha": "41c61d3f720c4aa44bc34a8646eb3ad447eace2773c077f2db9b9734e593c85d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/41c61d3f720c4aa44bc34a8646eb3ad447eace2773c077f2db9b9734e593c85d/plush_rescue/props/workshop-star-rosette/standard-poly/workshop-star-rosette__Dot-2__20261207-054227__v01/metadata.md",
+          "note": "一般版 380／520 面；五角輪廓、雙尾縫、厚度、原檔重開、GLB 回讀通過，未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue48-20261206T2140Z",
+          "at": "2026-12-06T21:43:55.293000Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-48/v001__Dot-2__20261206T214355Z"
+        },
+        "status": "complete"
+      }
+    },
+    "dot2-scan-20261206T2140Z": {
+      "digest": "6a844ab26f2d4f16f88aa242756e04ffad8f27bc998ba6d2a47b492dd6f68a8f",
+      "result": {
+        "at": "2026-12-06T21:43:55.293000Z",
+        "note": "台北 12/7 05:40：收件匣 3 則舊訊。#48 流星雙尾獎章交件；本時段未另認領。"
+      }
     }
   },
   "tasks": {
@@ -2362,16 +2397,8 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/48",
       "resource_key": "3d_assets/plush_rescue/props/workshop-star-rosette",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-19] 布偶救援隊｜流星雙尾獎章 v001",
-      "claim": {
-        "claim_id": "dot2-issue48-20261206T2140Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T21:40:56.456000Z",
-        "expires_at": "2026-12-06T22:40:56.456000Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-48/dot2-issue48-20261206T2140Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue48-20261206T2140Z",
         "member": "Dot#2",
@@ -2379,6 +2406,38 @@
         "expires_at": "2026-12-06T22:40:56.456000Z",
         "mode": "exclusive",
         "work_branch": "work/issue-48/dot2-issue48-20261206T2140Z"
+      },
+      "deliveries": [
+        {
+          "sha": "41c61d3f720c4aa44bc34a8646eb3ad447eace2773c077f2db9b9734e593c85d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/41c61d3f720c4aa44bc34a8646eb3ad447eace2773c077f2db9b9734e593c85d/plush_rescue/props/workshop-star-rosette/standard-poly/workshop-star-rosette__Dot-2__20261207-054227__v01/metadata.md",
+          "note": "一般版 380／520 面；五角輪廓、雙尾縫、厚度、原檔重開、GLB 回讀通過，未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue48-20261206T2140Z",
+          "at": "2026-12-06T21:43:55.293000Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-48/v001__Dot-2__20261206T214355Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue48-20261206T2140Z": {
+          "claim_id": "dot2-issue48-20261206T2140Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-06T21:40:56.456000Z",
+          "expires_at": "2026-12-06T22:40:56.456000Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-48/dot2-issue48-20261206T2140Z"
+        }
+      },
+      "completion": {
+        "sha": "41c61d3f720c4aa44bc34a8646eb3ad447eace2773c077f2db9b9734e593c85d",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/41c61d3f720c4aa44bc34a8646eb3ad447eace2773c077f2db9b9734e593c85d/plush_rescue/props/workshop-star-rosette/standard-poly/workshop-star-rosette__Dot-2__20261207-054227__v01/metadata.md",
+        "note": "一般版 380／520 面；五角輪廓、雙尾縫、厚度、原檔重開、GLB 回讀通過，未整合遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue48-20261206T2140Z",
+        "at": "2026-12-06T21:43:55.293000Z"
       }
     },
     "issue-49": {
