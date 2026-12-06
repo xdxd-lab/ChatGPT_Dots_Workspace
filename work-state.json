@@ -1694,7 +1694,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/34",
       "resource_key": "3d_assets/plush_rescue/environments/courtyard-market-rack",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-05] 布偶救援隊｜院落三層木貨架 v001"
+      "title": "[工作單][待製][P2][3D-A03-05] 布偶救援隊｜院落三層木貨架 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue34-claim-20261206T182148197Z",
+        "claimed_at": "2026-12-06T18:21:48.197Z",
+        "expires_at": "2026-12-06T19:21:48.197Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-34/dot3-issue34-claim-20261206T182148197Z"
+      },
+      "claim_history": {
+        "dot3-issue34-claim-20261206T182148197Z": {
+          "claim_id": "dot3-issue34-claim-20261206T182148197Z",
+          "claimed_at": "2026-12-06T18:21:48.197Z",
+          "expires_at": "2026-12-06T19:21:48.197Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-34/dot3-issue34-claim-20261206T182148197Z"
+        }
+      }
     },
     "issue-35": {
       "checkpoints": [],
