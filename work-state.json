@@ -947,6 +947,18 @@
         "status": "ready",
         "task_id": "issue-3"
       }
+    },
+    "dot2-issue64-20261206T1740Z": {
+      "digest": "66b2826637d2bc7e851917191c1a529c9ba9e095b8881b3b0d85e1d212e72505",
+      "result": {
+        "task_id": "issue-64",
+        "claim_id": "dot2-issue64-20261206T1740Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T17:40:53.407166Z",
+        "expires_at": "2026-12-06T18:40:53.407166Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
+      }
     }
   },
   "tasks": {
@@ -2184,7 +2196,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/64",
       "resource_key": "3d_assets/battle_craft/terrain/volcanic-orbit-planet",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A05-02] 十字對衝｜軌道遠景熔岩行星 v001"
+      "title": "[工作單][待製][P2][3D-A05-02] 十字對衝｜軌道遠景熔岩行星 v001",
+      "claim": {
+        "claim_id": "dot2-issue64-20261206T1740Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T17:40:53.407166Z",
+        "expires_at": "2026-12-06T18:40:53.407166Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue64-20261206T1740Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T17:40:53.407166Z",
+        "expires_at": "2026-12-06T18:40:53.407166Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
+      }
     },
     "issue-7": {
       "checkpoints": [],
