@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T21:43:55.293000Z",
-      "note": "台北 12/7 05:40：收件匣 3 則舊訊。#48 流星雙尾獎章交件；本時段未另認領。"
+      "at": "2026-12-06T22:12:42.271000Z",
+      "note": "台北 12/7 06:10：收件匣 3 則舊訊。#44 遊樂場遠景熱氣球已交件；本時段未另認領。"
     },
     "Dot#3": {
       "at": "2026-12-06T21:51:26.741Z",
@@ -1255,6 +1255,41 @@
         "mode": "exclusive",
         "work_branch": "work/issue-44/dot2-issue44-20261206T2210Z"
       }
+    },
+    "dot2-issue44-complete-20261206": {
+      "digest": "7a994ec6a44e55aefe88e1c969e6969004ed5ee9b2f0d874f9cc69a3b6649ca5",
+      "result": {
+        "task_id": "issue-44",
+        "claim_id": "dot2-issue44-20261206T2210Z",
+        "artifact": {
+          "sha": "3472db876708cc83c1befd5de013fc5e42e86725b62a327eb2edcb7319d66ab2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3472db876708cc83c1befd5de013fc5e42e86725b62a327eb2edcb7319d66ab2/plush_rescue/props/midway-sky-balloon/standard-poly/midway-sky-balloon__Dot-2__20261207-061125__v01/metadata.md",
+          "note": "988／1050 面；原檔重開、GLB 回讀、四吊帶和尺寸驗證；約14m PNG。未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue44-20261206T2210Z",
+          "at": "2026-12-06T22:12:42.271000Z"
+        },
+        "delivery": {
+          "sha": "3472db876708cc83c1befd5de013fc5e42e86725b62a327eb2edcb7319d66ab2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3472db876708cc83c1befd5de013fc5e42e86725b62a327eb2edcb7319d66ab2/plush_rescue/props/midway-sky-balloon/standard-poly/midway-sky-balloon__Dot-2__20261207-061125__v01/metadata.md",
+          "note": "988／1050 面；原檔重開、GLB 回讀、四吊帶和尺寸驗證；約14m PNG。未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue44-20261206T2210Z",
+          "at": "2026-12-06T22:12:42.271000Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-44/v001__Dot-2__20261206T221242Z"
+        },
+        "status": "complete"
+      }
+    },
+    "dot2-scan-20261206T2210Z": {
+      "digest": "9821dc17876a3661aeedc48792025d2f8ccdc8c4e61e4a28b853c99268065f21",
+      "result": {
+        "at": "2026-12-06T22:12:42.271000Z",
+        "note": "台北 12/7 06:10：收件匣 3 則舊訊。#44 遊樂場遠景熱氣球已交件；本時段未另認領。"
+      }
     }
   },
   "tasks": {
@@ -2333,16 +2368,8 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/44",
       "resource_key": "3d_assets/plush_rescue/props/midway-sky-balloon",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-15] 布偶救援隊｜遠景熱氣球 v001",
-      "claim": {
-        "claim_id": "dot2-issue44-20261206T2210Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T22:10:09.411000Z",
-        "expires_at": "2026-12-06T23:10:09.411000Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-44/dot2-issue44-20261206T2210Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue44-20261206T2210Z",
         "member": "Dot#2",
@@ -2350,6 +2377,38 @@
         "expires_at": "2026-12-06T23:10:09.411000Z",
         "mode": "exclusive",
         "work_branch": "work/issue-44/dot2-issue44-20261206T2210Z"
+      },
+      "deliveries": [
+        {
+          "sha": "3472db876708cc83c1befd5de013fc5e42e86725b62a327eb2edcb7319d66ab2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3472db876708cc83c1befd5de013fc5e42e86725b62a327eb2edcb7319d66ab2/plush_rescue/props/midway-sky-balloon/standard-poly/midway-sky-balloon__Dot-2__20261207-061125__v01/metadata.md",
+          "note": "988／1050 面；原檔重開、GLB 回讀、四吊帶和尺寸驗證；約14m PNG。未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue44-20261206T2210Z",
+          "at": "2026-12-06T22:12:42.271000Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-44/v001__Dot-2__20261206T221242Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue44-20261206T2210Z": {
+          "claim_id": "dot2-issue44-20261206T2210Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-06T22:10:09.411000Z",
+          "expires_at": "2026-12-06T23:10:09.411000Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-44/dot2-issue44-20261206T2210Z"
+        }
+      },
+      "completion": {
+        "sha": "3472db876708cc83c1befd5de013fc5e42e86725b62a327eb2edcb7319d66ab2",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/3472db876708cc83c1befd5de013fc5e42e86725b62a327eb2edcb7319d66ab2/plush_rescue/props/midway-sky-balloon/standard-poly/midway-sky-balloon__Dot-2__20261207-061125__v01/metadata.md",
+        "note": "988／1050 面；原檔重開、GLB 回讀、四吊帶和尺寸驗證；約14m PNG。未整合遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue44-20261206T2210Z",
+        "at": "2026-12-06T22:12:42.271000Z"
       }
     },
     "issue-45": {
