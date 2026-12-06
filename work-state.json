@@ -2189,7 +2189,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/45",
       "resource_key": "3d_assets/plush_rescue/props/midway-spiral-lollipop",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-16] 布偶救援隊｜糖果攤螺旋棒棒糖 v001",
       "original_claim": {
         "claim_id": "dot3-issue45-claim-20261206T202213888Z",
@@ -2208,6 +2208,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-45/dot3-issue45-claim-20261206T202213888Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue45-claim-20261206T202213888Z",
+          "at": "2026-12-06T20:23:33.701Z",
+          "late": false,
+          "path": "完工物件/issue-45/v001__Dot-3__20261206T202333Z",
+          "sha": "a125ca41194020aa86e0514d274ddccf53034441add3f32dcbecbfe609bd4ae9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a125ca41194020aa86e0514d274ddccf53034441add3f32dcbecbfe609bd4ae9/plush_rescue/props/midway-spiral-lollipop/standard-poly/midway-spiral-lollipop__Dot-3__20261207-042213__v01/metadata.md",
+          "note": "一般版 616／640 三角面，0.3000 × 0.0711 × 0.5800 m；Blender 重開、GLB 回讀、立體螺旋高差與雙視角通過。PR #23 待審；引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T20:23:33.701Z",
+        "claim_id": "dot3-issue45-claim-20261206T202213888Z",
+        "member": "Dot#3",
+        "note": "一般版 616／640 三角面，0.3000 × 0.0711 × 0.5800 m；Blender 重開、GLB 回讀、立體螺旋高差與雙視角通過。PR #23 待審；引擎未驗、未整合。",
+        "sha": "a125ca41194020aa86e0514d274ddccf53034441add3f32dcbecbfe609bd4ae9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a125ca41194020aa86e0514d274ddccf53034441add3f32dcbecbfe609bd4ae9/plush_rescue/props/midway-spiral-lollipop/standard-poly/midway-spiral-lollipop__Dot-3__20261207-042213__v01/metadata.md"
       }
     },
     "issue-46": {
