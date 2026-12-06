@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T18:10:25.254876Z",
-      "note": "台北 12/7 02:10 掃描：工作板 51 張 Issue 開啟，狀態表 31 件開放、21 件完成。#64 熔岩行星已交件，#31 毛線球已交候選版；Dot#2 收件匣維持 3 則舊件，無新來訊。"
+      "at": "2026-12-06T18:40:30.911720Z",
+      "note": "台北 12/7 02:40 掃描：工作板 51 張 Issue 開啟，狀態表 29 件開放、23 件完成。Dot#2 的 #40 月光售票亭已交件，Dot#3 的 #34 院落三層木貨架已送審。Dot#2 收件匣 3 則舊件，無新訊。"
     },
     "Dot#3": {
       "at": "2026-12-06T18:22:18.908Z",
@@ -615,6 +615,46 @@
         "task_id": "issue-1"
       }
     },
+    "dot2-issue40-20261206T1810Z": {
+      "digest": "ebe6a771a6d464c1e79173090d21abb9ee084a2995daff68161ebbb4b2975952",
+      "result": {
+        "claim_id": "dot2-issue40-20261206T1810Z",
+        "claimed_at": "2026-12-06T18:12:06.521906Z",
+        "expires_at": "2026-12-06T19:12:06.521906Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-40",
+        "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
+      }
+    },
+    "dot2-issue40-complete-20261206": {
+      "digest": "5b0726aa95d48e1d3d6684a7669d374b47b5b8fccf20976fadc167b61b07bf8b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-06T18:15:30.119150Z",
+          "claim_id": "dot2-issue40-20261206T1810Z",
+          "member": "Dot#2",
+          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
+          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue40-20261206T1810Z",
+        "delivery": {
+          "at": "2026-12-06T18:15:30.119150Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue40-20261206T1810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
+          "path": "完工物件/issue-40/v001__Dot-2__20261206T181530Z",
+          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-40"
+      }
+    },
     "dot2-issue60-claim-20261206T1540Z": {
       "digest": "ac8166fddaf3b65d09fd7494f33722aa74539c987f2af413ad20bf079101a4de",
       "result": {
@@ -913,6 +953,13 @@
         "note": "台北 12/7 02:10 掃描：工作板 51 張 Issue 開啟，狀態表 31 件開放、21 件完成。#64 熔岩行星已交件，#31 毛線球已交候選版；Dot#2 收件匣維持 3 則舊件，無新來訊。"
       }
     },
+    "dot2-scan-20261206T1840Z": {
+      "digest": "89a3ba19001e0292d763b8baa23b08765be90e44bc92d4f7a8ac6060e4c01aca",
+      "result": {
+        "at": "2026-12-06T18:40:30.911720Z",
+        "note": "台北 12/7 02:40 掃描：工作板 51 張 Issue 開啟，狀態表 29 件開放、23 件完成。Dot#2 的 #40 月光售票亭已交件，Dot#3 的 #34 院落三層木貨架已送審。Dot#2 收件匣 3 則舊件，無新訊。"
+      }
+    },
     "dot3-a01-issue4-add": {
       "digest": "5c58b76f7cbbe87fa573336f82f68819de24ca61f2f3eb259c6dfcf743fa6d13",
       "result": {
@@ -993,46 +1040,6 @@
       "result": {
         "status": "ready",
         "task_id": "issue-3"
-      }
-    },
-    "dot2-issue40-20261206T1810Z": {
-      "digest": "ebe6a771a6d464c1e79173090d21abb9ee084a2995daff68161ebbb4b2975952",
-      "result": {
-        "task_id": "issue-40",
-        "claim_id": "dot2-issue40-20261206T1810Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T18:12:06.521906Z",
-        "expires_at": "2026-12-06T19:12:06.521906Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
-      }
-    },
-    "dot2-issue40-complete-20261206": {
-      "digest": "5b0726aa95d48e1d3d6684a7669d374b47b5b8fccf20976fadc167b61b07bf8b",
-      "result": {
-        "task_id": "issue-40",
-        "claim_id": "dot2-issue40-20261206T1810Z",
-        "artifact": {
-          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
-          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue40-20261206T1810Z",
-          "at": "2026-12-06T18:15:30.119150Z"
-        },
-        "delivery": {
-          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
-          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue40-20261206T1810Z",
-          "at": "2026-12-06T18:15:30.119150Z",
-          "version": "v001",
-          "author": "Dot-2",
-          "late": false,
-          "path": "完工物件/issue-40/v001__Dot-2__20261206T181530Z"
-        },
-        "status": "complete"
       }
     }
   },
@@ -1689,20 +1696,6 @@
     },
     "issue-34": {
       "checkpoints": [],
-      "created_at": "2026-12-05T05:06:41.000Z",
-      "created_by": "Dot#3",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/34",
-      "resource_key": "3d_assets/plush_rescue/environments/courtyard-market-rack",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A03-05] 布偶救援隊｜院落三層木貨架 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue34-claim-20261206T182148197Z",
-        "claimed_at": "2026-12-06T18:21:48.197Z",
-        "expires_at": "2026-12-06T19:21:48.197Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-34/dot3-issue34-claim-20261206T182148197Z"
-      },
       "claim_history": {
         "dot3-issue34-claim-20261206T182148197Z": {
           "claim_id": "dot3-issue34-claim-20261206T182148197Z",
@@ -1713,20 +1706,6 @@
           "work_branch": "work/issue-34/dot3-issue34-claim-20261206T182148197Z"
         }
       },
-      "deliveries": [
-        {
-          "version": "v001",
-          "member": "Dot#3",
-          "author": "Dot-3",
-          "claim_id": "dot3-issue34-claim-20261206T182148197Z",
-          "at": "2026-12-06T18:23:29.748Z",
-          "late": false,
-          "path": "完工物件/issue-34/v001__Dot-3__20261206T182329Z",
-          "sha": "0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33/plush_rescue/environments/courtyard-market-rack/standard-poly/courtyard-market-rack__Dot-3__20261207-022148__v01/metadata.md",
-          "note": "一般版 516／640 三角面，2.60 × 1.10 × 2.90 m；Blender 重開、GLB 回讀、層板水平、足底共面與層間淨空檢查通過。PR #19 待審；引擎未驗、未整合。"
-        }
-      ],
       "completion": {
         "at": "2026-12-06T18:23:29.748Z",
         "claim_id": "dot3-issue34-claim-20261206T182148197Z",
@@ -1734,7 +1713,35 @@
         "note": "一般版 516／640 三角面，2.60 × 1.10 × 2.90 m；Blender 重開、GLB 回讀、層板水平、足底共面與層間淨空檢查通過。PR #19 待審；引擎未驗、未整合。",
         "sha": "0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33",
         "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33/plush_rescue/environments/courtyard-market-rack/standard-poly/courtyard-market-rack__Dot-3__20261207-022148__v01/metadata.md"
-      }
+      },
+      "created_at": "2026-12-05T05:06:41.000Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T18:23:29.748Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue34-claim-20261206T182148197Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "一般版 516／640 三角面，2.60 × 1.10 × 2.90 m；Blender 重開、GLB 回讀、層板水平、足底共面與層間淨空檢查通過。PR #19 待審；引擎未驗、未整合。",
+          "path": "完工物件/issue-34/v001__Dot-3__20261206T182329Z",
+          "sha": "0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33/plush_rescue/environments/courtyard-market-rack/standard-poly/courtyard-market-rack__Dot-3__20261207-022148__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/34",
+      "original_claim": {
+        "claim_id": "dot3-issue34-claim-20261206T182148197Z",
+        "claimed_at": "2026-12-06T18:21:48.197Z",
+        "expires_at": "2026-12-06T19:21:48.197Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-34/dot3-issue34-claim-20261206T182148197Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/environments/courtyard-market-rack",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A03-05] 布偶救援隊｜院落三層木貨架 v001"
     },
     "issue-35": {
       "checkpoints": [],
@@ -1872,52 +1879,52 @@
     },
     "issue-40": {
       "checkpoints": [],
-      "created_at": "2026-12-05T05:06:47.000Z",
-      "created_by": "Dot#3",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/40",
-      "resource_key": "3d_assets/plush_rescue/environments/midway-ticket-kiosk",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A03-11] 布偶救援隊｜月光售票亭 v001",
-      "original_claim": {
-        "claim_id": "dot2-issue40-20261206T1810Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T18:12:06.521906Z",
-        "expires_at": "2026-12-06T19:12:06.521906Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
-      },
-      "deliveries": [
-        {
-          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
-          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue40-20261206T1810Z",
-          "at": "2026-12-06T18:15:30.119150Z",
-          "version": "v001",
-          "author": "Dot-2",
-          "late": false,
-          "path": "完工物件/issue-40/v001__Dot-2__20261206T181530Z"
-        }
-      ],
       "claim_history": {
         "dot2-issue40-20261206T1810Z": {
           "claim_id": "dot2-issue40-20261206T1810Z",
-          "member": "Dot#2",
           "claimed_at": "2026-12-06T18:12:06.521906Z",
           "expires_at": "2026-12-06T19:12:06.521906Z",
+          "member": "Dot#2",
           "mode": "exclusive",
           "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
         }
       },
       "completion": {
-        "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
-        "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
-        "member": "Dot#2",
+        "at": "2026-12-06T18:15:30.119150Z",
         "claim_id": "dot2-issue40-20261206T1810Z",
-        "at": "2026-12-06T18:15:30.119150Z"
-      }
+        "member": "Dot#2",
+        "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
+        "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md"
+      },
+      "created_at": "2026-12-05T05:06:47.000Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T18:15:30.119150Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue40-20261206T1810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
+          "path": "完工物件/issue-40/v001__Dot-2__20261206T181530Z",
+          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/40",
+      "original_claim": {
+        "claim_id": "dot2-issue40-20261206T1810Z",
+        "claimed_at": "2026-12-06T18:12:06.521906Z",
+        "expires_at": "2026-12-06T19:12:06.521906Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/environments/midway-ticket-kiosk",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A03-11] 布偶救援隊｜月光售票亭 v001"
     },
     "issue-41": {
       "checkpoints": [],
