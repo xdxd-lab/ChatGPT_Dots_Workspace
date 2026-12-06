@@ -959,6 +959,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
       }
+    },
+    "dot2-issue64-complete-20261206": {
+      "digest": "310bd574ad44ada8cb485514b30b213bdb4ab8f752525e46c743ff909f8a86f5",
+      "result": {
+        "task_id": "issue-64",
+        "claim_id": "dot2-issue64-20261206T1740Z",
+        "artifact": {
+          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
+          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue64-20261206T1740Z",
+          "at": "2026-12-06T17:44:22.149683Z"
+        },
+        "delivery": {
+          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
+          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue64-20261206T1740Z",
+          "at": "2026-12-06T17:44:22.149683Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-64/v001__Dot-2__20261206T174422Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -2195,16 +2223,8 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/64",
       "resource_key": "3d_assets/battle_craft/terrain/volcanic-orbit-planet",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A05-02] 十字對衝｜軌道遠景熔岩行星 v001",
-      "claim": {
-        "claim_id": "dot2-issue64-20261206T1740Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T17:40:53.407166Z",
-        "expires_at": "2026-12-06T18:40:53.407166Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue64-20261206T1740Z",
         "member": "Dot#2",
@@ -2212,6 +2232,38 @@
         "expires_at": "2026-12-06T18:40:53.407166Z",
         "mode": "exclusive",
         "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
+      },
+      "deliveries": [
+        {
+          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
+          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue64-20261206T1740Z",
+          "at": "2026-12-06T17:44:22.149683Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-64/v001__Dot-2__20261206T174422Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue64-20261206T1740Z": {
+          "claim_id": "dot2-issue64-20261206T1740Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-06T17:40:53.407166Z",
+          "expires_at": "2026-12-06T18:40:53.407166Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
+        }
+      },
+      "completion": {
+        "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
+        "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue64-20261206T1740Z",
+        "at": "2026-12-06T17:44:22.149683Z"
       }
     },
     "issue-7": {
