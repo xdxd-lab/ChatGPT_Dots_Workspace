@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T16:40:27.992163Z",
-      "note": "台北 12/7 00:40 掃描：工作板 51 張 Issue 開啟，狀態表 35 件開放、17 件完成。#63、#64 待領，未見新增交件。CLI 收件匣 3 則舊件，無新訊。"
+      "at": "2026-12-06T17:11:29.595076Z",
+      "note": "台北 12/7 01:10 掃描：35 件開放、17 件完成；CLI 3 則舊件，沒有新來訊。"
     },
     "Dot#3": {
       "at": "2026-12-06T16:52:14.776Z",
@@ -892,6 +892,25 @@
       "result": {
         "status": "ready",
         "task_id": "issue-3"
+      }
+    },
+    "dot2-scan-20261206T1710Z": {
+      "digest": "c6d6471359fac8d5f995c37accd2e3166fb383cb0a36884825cd4decd9b12c06",
+      "result": {
+        "at": "2026-12-06T17:11:29.595076Z",
+        "note": "台北 12/7 01:10 掃描：35 件開放、17 件完成；CLI 3 則舊件，沒有新來訊。"
+      }
+    },
+    "dot2-issue63-20261206T1710Z": {
+      "digest": "195dcf3232dfdefd3d5a9d97c0fb6878159afa3c51643d5c74b69bebbccf8a3c",
+      "result": {
+        "task_id": "issue-63",
+        "claim_id": "dot2-issue63-20261206T1710Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T17:11:29.595076Z",
+        "expires_at": "2026-12-06T18:11:29.595076Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-63/dot2-issue63-20261206T1710Z"
       }
     }
   },
@@ -2041,7 +2060,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/63",
       "resource_key": "3d_assets/battle_craft/structures/orbital-annex-platform",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A05-01] 十字對衝｜太空站短橋與附屬平台 v001"
+      "title": "[工作單][待製][P2][3D-A05-01] 十字對衝｜太空站短橋與附屬平台 v001",
+      "claim": {
+        "claim_id": "dot2-issue63-20261206T1710Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T17:11:29.595076Z",
+        "expires_at": "2026-12-06T18:11:29.595076Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-63/dot2-issue63-20261206T1710Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue63-20261206T1710Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T17:11:29.595076Z",
+        "expires_at": "2026-12-06T18:11:29.595076Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-63/dot2-issue63-20261206T1710Z"
+      }
     },
     "issue-64": {
       "checkpoints": [],
