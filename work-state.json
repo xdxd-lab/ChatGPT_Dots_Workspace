@@ -1290,6 +1290,18 @@
         "at": "2026-12-06T22:12:42.271000Z",
         "note": "台北 12/7 06:10：收件匣 3 則舊訊。#44 遊樂場遠景熱氣球已交件；本時段未另認領。"
       }
+    },
+    "dot2-issue42-20261206T2240Z": {
+      "digest": "37ece160e425993c11ac0636e23c4792281fbd239385b9d4f7468fa8cd44df19",
+      "result": {
+        "task_id": "issue-42",
+        "claim_id": "dot2-issue42-20261206T2240Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T22:44:00.059925Z",
+        "expires_at": "2026-12-06T23:44:00.059925Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-42/dot2-issue42-20261206T2240Z"
+      }
     }
   },
   "tasks": {
@@ -2351,7 +2363,23 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/42",
       "resource_key": "3d_assets/plush_rescue/environments/midway-festoon-lights",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-13] 布偶救援隊｜遊樂場跨街垂弧燈串 v001"
+      "title": "[工作單][待製][P2][3D-A03-13] 布偶救援隊｜遊樂場跨街垂弧燈串 v001",
+      "claim": {
+        "claim_id": "dot2-issue42-20261206T2240Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T22:44:00.059925Z",
+        "expires_at": "2026-12-06T23:44:00.059925Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-42/dot2-issue42-20261206T2240Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue42-20261206T2240Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T22:44:00.059925Z",
+        "expires_at": "2026-12-06T23:44:00.059925Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-42/dot2-issue42-20261206T2240Z"
+      }
     },
     "issue-43": {
       "checkpoints": [],
