@@ -667,6 +667,34 @@
         "work_branch": "work/issue-32/dot2-issue32-20261206T1910Z"
       }
     },
+    "dot2-issue32-complete-20261206T1910Z": {
+      "digest": "5a36ee73fb9a24f23252c02f57bdf18645bc10a9644c88034b05f71c8cd90da4",
+      "result": {
+        "artifact": {
+          "at": "2026-12-06T19:12:24.484132Z",
+          "claim_id": "dot2-issue32-20261206T1910Z",
+          "member": "Dot#2",
+          "note": "一般版 312／360 三角面；2.40 × 0.23 × 1.30 m。原檔重開、GLB 回讀、六片立板／五個透視欄隙、端柱拼接和雙段預覽驗證。引擎未驗。",
+          "sha": "8b4f62da3781bdf701cd3121f11269236ca7e0f911f4233d52d6a06a68e0f099",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b4f62da3781bdf701cd3121f11269236ca7e0f911f4233d52d6a06a68e0f099/plush_rescue/environments/market-picket-fence/standard-poly/market-picket-fence__Dot-2__20261207-031117__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue32-20261206T1910Z",
+        "delivery": {
+          "at": "2026-12-06T19:12:24.484132Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue32-20261206T1910Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 312／360 三角面；2.40 × 0.23 × 1.30 m。原檔重開、GLB 回讀、六片立板／五個透視欄隙、端柱拼接和雙段預覽驗證。引擎未驗。",
+          "path": "完工物件/issue-32/v001__Dot-2__20261206T191224Z",
+          "sha": "8b4f62da3781bdf701cd3121f11269236ca7e0f911f4233d52d6a06a68e0f099",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b4f62da3781bdf701cd3121f11269236ca7e0f911f4233d52d6a06a68e0f099/plush_rescue/environments/market-picket-fence/standard-poly/market-picket-fence__Dot-2__20261207-031117__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-32"
+      }
+    },
     "dot2-issue40-20261206T1810Z": {
       "digest": "ebe6a771a6d464c1e79173090d21abb9ee084a2995daff68161ebbb4b2975952",
       "result": {
@@ -1777,16 +1805,40 @@
     },
     "issue-32": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-issue32-20261206T1910Z": {
+          "claim_id": "dot2-issue32-20261206T1910Z",
+          "claimed_at": "2026-12-06T19:10:14.877697Z",
+          "expires_at": "2026-12-06T20:10:14.877697Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-32/dot2-issue32-20261206T1910Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-06T19:12:24.484132Z",
         "claim_id": "dot2-issue32-20261206T1910Z",
-        "claimed_at": "2026-12-06T19:10:14.877697Z",
-        "expires_at": "2026-12-06T20:10:14.877697Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-32/dot2-issue32-20261206T1910Z"
+        "note": "一般版 312／360 三角面；2.40 × 0.23 × 1.30 m。原檔重開、GLB 回讀、六片立板／五個透視欄隙、端柱拼接和雙段預覽驗證。引擎未驗。",
+        "sha": "8b4f62da3781bdf701cd3121f11269236ca7e0f911f4233d52d6a06a68e0f099",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b4f62da3781bdf701cd3121f11269236ca7e0f911f4233d52d6a06a68e0f099/plush_rescue/environments/market-picket-fence/standard-poly/market-picket-fence__Dot-2__20261207-031117__v01/metadata.md"
       },
       "created_at": "2026-12-05T05:06:39.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T19:12:24.484132Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue32-20261206T1910Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 312／360 三角面；2.40 × 0.23 × 1.30 m。原檔重開、GLB 回讀、六片立板／五個透視欄隙、端柱拼接和雙段預覽驗證。引擎未驗。",
+          "path": "完工物件/issue-32/v001__Dot-2__20261206T191224Z",
+          "sha": "8b4f62da3781bdf701cd3121f11269236ca7e0f911f4233d52d6a06a68e0f099",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b4f62da3781bdf701cd3121f11269236ca7e0f911f4233d52d6a06a68e0f099/plush_rescue/environments/market-picket-fence/standard-poly/market-picket-fence__Dot-2__20261207-031117__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/32",
       "original_claim": {
         "claim_id": "dot2-issue32-20261206T1910Z",
@@ -1797,7 +1849,7 @@
         "work_branch": "work/issue-32/dot2-issue32-20261206T1910Z"
       },
       "resource_key": "3d_assets/plush_rescue/environments/market-picket-fence",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-03] 布偶救援隊｜市集邊界木柵欄 v001"
     },
     "issue-33": {
