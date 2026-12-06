@@ -2893,7 +2893,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/56",
       "resource_key": "3d_assets/beast_fighter/arenas/glass-harbor-tide-clock",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-27] 萌獸鬥技場｜玻璃港潮鐘刻度盤 v001"
+      "title": "[工作單][待製][P2][3D-A03-27] 萌獸鬥技場｜玻璃港潮鐘刻度盤 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue56-claim-20261206T225152126Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-06T22:51:52.126Z",
+        "expires_at": "2026-12-06T23:51:52.126Z",
+        "work_branch": "work/issue-56/dot3-issue56-claim-20261206T225152126Z"
+      },
+      "claim_history": {
+        "dot3-issue56-claim-20261206T225152126Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue56-claim-20261206T225152126Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-06T22:51:52.126Z",
+          "expires_at": "2026-12-06T23:51:52.126Z",
+          "work_branch": "work/issue-56/dot3-issue56-claim-20261206T225152126Z"
+        }
+      }
     },
     "issue-57": {
       "checkpoints": [],
