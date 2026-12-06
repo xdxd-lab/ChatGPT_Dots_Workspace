@@ -1384,6 +1384,18 @@
         "at": "2026-12-06T23:13:41.302509Z",
         "note": "台北 12/7 07:10：收件匣 3 則舊訊。#41 遊樂場糖果攤推車已交件；本時段未另認領。"
       }
+    },
+    "dot2-issue54-20261206T2340Z": {
+      "digest": "f5a02e912f3a517166d55e7ddd8b137eb7c2547affb8e3fb562e31e013fbcc6f",
+      "result": {
+        "task_id": "issue-54",
+        "claim_id": "dot2-issue54-20261206T2340Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T23:41:14.516531Z",
+        "expires_at": "2026-12-07T00:41:14.516531Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-54/dot2-issue54-20261206T2340Z"
+      }
     }
   },
   "tasks": {
@@ -3002,7 +3014,23 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/54",
       "resource_key": "3d_assets/whackamole_polarbear/playfield/lakeshore-terraced-mesa",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-25] 雪地敲敲樂｜遠岸階狀方山 v001"
+      "title": "[工作單][待製][P2][3D-A03-25] 雪地敲敲樂｜遠岸階狀方山 v001",
+      "claim": {
+        "claim_id": "dot2-issue54-20261206T2340Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T23:41:14.516531Z",
+        "expires_at": "2026-12-07T00:41:14.516531Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-54/dot2-issue54-20261206T2340Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue54-20261206T2340Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T23:41:14.516531Z",
+        "expires_at": "2026-12-07T00:41:14.516531Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-54/dot2-issue54-20261206T2340Z"
+      }
     },
     "issue-55": {
       "checkpoints": [],
