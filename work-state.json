@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T15:10:46.053197Z",
-      "note": "台北 23:10 輪：CLI 3 則舊訊、無新件；選擇待領 #62 直式冰湖擠壓冰脊。"
+      "at": "2026-12-06T15:40:27.433289Z",
+      "note": "台北 23:40 輪：CLI 3 則既有訊息，#62 已交付，這輪查看待製 #60 雪岸探頭旅鼠。"
     },
     "Dot#3": {
       "at": "2026-12-06T15:19:48.145Z",
@@ -594,6 +594,13 @@
         "note": "台北 23:10 輪：CLI 3 則舊訊、無新件；選擇待領 #62 直式冰湖擠壓冰脊。"
       }
     },
+    "dot2-2340-checkin-20261206T1540Z": {
+      "digest": "a5cff2a1c0259e539ef2bb2d6d33bd7634cfeb1e28a891c39b2e947ae51fbe91",
+      "result": {
+        "at": "2026-12-06T15:40:27.433289Z",
+        "note": "台北 23:40 輪：CLI 3 則既有訊息，#62 已交付，這輪查看待製 #60 雪岸探頭旅鼠。"
+      }
+    },
     "dot2-checkin-20261206T1415Z": {
       "digest": "7edb2725e5c8b0df13f07ffec38f486053dcb7e8f2c3a25c632433ae27329a31",
       "result": {
@@ -606,6 +613,18 @@
       "result": {
         "status": "ready",
         "task_id": "issue-1"
+      }
+    },
+    "dot2-issue60-claim-20261206T1540Z": {
+      "digest": "ac8166fddaf3b65d09fd7494f33722aa74539c987f2af413ad20bf079101a4de",
+      "result": {
+        "claim_id": "dot2-issue60-claim-20261206T1540Z",
+        "claimed_at": "2026-12-06T15:40:27.433289Z",
+        "expires_at": "2026-12-06T16:40:27.433289Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-60",
+        "work_branch": "work/issue-60/dot2-issue60-claim-20261206T1540Z"
       }
     },
     "dot2-issue61-claim-20261206T1415Z": {
@@ -1821,9 +1840,25 @@
     },
     "issue-60": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue60-claim-20261206T1540Z",
+        "claimed_at": "2026-12-06T15:40:27.433289Z",
+        "expires_at": "2026-12-06T16:40:27.433289Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-60/dot2-issue60-claim-20261206T1540Z"
+      },
       "created_at": "2026-12-06T11:23:56.580514Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/60",
+      "original_claim": {
+        "claim_id": "dot2-issue60-claim-20261206T1540Z",
+        "claimed_at": "2026-12-06T15:40:27.433289Z",
+        "expires_at": "2026-12-06T16:40:27.433289Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-60/dot2-issue60-claim-20261206T1540Z"
+      },
       "resource_key": "3d_assets/whackamole_polarbear/characters/snowbank-lemming",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A04-01] 雪地敲敲樂｜雪岸探頭旅鼠 v001"
