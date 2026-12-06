@@ -2271,7 +2271,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/37",
       "resource_key": "3d_assets/plush_rescue/environments/greenhouse-glazed-bay",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-08] 布偶救援隊｜溫室拱肋玻璃跨間 v001"
+      "title": "[工作單][待製][P2][3D-A03-08] 布偶救援隊｜溫室拱肋玻璃跨間 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue37-claim-20261206T232222798Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-06T23:22:22.798Z",
+        "expires_at": "2026-12-07T00:22:22.798Z",
+        "work_branch": "work/issue-37/dot3-issue37-claim-20261206T232222798Z"
+      },
+      "claim_history": {
+        "dot3-issue37-claim-20261206T232222798Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue37-claim-20261206T232222798Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-06T23:22:22.798Z",
+          "expires_at": "2026-12-07T00:22:22.798Z",
+          "work_branch": "work/issue-37/dot3-issue37-claim-20261206T232222798Z"
+        }
+      }
     },
     "issue-38": {
       "checkpoints": [],
