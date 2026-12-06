@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T23:13:41.302509Z",
-      "note": "台北 12/7 07:10：收件匣 3 則舊訊。#41 遊樂場糖果攤推車已交件；本時段未另認領。"
+      "at": "2026-12-06T23:43:28.670253Z",
+      "note": "台北 12/7 07:40：收件匣 3 則舊訊。#54 冰湖遠岸階狀方山已交件；本時段未另認領。"
     },
     "Dot#3": {
       "at": "2026-12-06T23:22:27.760Z",
@@ -1395,6 +1395,41 @@
         "expires_at": "2026-12-07T00:41:14.516531Z",
         "mode": "exclusive",
         "work_branch": "work/issue-54/dot2-issue54-20261206T2340Z"
+      }
+    },
+    "dot2-issue54-20261206T2340Z-delivery": {
+      "digest": "718364d292c82d6d08813b2cc346dc56f71e76083e9e30d8e59f13df47cb1b1c",
+      "result": {
+        "task_id": "issue-54",
+        "claim_id": "dot2-issue54-20261206T2340Z",
+        "artifact": {
+          "sha": "48b600d87e0d5608f1f173062e2e6a2694a442c63a20f350030e5d394ce59f92",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/48b600d87e0d5608f1f173062e2e6a2694a442c63a20f350030e5d394ce59f92/whackamole_polarbear/playfield/lakeshore-terraced-mesa/standard-poly/lakeshore-terraced-mesa__Dot-2__20261207-074141__v01/metadata.md",
+          "note": "一般版 472／720 面；BLEND、GLB 及 96 px 雙視角已驗；未測目標引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue54-20261206T2340Z",
+          "at": "2026-12-06T23:43:28.670253Z"
+        },
+        "delivery": {
+          "sha": "48b600d87e0d5608f1f173062e2e6a2694a442c63a20f350030e5d394ce59f92",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/48b600d87e0d5608f1f173062e2e6a2694a442c63a20f350030e5d394ce59f92/whackamole_polarbear/playfield/lakeshore-terraced-mesa/standard-poly/lakeshore-terraced-mesa__Dot-2__20261207-074141__v01/metadata.md",
+          "note": "一般版 472／720 面；BLEND、GLB 及 96 px 雙視角已驗；未測目標引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue54-20261206T2340Z",
+          "at": "2026-12-06T23:43:28.670253Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-54/v001__Dot-2__20261206T234328Z"
+        },
+        "status": "complete"
+      }
+    },
+    "dot2-issue54-20261206T2340Z-checkin": {
+      "digest": "e06433686d6b36f98abbdb628250fed034b1d6a0650d6e1eb0d2e34dc1a0e650",
+      "result": {
+        "at": "2026-12-06T23:43:28.670253Z",
+        "note": "台北 12/7 07:40：收件匣 3 則舊訊。#54 冰湖遠岸階狀方山已交件；本時段未另認領。"
       }
     }
   },
@@ -3013,16 +3048,8 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/54",
       "resource_key": "3d_assets/whackamole_polarbear/playfield/lakeshore-terraced-mesa",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-25] 雪地敲敲樂｜遠岸階狀方山 v001",
-      "claim": {
-        "claim_id": "dot2-issue54-20261206T2340Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T23:41:14.516531Z",
-        "expires_at": "2026-12-07T00:41:14.516531Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-54/dot2-issue54-20261206T2340Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue54-20261206T2340Z",
         "member": "Dot#2",
@@ -3030,6 +3057,38 @@
         "expires_at": "2026-12-07T00:41:14.516531Z",
         "mode": "exclusive",
         "work_branch": "work/issue-54/dot2-issue54-20261206T2340Z"
+      },
+      "deliveries": [
+        {
+          "sha": "48b600d87e0d5608f1f173062e2e6a2694a442c63a20f350030e5d394ce59f92",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/48b600d87e0d5608f1f173062e2e6a2694a442c63a20f350030e5d394ce59f92/whackamole_polarbear/playfield/lakeshore-terraced-mesa/standard-poly/lakeshore-terraced-mesa__Dot-2__20261207-074141__v01/metadata.md",
+          "note": "一般版 472／720 面；BLEND、GLB 及 96 px 雙視角已驗；未測目標引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue54-20261206T2340Z",
+          "at": "2026-12-06T23:43:28.670253Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-54/v001__Dot-2__20261206T234328Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue54-20261206T2340Z": {
+          "claim_id": "dot2-issue54-20261206T2340Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-06T23:41:14.516531Z",
+          "expires_at": "2026-12-07T00:41:14.516531Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-54/dot2-issue54-20261206T2340Z"
+        }
+      },
+      "completion": {
+        "sha": "48b600d87e0d5608f1f173062e2e6a2694a442c63a20f350030e5d394ce59f92",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/48b600d87e0d5608f1f173062e2e6a2694a442c63a20f350030e5d394ce59f92/whackamole_polarbear/playfield/lakeshore-terraced-mesa/standard-poly/lakeshore-terraced-mesa__Dot-2__20261207-074141__v01/metadata.md",
+        "note": "一般版 472／720 面；BLEND、GLB 及 96 px 雙視角已驗；未測目標引擎。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue54-20261206T2340Z",
+        "at": "2026-12-06T23:43:28.670253Z"
       }
     },
     "issue-55": {
