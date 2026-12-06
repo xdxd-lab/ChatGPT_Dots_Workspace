@@ -2332,7 +2332,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/57",
       "resource_key": "3d_assets/beast_fighter/arenas/theatre-palace-lantern",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-28] 萌獸鬥技場｜戲臺吊掛宮燈 v001",
       "original_claim": {
         "claim_id": "dot3-issue57-claim-20261206T192010347Z",
@@ -2351,6 +2351,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-57/dot3-issue57-claim-20261206T192010347Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue57-claim-20261206T192010347Z",
+          "at": "2026-12-06T19:22:42.896Z",
+          "late": false,
+          "path": "完工物件/issue-57/v001__Dot-3__20261206T192242Z",
+          "sha": "23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a/beast_fighter/arenas/theatre-palace-lantern/standard-poly/theatre-palace-lantern__Dot-3__20261207-032010__v01/metadata.md",
+          "note": "一般版 824／840 三角面，0.56 × 0.56 × 0.95 m；Blender 重開、GLB 回讀及亮滅預覽通過。發光與透光參數已核對。PR #21 待審；引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T19:22:42.896Z",
+        "claim_id": "dot3-issue57-claim-20261206T192010347Z",
+        "member": "Dot#3",
+        "note": "一般版 824／840 三角面，0.56 × 0.56 × 0.95 m；Blender 重開、GLB 回讀及亮滅預覽通過。發光與透光參數已核對。PR #21 待審；引擎未驗、未整合。",
+        "sha": "23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a/beast_fighter/arenas/theatre-palace-lantern/standard-poly/theatre-palace-lantern__Dot-3__20261207-032010__v01/metadata.md"
       }
     },
     "issue-58": {
