@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-06T15:44:40.284587Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-issue60-claim-20261206T1540Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "一般版 1,384／1,400 三角面，寬深高 0.15 × 0.10 × 0.13 m。Blender 4.3.2 重開、GLB 回讀、遮雪與 128px 縮圖通過；五檔已從 GitHub 固定提交回讀。目標引擎未驗，未整合。",
+  "path": "完工物件/issue-60/v001__Dot-2__20261206T154440Z",
+  "sha": "bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed/whackamole_polarbear/characters/snowbank-lemming/standard-poly/snowbank-lemming__Dot-2__20261206-234243__v01/metadata.md",
+  "version": "v001"
+}

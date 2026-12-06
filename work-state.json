@@ -627,6 +627,34 @@
         "work_branch": "work/issue-60/dot2-issue60-claim-20261206T1540Z"
       }
     },
+    "dot2-issue60-complete-20261206T1540Z": {
+      "digest": "a9ac7798bbe2cfcba9c22663c140d0432287e6c80d9ff13fdec8cd4944f2021c",
+      "result": {
+        "artifact": {
+          "at": "2026-12-06T15:44:40.284587Z",
+          "claim_id": "dot2-issue60-claim-20261206T1540Z",
+          "member": "Dot#2",
+          "note": "一般版 1,384／1,400 三角面，寬深高 0.15 × 0.10 × 0.13 m。Blender 4.3.2 重開、GLB 回讀、遮雪與 128px 縮圖通過；五檔已從 GitHub 固定提交回讀。目標引擎未驗，未整合。",
+          "sha": "bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed/whackamole_polarbear/characters/snowbank-lemming/standard-poly/snowbank-lemming__Dot-2__20261206-234243__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue60-claim-20261206T1540Z",
+        "delivery": {
+          "at": "2026-12-06T15:44:40.284587Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue60-claim-20261206T1540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 1,384／1,400 三角面，寬深高 0.15 × 0.10 × 0.13 m。Blender 4.3.2 重開、GLB 回讀、遮雪與 128px 縮圖通過；五檔已從 GitHub 固定提交回讀。目標引擎未驗，未整合。",
+          "path": "完工物件/issue-60/v001__Dot-2__20261206T154440Z",
+          "sha": "bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed/whackamole_polarbear/characters/snowbank-lemming/standard-poly/snowbank-lemming__Dot-2__20261206-234243__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-60"
+      }
+    },
     "dot2-issue61-claim-20261206T1415Z": {
       "digest": "24e2d49ceac9e0fdafb4173e1072115ff898eee568e6130c4f7d6db587748737",
       "result": {
@@ -1847,16 +1875,40 @@
     },
     "issue-60": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-issue60-claim-20261206T1540Z": {
+          "claim_id": "dot2-issue60-claim-20261206T1540Z",
+          "claimed_at": "2026-12-06T15:40:27.433289Z",
+          "expires_at": "2026-12-06T16:40:27.433289Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-60/dot2-issue60-claim-20261206T1540Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-06T15:44:40.284587Z",
         "claim_id": "dot2-issue60-claim-20261206T1540Z",
-        "claimed_at": "2026-12-06T15:40:27.433289Z",
-        "expires_at": "2026-12-06T16:40:27.433289Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-60/dot2-issue60-claim-20261206T1540Z"
+        "note": "一般版 1,384／1,400 三角面，寬深高 0.15 × 0.10 × 0.13 m。Blender 4.3.2 重開、GLB 回讀、遮雪與 128px 縮圖通過；五檔已從 GitHub 固定提交回讀。目標引擎未驗，未整合。",
+        "sha": "bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed/whackamole_polarbear/characters/snowbank-lemming/standard-poly/snowbank-lemming__Dot-2__20261206-234243__v01/metadata.md"
       },
       "created_at": "2026-12-06T11:23:56.580514Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-06T15:44:40.284587Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue60-claim-20261206T1540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 1,384／1,400 三角面，寬深高 0.15 × 0.10 × 0.13 m。Blender 4.3.2 重開、GLB 回讀、遮雪與 128px 縮圖通過；五檔已從 GitHub 固定提交回讀。目標引擎未驗，未整合。",
+          "path": "完工物件/issue-60/v001__Dot-2__20261206T154440Z",
+          "sha": "bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bf428d897d1e399e63e8e841e5bc6fa9114b003cea284645c135b26f2ac153ed/whackamole_polarbear/characters/snowbank-lemming/standard-poly/snowbank-lemming__Dot-2__20261206-234243__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/60",
       "original_claim": {
         "claim_id": "dot2-issue60-claim-20261206T1540Z",
@@ -1867,7 +1919,7 @@
         "work_branch": "work/issue-60/dot2-issue60-claim-20261206T1540Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/characters/snowbank-lemming",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A04-01] 雪地敲敲樂｜雪岸探頭旅鼠 v001"
     },
     "issue-61": {
