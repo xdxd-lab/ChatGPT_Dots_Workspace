@@ -1006,6 +1006,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
       }
+    },
+    "dot2-issue40-complete-20261206": {
+      "digest": "5b0726aa95d48e1d3d6684a7669d374b47b5b8fccf20976fadc167b61b07bf8b",
+      "result": {
+        "task_id": "issue-40",
+        "claim_id": "dot2-issue40-20261206T1810Z",
+        "artifact": {
+          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
+          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue40-20261206T1810Z",
+          "at": "2026-12-06T18:15:30.119150Z"
+        },
+        "delivery": {
+          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
+          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue40-20261206T1810Z",
+          "at": "2026-12-06T18:15:30.119150Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-40/v001__Dot-2__20261206T181530Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -1808,16 +1836,8 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/40",
       "resource_key": "3d_assets/plush_rescue/environments/midway-ticket-kiosk",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-11] 布偶救援隊｜月光售票亭 v001",
-      "claim": {
-        "claim_id": "dot2-issue40-20261206T1810Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T18:12:06.521906Z",
-        "expires_at": "2026-12-06T19:12:06.521906Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue40-20261206T1810Z",
         "member": "Dot#2",
@@ -1825,6 +1845,38 @@
         "expires_at": "2026-12-06T19:12:06.521906Z",
         "mode": "exclusive",
         "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
+      },
+      "deliveries": [
+        {
+          "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
+          "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue40-20261206T1810Z",
+          "at": "2026-12-06T18:15:30.119150Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-40/v001__Dot-2__20261206T181530Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue40-20261206T1810Z": {
+          "claim_id": "dot2-issue40-20261206T1810Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-06T18:12:06.521906Z",
+          "expires_at": "2026-12-06T19:12:06.521906Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
+        }
+      },
+      "completion": {
+        "sha": "8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8d5e600d36b02cbc3c25839f2d3d614080714d445af8174aa5984e0748c96937/plush_rescue/environments/midway-ticket-kiosk/standard-poly/midway-ticket-kiosk__Dot-2__20261207-021403__v01/metadata.md",
+        "note": "一般版 1,316／1,400 三角面；2.20 × 2.22 × 3.30 m，Blender 重開、GLB 回讀、窗口穿透與檯面外伸、四檔 GitHub 雜湊比對通過。引擎未驗，未整合遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue40-20261206T1810Z",
+        "at": "2026-12-06T18:15:30.119150Z"
       }
     },
     "issue-41": {
