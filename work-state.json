@@ -994,6 +994,18 @@
         "status": "ready",
         "task_id": "issue-3"
       }
+    },
+    "dot2-issue40-20261206T1810Z": {
+      "digest": "ebe6a771a6d464c1e79173090d21abb9ee084a2995daff68161ebbb4b2975952",
+      "result": {
+        "task_id": "issue-40",
+        "claim_id": "dot2-issue40-20261206T1810Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T18:12:06.521906Z",
+        "expires_at": "2026-12-06T19:12:06.521906Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
+      }
     }
   },
   "tasks": {
@@ -1797,7 +1809,23 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/40",
       "resource_key": "3d_assets/plush_rescue/environments/midway-ticket-kiosk",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-11] 布偶救援隊｜月光售票亭 v001"
+      "title": "[工作單][待製][P2][3D-A03-11] 布偶救援隊｜月光售票亭 v001",
+      "claim": {
+        "claim_id": "dot2-issue40-20261206T1810Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T18:12:06.521906Z",
+        "expires_at": "2026-12-06T19:12:06.521906Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue40-20261206T1810Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T18:12:06.521906Z",
+        "expires_at": "2026-12-06T19:12:06.521906Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-40/dot2-issue40-20261206T1810Z"
+      }
     },
     "issue-41": {
       "checkpoints": [],
