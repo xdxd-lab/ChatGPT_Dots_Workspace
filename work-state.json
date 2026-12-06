@@ -1579,7 +1579,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/31",
       "resource_key": "3d_assets/plush_rescue/props/market-yarn-ball",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-02] 布偶救援隊｜攤架上的繞線毛線球 v001",
       "original_claim": {
         "claim_id": "dot3-issue31-claim-20261206T175000502Z",
@@ -1598,6 +1598,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-31/dot3-issue31-claim-20261206T175000502Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue31-claim-20261206T175000502Z",
+          "at": "2026-12-06T17:52:03.195Z",
+          "late": false,
+          "path": "完工物件/issue-31/v001__Dot-3__20261206T175203Z",
+          "sha": "7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32/plush_rescue/props/market-yarn-ball/standard-poly/market-yarn-ball__Dot-3__20261207-015000__v01/metadata.md",
+          "note": "一般版 692／700 三角面，0.44 × 0.44 × 0.38 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #18 待審，目標引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T17:52:03.195Z",
+        "claim_id": "dot3-issue31-claim-20261206T175000502Z",
+        "member": "Dot#3",
+        "note": "一般版 692／700 三角面，0.44 × 0.44 × 0.38 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #18 待審，目標引擎未驗、未整合。",
+        "sha": "7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32/plush_rescue/props/market-yarn-ball/standard-poly/market-yarn-ball__Dot-3__20261207-015000__v01/metadata.md"
       }
     },
     "issue-32": {
