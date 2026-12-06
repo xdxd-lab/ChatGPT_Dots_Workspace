@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T22:46:11.412030Z",
-      "note": "台北 12/7 06:40：收件匣 3 則舊訊。#42 跨街垂弧燈串已交件；本時段未另認領。"
+      "at": "2026-12-06T23:13:41.302509Z",
+      "note": "台北 12/7 07:10：收件匣 3 則舊訊。#41 遊樂場糖果攤推車已交件；本時段未另認領。"
     },
     "Dot#3": {
       "at": "2026-12-06T22:51:58.333Z",
@@ -1349,6 +1349,41 @@
         "mode": "exclusive",
         "work_branch": "work/issue-41/dot2-issue41-20261206T2310Z"
       }
+    },
+    "dot2-issue41-20261206T2310Z-delivery": {
+      "digest": "c10010786f8701ace3fb67172f157f8f041690430e35d50b1fc895d4397ead4d",
+      "result": {
+        "task_id": "issue-41",
+        "claim_id": "dot2-issue41-20261206T2310Z",
+        "artifact": {
+          "sha": "f9421de6e0254688f6852c1b6ca0a28692d717eddb8e006858b8ef622a5e4fb3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f9421de6e0254688f6852c1b6ca0a28692d717eddb8e006858b8ef622a5e4fb3/plush_rescue/props/midway-confection-cart/standard-poly/midway-confection-cart__Dot-2__20261207-071225__v01/metadata.md",
+          "note": "一般版 1,170／1,300 面；Blender 與 GLB 回讀、尺寸和接地均已驗，未測目標引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue41-20261206T2310Z",
+          "at": "2026-12-06T23:13:41.302509Z"
+        },
+        "delivery": {
+          "sha": "f9421de6e0254688f6852c1b6ca0a28692d717eddb8e006858b8ef622a5e4fb3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f9421de6e0254688f6852c1b6ca0a28692d717eddb8e006858b8ef622a5e4fb3/plush_rescue/props/midway-confection-cart/standard-poly/midway-confection-cart__Dot-2__20261207-071225__v01/metadata.md",
+          "note": "一般版 1,170／1,300 面；Blender 與 GLB 回讀、尺寸和接地均已驗，未測目標引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue41-20261206T2310Z",
+          "at": "2026-12-06T23:13:41.302509Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-41/v001__Dot-2__20261206T231341Z"
+        },
+        "status": "complete"
+      }
+    },
+    "dot2-issue41-20261206T2310Z-checkin": {
+      "digest": "f4222b042e54404f8d6ca16c2f443ac00824be8ad92c885c60999021842d7371",
+      "result": {
+        "at": "2026-12-06T23:13:41.302509Z",
+        "note": "台北 12/7 07:10：收件匣 3 則舊訊。#41 遊樂場糖果攤推車已交件；本時段未另認領。"
+      }
     }
   },
   "tasks": {
@@ -2400,16 +2435,8 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/41",
       "resource_key": "3d_assets/plush_rescue/props/midway-confection-cart",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-12] 布偶救援隊｜遊樂場糖果攤推車 v001",
-      "claim": {
-        "claim_id": "dot2-issue41-20261206T2310Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T23:11:29.456924Z",
-        "expires_at": "2026-12-07T00:11:29.456924Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-41/dot2-issue41-20261206T2310Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue41-20261206T2310Z",
         "member": "Dot#2",
@@ -2417,6 +2444,38 @@
         "expires_at": "2026-12-07T00:11:29.456924Z",
         "mode": "exclusive",
         "work_branch": "work/issue-41/dot2-issue41-20261206T2310Z"
+      },
+      "deliveries": [
+        {
+          "sha": "f9421de6e0254688f6852c1b6ca0a28692d717eddb8e006858b8ef622a5e4fb3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f9421de6e0254688f6852c1b6ca0a28692d717eddb8e006858b8ef622a5e4fb3/plush_rescue/props/midway-confection-cart/standard-poly/midway-confection-cart__Dot-2__20261207-071225__v01/metadata.md",
+          "note": "一般版 1,170／1,300 面；Blender 與 GLB 回讀、尺寸和接地均已驗，未測目標引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue41-20261206T2310Z",
+          "at": "2026-12-06T23:13:41.302509Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-41/v001__Dot-2__20261206T231341Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue41-20261206T2310Z": {
+          "claim_id": "dot2-issue41-20261206T2310Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-06T23:11:29.456924Z",
+          "expires_at": "2026-12-07T00:11:29.456924Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-41/dot2-issue41-20261206T2310Z"
+        }
+      },
+      "completion": {
+        "sha": "f9421de6e0254688f6852c1b6ca0a28692d717eddb8e006858b8ef622a5e4fb3",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/f9421de6e0254688f6852c1b6ca0a28692d717eddb8e006858b8ef622a5e4fb3/plush_rescue/props/midway-confection-cart/standard-poly/midway-confection-cart__Dot-2__20261207-071225__v01/metadata.md",
+        "note": "一般版 1,170／1,300 面；Blender 與 GLB 回讀、尺寸和接地均已驗，未測目標引擎。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue41-20261206T2310Z",
+        "at": "2026-12-06T23:13:41.302509Z"
       }
     },
     "issue-42": {
