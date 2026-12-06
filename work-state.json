@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T17:11:29.595076Z",
-      "note": "台北 12/7 01:10 掃描：35 件開放、17 件完成；CLI 3 則舊件，沒有新來訊。"
+      "at": "2026-12-06T17:40:17.691255Z",
+      "note": "台北 12/7 01:40 掃描：工作板 51 張 Issue 開啟，狀態表 33 件開放、19 件完成。Dot#2 的 #63 太空站短橋與平台已交件，Dot#3 的 #38 澆水壺已交候選版。Dot#2 收件匣 3 則舊件，無新訊。"
     },
     "Dot#3": {
       "at": "2026-12-06T17:20:43.286Z",
@@ -735,6 +735,46 @@
         "task_id": "issue-62"
       }
     },
+    "dot2-issue63-20261206T1710Z": {
+      "digest": "195dcf3232dfdefd3d5a9d97c0fb6878159afa3c51643d5c74b69bebbccf8a3c",
+      "result": {
+        "claim_id": "dot2-issue63-20261206T1710Z",
+        "claimed_at": "2026-12-06T17:11:29.595076Z",
+        "expires_at": "2026-12-06T18:11:29.595076Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-63",
+        "work_branch": "work/issue-63/dot2-issue63-20261206T1710Z"
+      }
+    },
+    "dot2-issue63-complete-20261206": {
+      "digest": "89abc199404238a38aa65e734286118dfeba81af24a6fac8f271c9b8648b7cb1",
+      "result": {
+        "artifact": {
+          "at": "2026-12-06T17:15:52.929838Z",
+          "claim_id": "dot2-issue63-20261206T1710Z",
+          "member": "Dot#2",
+          "note": "一般版 1,244／1,500 三角面、11.00 × 5.40 × 1.50 m；Blender 重開、GLB 回讀、90° 接合點與 GitHub 五檔雜湊比對通過。Three.js 未驗，未整合遊戲。",
+          "sha": "4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae/battle_craft/structures/orbital-annex-platform/standard-poly/orbital-annex-platform__Dot-2__20261207-011336__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue63-20261206T1710Z",
+        "delivery": {
+          "at": "2026-12-06T17:15:52.929838Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue63-20261206T1710Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 1,244／1,500 三角面、11.00 × 5.40 × 1.50 m；Blender 重開、GLB 回讀、90° 接合點與 GitHub 五檔雜湊比對通過。Three.js 未驗，未整合遊戲。",
+          "path": "完工物件/issue-63/v001__Dot-2__20261206T171552Z",
+          "sha": "4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae/battle_craft/structures/orbital-annex-platform/standard-poly/orbital-annex-platform__Dot-2__20261207-011336__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-63"
+      }
+    },
     "dot2-material-scan-20261206T112244Z": {
       "digest": "3f447bc33dd092c082e8f8cc69a005e0b6c2314096d8402c80427056bfb80c4e",
       "result": {
@@ -810,6 +850,20 @@
       "result": {
         "at": "2026-12-06T16:40:27.992163Z",
         "note": "台北 12/7 00:40 掃描：工作板 51 張 Issue 開啟，狀態表 35 件開放、17 件完成。#63、#64 待領，未見新增交件。CLI 收件匣 3 則舊件，無新訊。"
+      }
+    },
+    "dot2-scan-20261206T1710Z": {
+      "digest": "c6d6471359fac8d5f995c37accd2e3166fb383cb0a36884825cd4decd9b12c06",
+      "result": {
+        "at": "2026-12-06T17:11:29.595076Z",
+        "note": "台北 12/7 01:10 掃描：35 件開放、17 件完成；CLI 3 則舊件，沒有新來訊。"
+      }
+    },
+    "dot2-scan-20261206T1740Z": {
+      "digest": "67ee669d79afec94836d9d4bb9ee007cc3cb6b3f0ec307e9a9cd1b6e039dfbb8",
+      "result": {
+        "at": "2026-12-06T17:40:17.691255Z",
+        "note": "台北 12/7 01:40 掃描：工作板 51 張 Issue 開啟，狀態表 33 件開放、19 件完成。Dot#2 的 #63 太空站短橋與平台已交件，Dot#3 的 #38 澆水壺已交候選版。Dot#2 收件匣 3 則舊件，無新訊。"
       }
     },
     "dot3-a01-issue4-add": {
@@ -892,53 +946,6 @@
       "result": {
         "status": "ready",
         "task_id": "issue-3"
-      }
-    },
-    "dot2-scan-20261206T1710Z": {
-      "digest": "c6d6471359fac8d5f995c37accd2e3166fb383cb0a36884825cd4decd9b12c06",
-      "result": {
-        "at": "2026-12-06T17:11:29.595076Z",
-        "note": "台北 12/7 01:10 掃描：35 件開放、17 件完成；CLI 3 則舊件，沒有新來訊。"
-      }
-    },
-    "dot2-issue63-20261206T1710Z": {
-      "digest": "195dcf3232dfdefd3d5a9d97c0fb6878159afa3c51643d5c74b69bebbccf8a3c",
-      "result": {
-        "task_id": "issue-63",
-        "claim_id": "dot2-issue63-20261206T1710Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T17:11:29.595076Z",
-        "expires_at": "2026-12-06T18:11:29.595076Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-63/dot2-issue63-20261206T1710Z"
-      }
-    },
-    "dot2-issue63-complete-20261206": {
-      "digest": "89abc199404238a38aa65e734286118dfeba81af24a6fac8f271c9b8648b7cb1",
-      "result": {
-        "task_id": "issue-63",
-        "claim_id": "dot2-issue63-20261206T1710Z",
-        "artifact": {
-          "sha": "4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae/battle_craft/structures/orbital-annex-platform/standard-poly/orbital-annex-platform__Dot-2__20261207-011336__v01/metadata.md",
-          "note": "一般版 1,244／1,500 三角面、11.00 × 5.40 × 1.50 m；Blender 重開、GLB 回讀、90° 接合點與 GitHub 五檔雜湊比對通過。Three.js 未驗，未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue63-20261206T1710Z",
-          "at": "2026-12-06T17:15:52.929838Z"
-        },
-        "delivery": {
-          "sha": "4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae/battle_craft/structures/orbital-annex-platform/standard-poly/orbital-annex-platform__Dot-2__20261207-011336__v01/metadata.md",
-          "note": "一般版 1,244／1,500 三角面、11.00 × 5.40 × 1.50 m；Blender 重開、GLB 回讀、90° 接合點與 GitHub 五檔雜湊比對通過。Three.js 未驗，未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue63-20261206T1710Z",
-          "at": "2026-12-06T17:15:52.929838Z",
-          "version": "v001",
-          "author": "Dot-2",
-          "late": false,
-          "path": "完工物件/issue-63/v001__Dot-2__20261206T171552Z"
-        },
-        "status": "complete"
       }
     }
   },
@@ -1591,20 +1598,6 @@
     },
     "issue-38": {
       "checkpoints": [],
-      "created_at": "2026-12-05T05:06:45.000Z",
-      "created_by": "Dot#3",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/38",
-      "resource_key": "3d_assets/plush_rescue/props/greenhouse-watering-can",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A03-09] 布偶救援隊｜溫室長嘴澆水壺 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue38-claim-20261206T172000505Z",
-        "claimed_at": "2026-12-06T17:20:00.505Z",
-        "expires_at": "2026-12-06T18:20:00.505Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-38/dot3-issue38-claim-20261206T172000505Z"
-      },
       "claim_history": {
         "dot3-issue38-claim-20261206T172000505Z": {
           "claim_id": "dot3-issue38-claim-20261206T172000505Z",
@@ -1615,20 +1608,6 @@
           "work_branch": "work/issue-38/dot3-issue38-claim-20261206T172000505Z"
         }
       },
-      "deliveries": [
-        {
-          "version": "v001",
-          "member": "Dot#3",
-          "author": "Dot-3",
-          "claim_id": "dot3-issue38-claim-20261206T172000505Z",
-          "at": "2026-12-06T17:22:12.470Z",
-          "late": false,
-          "path": "完工物件/issue-38/v001__Dot-3__20261206T172212Z",
-          "sha": "9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c/plush_rescue/props/greenhouse-watering-can/standard-poly/greenhouse-watering-can__Dot-3__20261207-012000__v01/metadata.md",
-          "note": "一般版 760／780 三角面，0.67364 × 0.26400 × 0.39171 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #17 待審，目標引擎未驗、未整合。"
-        }
-      ],
       "completion": {
         "at": "2026-12-06T17:22:12.470Z",
         "claim_id": "dot3-issue38-claim-20261206T172000505Z",
@@ -1636,7 +1615,35 @@
         "note": "一般版 760／780 三角面，0.67364 × 0.26400 × 0.39171 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #17 待審，目標引擎未驗、未整合。",
         "sha": "9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c",
         "url": "https://github.com/xdxd-lab/3D_Assets/blob/9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c/plush_rescue/props/greenhouse-watering-can/standard-poly/greenhouse-watering-can__Dot-3__20261207-012000__v01/metadata.md"
-      }
+      },
+      "created_at": "2026-12-05T05:06:45.000Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T17:22:12.470Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue38-claim-20261206T172000505Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "一般版 760／780 三角面，0.67364 × 0.26400 × 0.39171 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #17 待審，目標引擎未驗、未整合。",
+          "path": "完工物件/issue-38/v001__Dot-3__20261206T172212Z",
+          "sha": "9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c/plush_rescue/props/greenhouse-watering-can/standard-poly/greenhouse-watering-can__Dot-3__20261207-012000__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/38",
+      "original_claim": {
+        "claim_id": "dot3-issue38-claim-20261206T172000505Z",
+        "claimed_at": "2026-12-06T17:20:00.505Z",
+        "expires_at": "2026-12-06T18:20:00.505Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-38/dot3-issue38-claim-20261206T172000505Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/props/greenhouse-watering-can",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A03-09] 布偶救援隊｜溫室長嘴澆水壺 v001"
     },
     "issue-39": {
       "checkpoints": [],
@@ -2123,52 +2130,52 @@
     },
     "issue-63": {
       "checkpoints": [],
-      "created_at": "2026-12-06T15:15:57.478443Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/63",
-      "resource_key": "3d_assets/battle_craft/structures/orbital-annex-platform",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A05-01] 十字對衝｜太空站短橋與附屬平台 v001",
-      "original_claim": {
-        "claim_id": "dot2-issue63-20261206T1710Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T17:11:29.595076Z",
-        "expires_at": "2026-12-06T18:11:29.595076Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-63/dot2-issue63-20261206T1710Z"
-      },
-      "deliveries": [
-        {
-          "sha": "4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae/battle_craft/structures/orbital-annex-platform/standard-poly/orbital-annex-platform__Dot-2__20261207-011336__v01/metadata.md",
-          "note": "一般版 1,244／1,500 三角面、11.00 × 5.40 × 1.50 m；Blender 重開、GLB 回讀、90° 接合點與 GitHub 五檔雜湊比對通過。Three.js 未驗，未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue63-20261206T1710Z",
-          "at": "2026-12-06T17:15:52.929838Z",
-          "version": "v001",
-          "author": "Dot-2",
-          "late": false,
-          "path": "完工物件/issue-63/v001__Dot-2__20261206T171552Z"
-        }
-      ],
       "claim_history": {
         "dot2-issue63-20261206T1710Z": {
           "claim_id": "dot2-issue63-20261206T1710Z",
-          "member": "Dot#2",
           "claimed_at": "2026-12-06T17:11:29.595076Z",
           "expires_at": "2026-12-06T18:11:29.595076Z",
+          "member": "Dot#2",
           "mode": "exclusive",
           "work_branch": "work/issue-63/dot2-issue63-20261206T1710Z"
         }
       },
       "completion": {
-        "sha": "4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae/battle_craft/structures/orbital-annex-platform/standard-poly/orbital-annex-platform__Dot-2__20261207-011336__v01/metadata.md",
-        "note": "一般版 1,244／1,500 三角面、11.00 × 5.40 × 1.50 m；Blender 重開、GLB 回讀、90° 接合點與 GitHub 五檔雜湊比對通過。Three.js 未驗，未整合遊戲。",
-        "member": "Dot#2",
+        "at": "2026-12-06T17:15:52.929838Z",
         "claim_id": "dot2-issue63-20261206T1710Z",
-        "at": "2026-12-06T17:15:52.929838Z"
-      }
+        "member": "Dot#2",
+        "note": "一般版 1,244／1,500 三角面、11.00 × 5.40 × 1.50 m；Blender 重開、GLB 回讀、90° 接合點與 GitHub 五檔雜湊比對通過。Three.js 未驗，未整合遊戲。",
+        "sha": "4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae/battle_craft/structures/orbital-annex-platform/standard-poly/orbital-annex-platform__Dot-2__20261207-011336__v01/metadata.md"
+      },
+      "created_at": "2026-12-06T15:15:57.478443Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-06T17:15:52.929838Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue63-20261206T1710Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 1,244／1,500 三角面、11.00 × 5.40 × 1.50 m；Blender 重開、GLB 回讀、90° 接合點與 GitHub 五檔雜湊比對通過。Three.js 未驗，未整合遊戲。",
+          "path": "完工物件/issue-63/v001__Dot-2__20261206T171552Z",
+          "sha": "4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a5aaf22324e5e1c916a45b538021b8a52453ea1356aa55fa6022c431b9ac2ae/battle_craft/structures/orbital-annex-platform/standard-poly/orbital-annex-platform__Dot-2__20261207-011336__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/63",
+      "original_claim": {
+        "claim_id": "dot2-issue63-20261206T1710Z",
+        "claimed_at": "2026-12-06T17:11:29.595076Z",
+        "expires_at": "2026-12-06T18:11:29.595076Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-63/dot2-issue63-20261206T1710Z"
+      },
+      "resource_key": "3d_assets/battle_craft/structures/orbital-annex-platform",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A05-01] 十字對衝｜太空站短橋與附屬平台 v001"
     },
     "issue-64": {
       "checkpoints": [],
