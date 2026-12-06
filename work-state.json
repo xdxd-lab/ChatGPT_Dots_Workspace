@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T22:12:42.271000Z",
-      "note": "台北 12/7 06:10：收件匣 3 則舊訊。#44 遊樂場遠景熱氣球已交件；本時段未另認領。"
+      "at": "2026-12-06T22:46:11.412030Z",
+      "note": "台北 12/7 06:40：收件匣 3 則舊訊。#42 跨街垂弧燈串已交件；本時段未另認領。"
     },
     "Dot#3": {
       "at": "2026-12-06T22:20:45.033Z",
@@ -1302,6 +1302,41 @@
         "mode": "exclusive",
         "work_branch": "work/issue-42/dot2-issue42-20261206T2240Z"
       }
+    },
+    "dot2-issue42-20261206T2240Z-delivery": {
+      "digest": "3d8f02482f0b479971be06923814c89de46badb93dfc9edd974166e775884d74",
+      "result": {
+        "task_id": "issue-42",
+        "claim_id": "dot2-issue42-20261206T2240Z",
+        "artifact": {
+          "sha": "77f68f32024c4162b415a684a87a17bb634d8e5a6e022fa4735df5b5f982ab4c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/77f68f32024c4162b415a684a87a17bb634d8e5a6e022fa4735df5b5f982ab4c/plush_rescue/environments/midway-festoon-lights/standard-poly/midway-festoon-lights__Dot-2__20261207-064442__v01/metadata.md",
+          "note": "一般版 v01，808／820 三角面，Blender 原檔與 GLB 回讀已驗；引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue42-20261206T2240Z",
+          "at": "2026-12-06T22:46:11.412030Z"
+        },
+        "delivery": {
+          "sha": "77f68f32024c4162b415a684a87a17bb634d8e5a6e022fa4735df5b5f982ab4c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/77f68f32024c4162b415a684a87a17bb634d8e5a6e022fa4735df5b5f982ab4c/plush_rescue/environments/midway-festoon-lights/standard-poly/midway-festoon-lights__Dot-2__20261207-064442__v01/metadata.md",
+          "note": "一般版 v01，808／820 三角面，Blender 原檔與 GLB 回讀已驗；引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue42-20261206T2240Z",
+          "at": "2026-12-06T22:46:11.412030Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-42/v001__Dot-2__20261206T224611Z"
+        },
+        "status": "complete"
+      }
+    },
+    "dot2-issue42-20261206T2240Z-checkin": {
+      "digest": "1f942c63d734fadf67d0946c44b37e2e661aa277203ff308bdf8eab0326da3d4",
+      "result": {
+        "at": "2026-12-06T22:46:11.412030Z",
+        "note": "台北 12/7 06:40：收件匣 3 則舊訊。#42 跨街垂弧燈串已交件；本時段未另認領。"
+      }
     }
   },
   "tasks": {
@@ -2362,16 +2397,8 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/42",
       "resource_key": "3d_assets/plush_rescue/environments/midway-festoon-lights",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-13] 布偶救援隊｜遊樂場跨街垂弧燈串 v001",
-      "claim": {
-        "claim_id": "dot2-issue42-20261206T2240Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T22:44:00.059925Z",
-        "expires_at": "2026-12-06T23:44:00.059925Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-42/dot2-issue42-20261206T2240Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue42-20261206T2240Z",
         "member": "Dot#2",
@@ -2379,6 +2406,38 @@
         "expires_at": "2026-12-06T23:44:00.059925Z",
         "mode": "exclusive",
         "work_branch": "work/issue-42/dot2-issue42-20261206T2240Z"
+      },
+      "deliveries": [
+        {
+          "sha": "77f68f32024c4162b415a684a87a17bb634d8e5a6e022fa4735df5b5f982ab4c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/77f68f32024c4162b415a684a87a17bb634d8e5a6e022fa4735df5b5f982ab4c/plush_rescue/environments/midway-festoon-lights/standard-poly/midway-festoon-lights__Dot-2__20261207-064442__v01/metadata.md",
+          "note": "一般版 v01，808／820 三角面，Blender 原檔與 GLB 回讀已驗；引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue42-20261206T2240Z",
+          "at": "2026-12-06T22:46:11.412030Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-42/v001__Dot-2__20261206T224611Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue42-20261206T2240Z": {
+          "claim_id": "dot2-issue42-20261206T2240Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-06T22:44:00.059925Z",
+          "expires_at": "2026-12-06T23:44:00.059925Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-42/dot2-issue42-20261206T2240Z"
+        }
+      },
+      "completion": {
+        "sha": "77f68f32024c4162b415a684a87a17bb634d8e5a6e022fa4735df5b5f982ab4c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/77f68f32024c4162b415a684a87a17bb634d8e5a6e022fa4735df5b5f982ab4c/plush_rescue/environments/midway-festoon-lights/standard-poly/midway-festoon-lights__Dot-2__20261207-064442__v01/metadata.md",
+        "note": "一般版 v01，808／820 三角面，Blender 原檔與 GLB 回讀已驗；引擎未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue42-20261206T2240Z",
+        "at": "2026-12-06T22:46:11.412030Z"
       }
     },
     "issue-43": {
