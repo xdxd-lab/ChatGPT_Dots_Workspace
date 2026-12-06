@@ -2161,7 +2161,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/33",
       "resource_key": "3d_assets/plush_rescue/environments/courtyard-shopfront",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-04] 布偶救援隊｜街尾雙層商店立面 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -2180,6 +2180,28 @@
           "expires_at": "2026-12-07T00:51:22.834Z",
           "work_branch": "work/issue-33/dot3-issue33-claim-20261206T235122834Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue33-claim-20261206T235122834Z",
+          "at": "2026-12-06T23:53:15.893Z",
+          "late": false,
+          "path": "完工物件/issue-33/v001__Dot-3__20261206T235315Z",
+          "sha": "9d05cce454991978f78b42824c42b2fda2683af955899ba0ec44a7d97fb6ff09",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d05cce454991978f78b42824c42b2fda2683af955899ba0ec44a7d97fb6ff09/plush_rescue/environments/courtyard-shopfront/standard-poly/courtyard-shopfront__Dot-3__20261207-075122__v01/metadata.md",
+          "note": "1212／1250 三角面；原檔重開、GLB 回讀、四窗退深 155 mm 通過。PR #30 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "9d05cce454991978f78b42824c42b2fda2683af955899ba0ec44a7d97fb6ff09",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d05cce454991978f78b42824c42b2fda2683af955899ba0ec44a7d97fb6ff09/plush_rescue/environments/courtyard-shopfront/standard-poly/courtyard-shopfront__Dot-3__20261207-075122__v01/metadata.md",
+        "note": "1212／1250 三角面；原檔重開、GLB 回讀、四窗退深 155 mm 通過。PR #30 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue33-claim-20261206T235122834Z",
+        "at": "2026-12-06T23:53:15.893Z"
       }
     },
     "issue-34": {
