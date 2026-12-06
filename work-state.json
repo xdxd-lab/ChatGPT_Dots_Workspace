@@ -599,6 +599,34 @@
         "work_branch": "work/issue-61/dot2-issue61-claim-20261206T1415Z"
       }
     },
+    "dot2-issue61-deliver-20261206T1418Z": {
+      "digest": "c68eb01741fd070cc0262ffd38128294180e2efda5d5193be01aaded56daed50",
+      "result": {
+        "artifact": {
+          "at": "2026-12-06T14:20:58.055997Z",
+          "claim_id": "dot2-issue61-claim-20261206T1415Z",
+          "member": "Dot#2",
+          "note": "一般版，498/900 三角面；BLEND 重開與 GLB 回讀通過，附兩張 704px 預覽及擦拭面座標。Unity 未驗、未整合。",
+          "sha": "c91a10c6825865db27300022384c7e885d74c5bbc0986a97e53bf1a54c83aec6",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c91a10c6825865db27300022384c7e885d74c5bbc0986a97e53bf1a54c83aec6/unity_video_generation/props/floating-isle-amethyst/standard-poly/floating-isle-amethyst__Dot-2__20261206-221751__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue61-claim-20261206T1415Z",
+        "delivery": {
+          "at": "2026-12-06T14:20:58.055997Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue61-claim-20261206T1415Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版，498/900 三角面；BLEND 重開與 GLB 回讀通過，附兩張 704px 預覽及擦拭面座標。Unity 未驗、未整合。",
+          "path": "完工物件/issue-61/v001__Dot-2__20261206T142058Z",
+          "sha": "c91a10c6825865db27300022384c7e885d74c5bbc0986a97e53bf1a54c83aec6",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c91a10c6825865db27300022384c7e885d74c5bbc0986a97e53bf1a54c83aec6/unity_video_generation/props/floating-isle-amethyst/standard-poly/floating-isle-amethyst__Dot-2__20261206-221751__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-61"
+      }
+    },
     "dot2-material-scan-20261206T112244Z": {
       "digest": "3f447bc33dd092c082e8f8cc69a005e0b6c2314096d8402c80427056bfb80c4e",
       "result": {
@@ -1734,16 +1762,40 @@
     },
     "issue-61": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-issue61-claim-20261206T1415Z": {
+          "claim_id": "dot2-issue61-claim-20261206T1415Z",
+          "claimed_at": "2026-12-06T14:15:30.543827Z",
+          "expires_at": "2026-12-06T15:15:30.543827Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-61/dot2-issue61-claim-20261206T1415Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-06T14:20:58.055997Z",
         "claim_id": "dot2-issue61-claim-20261206T1415Z",
-        "claimed_at": "2026-12-06T14:15:30.543827Z",
-        "expires_at": "2026-12-06T15:15:30.543827Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-61/dot2-issue61-claim-20261206T1415Z"
+        "note": "一般版，498/900 三角面；BLEND 重開與 GLB 回讀通過，附兩張 704px 預覽及擦拭面座標。Unity 未驗、未整合。",
+        "sha": "c91a10c6825865db27300022384c7e885d74c5bbc0986a97e53bf1a54c83aec6",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c91a10c6825865db27300022384c7e885d74c5bbc0986a97e53bf1a54c83aec6/unity_video_generation/props/floating-isle-amethyst/standard-poly/floating-isle-amethyst__Dot-2__20261206-221751__v01/metadata.md"
       },
       "created_at": "2026-12-06T11:23:56.583483Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-06T14:20:58.055997Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue61-claim-20261206T1415Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版，498/900 三角面；BLEND 重開與 GLB 回讀通過，附兩張 704px 預覽及擦拭面座標。Unity 未驗、未整合。",
+          "path": "完工物件/issue-61/v001__Dot-2__20261206T142058Z",
+          "sha": "c91a10c6825865db27300022384c7e885d74c5bbc0986a97e53bf1a54c83aec6",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c91a10c6825865db27300022384c7e885d74c5bbc0986a97e53bf1a54c83aec6/unity_video_generation/props/floating-isle-amethyst/standard-poly/floating-isle-amethyst__Dot-2__20261206-221751__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/61",
       "original_claim": {
         "claim_id": "dot2-issue61-claim-20261206T1415Z",
@@ -1754,7 +1806,7 @@
         "work_branch": "work/issue-61/dot2-issue61-claim-20261206T1415Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/floating-isle-amethyst",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A04-02] 星辰城｜浮島紫水晶簇 v001"
     },
     "issue-62": {
