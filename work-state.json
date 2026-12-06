@@ -1693,7 +1693,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/34",
       "resource_key": "3d_assets/plush_rescue/environments/courtyard-market-rack",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-05] 布偶救援隊｜院落三層木貨架 v001",
       "original_claim": {
         "claim_id": "dot3-issue34-claim-20261206T182148197Z",
@@ -1712,6 +1712,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-34/dot3-issue34-claim-20261206T182148197Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue34-claim-20261206T182148197Z",
+          "at": "2026-12-06T18:23:29.748Z",
+          "late": false,
+          "path": "完工物件/issue-34/v001__Dot-3__20261206T182329Z",
+          "sha": "0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33/plush_rescue/environments/courtyard-market-rack/standard-poly/courtyard-market-rack__Dot-3__20261207-022148__v01/metadata.md",
+          "note": "一般版 516／640 三角面，2.60 × 1.10 × 2.90 m；Blender 重開、GLB 回讀、層板水平、足底共面與層間淨空檢查通過。PR #19 待審；引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T18:23:29.748Z",
+        "claim_id": "dot3-issue34-claim-20261206T182148197Z",
+        "member": "Dot#3",
+        "note": "一般版 516／640 三角面，2.60 × 1.10 × 2.90 m；Blender 重開、GLB 回讀、層板水平、足底共面與層間淨空檢查通過。PR #19 待審；引擎未驗、未整合。",
+        "sha": "0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f36e3fa70e0389ea47322ab584059d4e5292555c6ede6cb25ab56a3ba106c33/plush_rescue/environments/courtyard-market-rack/standard-poly/courtyard-market-rack__Dot-3__20261207-022148__v01/metadata.md"
       }
     },
     "issue-35": {
