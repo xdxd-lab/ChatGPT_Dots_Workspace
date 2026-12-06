@@ -2515,7 +2515,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/47",
       "resource_key": "3d_assets/plush_rescue/props/workshop-padded-magnet",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-18] 布偶救援隊｜工坊布套馬蹄磁鐵 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -2534,6 +2534,28 @@
           "expires_at": "2026-12-06T23:20:41.528Z",
           "work_branch": "work/issue-47/dot3-issue47-claim-20261206T222041528Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue47-claim-20261206T222041528Z",
+          "at": "2026-12-06T22:22:01.303Z",
+          "late": false,
+          "path": "完工物件/issue-47/v001__Dot-3__20261206T222201Z",
+          "sha": "cf75216df322bf689446be864de192233bcc9f044ef3e2b91cc18bb284c467bc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/cf75216df322bf689446be864de192233bcc9f044ef3e2b91cc18bb284c467bc/plush_rescue/props/workshop-padded-magnet/standard-poly/workshop-padded-magnet__Dot-3__20261207-062041__v01/metadata.md",
+          "note": "600／620 三角面；重開、GLB 回讀、缺口透空與灰階正負辨識通過。PR #27 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "cf75216df322bf689446be864de192233bcc9f044ef3e2b91cc18bb284c467bc",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/cf75216df322bf689446be864de192233bcc9f044ef3e2b91cc18bb284c467bc/plush_rescue/props/workshop-padded-magnet/standard-poly/workshop-padded-magnet__Dot-3__20261207-062041__v01/metadata.md",
+        "note": "600／620 三角面；重開、GLB 回讀、缺口透空與灰階正負辨識通過。PR #27 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue47-claim-20261206T222041528Z",
+        "at": "2026-12-06T22:22:01.303Z"
       }
     },
     "issue-48": {
