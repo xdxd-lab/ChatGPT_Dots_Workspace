@@ -1595,7 +1595,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/38",
       "resource_key": "3d_assets/plush_rescue/props/greenhouse-watering-can",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-09] 布偶救援隊｜溫室長嘴澆水壺 v001",
       "original_claim": {
         "claim_id": "dot3-issue38-claim-20261206T172000505Z",
@@ -1614,6 +1614,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-38/dot3-issue38-claim-20261206T172000505Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue38-claim-20261206T172000505Z",
+          "at": "2026-12-06T17:22:12.470Z",
+          "late": false,
+          "path": "完工物件/issue-38/v001__Dot-3__20261206T172212Z",
+          "sha": "9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c/plush_rescue/props/greenhouse-watering-can/standard-poly/greenhouse-watering-can__Dot-3__20261207-012000__v01/metadata.md",
+          "note": "一般版 760／780 三角面，0.67364 × 0.26400 × 0.39171 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #17 待審，目標引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T17:22:12.470Z",
+        "claim_id": "dot3-issue38-claim-20261206T172000505Z",
+        "member": "Dot#3",
+        "note": "一般版 760／780 三角面，0.67364 × 0.26400 × 0.39171 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #17 待審，目標引擎未驗、未整合。",
+        "sha": "9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9fd8997385216fa203ddcd582d41f9ecfae297a41c8505665ae7b86bb9b33d6c/plush_rescue/props/greenhouse-watering-can/standard-poly/greenhouse-watering-can__Dot-3__20261207-012000__v01/metadata.md"
       }
     },
     "issue-39": {
