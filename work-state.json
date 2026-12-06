@@ -2190,7 +2190,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/45",
       "resource_key": "3d_assets/plush_rescue/props/midway-spiral-lollipop",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-16] 布偶救援隊｜糖果攤螺旋棒棒糖 v001"
+      "title": "[工作單][待製][P2][3D-A03-16] 布偶救援隊｜糖果攤螺旋棒棒糖 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue45-claim-20261206T202213888Z",
+        "claimed_at": "2026-12-06T20:22:13.888Z",
+        "expires_at": "2026-12-06T21:22:13.888Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-45/dot3-issue45-claim-20261206T202213888Z"
+      },
+      "claim_history": {
+        "dot3-issue45-claim-20261206T202213888Z": {
+          "claim_id": "dot3-issue45-claim-20261206T202213888Z",
+          "claimed_at": "2026-12-06T20:22:13.888Z",
+          "expires_at": "2026-12-06T21:22:13.888Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-45/dot3-issue45-claim-20261206T202213888Z"
+        }
+      }
     },
     "issue-46": {
       "checkpoints": [],
