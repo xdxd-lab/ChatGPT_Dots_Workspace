@@ -1838,7 +1838,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/36",
       "resource_key": "3d_assets/plush_rescue/environments/greenhouse-worktable",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-07] 布偶救援隊｜溫室空工作桌 v001",
       "original_claim": {
         "claim_id": "dot3-issue36-claim-20261206T185129203Z",
@@ -1857,6 +1857,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-36/dot3-issue36-claim-20261206T185129203Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue36-claim-20261206T185129203Z",
+          "at": "2026-12-06T18:52:51.093Z",
+          "late": false,
+          "path": "完工物件/issue-36/v001__Dot-3__20261206T185251Z",
+          "sha": "e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8/plush_rescue/environments/greenhouse-worktable/standard-poly/greenhouse-worktable__Dot-3__20261207-025129__v01/metadata.md",
+          "note": "一般版 448／500 三角面，2.40 × 1.15 × 1.05 m；Blender 重開、GLB 回讀、足底共面與檯面 15 點檢查通過。PR #20 待審；引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T18:52:51.093Z",
+        "claim_id": "dot3-issue36-claim-20261206T185129203Z",
+        "member": "Dot#3",
+        "note": "一般版 448／500 三角面，2.40 × 1.15 × 1.05 m；Blender 重開、GLB 回讀、足底共面與檯面 15 點檢查通過。PR #20 待審；引擎未驗、未整合。",
+        "sha": "e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8/plush_rescue/environments/greenhouse-worktable/standard-poly/greenhouse-worktable__Dot-3__20261207-025129__v01/metadata.md"
       }
     },
     "issue-37": {
