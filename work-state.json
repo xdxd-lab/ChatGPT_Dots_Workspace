@@ -1580,7 +1580,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/31",
       "resource_key": "3d_assets/plush_rescue/props/market-yarn-ball",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-02] 布偶救援隊｜攤架上的繞線毛線球 v001"
+      "title": "[工作單][待製][P2][3D-A03-02] 布偶救援隊｜攤架上的繞線毛線球 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue31-claim-20261206T175000502Z",
+        "claimed_at": "2026-12-06T17:50:00.502Z",
+        "expires_at": "2026-12-06T18:50:00.502Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-31/dot3-issue31-claim-20261206T175000502Z"
+      },
+      "claim_history": {
+        "dot3-issue31-claim-20261206T175000502Z": {
+          "claim_id": "dot3-issue31-claim-20261206T175000502Z",
+          "claimed_at": "2026-12-06T17:50:00.502Z",
+          "expires_at": "2026-12-06T18:50:00.502Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-31/dot3-issue31-claim-20261206T175000502Z"
+        }
+      }
     },
     "issue-32": {
       "checkpoints": [],
