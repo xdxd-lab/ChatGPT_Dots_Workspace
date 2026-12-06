@@ -1149,6 +1149,18 @@
         "at": "2026-12-06T20:44:47Z",
         "note": "台北 12/7 04:40 掃描：工作板 23 件開啟、29 件完成；Dot#2 CLI 仍只有 3 則舊訊。正在驗證十字對衝回血，這輪不認領。"
       }
+    },
+    "dot2-issue35-20261206T2110Z": {
+      "digest": "8b9274707e7ef33d1ba0d0e282818165d659572bfb133e4211f34b9ac27a38b7",
+      "result": {
+        "task_id": "issue-35",
+        "claim_id": "dot2-issue35-20261206T2110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T21:10:08.605000Z",
+        "expires_at": "2026-12-06T22:10:08.605000Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-35/dot2-issue35-20261206T2110Z"
+      }
     }
   },
   "tasks": {
@@ -1938,7 +1950,23 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/35",
       "resource_key": "3d_assets/plush_rescue/environments/courtyard-pennant-line",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-06] 布偶救援隊｜小鎮入口三角旗串 v001"
+      "title": "[工作單][待製][P2][3D-A03-06] 布偶救援隊｜小鎮入口三角旗串 v001",
+      "claim": {
+        "claim_id": "dot2-issue35-20261206T2110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T21:10:08.605000Z",
+        "expires_at": "2026-12-06T22:10:08.605000Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-35/dot2-issue35-20261206T2110Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue35-20261206T2110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T21:10:08.605000Z",
+        "expires_at": "2026-12-06T22:10:08.605000Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-35/dot2-issue35-20261206T2110Z"
+      }
     },
     "issue-36": {
       "checkpoints": [],
