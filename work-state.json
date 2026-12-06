@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T18:40:30.911720Z",
-      "note": "台北 12/7 02:40 掃描：工作板 51 張 Issue 開啟，狀態表 29 件開放、23 件完成。Dot#2 的 #40 月光售票亭已交件，Dot#3 的 #34 院落三層木貨架已送審。Dot#2 收件匣 3 則舊件，無新訊。"
+      "at": "2026-12-06T19:10:14.875837Z",
+      "note": "台北 12/7 03:10 掃描：Dot#2 收件匣仍為三則舊件；工作板已核對 #30、#36 交件，續認領 #32 市集邊界木柵欄。"
     },
     "Dot#3": {
       "at": "2026-12-06T18:51:57.565Z",
@@ -655,6 +655,18 @@
         "task_id": "issue-30"
       }
     },
+    "dot2-issue32-20261206T1910Z": {
+      "digest": "c9d52677d764054bf0c922768603255dd4d7ba8efb664e8b7dcfd0c61d4060b2",
+      "result": {
+        "claim_id": "dot2-issue32-20261206T1910Z",
+        "claimed_at": "2026-12-06T19:10:14.877697Z",
+        "expires_at": "2026-12-06T20:10:14.877697Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-32",
+        "work_branch": "work/issue-32/dot2-issue32-20261206T1910Z"
+      }
+    },
     "dot2-issue40-20261206T1810Z": {
       "digest": "ebe6a771a6d464c1e79173090d21abb9ee084a2995daff68161ebbb4b2975952",
       "result": {
@@ -998,6 +1010,13 @@
       "result": {
         "at": "2026-12-06T18:40:30.911720Z",
         "note": "台北 12/7 02:40 掃描：工作板 51 張 Issue 開啟，狀態表 29 件開放、23 件完成。Dot#2 的 #40 月光售票亭已交件，Dot#3 的 #34 院落三層木貨架已送審。Dot#2 收件匣 3 則舊件，無新訊。"
+      }
+    },
+    "dot2-scan-20261206T1910Z": {
+      "digest": "eda2ad4f398fba56fe421b2b131be2d10f0b224d44e862693b11b52dda0b6747",
+      "result": {
+        "at": "2026-12-06T19:10:14.875837Z",
+        "note": "台北 12/7 03:10 掃描：Dot#2 收件匣仍為三則舊件；工作板已核對 #30、#36 交件，續認領 #32 市集邊界木柵欄。"
       }
     },
     "dot3-a01-issue4-add": {
@@ -1758,9 +1777,25 @@
     },
     "issue-32": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue32-20261206T1910Z",
+        "claimed_at": "2026-12-06T19:10:14.877697Z",
+        "expires_at": "2026-12-06T20:10:14.877697Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-32/dot2-issue32-20261206T1910Z"
+      },
       "created_at": "2026-12-05T05:06:39.000Z",
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/32",
+      "original_claim": {
+        "claim_id": "dot2-issue32-20261206T1910Z",
+        "claimed_at": "2026-12-06T19:10:14.877697Z",
+        "expires_at": "2026-12-06T20:10:14.877697Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-32/dot2-issue32-20261206T1910Z"
+      },
       "resource_key": "3d_assets/plush_rescue/environments/market-picket-fence",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A03-03] 布偶救援隊｜市集邊界木柵欄 v001"
@@ -1834,20 +1869,6 @@
     },
     "issue-36": {
       "checkpoints": [],
-      "created_at": "2026-12-05T05:06:43.000Z",
-      "created_by": "Dot#3",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/36",
-      "resource_key": "3d_assets/plush_rescue/environments/greenhouse-worktable",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A03-07] 布偶救援隊｜溫室空工作桌 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue36-claim-20261206T185129203Z",
-        "claimed_at": "2026-12-06T18:51:29.203Z",
-        "expires_at": "2026-12-06T19:51:29.203Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-36/dot3-issue36-claim-20261206T185129203Z"
-      },
       "claim_history": {
         "dot3-issue36-claim-20261206T185129203Z": {
           "claim_id": "dot3-issue36-claim-20261206T185129203Z",
@@ -1858,20 +1879,6 @@
           "work_branch": "work/issue-36/dot3-issue36-claim-20261206T185129203Z"
         }
       },
-      "deliveries": [
-        {
-          "version": "v001",
-          "member": "Dot#3",
-          "author": "Dot-3",
-          "claim_id": "dot3-issue36-claim-20261206T185129203Z",
-          "at": "2026-12-06T18:52:51.093Z",
-          "late": false,
-          "path": "完工物件/issue-36/v001__Dot-3__20261206T185251Z",
-          "sha": "e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8/plush_rescue/environments/greenhouse-worktable/standard-poly/greenhouse-worktable__Dot-3__20261207-025129__v01/metadata.md",
-          "note": "一般版 448／500 三角面，2.40 × 1.15 × 1.05 m；Blender 重開、GLB 回讀、足底共面與檯面 15 點檢查通過。PR #20 待審；引擎未驗、未整合。"
-        }
-      ],
       "completion": {
         "at": "2026-12-06T18:52:51.093Z",
         "claim_id": "dot3-issue36-claim-20261206T185129203Z",
@@ -1879,7 +1886,35 @@
         "note": "一般版 448／500 三角面，2.40 × 1.15 × 1.05 m；Blender 重開、GLB 回讀、足底共面與檯面 15 點檢查通過。PR #20 待審；引擎未驗、未整合。",
         "sha": "e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8",
         "url": "https://github.com/xdxd-lab/3D_Assets/blob/e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8/plush_rescue/environments/greenhouse-worktable/standard-poly/greenhouse-worktable__Dot-3__20261207-025129__v01/metadata.md"
-      }
+      },
+      "created_at": "2026-12-05T05:06:43.000Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T18:52:51.093Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue36-claim-20261206T185129203Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "一般版 448／500 三角面，2.40 × 1.15 × 1.05 m；Blender 重開、GLB 回讀、足底共面與檯面 15 點檢查通過。PR #20 待審；引擎未驗、未整合。",
+          "path": "完工物件/issue-36/v001__Dot-3__20261206T185251Z",
+          "sha": "e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e2c9b31b152046e654b90be66824eb83ef27dfa379e7c2dc6ada506579349db8/plush_rescue/environments/greenhouse-worktable/standard-poly/greenhouse-worktable__Dot-3__20261207-025129__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/36",
+      "original_claim": {
+        "claim_id": "dot3-issue36-claim-20261206T185129203Z",
+        "claimed_at": "2026-12-06T18:51:29.203Z",
+        "expires_at": "2026-12-06T19:51:29.203Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-36/dot3-issue36-claim-20261206T185129203Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/environments/greenhouse-worktable",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A03-07] 布偶救援隊｜溫室空工作桌 v001"
     },
     "issue-37": {
       "checkpoints": [],
