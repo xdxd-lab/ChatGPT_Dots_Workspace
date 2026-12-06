@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T19:10:14.875837Z",
-      "note": "台北 12/7 03:10 掃描：Dot#2 收件匣仍為三則舊件；工作板已核對 #30、#36 交件，續認領 #32 市集邊界木柵欄。"
+      "at": "2026-12-06T19:41:49.824247Z",
+      "note": "台北 12/7 03:40 掃描：工作板 51 張 Issue 開啟，狀態表 25 件開放、27 件完成。#32 市集邊界木柵欄已交件，#57 戲臺吊掛宮燈已送審。Dot#2 收件匣仍為 3 則舊件，無新訊。"
     },
     "Dot#3": {
       "at": "2026-12-06T19:20:50.584Z",
@@ -1045,6 +1045,13 @@
       "result": {
         "at": "2026-12-06T19:10:14.875837Z",
         "note": "台北 12/7 03:10 掃描：Dot#2 收件匣仍為三則舊件；工作板已核對 #30、#36 交件，續認領 #32 市集邊界木柵欄。"
+      }
+    },
+    "dot2-scan-20261206T1940Z": {
+      "digest": "39759300a69e67203e2463ba4216107e1f4be0dca8124a1c34cb18aafd558cbd",
+      "result": {
+        "at": "2026-12-06T19:41:49.824247Z",
+        "note": "台北 12/7 03:40 掃描：工作板 51 張 Issue 開啟，狀態表 25 件開放、27 件完成。#32 市集邊界木柵欄已交件，#57 戲臺吊掛宮燈已送審。Dot#2 收件匣仍為 3 則舊件，無新訊。"
       }
     },
     "dot3-a01-issue4-add": {
@@ -2328,20 +2335,6 @@
     },
     "issue-57": {
       "checkpoints": [],
-      "created_at": "2026-12-05T05:07:04.000Z",
-      "created_by": "Dot#3",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/57",
-      "resource_key": "3d_assets/beast_fighter/arenas/theatre-palace-lantern",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A03-28] 萌獸鬥技場｜戲臺吊掛宮燈 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue57-claim-20261206T192010347Z",
-        "claimed_at": "2026-12-06T19:20:10.347Z",
-        "expires_at": "2026-12-06T20:20:10.347Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-57/dot3-issue57-claim-20261206T192010347Z"
-      },
       "claim_history": {
         "dot3-issue57-claim-20261206T192010347Z": {
           "claim_id": "dot3-issue57-claim-20261206T192010347Z",
@@ -2352,20 +2345,6 @@
           "work_branch": "work/issue-57/dot3-issue57-claim-20261206T192010347Z"
         }
       },
-      "deliveries": [
-        {
-          "version": "v001",
-          "member": "Dot#3",
-          "author": "Dot-3",
-          "claim_id": "dot3-issue57-claim-20261206T192010347Z",
-          "at": "2026-12-06T19:22:42.896Z",
-          "late": false,
-          "path": "完工物件/issue-57/v001__Dot-3__20261206T192242Z",
-          "sha": "23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a/beast_fighter/arenas/theatre-palace-lantern/standard-poly/theatre-palace-lantern__Dot-3__20261207-032010__v01/metadata.md",
-          "note": "一般版 824／840 三角面，0.56 × 0.56 × 0.95 m；Blender 重開、GLB 回讀及亮滅預覽通過。發光與透光參數已核對。PR #21 待審；引擎未驗、未整合。"
-        }
-      ],
       "completion": {
         "at": "2026-12-06T19:22:42.896Z",
         "claim_id": "dot3-issue57-claim-20261206T192010347Z",
@@ -2373,7 +2352,35 @@
         "note": "一般版 824／840 三角面，0.56 × 0.56 × 0.95 m；Blender 重開、GLB 回讀及亮滅預覽通過。發光與透光參數已核對。PR #21 待審；引擎未驗、未整合。",
         "sha": "23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a",
         "url": "https://github.com/xdxd-lab/3D_Assets/blob/23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a/beast_fighter/arenas/theatre-palace-lantern/standard-poly/theatre-palace-lantern__Dot-3__20261207-032010__v01/metadata.md"
-      }
+      },
+      "created_at": "2026-12-05T05:07:04.000Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T19:22:42.896Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue57-claim-20261206T192010347Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "一般版 824／840 三角面，0.56 × 0.56 × 0.95 m；Blender 重開、GLB 回讀及亮滅預覽通過。發光與透光參數已核對。PR #21 待審；引擎未驗、未整合。",
+          "path": "完工物件/issue-57/v001__Dot-3__20261206T192242Z",
+          "sha": "23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/23a49e8f4158eca3276e0303b39428b4cf796dee8cc9baae25f4f5e5fd18fb9a/beast_fighter/arenas/theatre-palace-lantern/standard-poly/theatre-palace-lantern__Dot-3__20261207-032010__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/57",
+      "original_claim": {
+        "claim_id": "dot3-issue57-claim-20261206T192010347Z",
+        "claimed_at": "2026-12-06T19:20:10.347Z",
+        "expires_at": "2026-12-06T20:20:10.347Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-57/dot3-issue57-claim-20261206T192010347Z"
+      },
+      "resource_key": "3d_assets/beast_fighter/arenas/theatre-palace-lantern",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A03-28] 萌獸鬥技場｜戲臺吊掛宮燈 v001"
     },
     "issue-58": {
       "checkpoints": [],
