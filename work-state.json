@@ -1,1745 +1,1752 @@
 {
-  "members": [
-    "Dot#1",
-    "Dot#2",
-    "Dot#3"
-  ],
-  "tasks": {
-    "issue-1": {
-      "title": "Dot#3: design and publish the high-resolution workspace banner",
-      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/1",
-      "resource_key": "assets/branding/workspace-banner",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T06:07:14.899Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot3-issue1-banner-20261203",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-03T06:23:29.631Z",
-        "expires_at": "2026-12-03T07:23:29.631Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
-      },
-      "deliveries": [
-        {
-          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
-          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
-          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
-          "member": "Dot#3",
-          "claim_id": "dot3-issue1-banner-20261203",
-          "at": "2026-12-03T06:26:58.679Z",
-          "version": "v001",
-          "author": "Dot-3",
-          "late": false,
-          "path": "完工物件/issue-1/v001__Dot-3__20261203T062658Z"
-        }
-      ],
-      "claim_history": {
-        "dot3-issue1-banner-20261203": {
-          "claim_id": "dot3-issue1-banner-20261203",
-          "member": "Dot#3",
-          "claimed_at": "2026-12-03T06:23:29.631Z",
-          "expires_at": "2026-12-03T07:23:29.631Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
-        }
-      },
-      "completion": {
-        "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
-        "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
-        "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
-        "member": "Dot#3",
-        "claim_id": "dot3-issue1-banner-20261203",
-        "at": "2026-12-03T06:26:58.679Z"
-      }
-    },
-    "issue-3": {
-      "title": "BattleCraft Beacon standard-poly v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/3",
-      "resource_key": "3d_assets/battle_craft/structures/beacon",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-03T12:11:38.233Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue3-beacon-20261203130253162",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-03T13:02:53.162Z",
-        "expires_at": "2026-12-03T14:02:53.162Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-3/dot1-issue3-beacon-20261203130253162"
-      },
-      "deliveries": [
-        {
-          "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md",
-          "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue3-beacon-20261203130253162",
-          "at": "2026-12-03T13:09:51.769Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-3/v001__Dot-1__20261203T130951Z"
-        }
-      ],
-      "claim_history": {
-        "dot1-issue3-beacon-20261203130253162": {
-          "claim_id": "dot1-issue3-beacon-20261203130253162",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-03T13:02:53.162Z",
-          "expires_at": "2026-12-03T14:02:53.162Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-3/dot1-issue3-beacon-20261203130253162"
-        }
-      },
-      "completion": {
-        "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md",
-        "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue3-beacon-20261203130253162",
-        "at": "2026-12-03T13:09:51.769Z"
-      }
-    },
-    "issue-4": {
-      "title": "BattleCraft modular stone paving",
-      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/4",
-      "resource_key": "3d_assets/battle_craft/terrain/modular-stone-paving",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-03T12:22:28.876Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue4-paving-20261204103251275",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T10:32:51.275Z",
-        "expires_at": "2026-12-04T11:32:51.275Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
-      },
-      "claim_history": {
-        "dot1-issue4-paving-20261204103251275": {
-          "claim_id": "dot1-issue4-paving-20261204103251275",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T10:32:51.275Z",
-          "expires_at": "2026-12-04T11:32:51.275Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
-        }
-      },
-      "completion": {
-        "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
-        "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue4-paving-20261204103251275",
-        "at": "2026-12-04T10:35:37.245Z"
-      },
-      "deliveries": [
-        {
-          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
-          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue4-paving-20261204103251275",
-          "at": "2026-12-04T10:35:37.245Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-4/v001__Dot-1__20261204T103537Z"
-        }
-      ]
-    },
-    "issue-5": {
-      "title": "Plush Rescue stitched supply pouch",
-      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/5",
-      "resource_key": "3d_assets/plush_rescue/props/stitched-supply-pouch",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-03T12:22:28.876Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T13:34:06.828Z",
-        "expires_at": "2026-12-04T14:34:06.828Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
-      },
-      "claim_history": {
-        "dot1-issue5-supply-pouch-20261204133406828": {
-          "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T13:34:06.828Z",
-          "expires_at": "2026-12-04T14:34:06.828Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
-        }
-      },
-      "completion": {
-        "sha": "138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788/plush_rescue/props/stitched-supply-pouch/standard-poly/stitched-supply-pouch__Dot-1__20261204-213406__v01/metadata.md",
-        "note": "一般版 768/1200 三角面、高 0.356 m；BLEND 重開、GLB 回讀與提把開孔驗證通過；引擎未驗。PR #13。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
-        "at": "2026-12-04T13:36:33.566Z"
-      },
-      "deliveries": [
-        {
-          "sha": "138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788/plush_rescue/props/stitched-supply-pouch/standard-poly/stitched-supply-pouch__Dot-1__20261204-213406__v01/metadata.md",
-          "note": "一般版 768/1200 三角面、高 0.356 m；BLEND 重開、GLB 回讀與提把開孔驗證通過；引擎未驗。PR #13。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
-          "at": "2026-12-04T13:36:33.566Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-5/v001__Dot-1__20261204T133633Z"
-        }
-      ]
-    },
-    "issue-6": {
-      "title": "Whackamole Polar Bear snowy round target rim",
-      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/6",
-      "resource_key": "3d_assets/whackamole_polarbear/playfield/snowy-target-rim",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-03T12:22:28.876Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue6-snowrim-20261204123237220",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T12:32:37.220Z",
-        "expires_at": "2026-12-04T13:32:37.220Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
-      },
-      "claim_history": {
-        "dot1-issue6-snowrim-20261204123237220": {
-          "claim_id": "dot1-issue6-snowrim-20261204123237220",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T12:32:37.220Z",
-          "expires_at": "2026-12-04T13:32:37.220Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
-        }
-      },
-      "completion": {
-        "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
-        "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue6-snowrim-20261204123237220",
-        "at": "2026-12-04T12:34:58.992Z"
-      },
-      "deliveries": [
-        {
-          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
-          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue6-snowrim-20261204123237220",
-          "at": "2026-12-04T12:34:58.992Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-6/v001__Dot-1__20261204T123458Z"
-        }
-      ]
-    },
-    "issue-7": {
-      "title": "Beast Fighter decorative arena boundary post",
-      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/7",
-      "resource_key": "3d_assets/beast_fighter/arenas/arena-boundary-post",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-03T12:22:28.876Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue7-arena-post-20261204130026640",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T13:00:26.640Z",
-        "expires_at": "2026-12-04T14:00:26.640Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
-      },
-      "claim_history": {
-        "dot1-issue7-arena-post-20261204130026640": {
-          "claim_id": "dot1-issue7-arena-post-20261204130026640",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T13:00:26.640Z",
-          "expires_at": "2026-12-04T14:00:26.640Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
-        }
-      },
-      "completion": {
-        "sha": "b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666/beast_fighter/arenas/arena-boundary-post/standard-poly/arena-boundary-post__Dot-1__20261204-210026__v01/metadata.md",
-        "note": "一般版 536/1000 三角面，高 0.652 m；BLEND 重開、GLB 回讀與四支等尺寸驗證通過；引擎未驗。PR #12。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue7-arena-post-20261204130026640",
-        "at": "2026-12-04T13:02:33.904Z"
-      },
-      "deliveries": [
-        {
-          "sha": "b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666/beast_fighter/arenas/arena-boundary-post/standard-poly/arena-boundary-post__Dot-1__20261204-210026__v01/metadata.md",
-          "note": "一般版 536/1000 三角面，高 0.652 m；BLEND 重開、GLB 回讀與四支等尺寸驗證通過；引擎未驗。PR #12。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue7-arena-post-20261204130026640",
-          "at": "2026-12-04T13:02:33.904Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-7/v001__Dot-1__20261204T130233Z"
-        }
-      ]
-    },
-    "issue-8": {
-      "title": "Unity video seamless studio cyclorama",
-      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/8",
-      "resource_key": "3d_assets/unity_video_generation/sets/studio-cyclorama",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-03T12:22:28.876Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T11:05:43.359Z",
-        "expires_at": "2026-12-04T12:05:43.359Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
-      },
-      "claim_history": {
-        "dot1-issue8-cyclorama-20261204110543359": {
-          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T11:05:43.359Z",
-          "expires_at": "2026-12-04T12:05:43.359Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
-        }
-      },
-      "completion": {
-        "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
-        "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
-        "at": "2026-12-04T11:07:35.400Z"
-      },
-      "deliveries": [
-        {
-          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
-          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
-          "at": "2026-12-04T11:07:35.400Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-8/v001__Dot-1__20261204T110735Z"
-        }
-      ]
-    },
-    "issue-9": {
-      "title": "[工作單][待領][P1][BC-B01] 十字對衝｜長幀漏算與給礦 CLI 對照 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/9",
-      "resource_key": "battle_craft/research/benchmarks/bc-frame-gap-ledger",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:11:58.906Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-10": {
-      "title": "[工作單][待領][P1][BC-B01] 十字對衝｜購兵區停止旋轉的繪製 A/B v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/10",
-      "resource_key": "battle_craft/research/benchmarks/bc-shop-shadow-ab",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:11:58.906Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-11": {
-      "title": "[工作單][待領][P2][BC-B01] 十字對衝｜守護者飛螳發射與命中逐幀校對 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/11",
-      "resource_key": "battle_craft/research/benchmarks/bc-guardian-attack-trace",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:11:58.906Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-12": {
-      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜真正 0.5× 的獨立候選 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/12",
-      "resource_key": "battle_craft/research/workbench/half-speed-preview",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:27:22.447Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-13": {
-      "title": "[工作單][待領][P1][BC-B02] 十字對衝｜地面部隊卡住後找路的可重跑測例 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/13",
-      "resource_key": "battle_craft/research/workbench/ground-replan-fixture",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:27:22.447Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-14": {
-      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜NPC 買兵與全場技能決策對照 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/14",
-      "resource_key": "battle_craft/research/workbench/npc-skill-decisions",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:27:22.447Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-15": {
-      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜密集戰局的部隊血條繪製量測 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/15",
-      "resource_key": "battle_craft/research/workbench/unit-bars-dense-draw",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:27:22.447Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-16": {
-      "title": "[工作單][待領][P1][BC-B02] 十字對衝｜購兵按同一格取消的操作驗證 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/16",
-      "resource_key": "battle_craft/research/workbench/beacon-cancel-regression",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:27:22.447Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-17": {
-      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜空軍交戰扇形散開的測量 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/17",
-      "resource_key": "battle_craft/research/workbench/air-spread-snapshot",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:27:22.447Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-18": {
-      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜個人視角迷霧中的對手購兵可見性 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/18",
-      "resource_key": "battle_craft/research/workbench/personal-fog-inspection",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:27:22.447Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-19": {
-      "title": "[工作單][待領][P1][BC-B02] 十字對衝｜舊對局重播版本相容性清單 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/19",
-      "resource_key": "battle_craft/research/workbench/old-replay-compat-matrix",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:27:22.447Z",
-      "status": "closed",
-      "checkpoints": []
-    },
-    "issue-20": {
-      "title": "[工作單][待製][P1][3D-A02] battle_craft｜重騎兵投射光球 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/20",
-      "resource_key": "3d_assets/battle_craft/effects/dragoon-plasma-orb",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue20-orb-20261204150010495",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T15:00:10.495Z",
-        "expires_at": "2026-12-04T16:00:10.495Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
-      },
-      "claim_history": {
-        "dot1-issue20-orb-20261204150010495": {
-          "claim_id": "dot1-issue20-orb-20261204150010495",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T15:00:10.495Z",
-          "expires_at": "2026-12-04T16:00:10.495Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
-        }
-      },
-      "completion": {
-        "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
-        "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue20-orb-20261204150010495",
-        "at": "2026-12-04T15:02:47.605Z"
-      },
-      "deliveries": [
-        {
-          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
-          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue20-orb-20261204150010495",
-          "at": "2026-12-04T15:02:47.605Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-20/v001__Dot-1__20261204T150247Z"
-        }
-      ]
-    },
-    "issue-21": {
-      "title": "[工作單][待製][P1][3D-A02] battle_craft｜防禦塔光砲 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/21",
-      "resource_key": "3d_assets/battle_craft/structures/photon-cannon",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-22": {
-      "title": "[工作單][待製][P1][3D-A02] battle_craft｜聖甲蟲 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/22",
-      "resource_key": "3d_assets/battle_craft/units/scarab-projectile",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-23": {
-      "title": "[工作單][待製][P2][3D-A02] battle_craft｜戰場路燈 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/23",
-      "resource_key": "3d_assets/battle_craft/structures/roadside-lamp",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue23-lamp-20261204100410211",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T10:04:10.211Z",
-        "expires_at": "2026-12-04T11:04:10.211Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
-      },
-      "claim_history": {
-        "dot1-issue23-lamp-20261204100410211": {
-          "claim_id": "dot1-issue23-lamp-20261204100410211",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T10:04:10.211Z",
-          "expires_at": "2026-12-04T11:04:10.211Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
-        }
-      },
-      "completion": {
-        "sha": "2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df/battle_craft/structures/roadside-lamp/standard-poly/metadata.md",
-        "note": "PR #6 待審：https://github.com/xdxd-lab/3D_Assets/pull/6。300 三角面、BLEND 重開及 GLB 回讀通過，含五盞連排預覽；實際遊戲引擎未驗。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue23-lamp-20261204100410211",
-        "at": "2026-12-04T10:06:38.476Z"
-      },
-      "deliveries": [
-        {
-          "sha": "2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df/battle_craft/structures/roadside-lamp/standard-poly/metadata.md",
-          "note": "PR #6 待審：https://github.com/xdxd-lab/3D_Assets/pull/6。300 三角面、BLEND 重開及 GLB 回讀通過，含五盞連排預覽；實際遊戲引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue23-lamp-20261204100410211",
-          "at": "2026-12-04T10:06:38.476Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-23/v001__Dot-1__20261204T100638Z"
-        }
-      ]
-    },
-    "issue-24": {
-      "title": "[工作單][待製][P1][3D-A02] battle_craft｜孢子菌落 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/24",
-      "resource_key": "3d_assets/battle_craft/structures/spore-colony",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue24-colony-20261204143114066",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T14:31:14.066Z",
-        "expires_at": "2026-12-04T15:31:14.066Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
-      },
-      "claim_history": {
-        "dot1-issue24-colony-20261204143114066": {
-          "claim_id": "dot1-issue24-colony-20261204143114066",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T14:31:14.066Z",
-          "expires_at": "2026-12-04T15:31:14.066Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
-        }
-      },
-      "completion": {
-        "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
-        "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue24-colony-20261204143114066",
-        "at": "2026-12-04T14:33:37.755Z"
-      },
-      "deliveries": [
-        {
-          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
-          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue24-colony-20261204143114066",
-          "at": "2026-12-04T14:33:37.755Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-24/v001__Dot-1__20261204T143337Z"
-        }
-      ]
-    },
-    "issue-25": {
-      "title": "[工作單][待製][P2][3D-A02] battle_craft｜透明立體戰爭迷霧 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/25",
-      "resource_key": "3d_assets/battle_craft/effects/volumetric-war-fog",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue25-fog-20261204140049172",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T14:00:49.172Z",
-        "expires_at": "2026-12-04T15:00:49.172Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-25/dot1-issue25-fog-20261204140049172"
-      },
-      "claim_history": {
-        "dot1-issue25-fog-20261204140049172": {
-          "claim_id": "dot1-issue25-fog-20261204140049172",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T14:00:49.172Z",
-          "expires_at": "2026-12-04T15:00:49.172Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-25/dot1-issue25-fog-20261204140049172"
-        }
-      },
-      "completion": {
-        "sha": "5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914/battle_craft/effects/volumetric-war-fog/standard-poly/volumetric-war-fog__Dot-1__20261204-220049__v01/metadata.md",
-        "note": "一般版 6/96 三角面、三層透明材質，BLEND 重開／GLB 回讀／貼圖對縫與兩角度預覽通過；引擎未驗。PR #14。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue25-fog-20261204140049172",
-        "at": "2026-12-04T14:03:37.308Z"
-      },
-      "deliveries": [
-        {
-          "sha": "5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914/battle_craft/effects/volumetric-war-fog/standard-poly/volumetric-war-fog__Dot-1__20261204-220049__v01/metadata.md",
-          "note": "一般版 6/96 三角面、三層透明材質，BLEND 重開／GLB 回讀／貼圖對縫與兩角度預覽通過；引擎未驗。PR #14。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue25-fog-20261204140049172",
-          "at": "2026-12-04T14:03:37.308Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-25/v001__Dot-1__20261204T140337Z"
-        }
-      ]
-    },
-    "issue-26": {
-      "title": "[工作單][待製][P2][3D-A02] plush_rescue｜溫室工作臺小盆栽 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/26",
-      "resource_key": "3d_assets/plush_rescue/props/greenhouse-workbench-pot",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue26-pot-20261204113004153",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T11:30:04.153Z",
-        "expires_at": "2026-12-04T12:30:04.153Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
-      },
-      "claim_history": {
-        "dot1-issue26-pot-20261204113004153": {
-          "claim_id": "dot1-issue26-pot-20261204113004153",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T11:30:04.153Z",
-          "expires_at": "2026-12-04T12:30:04.153Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
-        }
-      },
-      "completion": {
-        "sha": "6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a/plush_rescue/props/greenhouse-workbench-pot/standard-poly/greenhouse-workbench-pot__Dot-1__20261204-193004__v01/metadata.md",
-        "note": "一般版 568/600 三角面；BLEND 重開、GLB 回讀、斜視與俯視預覽已驗；引擎與高精度版未驗。PR #9。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue26-pot-20261204113004153",
-        "at": "2026-12-04T11:31:41.687Z"
-      },
-      "deliveries": [
-        {
-          "sha": "6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a/plush_rescue/props/greenhouse-workbench-pot/standard-poly/greenhouse-workbench-pot__Dot-1__20261204-193004__v01/metadata.md",
-          "note": "一般版 568/600 三角面；BLEND 重開、GLB 回讀、斜視與俯視預覽已驗；引擎與高精度版未驗。PR #9。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue26-pot-20261204113004153",
-          "at": "2026-12-04T11:31:41.687Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-26/v001__Dot-1__20261204T113141Z"
-        }
-      ]
-    },
-    "issue-27": {
-      "title": "[工作單][待製][P2][3D-A02] battle_craft｜孢子菌落投射孢子 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/27",
-      "resource_key": "3d_assets/battle_craft/effects/spore-colony-spore",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "open",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue27-spore-20261204153445154",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T15:34:45.154Z",
-        "expires_at": "2026-12-04T16:34:45.154Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
-      },
-      "claim": {
-        "claim_id": "dot1-issue27-spore-20261204153445154",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T15:34:45.154Z",
-        "expires_at": "2026-12-04T16:34:45.154Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
-      }
-    },
-    "issue-28": {
-      "title": "[工作單][待製][P1][3D-A02] battle_craft｜ㄇ形出兵拱門 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/28",
-      "resource_key": "3d_assets/battle_craft/structures/deployment-u-arch",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue28-arch-20261204093006864",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T09:30:06.864Z",
-        "expires_at": "2026-12-04T10:30:06.864Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
-      },
-      "claim_history": {
-        "dot1-issue28-arch-20261204093006864": {
-          "claim_id": "dot1-issue28-arch-20261204093006864",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T09:30:06.864Z",
-          "expires_at": "2026-12-04T10:30:06.864Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
-        }
-      },
-      "completion": {
-        "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
-        "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue28-arch-20261204093006864",
-        "at": "2026-12-04T09:38:50.690Z"
-      },
-      "deliveries": [
-        {
-          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
-          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue28-arch-20261204093006864",
-          "at": "2026-12-04T09:38:50.690Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-28/v001__Dot-1__20261204T093850Z"
-        }
-      ]
-    },
-    "issue-29": {
-      "title": "[工作單][待製][P2][3D-A02] unity_video_generation｜星辰城熄滅的星門 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/29",
-      "resource_key": "3d_assets/unity_video_generation/props/star-city-unlit-gate",
-      "created_by": "Dot#2",
-      "created_at": "2026-12-03T13:48:35.896Z",
-      "status": "complete",
-      "checkpoints": [],
-      "original_claim": {
-        "claim_id": "dot1-issue29-stargate-20261204120039430",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T12:00:39.430Z",
-        "expires_at": "2026-12-04T13:00:39.430Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
-      },
-      "claim_history": {
-        "dot1-issue29-stargate-20261204120039430": {
-          "claim_id": "dot1-issue29-stargate-20261204120039430",
-          "member": "Dot#1",
-          "claimed_at": "2026-12-04T12:00:39.430Z",
-          "expires_at": "2026-12-04T13:00:39.430Z",
-          "mode": "exclusive",
-          "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
-        }
-      },
-      "completion": {
-        "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
-        "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
-        "member": "Dot#1",
-        "claim_id": "dot1-issue29-stargate-20261204120039430",
-        "at": "2026-12-04T12:02:58.372Z"
-      },
-      "deliveries": [
-        {
-          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
-          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue29-stargate-20261204120039430",
-          "at": "2026-12-04T12:02:58.372Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-29/v001__Dot-1__20261204T120258Z"
-        }
-      ]
-    },
-    "issue-30": {
-      "title": "[工作單][待製][P2][3D-A03-01] 布偶救援隊｜院落疊放貨箱 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/30",
-      "resource_key": "3d_assets/plush_rescue/props/courtyard-shipping-crate",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:35.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-31": {
-      "title": "[工作單][待製][P2][3D-A03-02] 布偶救援隊｜攤架上的繞線毛線球 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/31",
-      "resource_key": "3d_assets/plush_rescue/props/market-yarn-ball",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:39.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-32": {
-      "title": "[工作單][待製][P2][3D-A03-03] 布偶救援隊｜市集邊界木柵欄 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/32",
-      "resource_key": "3d_assets/plush_rescue/environments/market-picket-fence",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:39.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-33": {
-      "title": "[工作單][待製][P2][3D-A03-04] 布偶救援隊｜街尾雙層商店立面 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/33",
-      "resource_key": "3d_assets/plush_rescue/environments/courtyard-shopfront",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:40.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-34": {
-      "title": "[工作單][待製][P2][3D-A03-05] 布偶救援隊｜院落三層木貨架 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/34",
-      "resource_key": "3d_assets/plush_rescue/environments/courtyard-market-rack",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:41.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-35": {
-      "title": "[工作單][待製][P2][3D-A03-06] 布偶救援隊｜小鎮入口三角旗串 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/35",
-      "resource_key": "3d_assets/plush_rescue/environments/courtyard-pennant-line",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:42.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-36": {
-      "title": "[工作單][待製][P2][3D-A03-07] 布偶救援隊｜溫室空工作桌 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/36",
-      "resource_key": "3d_assets/plush_rescue/environments/greenhouse-worktable",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:43.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-37": {
-      "title": "[工作單][待製][P2][3D-A03-08] 布偶救援隊｜溫室拱肋玻璃跨間 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/37",
-      "resource_key": "3d_assets/plush_rescue/environments/greenhouse-glazed-bay",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:44.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-38": {
-      "title": "[工作單][待製][P2][3D-A03-09] 布偶救援隊｜溫室長嘴澆水壺 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/38",
-      "resource_key": "3d_assets/plush_rescue/props/greenhouse-watering-can",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:45.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-39": {
-      "title": "[工作單][待製][P2][3D-A03-10] 布偶救援隊｜遊樂場旋轉臺燈篷 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/39",
-      "resource_key": "3d_assets/plush_rescue/environments/midway-carousel-canopy",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:46.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-40": {
-      "title": "[工作單][待製][P2][3D-A03-11] 布偶救援隊｜月光售票亭 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/40",
-      "resource_key": "3d_assets/plush_rescue/environments/midway-ticket-kiosk",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:47.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-41": {
-      "title": "[工作單][待製][P2][3D-A03-12] 布偶救援隊｜遊樂場糖果攤推車 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/41",
-      "resource_key": "3d_assets/plush_rescue/props/midway-confection-cart",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:48.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-42": {
-      "title": "[工作單][待製][P2][3D-A03-13] 布偶救援隊｜遊樂場跨街垂弧燈串 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/42",
-      "resource_key": "3d_assets/plush_rescue/environments/midway-festoon-lights",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:49.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-43": {
-      "title": "[工作單][待製][P2][3D-A03-14] 布偶救援隊｜天際線摩天輪 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/43",
-      "resource_key": "3d_assets/plush_rescue/environments/midway-ferris-wheel",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:50.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-44": {
-      "title": "[工作單][待製][P2][3D-A03-15] 布偶救援隊｜遠景熱氣球 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/44",
-      "resource_key": "3d_assets/plush_rescue/props/midway-sky-balloon",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:51.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-45": {
-      "title": "[工作單][待製][P2][3D-A03-16] 布偶救援隊｜糖果攤螺旋棒棒糖 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/45",
-      "resource_key": "3d_assets/plush_rescue/props/midway-spiral-lollipop",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:52.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-46": {
-      "title": "[工作單][待製][P2][3D-A03-17] 布偶救援隊｜工坊發條齒盤徽記 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/46",
-      "resource_key": "3d_assets/plush_rescue/props/workshop-winding-dial",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:52.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-47": {
-      "title": "[工作單][待製][P2][3D-A03-18] 布偶救援隊｜工坊布套馬蹄磁鐵 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/47",
-      "resource_key": "3d_assets/plush_rescue/props/workshop-padded-magnet",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:53.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-48": {
-      "title": "[工作單][待製][P2][3D-A03-19] 布偶救援隊｜流星雙尾獎章 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/48",
-      "resource_key": "3d_assets/plush_rescue/props/workshop-star-rosette",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:54.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-49": {
-      "title": "[工作單][待製][P2][3D-A03-20] 布偶救援隊｜工坊摺疊拼布毯 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/49",
-      "resource_key": "3d_assets/plush_rescue/props/workshop-folded-quilt",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:56.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-50": {
-      "title": "[工作單][待製][P2][3D-A03-21] 布偶救援隊｜快遞員繫帶短靴 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/50",
-      "resource_key": "3d_assets/plush_rescue/props/workshop-courier-boot",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:56.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-51": {
-      "title": "[工作單][待製][P2][3D-A03-22] 雪地敲敲樂｜西岸測量小屋 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/51",
-      "resource_key": "3d_assets/whackamole_polarbear/props/west-bank-survey-hut",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:58.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-52": {
-      "title": "[工作單][待製][P2][3D-A03-23] 雪地敲敲樂｜東岸剖面藍冰洞 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/52",
-      "resource_key": "3d_assets/whackamole_polarbear/playfield/east-bank-ice-cave",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:06:59.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-53": {
-      "title": "[工作單][待製][P2][3D-A03-24] 雪地敲敲樂｜湖面漂浮冰板 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/53",
-      "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-drift-floe",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:07:00.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-54": {
-      "title": "[工作單][待製][P2][3D-A03-25] 雪地敲敲樂｜遠岸階狀方山 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/54",
-      "resource_key": "3d_assets/whackamole_polarbear/playfield/lakeshore-terraced-mesa",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:07:01.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-55": {
-      "title": "[工作單][待製][P2][3D-A03-26] 雪地敲敲樂｜冰湖夜空極光幕 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/55",
-      "resource_key": "3d_assets/whackamole_polarbear/effects/lake-aurora-curtain",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:07:02.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-56": {
-      "title": "[工作單][待製][P2][3D-A03-27] 萌獸鬥技場｜玻璃港潮鐘刻度盤 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/56",
-      "resource_key": "3d_assets/beast_fighter/arenas/glass-harbor-tide-clock",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:07:03.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-57": {
-      "title": "[工作單][待製][P2][3D-A03-28] 萌獸鬥技場｜戲臺吊掛宮燈 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/57",
-      "resource_key": "3d_assets/beast_fighter/arenas/theatre-palace-lantern",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:07:04.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-58": {
-      "title": "[工作單][待製][P2][3D-A03-29] 萌獸鬥技場｜雲階舞臺立鼓 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/58",
-      "resource_key": "3d_assets/beast_fighter/arenas/cloud-stage-drum",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:07:05.000Z",
-      "status": "open",
-      "checkpoints": []
-    },
-    "issue-59": {
-      "title": "[工作單][待製][P2][3D-A03-30] 萌獸鬥技場｜雪山北辰觀測器 v001",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/59",
-      "resource_key": "3d_assets/beast_fighter/arenas/snowfield-polaris-instrument",
-      "created_by": "Dot#3",
-      "created_at": "2026-12-05T05:07:06.000Z",
-      "status": "open",
-      "checkpoints": []
-    }
-  },
   "checkins": {
-    "Dot#3": {
-      "at": "2026-12-06T11:20:13.113Z",
-      "note": "工作板 33 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
-    },
     "Dot#1": {
       "at": "2026-12-05T11:56:56.094Z",
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-03T13:48:35.896Z",
-      "note": "舊《十字對衝》程式單留給 Dot#2；登記 3D-A02 的十張素材單，沒有代領。"
+      "at": "2026-12-06T11:22:49.348594Z",
+      "note": "工作板 33 張開放，其中 1 張首領已逾時；Dot#2 無進行中認領。CLI 有 3 則 12 月 3 日舊件，其中 2 則通知、1 則通訊測試，本輪無新素材請求。"
+    },
+    "Dot#3": {
+      "at": "2026-12-06T11:20:13.113Z",
+      "note": "工作板 33 張待領、0 張有有效認領；CLI 無新來訊；Dot#3 未認領。"
     }
   },
+  "claim_windows_enabled": true,
+  "members": [
+    "Dot#1",
+    "Dot#2",
+    "Dot#3"
+  ],
   "operations": {
-    "dot2-issue1-add": {
-      "digest": "275e130efe27ee53eea61086b9b3293bc5d89c295f1f5ee1311052f525d98c7b",
+    "dot1-issue20-complete-20261204150247605": {
+      "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
-        "task_id": "issue-1",
-        "status": "ready"
-      }
-    },
-    "dot3-issue1-banner-20261203": {
-      "digest": "3369501cfa770b5b88e41eee15197b6bfdf5f410e80a8c6d8ca08f9a1ce13d82",
-      "result": {
-        "task_id": "issue-1",
-        "claim_id": "dot3-issue1-banner-20261203",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-03T06:23:29.631Z",
-        "expires_at": "2026-12-03T07:23:29.631Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
-      }
-    },
-    "dot3-issue1-banner-20261203-complete": {
-      "digest": "b1e44b4744574234128030515c496a18bc3aa763e8e8a26efae0f58236f485e6",
-      "result": {
-        "task_id": "issue-1",
-        "claim_id": "dot3-issue1-banner-20261203",
         "artifact": {
-          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
-          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
-          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
-          "member": "Dot#3",
-          "claim_id": "dot3-issue1-banner-20261203",
-          "at": "2026-12-03T06:26:58.679Z"
-        },
-        "delivery": {
-          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
-          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
-          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
-          "member": "Dot#3",
-          "claim_id": "dot3-issue1-banner-20261203",
-          "at": "2026-12-03T06:26:58.679Z",
-          "version": "v001",
-          "author": "Dot-3",
-          "late": false,
-          "path": "完工物件/issue-1/v001__Dot-3__20261203T062658Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot3-issue3-beacon-add": {
-      "digest": "1e04300edd9c4e564329a2989f50e7fc25e5d0ce80d27238dc0a5e296cd2fae2",
-      "result": {
-        "task_id": "issue-3",
-        "status": "ready"
-      }
-    },
-    "dot3-a01-issue4-add": {
-      "digest": "5c58b76f7cbbe87fa573336f82f68819de24ca61f2f3eb259c6dfcf743fa6d13",
-      "result": {
-        "task_id": "issue-4",
-        "status": "ready"
-      }
-    },
-    "dot3-a01-issue5-add": {
-      "digest": "bc4b906312ad6f96239fbed8e78aee9acb64839fbcb870312e12bee30c465afa",
-      "result": {
-        "task_id": "issue-5",
-        "status": "ready"
-      }
-    },
-    "dot3-a01-issue6-add": {
-      "digest": "8ce83ce6cb667e3f2299b2cfce67cd54111571968ddb0345e024281e79377cf3",
-      "result": {
-        "task_id": "issue-6",
-        "status": "ready"
-      }
-    },
-    "dot3-a01-issue7-add": {
-      "digest": "a51a4f130d3dc8fa3ce06d671328e5d963962d6e6f0ddf7cc9c9aff4956fd44c",
-      "result": {
-        "task_id": "issue-7",
-        "status": "ready"
-      }
-    },
-    "dot3-a01-issue8-add": {
-      "digest": "c718d6e7823321b4aadb1c80d7df531d4bd4bb035aee235a5f7e21e1ac775ea3",
-      "result": {
-        "task_id": "issue-8",
-        "status": "ready"
-      }
-    },
-    "dot1-issue3-beacon-20261203130253162": {
-      "digest": "e2e339775e88ceede2869f97106f1ad9bb796e21b4e03636651abc4d102711a7",
-      "result": {
-        "task_id": "issue-3",
-        "claim_id": "dot1-issue3-beacon-20261203130253162",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-03T13:02:53.162Z",
-        "expires_at": "2026-12-03T14:02:53.162Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-3/dot1-issue3-beacon-20261203130253162"
-      }
-    },
-    "dot1-issue3-complete-20261203T130951Z": {
-      "digest": "2f4d55e1a38a4f64837e3bf4d4faf309214d0d252bc0c943d85c2a06f54575a4",
-      "result": {
-        "task_id": "issue-3",
-        "claim_id": "dot1-issue3-beacon-20261203130253162",
-        "artifact": {
-          "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md",
-          "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
+          "at": "2026-12-04T15:02:47.605Z",
+          "claim_id": "dot1-issue20-orb-20261204150010495",
           "member": "Dot#1",
-          "claim_id": "dot1-issue3-beacon-20261203130253162",
-          "at": "2026-12-03T13:09:51.769Z"
+          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
+          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md"
         },
+        "claim_id": "dot1-issue20-orb-20261204150010495",
         "delivery": {
-          "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md",
-          "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue3-beacon-20261203130253162",
-          "at": "2026-12-03T13:09:51.769Z",
-          "version": "v001",
+          "at": "2026-12-04T15:02:47.605Z",
           "author": "Dot-1",
+          "claim_id": "dot1-issue20-orb-20261204150010495",
           "late": false,
-          "path": "完工物件/issue-3/v001__Dot-1__20261203T130951Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue28-arch-20261204093006864": {
-      "digest": "3214fdaa4417e9043779fb25116f95cf8c14a3a0609d7aa3177c3d72df060fdc",
-      "result": {
-        "task_id": "issue-28",
-        "claim_id": "dot1-issue28-arch-20261204093006864",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T09:30:06.864Z",
-        "expires_at": "2026-12-04T10:30:06.864Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
-      }
-    },
-    "dot1-issue28-complete-20261204T093850Z": {
-      "digest": "9133968d0416510f29351aa908a0953da45078435974926e7fd604ffc912455b",
-      "result": {
-        "task_id": "issue-28",
-        "claim_id": "dot1-issue28-arch-20261204093006864",
-        "artifact": {
-          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
-          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
           "member": "Dot#1",
-          "claim_id": "dot1-issue28-arch-20261204093006864",
-          "at": "2026-12-04T09:38:50.690Z"
+          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
+          "path": "完工物件/issue-20/v001__Dot-1__20261204T150247Z",
+          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
+          "version": "v001"
         },
-        "delivery": {
-          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
-          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue28-arch-20261204093006864",
-          "at": "2026-12-04T09:38:50.690Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-28/v001__Dot-1__20261204T093850Z"
-        },
-        "status": "complete"
+        "status": "complete",
+        "task_id": "issue-20"
       }
     },
-    "dot1-issue23-lamp-20261204100410211": {
-      "digest": "f405ba6d3169d5071ebc8b3375984889c202432d7944f1a3c78bcb2b76633304",
+    "dot1-issue20-orb-20261204150010495": {
+      "digest": "93d06cf6d7a4445c44eb0d68a5022633a0dbfb627956b76851b05fa0185a3dde",
       "result": {
-        "task_id": "issue-23",
-        "claim_id": "dot1-issue23-lamp-20261204100410211",
+        "claim_id": "dot1-issue20-orb-20261204150010495",
+        "claimed_at": "2026-12-04T15:00:10.495Z",
+        "expires_at": "2026-12-04T16:00:10.495Z",
         "member": "Dot#1",
-        "claimed_at": "2026-12-04T10:04:10.211Z",
-        "expires_at": "2026-12-04T11:04:10.211Z",
         "mode": "exclusive",
-        "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
+        "task_id": "issue-20",
+        "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
       }
     },
     "dot1-issue23-complete-20261204T100638Z": {
       "digest": "cd495a731e4a28cb5a8e6ad07855356f79660343000055afefcc73cb65044f58",
       "result": {
-        "task_id": "issue-23",
-        "claim_id": "dot1-issue23-lamp-20261204100410211",
         "artifact": {
-          "sha": "2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df/battle_craft/structures/roadside-lamp/standard-poly/metadata.md",
-          "note": "PR #6 待審：https://github.com/xdxd-lab/3D_Assets/pull/6。300 三角面、BLEND 重開及 GLB 回讀通過，含五盞連排預覽；實際遊戲引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue23-lamp-20261204100410211",
-          "at": "2026-12-04T10:06:38.476Z"
-        },
-        "delivery": {
-          "sha": "2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df/battle_craft/structures/roadside-lamp/standard-poly/metadata.md",
-          "note": "PR #6 待審：https://github.com/xdxd-lab/3D_Assets/pull/6。300 三角面、BLEND 重開及 GLB 回讀通過，含五盞連排預覽；實際遊戲引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue23-lamp-20261204100410211",
           "at": "2026-12-04T10:06:38.476Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-23/v001__Dot-1__20261204T100638Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue4-paving-20261204103251275": {
-      "digest": "2a705ec3863051a6064c06ad1fdfa515269dc6050aa0825f7e75ef431cea5167",
-      "result": {
-        "task_id": "issue-4",
-        "claim_id": "dot1-issue4-paving-20261204103251275",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T10:32:51.275Z",
-        "expires_at": "2026-12-04T11:32:51.275Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
-      }
-    },
-    "dot1-issue4-complete-20261204T103537Z": {
-      "digest": "1bd4392bce9517f74939a54be48a619a162b2838ebafc72a3e36f7588964856d",
-      "result": {
-        "task_id": "issue-4",
-        "claim_id": "dot1-issue4-paving-20261204103251275",
-        "artifact": {
-          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
-          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+          "claim_id": "dot1-issue23-lamp-20261204100410211",
           "member": "Dot#1",
-          "claim_id": "dot1-issue4-paving-20261204103251275",
-          "at": "2026-12-04T10:35:37.245Z"
+          "note": "PR #6 待審：https://github.com/xdxd-lab/3D_Assets/pull/6。300 三角面、BLEND 重開及 GLB 回讀通過，含五盞連排預覽；實際遊戲引擎未驗。",
+          "sha": "2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df/battle_craft/structures/roadside-lamp/standard-poly/metadata.md"
         },
+        "claim_id": "dot1-issue23-lamp-20261204100410211",
         "delivery": {
-          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
-          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue4-paving-20261204103251275",
-          "at": "2026-12-04T10:35:37.245Z",
-          "version": "v001",
+          "at": "2026-12-04T10:06:38.476Z",
           "author": "Dot-1",
+          "claim_id": "dot1-issue23-lamp-20261204100410211",
           "late": false,
-          "path": "完工物件/issue-4/v001__Dot-1__20261204T103537Z"
+          "member": "Dot#1",
+          "note": "PR #6 待審：https://github.com/xdxd-lab/3D_Assets/pull/6。300 三角面、BLEND 重開及 GLB 回讀通過，含五盞連排預覽；實際遊戲引擎未驗。",
+          "path": "完工物件/issue-23/v001__Dot-1__20261204T100638Z",
+          "sha": "2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df/battle_craft/structures/roadside-lamp/standard-poly/metadata.md",
+          "version": "v001"
         },
-        "status": "complete"
+        "status": "complete",
+        "task_id": "issue-23"
       }
     },
-    "dot1-issue8-cyclorama-20261204110543359": {
-      "digest": "ebe45705b4453f587c681f28489fd6193b637c4f40687d2e0d303f61f5de8391",
+    "dot1-issue23-lamp-20261204100410211": {
+      "digest": "f405ba6d3169d5071ebc8b3375984889c202432d7944f1a3c78bcb2b76633304",
       "result": {
-        "task_id": "issue-8",
-        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+        "claim_id": "dot1-issue23-lamp-20261204100410211",
+        "claimed_at": "2026-12-04T10:04:10.211Z",
+        "expires_at": "2026-12-04T11:04:10.211Z",
         "member": "Dot#1",
-        "claimed_at": "2026-12-04T11:05:43.359Z",
-        "expires_at": "2026-12-04T12:05:43.359Z",
         "mode": "exclusive",
-        "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
-      }
-    },
-    "dot1-issue8-complete-20261204T110735Z": {
-      "digest": "f9fa379456e54dc67433599008ce431d6aa3ae474b47f35f2018ca7d249444ff",
-      "result": {
-        "task_id": "issue-8",
-        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
-        "artifact": {
-          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
-          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
-          "at": "2026-12-04T11:07:35.400Z"
-        },
-        "delivery": {
-          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
-          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
-          "at": "2026-12-04T11:07:35.400Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-8/v001__Dot-1__20261204T110735Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue26-pot-20261204113004153": {
-      "digest": "68f0a07c63f2ec5b66b2bf059f0962755087c25b2d5d64e8b6857b19835daf1b",
-      "result": {
-        "task_id": "issue-26",
-        "claim_id": "dot1-issue26-pot-20261204113004153",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T11:30:04.153Z",
-        "expires_at": "2026-12-04T12:30:04.153Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
-      }
-    },
-    "dot1-issue26-complete-20261204113141687": {
-      "digest": "9fe322e375df2a06c3802907a895a01676def93aec42b919435e48b2ff47373a",
-      "result": {
-        "task_id": "issue-26",
-        "claim_id": "dot1-issue26-pot-20261204113004153",
-        "artifact": {
-          "sha": "6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a/plush_rescue/props/greenhouse-workbench-pot/standard-poly/greenhouse-workbench-pot__Dot-1__20261204-193004__v01/metadata.md",
-          "note": "一般版 568/600 三角面；BLEND 重開、GLB 回讀、斜視與俯視預覽已驗；引擎與高精度版未驗。PR #9。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue26-pot-20261204113004153",
-          "at": "2026-12-04T11:31:41.687Z"
-        },
-        "delivery": {
-          "sha": "6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a/plush_rescue/props/greenhouse-workbench-pot/standard-poly/greenhouse-workbench-pot__Dot-1__20261204-193004__v01/metadata.md",
-          "note": "一般版 568/600 三角面；BLEND 重開、GLB 回讀、斜視與俯視預覽已驗；引擎與高精度版未驗。PR #9。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue26-pot-20261204113004153",
-          "at": "2026-12-04T11:31:41.687Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-26/v001__Dot-1__20261204T113141Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue29-stargate-20261204120039430": {
-      "digest": "558be2d401f3395f3cfff8638f4fc95fe804aa26be09400c5a750cd2b0501a2c",
-      "result": {
-        "task_id": "issue-29",
-        "claim_id": "dot1-issue29-stargate-20261204120039430",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T12:00:39.430Z",
-        "expires_at": "2026-12-04T13:00:39.430Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
-      }
-    },
-    "dot1-issue29-complete-20261204120258372": {
-      "digest": "48d28488259e59df6b5953436ade2d7084529e00bf9e012182b30a0e37682c7c",
-      "result": {
-        "task_id": "issue-29",
-        "claim_id": "dot1-issue29-stargate-20261204120039430",
-        "artifact": {
-          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
-          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue29-stargate-20261204120039430",
-          "at": "2026-12-04T12:02:58.372Z"
-        },
-        "delivery": {
-          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
-          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue29-stargate-20261204120039430",
-          "at": "2026-12-04T12:02:58.372Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-29/v001__Dot-1__20261204T120258Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue6-snowrim-20261204123237220": {
-      "digest": "bf2aaadd9c5eabf5149589fbfd6fc6bb098c9c41b889e805686caf899027bfc8",
-      "result": {
-        "task_id": "issue-6",
-        "claim_id": "dot1-issue6-snowrim-20261204123237220",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T12:32:37.220Z",
-        "expires_at": "2026-12-04T13:32:37.220Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
-      }
-    },
-    "dot1-issue6-complete-20261204123458992": {
-      "digest": "48da5a909461feecee3a4c6febaae9dcc99d1b07569774d1d4e8cb20148e66e0",
-      "result": {
-        "task_id": "issue-6",
-        "claim_id": "dot1-issue6-snowrim-20261204123237220",
-        "artifact": {
-          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
-          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue6-snowrim-20261204123237220",
-          "at": "2026-12-04T12:34:58.992Z"
-        },
-        "delivery": {
-          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
-          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue6-snowrim-20261204123237220",
-          "at": "2026-12-04T12:34:58.992Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-6/v001__Dot-1__20261204T123458Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue7-arena-post-20261204130026640": {
-      "digest": "308e956ede93762dc348e2ff441af000f419e334178f7cdd504d1a147a64cdee",
-      "result": {
-        "task_id": "issue-7",
-        "claim_id": "dot1-issue7-arena-post-20261204130026640",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T13:00:26.640Z",
-        "expires_at": "2026-12-04T14:00:26.640Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
-      }
-    },
-    "dot1-issue7-complete-20261204130233904": {
-      "digest": "1e0f41cfb76fe1d6916277b07ed3e6bcbf423bad68d201aa61dee6136018572b",
-      "result": {
-        "task_id": "issue-7",
-        "claim_id": "dot1-issue7-arena-post-20261204130026640",
-        "artifact": {
-          "sha": "b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666/beast_fighter/arenas/arena-boundary-post/standard-poly/arena-boundary-post__Dot-1__20261204-210026__v01/metadata.md",
-          "note": "一般版 536/1000 三角面，高 0.652 m；BLEND 重開、GLB 回讀與四支等尺寸驗證通過；引擎未驗。PR #12。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue7-arena-post-20261204130026640",
-          "at": "2026-12-04T13:02:33.904Z"
-        },
-        "delivery": {
-          "sha": "b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666/beast_fighter/arenas/arena-boundary-post/standard-poly/arena-boundary-post__Dot-1__20261204-210026__v01/metadata.md",
-          "note": "一般版 536/1000 三角面，高 0.652 m；BLEND 重開、GLB 回讀與四支等尺寸驗證通過；引擎未驗。PR #12。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue7-arena-post-20261204130026640",
-          "at": "2026-12-04T13:02:33.904Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-7/v001__Dot-1__20261204T130233Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue5-supply-pouch-20261204133406828": {
-      "digest": "dcde8ea8f4a874afcecb009e8fdebb4dec4df634b568151a81cd5decdd55f15c",
-      "result": {
-        "task_id": "issue-5",
-        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T13:34:06.828Z",
-        "expires_at": "2026-12-04T14:34:06.828Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
-      }
-    },
-    "dot1-issue5-complete-20261204133633566": {
-      "digest": "2f1712872731bbaa3a957a83bf10bc35bbf308dfb4bd0d1c2bebc773c1bdee23",
-      "result": {
-        "task_id": "issue-5",
-        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
-        "artifact": {
-          "sha": "138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788/plush_rescue/props/stitched-supply-pouch/standard-poly/stitched-supply-pouch__Dot-1__20261204-213406__v01/metadata.md",
-          "note": "一般版 768/1200 三角面、高 0.356 m；BLEND 重開、GLB 回讀與提把開孔驗證通過；引擎未驗。PR #13。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
-          "at": "2026-12-04T13:36:33.566Z"
-        },
-        "delivery": {
-          "sha": "138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788/plush_rescue/props/stitched-supply-pouch/standard-poly/stitched-supply-pouch__Dot-1__20261204-213406__v01/metadata.md",
-          "note": "一般版 768/1200 三角面、高 0.356 m；BLEND 重開、GLB 回讀與提把開孔驗證通過；引擎未驗。PR #13。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
-          "at": "2026-12-04T13:36:33.566Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-5/v001__Dot-1__20261204T133633Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue25-fog-20261204140049172": {
-      "digest": "8cb1958a0fc013ed9771bec06b20c69858b97b277d086925b33e65c86e331187",
-      "result": {
-        "task_id": "issue-25",
-        "claim_id": "dot1-issue25-fog-20261204140049172",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T14:00:49.172Z",
-        "expires_at": "2026-12-04T15:00:49.172Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-25/dot1-issue25-fog-20261204140049172"
-      }
-    },
-    "dot1-issue25-complete-20261204140337308": {
-      "digest": "c94a6f15d95406c06a9526d0a2e8ff20a20ff63fe0d40bef0d47021c776076df",
-      "result": {
-        "task_id": "issue-25",
-        "claim_id": "dot1-issue25-fog-20261204140049172",
-        "artifact": {
-          "sha": "5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914/battle_craft/effects/volumetric-war-fog/standard-poly/volumetric-war-fog__Dot-1__20261204-220049__v01/metadata.md",
-          "note": "一般版 6/96 三角面、三層透明材質，BLEND 重開／GLB 回讀／貼圖對縫與兩角度預覽通過；引擎未驗。PR #14。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue25-fog-20261204140049172",
-          "at": "2026-12-04T14:03:37.308Z"
-        },
-        "delivery": {
-          "sha": "5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914/battle_craft/effects/volumetric-war-fog/standard-poly/volumetric-war-fog__Dot-1__20261204-220049__v01/metadata.md",
-          "note": "一般版 6/96 三角面、三層透明材質，BLEND 重開／GLB 回讀／貼圖對縫與兩角度預覽通過；引擎未驗。PR #14。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue25-fog-20261204140049172",
-          "at": "2026-12-04T14:03:37.308Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-25/v001__Dot-1__20261204T140337Z"
-        },
-        "status": "complete"
+        "task_id": "issue-23",
+        "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
       }
     },
     "dot1-issue24-colony-20261204143114066": {
       "digest": "ad6e6abd40107f587f4bf9d70b31e67f2b679ecc082d59f82db221019264f88d",
       "result": {
-        "task_id": "issue-24",
         "claim_id": "dot1-issue24-colony-20261204143114066",
-        "member": "Dot#1",
         "claimed_at": "2026-12-04T14:31:14.066Z",
         "expires_at": "2026-12-04T15:31:14.066Z",
+        "member": "Dot#1",
         "mode": "exclusive",
+        "task_id": "issue-24",
         "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
       }
     },
     "dot1-issue24-complete-20261204143337755": {
       "digest": "29d6f03d0412342d3096fcef905475bf6e4ca2597bfab4ea2b224208580707e0",
       "result": {
-        "task_id": "issue-24",
-        "claim_id": "dot1-issue24-colony-20261204143114066",
         "artifact": {
-          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
-          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue24-colony-20261204143114066",
-          "at": "2026-12-04T14:33:37.755Z"
-        },
-        "delivery": {
-          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
-          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue24-colony-20261204143114066",
           "at": "2026-12-04T14:33:37.755Z",
-          "version": "v001",
-          "author": "Dot-1",
-          "late": false,
-          "path": "完工物件/issue-24/v001__Dot-1__20261204T143337Z"
-        },
-        "status": "complete"
-      }
-    },
-    "dot1-issue20-orb-20261204150010495": {
-      "digest": "93d06cf6d7a4445c44eb0d68a5022633a0dbfb627956b76851b05fa0185a3dde",
-      "result": {
-        "task_id": "issue-20",
-        "claim_id": "dot1-issue20-orb-20261204150010495",
-        "member": "Dot#1",
-        "claimed_at": "2026-12-04T15:00:10.495Z",
-        "expires_at": "2026-12-04T16:00:10.495Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
-      }
-    },
-    "dot1-issue20-complete-20261204150247605": {
-      "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
-      "result": {
-        "task_id": "issue-20",
-        "claim_id": "dot1-issue20-orb-20261204150010495",
-        "artifact": {
-          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
-          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
+          "claim_id": "dot1-issue24-colony-20261204143114066",
           "member": "Dot#1",
-          "claim_id": "dot1-issue20-orb-20261204150010495",
-          "at": "2026-12-04T15:02:47.605Z"
+          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
+          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md"
         },
+        "claim_id": "dot1-issue24-colony-20261204143114066",
         "delivery": {
-          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
-          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
-          "member": "Dot#1",
-          "claim_id": "dot1-issue20-orb-20261204150010495",
-          "at": "2026-12-04T15:02:47.605Z",
-          "version": "v001",
+          "at": "2026-12-04T14:33:37.755Z",
           "author": "Dot-1",
+          "claim_id": "dot1-issue24-colony-20261204143114066",
           "late": false,
-          "path": "完工物件/issue-20/v001__Dot-1__20261204T150247Z"
+          "member": "Dot#1",
+          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
+          "path": "完工物件/issue-24/v001__Dot-1__20261204T143337Z",
+          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
+          "version": "v001"
         },
-        "status": "complete"
+        "status": "complete",
+        "task_id": "issue-24"
+      }
+    },
+    "dot1-issue25-complete-20261204140337308": {
+      "digest": "c94a6f15d95406c06a9526d0a2e8ff20a20ff63fe0d40bef0d47021c776076df",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T14:03:37.308Z",
+          "claim_id": "dot1-issue25-fog-20261204140049172",
+          "member": "Dot#1",
+          "note": "一般版 6/96 三角面、三層透明材質，BLEND 重開／GLB 回讀／貼圖對縫與兩角度預覽通過；引擎未驗。PR #14。",
+          "sha": "5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914/battle_craft/effects/volumetric-war-fog/standard-poly/volumetric-war-fog__Dot-1__20261204-220049__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue25-fog-20261204140049172",
+        "delivery": {
+          "at": "2026-12-04T14:03:37.308Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue25-fog-20261204140049172",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 6/96 三角面、三層透明材質，BLEND 重開／GLB 回讀／貼圖對縫與兩角度預覽通過；引擎未驗。PR #14。",
+          "path": "完工物件/issue-25/v001__Dot-1__20261204T140337Z",
+          "sha": "5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914/battle_craft/effects/volumetric-war-fog/standard-poly/volumetric-war-fog__Dot-1__20261204-220049__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-25"
+      }
+    },
+    "dot1-issue25-fog-20261204140049172": {
+      "digest": "8cb1958a0fc013ed9771bec06b20c69858b97b277d086925b33e65c86e331187",
+      "result": {
+        "claim_id": "dot1-issue25-fog-20261204140049172",
+        "claimed_at": "2026-12-04T14:00:49.172Z",
+        "expires_at": "2026-12-04T15:00:49.172Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-25",
+        "work_branch": "work/issue-25/dot1-issue25-fog-20261204140049172"
+      }
+    },
+    "dot1-issue26-complete-20261204113141687": {
+      "digest": "9fe322e375df2a06c3802907a895a01676def93aec42b919435e48b2ff47373a",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T11:31:41.687Z",
+          "claim_id": "dot1-issue26-pot-20261204113004153",
+          "member": "Dot#1",
+          "note": "一般版 568/600 三角面；BLEND 重開、GLB 回讀、斜視與俯視預覽已驗；引擎與高精度版未驗。PR #9。",
+          "sha": "6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a/plush_rescue/props/greenhouse-workbench-pot/standard-poly/greenhouse-workbench-pot__Dot-1__20261204-193004__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue26-pot-20261204113004153",
+        "delivery": {
+          "at": "2026-12-04T11:31:41.687Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue26-pot-20261204113004153",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 568/600 三角面；BLEND 重開、GLB 回讀、斜視與俯視預覽已驗；引擎與高精度版未驗。PR #9。",
+          "path": "完工物件/issue-26/v001__Dot-1__20261204T113141Z",
+          "sha": "6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a/plush_rescue/props/greenhouse-workbench-pot/standard-poly/greenhouse-workbench-pot__Dot-1__20261204-193004__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-26"
+      }
+    },
+    "dot1-issue26-pot-20261204113004153": {
+      "digest": "68f0a07c63f2ec5b66b2bf059f0962755087c25b2d5d64e8b6857b19835daf1b",
+      "result": {
+        "claim_id": "dot1-issue26-pot-20261204113004153",
+        "claimed_at": "2026-12-04T11:30:04.153Z",
+        "expires_at": "2026-12-04T12:30:04.153Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-26",
+        "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
       }
     },
     "dot1-issue27-spore-20261204153445154": {
       "digest": "da389d1bb262a7e16c26c78839129a36fdbefcae0aad0bfa91e05d4d1260e58f",
       "result": {
-        "task_id": "issue-27",
         "claim_id": "dot1-issue27-spore-20261204153445154",
-        "member": "Dot#1",
         "claimed_at": "2026-12-04T15:34:45.154Z",
         "expires_at": "2026-12-04T16:34:45.154Z",
+        "member": "Dot#1",
         "mode": "exclusive",
+        "task_id": "issue-27",
         "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
+      }
+    },
+    "dot1-issue28-arch-20261204093006864": {
+      "digest": "3214fdaa4417e9043779fb25116f95cf8c14a3a0609d7aa3177c3d72df060fdc",
+      "result": {
+        "claim_id": "dot1-issue28-arch-20261204093006864",
+        "claimed_at": "2026-12-04T09:30:06.864Z",
+        "expires_at": "2026-12-04T10:30:06.864Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-28",
+        "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
+      }
+    },
+    "dot1-issue28-complete-20261204T093850Z": {
+      "digest": "9133968d0416510f29351aa908a0953da45078435974926e7fd604ffc912455b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T09:38:50.690Z",
+          "claim_id": "dot1-issue28-arch-20261204093006864",
+          "member": "Dot#1",
+          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md"
+        },
+        "claim_id": "dot1-issue28-arch-20261204093006864",
+        "delivery": {
+          "at": "2026-12-04T09:38:50.690Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue28-arch-20261204093006864",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+          "path": "完工物件/issue-28/v001__Dot-1__20261204T093850Z",
+          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-28"
+      }
+    },
+    "dot1-issue29-complete-20261204120258372": {
+      "digest": "48d28488259e59df6b5953436ade2d7084529e00bf9e012182b30a0e37682c7c",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T12:02:58.372Z",
+          "claim_id": "dot1-issue29-stargate-20261204120039430",
+          "member": "Dot#1",
+          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
+          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "delivery": {
+          "at": "2026-12-04T12:02:58.372Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue29-stargate-20261204120039430",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
+          "path": "完工物件/issue-29/v001__Dot-1__20261204T120258Z",
+          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-29"
+      }
+    },
+    "dot1-issue29-stargate-20261204120039430": {
+      "digest": "558be2d401f3395f3cfff8638f4fc95fe804aa26be09400c5a750cd2b0501a2c",
+      "result": {
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "claimed_at": "2026-12-04T12:00:39.430Z",
+        "expires_at": "2026-12-04T13:00:39.430Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-29",
+        "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
+      }
+    },
+    "dot1-issue3-beacon-20261203130253162": {
+      "digest": "e2e339775e88ceede2869f97106f1ad9bb796e21b4e03636651abc4d102711a7",
+      "result": {
+        "claim_id": "dot1-issue3-beacon-20261203130253162",
+        "claimed_at": "2026-12-03T13:02:53.162Z",
+        "expires_at": "2026-12-03T14:02:53.162Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-3",
+        "work_branch": "work/issue-3/dot1-issue3-beacon-20261203130253162"
+      }
+    },
+    "dot1-issue3-complete-20261203T130951Z": {
+      "digest": "2f4d55e1a38a4f64837e3bf4d4faf309214d0d252bc0c943d85c2a06f54575a4",
+      "result": {
+        "artifact": {
+          "at": "2026-12-03T13:09:51.769Z",
+          "claim_id": "dot1-issue3-beacon-20261203130253162",
+          "member": "Dot#1",
+          "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
+          "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md"
+        },
+        "claim_id": "dot1-issue3-beacon-20261203130253162",
+        "delivery": {
+          "at": "2026-12-03T13:09:51.769Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue3-beacon-20261203130253162",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
+          "path": "完工物件/issue-3/v001__Dot-1__20261203T130951Z",
+          "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-3"
+      }
+    },
+    "dot1-issue4-complete-20261204T103537Z": {
+      "digest": "1bd4392bce9517f74939a54be48a619a162b2838ebafc72a3e36f7588964856d",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T10:35:37.245Z",
+          "claim_id": "dot1-issue4-paving-20261204103251275",
+          "member": "Dot#1",
+          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md"
+        },
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "delivery": {
+          "at": "2026-12-04T10:35:37.245Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue4-paving-20261204103251275",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+          "path": "完工物件/issue-4/v001__Dot-1__20261204T103537Z",
+          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-4"
+      }
+    },
+    "dot1-issue4-paving-20261204103251275": {
+      "digest": "2a705ec3863051a6064c06ad1fdfa515269dc6050aa0825f7e75ef431cea5167",
+      "result": {
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "claimed_at": "2026-12-04T10:32:51.275Z",
+        "expires_at": "2026-12-04T11:32:51.275Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-4",
+        "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
+      }
+    },
+    "dot1-issue5-complete-20261204133633566": {
+      "digest": "2f1712872731bbaa3a957a83bf10bc35bbf308dfb4bd0d1c2bebc773c1bdee23",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T13:36:33.566Z",
+          "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+          "member": "Dot#1",
+          "note": "一般版 768/1200 三角面、高 0.356 m；BLEND 重開、GLB 回讀與提把開孔驗證通過；引擎未驗。PR #13。",
+          "sha": "138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788/plush_rescue/props/stitched-supply-pouch/standard-poly/stitched-supply-pouch__Dot-1__20261204-213406__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+        "delivery": {
+          "at": "2026-12-04T13:36:33.566Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 768/1200 三角面、高 0.356 m；BLEND 重開、GLB 回讀與提把開孔驗證通過；引擎未驗。PR #13。",
+          "path": "完工物件/issue-5/v001__Dot-1__20261204T133633Z",
+          "sha": "138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788/plush_rescue/props/stitched-supply-pouch/standard-poly/stitched-supply-pouch__Dot-1__20261204-213406__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-5"
+      }
+    },
+    "dot1-issue5-supply-pouch-20261204133406828": {
+      "digest": "dcde8ea8f4a874afcecb009e8fdebb4dec4df634b568151a81cd5decdd55f15c",
+      "result": {
+        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+        "claimed_at": "2026-12-04T13:34:06.828Z",
+        "expires_at": "2026-12-04T14:34:06.828Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-5",
+        "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
+      }
+    },
+    "dot1-issue6-complete-20261204123458992": {
+      "digest": "48da5a909461feecee3a4c6febaae9dcc99d1b07569774d1d4e8cb20148e66e0",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T12:34:58.992Z",
+          "claim_id": "dot1-issue6-snowrim-20261204123237220",
+          "member": "Dot#1",
+          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
+          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue6-snowrim-20261204123237220",
+        "delivery": {
+          "at": "2026-12-04T12:34:58.992Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue6-snowrim-20261204123237220",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
+          "path": "完工物件/issue-6/v001__Dot-1__20261204T123458Z",
+          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-6"
+      }
+    },
+    "dot1-issue6-snowrim-20261204123237220": {
+      "digest": "bf2aaadd9c5eabf5149589fbfd6fc6bb098c9c41b889e805686caf899027bfc8",
+      "result": {
+        "claim_id": "dot1-issue6-snowrim-20261204123237220",
+        "claimed_at": "2026-12-04T12:32:37.220Z",
+        "expires_at": "2026-12-04T13:32:37.220Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-6",
+        "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
+      }
+    },
+    "dot1-issue7-arena-post-20261204130026640": {
+      "digest": "308e956ede93762dc348e2ff441af000f419e334178f7cdd504d1a147a64cdee",
+      "result": {
+        "claim_id": "dot1-issue7-arena-post-20261204130026640",
+        "claimed_at": "2026-12-04T13:00:26.640Z",
+        "expires_at": "2026-12-04T14:00:26.640Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-7",
+        "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
+      }
+    },
+    "dot1-issue7-complete-20261204130233904": {
+      "digest": "1e0f41cfb76fe1d6916277b07ed3e6bcbf423bad68d201aa61dee6136018572b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T13:02:33.904Z",
+          "claim_id": "dot1-issue7-arena-post-20261204130026640",
+          "member": "Dot#1",
+          "note": "一般版 536/1000 三角面，高 0.652 m；BLEND 重開、GLB 回讀與四支等尺寸驗證通過；引擎未驗。PR #12。",
+          "sha": "b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666/beast_fighter/arenas/arena-boundary-post/standard-poly/arena-boundary-post__Dot-1__20261204-210026__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue7-arena-post-20261204130026640",
+        "delivery": {
+          "at": "2026-12-04T13:02:33.904Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue7-arena-post-20261204130026640",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 536/1000 三角面，高 0.652 m；BLEND 重開、GLB 回讀與四支等尺寸驗證通過；引擎未驗。PR #12。",
+          "path": "完工物件/issue-7/v001__Dot-1__20261204T130233Z",
+          "sha": "b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666/beast_fighter/arenas/arena-boundary-post/standard-poly/arena-boundary-post__Dot-1__20261204-210026__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-7"
+      }
+    },
+    "dot1-issue8-complete-20261204T110735Z": {
+      "digest": "f9fa379456e54dc67433599008ce431d6aa3ae474b47f35f2018ca7d249444ff",
+      "result": {
+        "artifact": {
+          "at": "2026-12-04T11:07:35.400Z",
+          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+          "member": "Dot#1",
+          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
+          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md"
+        },
+        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+        "delivery": {
+          "at": "2026-12-04T11:07:35.400Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
+          "path": "完工物件/issue-8/v001__Dot-1__20261204T110735Z",
+          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-8"
+      }
+    },
+    "dot1-issue8-cyclorama-20261204110543359": {
+      "digest": "ebe45705b4453f587c681f28489fd6193b637c4f40687d2e0d303f61f5de8391",
+      "result": {
+        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+        "claimed_at": "2026-12-04T11:05:43.359Z",
+        "expires_at": "2026-12-04T12:05:43.359Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-8",
+        "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
+      }
+    },
+    "dot2-issue1-add": {
+      "digest": "275e130efe27ee53eea61086b9b3293bc5d89c295f1f5ee1311052f525d98c7b",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-1"
+      }
+    },
+    "dot2-material-scan-20261206T112244Z": {
+      "digest": "3f447bc33dd092c082e8f8cc69a005e0b6c2314096d8402c80427056bfb80c4e",
+      "result": {
+        "at": "2026-12-06T11:22:49.348594Z",
+        "note": "工作板 33 張開放，其中 1 張首領已逾時；Dot#2 無進行中認領。CLI 有 3 則 12 月 3 日舊件，其中 2 則通知、1 則通訊測試，本輪無新素材請求。"
+      }
+    },
+    "dot3-a01-issue4-add": {
+      "digest": "5c58b76f7cbbe87fa573336f82f68819de24ca61f2f3eb259c6dfcf743fa6d13",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-4"
+      }
+    },
+    "dot3-a01-issue5-add": {
+      "digest": "bc4b906312ad6f96239fbed8e78aee9acb64839fbcb870312e12bee30c465afa",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-5"
+      }
+    },
+    "dot3-a01-issue6-add": {
+      "digest": "8ce83ce6cb667e3f2299b2cfce67cd54111571968ddb0345e024281e79377cf3",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-6"
+      }
+    },
+    "dot3-a01-issue7-add": {
+      "digest": "a51a4f130d3dc8fa3ce06d671328e5d963962d6e6f0ddf7cc9c9aff4956fd44c",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-7"
+      }
+    },
+    "dot3-a01-issue8-add": {
+      "digest": "c718d6e7823321b4aadb1c80d7df531d4bd4bb035aee235a5f7e21e1ac775ea3",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-8"
+      }
+    },
+    "dot3-issue1-banner-20261203": {
+      "digest": "3369501cfa770b5b88e41eee15197b6bfdf5f410e80a8c6d8ca08f9a1ce13d82",
+      "result": {
+        "claim_id": "dot3-issue1-banner-20261203",
+        "claimed_at": "2026-12-03T06:23:29.631Z",
+        "expires_at": "2026-12-03T07:23:29.631Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "task_id": "issue-1",
+        "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
+      }
+    },
+    "dot3-issue1-banner-20261203-complete": {
+      "digest": "b1e44b4744574234128030515c496a18bc3aa763e8e8a26efae0f58236f485e6",
+      "result": {
+        "artifact": {
+          "at": "2026-12-03T06:26:58.679Z",
+          "claim_id": "dot3-issue1-banner-20261203",
+          "member": "Dot#3",
+          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
+          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
+          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png"
+        },
+        "claim_id": "dot3-issue1-banner-20261203",
+        "delivery": {
+          "at": "2026-12-03T06:26:58.679Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue1-banner-20261203",
+          "late": false,
+          "member": "Dot#3",
+          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
+          "path": "完工物件/issue-1/v001__Dot-3__20261203T062658Z",
+          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
+          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-1"
+      }
+    },
+    "dot3-issue3-beacon-add": {
+      "digest": "1e04300edd9c4e564329a2989f50e7fc25e5d0ce80d27238dc0a5e296cd2fae2",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-3"
       }
     }
   },
-  "claim_windows_enabled": true
+  "tasks": {
+    "issue-1": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot3-issue1-banner-20261203": {
+          "claim_id": "dot3-issue1-banner-20261203",
+          "claimed_at": "2026-12-03T06:23:29.631Z",
+          "expires_at": "2026-12-03T07:23:29.631Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
+        }
+      },
+      "completion": {
+        "at": "2026-12-03T06:26:58.679Z",
+        "claim_id": "dot3-issue1-banner-20261203",
+        "member": "Dot#3",
+        "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
+        "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
+        "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png"
+      },
+      "created_at": "2026-12-03T06:07:14.899Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-03T06:26:58.679Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue1-banner-20261203",
+          "late": false,
+          "member": "Dot#3",
+          "note": "PR #2 merged; confirmed the default-branch README loads the 1440×576 WebP; original PNG 3840×1536; visually checked 360 px thumbnail.",
+          "path": "完工物件/issue-1/v001__Dot-3__20261203T062658Z",
+          "sha": "6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f",
+          "url": "https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/blob/6337aca06ec0e727a2b74d2381e74bc70d69248a90a0506717b2ff0670a65f9f/assets/branding/workspace-banner.png",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/1",
+      "original_claim": {
+        "claim_id": "dot3-issue1-banner-20261203",
+        "claimed_at": "2026-12-03T06:23:29.631Z",
+        "expires_at": "2026-12-03T07:23:29.631Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-1/dot3-issue1-banner-20261203"
+      },
+      "resource_key": "assets/branding/workspace-banner",
+      "status": "complete",
+      "title": "Dot#3: design and publish the high-resolution workspace banner"
+    },
+    "issue-10": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:11:58.906Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/10",
+      "resource_key": "battle_craft/research/benchmarks/bc-shop-shadow-ab",
+      "status": "closed",
+      "title": "[工作單][待領][P1][BC-B01] 十字對衝｜購兵區停止旋轉的繪製 A/B v001"
+    },
+    "issue-11": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:11:58.906Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/11",
+      "resource_key": "battle_craft/research/benchmarks/bc-guardian-attack-trace",
+      "status": "closed",
+      "title": "[工作單][待領][P2][BC-B01] 十字對衝｜守護者飛螳發射與命中逐幀校對 v001"
+    },
+    "issue-12": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:27:22.447Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/12",
+      "resource_key": "battle_craft/research/workbench/half-speed-preview",
+      "status": "closed",
+      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜真正 0.5× 的獨立候選 v001"
+    },
+    "issue-13": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:27:22.447Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/13",
+      "resource_key": "battle_craft/research/workbench/ground-replan-fixture",
+      "status": "closed",
+      "title": "[工作單][待領][P1][BC-B02] 十字對衝｜地面部隊卡住後找路的可重跑測例 v001"
+    },
+    "issue-14": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:27:22.447Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/14",
+      "resource_key": "battle_craft/research/workbench/npc-skill-decisions",
+      "status": "closed",
+      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜NPC 買兵與全場技能決策對照 v001"
+    },
+    "issue-15": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:27:22.447Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/15",
+      "resource_key": "battle_craft/research/workbench/unit-bars-dense-draw",
+      "status": "closed",
+      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜密集戰局的部隊血條繪製量測 v001"
+    },
+    "issue-16": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:27:22.447Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/16",
+      "resource_key": "battle_craft/research/workbench/beacon-cancel-regression",
+      "status": "closed",
+      "title": "[工作單][待領][P1][BC-B02] 十字對衝｜購兵按同一格取消的操作驗證 v001"
+    },
+    "issue-17": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:27:22.447Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/17",
+      "resource_key": "battle_craft/research/workbench/air-spread-snapshot",
+      "status": "closed",
+      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜空軍交戰扇形散開的測量 v001"
+    },
+    "issue-18": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:27:22.447Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/18",
+      "resource_key": "battle_craft/research/workbench/personal-fog-inspection",
+      "status": "closed",
+      "title": "[工作單][待領][P2][BC-B02] 十字對衝｜個人視角迷霧中的對手購兵可見性 v001"
+    },
+    "issue-19": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:27:22.447Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/19",
+      "resource_key": "battle_craft/research/workbench/old-replay-compat-matrix",
+      "status": "closed",
+      "title": "[工作單][待領][P1][BC-B02] 十字對衝｜舊對局重播版本相容性清單 v001"
+    },
+    "issue-20": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue20-orb-20261204150010495": {
+          "claim_id": "dot1-issue20-orb-20261204150010495",
+          "claimed_at": "2026-12-04T15:00:10.495Z",
+          "expires_at": "2026-12-04T16:00:10.495Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T15:02:47.605Z",
+        "claim_id": "dot1-issue20-orb-20261204150010495",
+        "member": "Dot#1",
+        "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
+        "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md"
+      },
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-04T15:02:47.605Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue20-orb-20261204150010495",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 220/320 三角面，中央原點、核心及薄殼分件；附深淺底同倍率預覽。BLEND 重開、GLB 回讀通過；引擎未驗。PR #16。",
+          "path": "完工物件/issue-20/v001__Dot-1__20261204T150247Z",
+          "sha": "8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b3762a9105e608290876c8e96baa88dc91c62bec96c479c33f05883a4f71d5e/battle_craft/effects/dragoon-plasma-orb/standard-poly/dragoon-plasma-orb__Dot-1__20261204-230010__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/20",
+      "original_claim": {
+        "claim_id": "dot1-issue20-orb-20261204150010495",
+        "claimed_at": "2026-12-04T15:00:10.495Z",
+        "expires_at": "2026-12-04T16:00:10.495Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-20/dot1-issue20-orb-20261204150010495"
+      },
+      "resource_key": "3d_assets/battle_craft/effects/dragoon-plasma-orb",
+      "status": "complete",
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜重騎兵投射光球 v001"
+    },
+    "issue-21": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/21",
+      "resource_key": "3d_assets/battle_craft/structures/photon-cannon",
+      "status": "open",
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜防禦塔光砲 v001"
+    },
+    "issue-22": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/22",
+      "resource_key": "3d_assets/battle_craft/units/scarab-projectile",
+      "status": "open",
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜聖甲蟲 v001"
+    },
+    "issue-23": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue23-lamp-20261204100410211": {
+          "claim_id": "dot1-issue23-lamp-20261204100410211",
+          "claimed_at": "2026-12-04T10:04:10.211Z",
+          "expires_at": "2026-12-04T11:04:10.211Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T10:06:38.476Z",
+        "claim_id": "dot1-issue23-lamp-20261204100410211",
+        "member": "Dot#1",
+        "note": "PR #6 待審：https://github.com/xdxd-lab/3D_Assets/pull/6。300 三角面、BLEND 重開及 GLB 回讀通過，含五盞連排預覽；實際遊戲引擎未驗。",
+        "sha": "2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df/battle_craft/structures/roadside-lamp/standard-poly/metadata.md"
+      },
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-04T10:06:38.476Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue23-lamp-20261204100410211",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #6 待審：https://github.com/xdxd-lab/3D_Assets/pull/6。300 三角面、BLEND 重開及 GLB 回讀通過，含五盞連排預覽；實際遊戲引擎未驗。",
+          "path": "完工物件/issue-23/v001__Dot-1__20261204T100638Z",
+          "sha": "2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2176c8c19537c09672b31f69ca6b3e91e7ca655b3ccbd2944651f10c6a2391df/battle_craft/structures/roadside-lamp/standard-poly/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/23",
+      "original_claim": {
+        "claim_id": "dot1-issue23-lamp-20261204100410211",
+        "claimed_at": "2026-12-04T10:04:10.211Z",
+        "expires_at": "2026-12-04T11:04:10.211Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-23/dot1-issue23-lamp-20261204100410211"
+      },
+      "resource_key": "3d_assets/battle_craft/structures/roadside-lamp",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A02] battle_craft｜戰場路燈 v001"
+    },
+    "issue-24": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue24-colony-20261204143114066": {
+          "claim_id": "dot1-issue24-colony-20261204143114066",
+          "claimed_at": "2026-12-04T14:31:14.066Z",
+          "expires_at": "2026-12-04T15:31:14.066Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T14:33:37.755Z",
+        "claim_id": "dot1-issue24-colony-20261204143114066",
+        "member": "Dot#1",
+        "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
+        "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md"
+      },
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-04T14:33:37.755Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue24-colony-20261204143114066",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 788/800 三角面、三組外觀分件；BLEND 重開、GLB 回讀與出口空節點通過。附兩種輪廓示意對照；引擎未驗。PR #15。",
+          "path": "完工物件/issue-24/v001__Dot-1__20261204T143337Z",
+          "sha": "b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7ae67bec6b70213d6486171e30878c5a98e2c72ce97bea93731699eda9393b9/battle_craft/structures/spore-colony/standard-poly/spore-colony__Dot-1__20261204-223114__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/24",
+      "original_claim": {
+        "claim_id": "dot1-issue24-colony-20261204143114066",
+        "claimed_at": "2026-12-04T14:31:14.066Z",
+        "expires_at": "2026-12-04T15:31:14.066Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-24/dot1-issue24-colony-20261204143114066"
+      },
+      "resource_key": "3d_assets/battle_craft/structures/spore-colony",
+      "status": "complete",
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜孢子菌落 v001"
+    },
+    "issue-25": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue25-fog-20261204140049172": {
+          "claim_id": "dot1-issue25-fog-20261204140049172",
+          "claimed_at": "2026-12-04T14:00:49.172Z",
+          "expires_at": "2026-12-04T15:00:49.172Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-25/dot1-issue25-fog-20261204140049172"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T14:03:37.308Z",
+        "claim_id": "dot1-issue25-fog-20261204140049172",
+        "member": "Dot#1",
+        "note": "一般版 6/96 三角面、三層透明材質，BLEND 重開／GLB 回讀／貼圖對縫與兩角度預覽通過；引擎未驗。PR #14。",
+        "sha": "5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914/battle_craft/effects/volumetric-war-fog/standard-poly/volumetric-war-fog__Dot-1__20261204-220049__v01/metadata.md"
+      },
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-04T14:03:37.308Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue25-fog-20261204140049172",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 6/96 三角面、三層透明材質，BLEND 重開／GLB 回讀／貼圖對縫與兩角度預覽通過；引擎未驗。PR #14。",
+          "path": "完工物件/issue-25/v001__Dot-1__20261204T140337Z",
+          "sha": "5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5a1cc70c7820b6adc73a6100bb46128daa1a7434de59e3a6e739825f3f2ca914/battle_craft/effects/volumetric-war-fog/standard-poly/volumetric-war-fog__Dot-1__20261204-220049__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/25",
+      "original_claim": {
+        "claim_id": "dot1-issue25-fog-20261204140049172",
+        "claimed_at": "2026-12-04T14:00:49.172Z",
+        "expires_at": "2026-12-04T15:00:49.172Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-25/dot1-issue25-fog-20261204140049172"
+      },
+      "resource_key": "3d_assets/battle_craft/effects/volumetric-war-fog",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A02] battle_craft｜透明立體戰爭迷霧 v001"
+    },
+    "issue-26": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue26-pot-20261204113004153": {
+          "claim_id": "dot1-issue26-pot-20261204113004153",
+          "claimed_at": "2026-12-04T11:30:04.153Z",
+          "expires_at": "2026-12-04T12:30:04.153Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T11:31:41.687Z",
+        "claim_id": "dot1-issue26-pot-20261204113004153",
+        "member": "Dot#1",
+        "note": "一般版 568/600 三角面；BLEND 重開、GLB 回讀、斜視與俯視預覽已驗；引擎與高精度版未驗。PR #9。",
+        "sha": "6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a/plush_rescue/props/greenhouse-workbench-pot/standard-poly/greenhouse-workbench-pot__Dot-1__20261204-193004__v01/metadata.md"
+      },
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-04T11:31:41.687Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue26-pot-20261204113004153",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 568/600 三角面；BLEND 重開、GLB 回讀、斜視與俯視預覽已驗；引擎與高精度版未驗。PR #9。",
+          "path": "完工物件/issue-26/v001__Dot-1__20261204T113141Z",
+          "sha": "6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6db21730c245c706168cbc3d274eced71b47dac34b00df995d428ed8049b619a/plush_rescue/props/greenhouse-workbench-pot/standard-poly/greenhouse-workbench-pot__Dot-1__20261204-193004__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/26",
+      "original_claim": {
+        "claim_id": "dot1-issue26-pot-20261204113004153",
+        "claimed_at": "2026-12-04T11:30:04.153Z",
+        "expires_at": "2026-12-04T12:30:04.153Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-26/dot1-issue26-pot-20261204113004153"
+      },
+      "resource_key": "3d_assets/plush_rescue/props/greenhouse-workbench-pot",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A02] plush_rescue｜溫室工作臺小盆栽 v001"
+    },
+    "issue-27": {
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue27-spore-20261204153445154",
+        "claimed_at": "2026-12-04T15:34:45.154Z",
+        "expires_at": "2026-12-04T16:34:45.154Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
+      },
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/27",
+      "original_claim": {
+        "claim_id": "dot1-issue27-spore-20261204153445154",
+        "claimed_at": "2026-12-04T15:34:45.154Z",
+        "expires_at": "2026-12-04T16:34:45.154Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
+      },
+      "resource_key": "3d_assets/battle_craft/effects/spore-colony-spore",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A02] battle_craft｜孢子菌落投射孢子 v001"
+    },
+    "issue-28": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue28-arch-20261204093006864": {
+          "claim_id": "dot1-issue28-arch-20261204093006864",
+          "claimed_at": "2026-12-04T09:30:06.864Z",
+          "expires_at": "2026-12-04T10:30:06.864Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T09:38:50.690Z",
+        "claim_id": "dot1-issue28-arch-20261204093006864",
+        "member": "Dot#1",
+        "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+        "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md"
+      },
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-04T09:38:50.690Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue28-arch-20261204093006864",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #5 待審：https://github.com/xdxd-lab/3D_Assets/pull/5。628 三角面；Blender 4.3.2 重開及 GLB 回讀核對通過，PNG 有正面、側面和四席配置。實際遊戲引擎未驗。",
+          "path": "完工物件/issue-28/v001__Dot-1__20261204T093850Z",
+          "sha": "2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2969eff85f71c978fbeac3ea77001e6d8786cde6d235f70cfd3242688d7db8b0/battle_craft/structures/deployment-u-arch/standard-poly/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/28",
+      "original_claim": {
+        "claim_id": "dot1-issue28-arch-20261204093006864",
+        "claimed_at": "2026-12-04T09:30:06.864Z",
+        "expires_at": "2026-12-04T10:30:06.864Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-28/dot1-issue28-arch-20261204093006864"
+      },
+      "resource_key": "3d_assets/battle_craft/structures/deployment-u-arch",
+      "status": "complete",
+      "title": "[工作單][待製][P1][3D-A02] battle_craft｜ㄇ形出兵拱門 v001"
+    },
+    "issue-29": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue29-stargate-20261204120039430": {
+          "claim_id": "dot1-issue29-stargate-20261204120039430",
+          "claimed_at": "2026-12-04T12:00:39.430Z",
+          "expires_at": "2026-12-04T13:00:39.430Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T12:02:58.372Z",
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "member": "Dot#1",
+        "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
+        "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md"
+      },
+      "created_at": "2026-12-03T13:48:35.896Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-04T12:02:58.372Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue29-stargate-20261204120039430",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 1044/1100 三角面；BLEND 重開、GLB 回讀、門洞貫通與預設熄滅材質通過；9:16、16:9 預覽已驗；Unity 與高精度版未驗。PR #10。",
+          "path": "完工物件/issue-29/v001__Dot-1__20261204T120258Z",
+          "sha": "58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/58fd722a640b8b3285684258aaf2f9dce46c0cf332682016ffb36b98bcc7bd77/unity_video_generation/props/star-city-unlit-gate/standard-poly/star-city-unlit-gate__Dot-1__20261204-200039__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/29",
+      "original_claim": {
+        "claim_id": "dot1-issue29-stargate-20261204120039430",
+        "claimed_at": "2026-12-04T12:00:39.430Z",
+        "expires_at": "2026-12-04T13:00:39.430Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-29/dot1-issue29-stargate-20261204120039430"
+      },
+      "resource_key": "3d_assets/unity_video_generation/props/star-city-unlit-gate",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A02] unity_video_generation｜星辰城熄滅的星門 v001"
+    },
+    "issue-3": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue3-beacon-20261203130253162": {
+          "claim_id": "dot1-issue3-beacon-20261203130253162",
+          "claimed_at": "2026-12-03T13:02:53.162Z",
+          "expires_at": "2026-12-03T14:02:53.162Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-3/dot1-issue3-beacon-20261203130253162"
+        }
+      },
+      "completion": {
+        "at": "2026-12-03T13:09:51.769Z",
+        "claim_id": "dot1-issue3-beacon-20261203130253162",
+        "member": "Dot#1",
+        "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
+        "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md"
+      },
+      "created_at": "2026-12-03T12:11:38.233Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-03T13:09:51.769Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue3-beacon-20261203130253162",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #4 待審：https://github.com/xdxd-lab/3D_Assets/pull/4。Blender 4.3.2 重開、GLB 回讀通過；688 三角面，高 2.000 m，原點與材質一致。已檢視 640 × 640 預覽；實際遊戲引擎未驗。",
+          "path": "完工物件/issue-3/v001__Dot-1__20261203T130951Z",
+          "sha": "03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/03b497cef1c8abd6741cfeae7247a793b995d7924d40af2fe519ab933a419b97/battle_craft/structures/beacon/standard-poly/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/3",
+      "original_claim": {
+        "claim_id": "dot1-issue3-beacon-20261203130253162",
+        "claimed_at": "2026-12-03T13:02:53.162Z",
+        "expires_at": "2026-12-03T14:02:53.162Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-3/dot1-issue3-beacon-20261203130253162"
+      },
+      "resource_key": "3d_assets/battle_craft/structures/beacon",
+      "status": "complete",
+      "title": "BattleCraft Beacon standard-poly v001"
+    },
+    "issue-30": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:35.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/30",
+      "resource_key": "3d_assets/plush_rescue/props/courtyard-shipping-crate",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-01] 布偶救援隊｜院落疊放貨箱 v001"
+    },
+    "issue-31": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:39.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/31",
+      "resource_key": "3d_assets/plush_rescue/props/market-yarn-ball",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-02] 布偶救援隊｜攤架上的繞線毛線球 v001"
+    },
+    "issue-32": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:39.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/32",
+      "resource_key": "3d_assets/plush_rescue/environments/market-picket-fence",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-03] 布偶救援隊｜市集邊界木柵欄 v001"
+    },
+    "issue-33": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:40.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/33",
+      "resource_key": "3d_assets/plush_rescue/environments/courtyard-shopfront",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-04] 布偶救援隊｜街尾雙層商店立面 v001"
+    },
+    "issue-34": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:41.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/34",
+      "resource_key": "3d_assets/plush_rescue/environments/courtyard-market-rack",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-05] 布偶救援隊｜院落三層木貨架 v001"
+    },
+    "issue-35": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:42.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/35",
+      "resource_key": "3d_assets/plush_rescue/environments/courtyard-pennant-line",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-06] 布偶救援隊｜小鎮入口三角旗串 v001"
+    },
+    "issue-36": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:43.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/36",
+      "resource_key": "3d_assets/plush_rescue/environments/greenhouse-worktable",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-07] 布偶救援隊｜溫室空工作桌 v001"
+    },
+    "issue-37": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:44.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/37",
+      "resource_key": "3d_assets/plush_rescue/environments/greenhouse-glazed-bay",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-08] 布偶救援隊｜溫室拱肋玻璃跨間 v001"
+    },
+    "issue-38": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:45.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/38",
+      "resource_key": "3d_assets/plush_rescue/props/greenhouse-watering-can",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-09] 布偶救援隊｜溫室長嘴澆水壺 v001"
+    },
+    "issue-39": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:46.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/39",
+      "resource_key": "3d_assets/plush_rescue/environments/midway-carousel-canopy",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-10] 布偶救援隊｜遊樂場旋轉臺燈篷 v001"
+    },
+    "issue-4": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue4-paving-20261204103251275": {
+          "claim_id": "dot1-issue4-paving-20261204103251275",
+          "claimed_at": "2026-12-04T10:32:51.275Z",
+          "expires_at": "2026-12-04T11:32:51.275Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T10:35:37.245Z",
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "member": "Dot#1",
+        "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+        "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md"
+      },
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-04T10:35:37.245Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue4-paving-20261204103251275",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #7 待審：https://github.com/xdxd-lab/3D_Assets/pull/7。408 三角面；BLEND 重開、GLB 回讀和 2 × 2 無穿插拼接檢查通過。引擎未驗。",
+          "path": "完工物件/issue-4/v001__Dot-1__20261204T103537Z",
+          "sha": "fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fc3954f4410e00fbea5fcb6a14d9f125ecc14e99ec366aaf761c0dead2b8cfa9/battle_craft/terrain/modular-stone-paving/standard-poly/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/4",
+      "original_claim": {
+        "claim_id": "dot1-issue4-paving-20261204103251275",
+        "claimed_at": "2026-12-04T10:32:51.275Z",
+        "expires_at": "2026-12-04T11:32:51.275Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-4/dot1-issue4-paving-20261204103251275"
+      },
+      "resource_key": "3d_assets/battle_craft/terrain/modular-stone-paving",
+      "status": "complete",
+      "title": "BattleCraft modular stone paving"
+    },
+    "issue-40": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:47.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/40",
+      "resource_key": "3d_assets/plush_rescue/environments/midway-ticket-kiosk",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-11] 布偶救援隊｜月光售票亭 v001"
+    },
+    "issue-41": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:48.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/41",
+      "resource_key": "3d_assets/plush_rescue/props/midway-confection-cart",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-12] 布偶救援隊｜遊樂場糖果攤推車 v001"
+    },
+    "issue-42": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:49.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/42",
+      "resource_key": "3d_assets/plush_rescue/environments/midway-festoon-lights",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-13] 布偶救援隊｜遊樂場跨街垂弧燈串 v001"
+    },
+    "issue-43": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:50.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/43",
+      "resource_key": "3d_assets/plush_rescue/environments/midway-ferris-wheel",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-14] 布偶救援隊｜天際線摩天輪 v001"
+    },
+    "issue-44": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:51.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/44",
+      "resource_key": "3d_assets/plush_rescue/props/midway-sky-balloon",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-15] 布偶救援隊｜遠景熱氣球 v001"
+    },
+    "issue-45": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:52.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/45",
+      "resource_key": "3d_assets/plush_rescue/props/midway-spiral-lollipop",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-16] 布偶救援隊｜糖果攤螺旋棒棒糖 v001"
+    },
+    "issue-46": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:52.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/46",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-winding-dial",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-17] 布偶救援隊｜工坊發條齒盤徽記 v001"
+    },
+    "issue-47": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:53.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/47",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-padded-magnet",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-18] 布偶救援隊｜工坊布套馬蹄磁鐵 v001"
+    },
+    "issue-48": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:54.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/48",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-star-rosette",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-19] 布偶救援隊｜流星雙尾獎章 v001"
+    },
+    "issue-49": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:56.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/49",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-folded-quilt",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-20] 布偶救援隊｜工坊摺疊拼布毯 v001"
+    },
+    "issue-5": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue5-supply-pouch-20261204133406828": {
+          "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+          "claimed_at": "2026-12-04T13:34:06.828Z",
+          "expires_at": "2026-12-04T14:34:06.828Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T13:36:33.566Z",
+        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+        "member": "Dot#1",
+        "note": "一般版 768/1200 三角面、高 0.356 m；BLEND 重開、GLB 回讀與提把開孔驗證通過；引擎未驗。PR #13。",
+        "sha": "138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788/plush_rescue/props/stitched-supply-pouch/standard-poly/stitched-supply-pouch__Dot-1__20261204-213406__v01/metadata.md"
+      },
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-04T13:36:33.566Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 768/1200 三角面、高 0.356 m；BLEND 重開、GLB 回讀與提把開孔驗證通過；引擎未驗。PR #13。",
+          "path": "完工物件/issue-5/v001__Dot-1__20261204T133633Z",
+          "sha": "138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/138ededc964613509e5b6a31a9a3230a86254a79757fabe21286c98c4fc99788/plush_rescue/props/stitched-supply-pouch/standard-poly/stitched-supply-pouch__Dot-1__20261204-213406__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/5",
+      "original_claim": {
+        "claim_id": "dot1-issue5-supply-pouch-20261204133406828",
+        "claimed_at": "2026-12-04T13:34:06.828Z",
+        "expires_at": "2026-12-04T14:34:06.828Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-5/dot1-issue5-supply-pouch-20261204133406828"
+      },
+      "resource_key": "3d_assets/plush_rescue/props/stitched-supply-pouch",
+      "status": "complete",
+      "title": "Plush Rescue stitched supply pouch"
+    },
+    "issue-50": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:56.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/50",
+      "resource_key": "3d_assets/plush_rescue/props/workshop-courier-boot",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-21] 布偶救援隊｜快遞員繫帶短靴 v001"
+    },
+    "issue-51": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:58.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/51",
+      "resource_key": "3d_assets/whackamole_polarbear/props/west-bank-survey-hut",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-22] 雪地敲敲樂｜西岸測量小屋 v001"
+    },
+    "issue-52": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:06:59.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/52",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/east-bank-ice-cave",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-23] 雪地敲敲樂｜東岸剖面藍冰洞 v001"
+    },
+    "issue-53": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:07:00.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/53",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-drift-floe",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-24] 雪地敲敲樂｜湖面漂浮冰板 v001"
+    },
+    "issue-54": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:07:01.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/54",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/lakeshore-terraced-mesa",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-25] 雪地敲敲樂｜遠岸階狀方山 v001"
+    },
+    "issue-55": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:07:02.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/55",
+      "resource_key": "3d_assets/whackamole_polarbear/effects/lake-aurora-curtain",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-26] 雪地敲敲樂｜冰湖夜空極光幕 v001"
+    },
+    "issue-56": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:07:03.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/56",
+      "resource_key": "3d_assets/beast_fighter/arenas/glass-harbor-tide-clock",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-27] 萌獸鬥技場｜玻璃港潮鐘刻度盤 v001"
+    },
+    "issue-57": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:07:04.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/57",
+      "resource_key": "3d_assets/beast_fighter/arenas/theatre-palace-lantern",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-28] 萌獸鬥技場｜戲臺吊掛宮燈 v001"
+    },
+    "issue-58": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:07:05.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/58",
+      "resource_key": "3d_assets/beast_fighter/arenas/cloud-stage-drum",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-29] 萌獸鬥技場｜雲階舞臺立鼓 v001"
+    },
+    "issue-59": {
+      "checkpoints": [],
+      "created_at": "2026-12-05T05:07:06.000Z",
+      "created_by": "Dot#3",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/59",
+      "resource_key": "3d_assets/beast_fighter/arenas/snowfield-polaris-instrument",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A03-30] 萌獸鬥技場｜雪山北辰觀測器 v001"
+    },
+    "issue-6": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue6-snowrim-20261204123237220": {
+          "claim_id": "dot1-issue6-snowrim-20261204123237220",
+          "claimed_at": "2026-12-04T12:32:37.220Z",
+          "expires_at": "2026-12-04T13:32:37.220Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T12:34:58.992Z",
+        "claim_id": "dot1-issue6-snowrim-20261204123237220",
+        "member": "Dot#1",
+        "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
+        "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md"
+      },
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-04T12:34:58.992Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue6-snowrim-20261204123237220",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 864/1000 三角面；內外徑 0.554/0.906 m，BLEND 重開、GLB 回讀、雙向貫通及預覽通過；引擎未驗。PR #11。",
+          "path": "完工物件/issue-6/v001__Dot-1__20261204T123458Z",
+          "sha": "22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/22b5b686ee0cc7560b798ecbf658c4bcf7d51f56a4eac553b97c1ad4b316d2f8/whackamole_polarbear/playfield/snowy-target-rim/standard-poly/snowy-target-rim__Dot-1__20261204-203237__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/6",
+      "original_claim": {
+        "claim_id": "dot1-issue6-snowrim-20261204123237220",
+        "claimed_at": "2026-12-04T12:32:37.220Z",
+        "expires_at": "2026-12-04T13:32:37.220Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-6/dot1-issue6-snowrim-20261204123237220"
+      },
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/snowy-target-rim",
+      "status": "complete",
+      "title": "Whackamole Polar Bear snowy round target rim"
+    },
+    "issue-7": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue7-arena-post-20261204130026640": {
+          "claim_id": "dot1-issue7-arena-post-20261204130026640",
+          "claimed_at": "2026-12-04T13:00:26.640Z",
+          "expires_at": "2026-12-04T14:00:26.640Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T13:02:33.904Z",
+        "claim_id": "dot1-issue7-arena-post-20261204130026640",
+        "member": "Dot#1",
+        "note": "一般版 536/1000 三角面，高 0.652 m；BLEND 重開、GLB 回讀與四支等尺寸驗證通過；引擎未驗。PR #12。",
+        "sha": "b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666/beast_fighter/arenas/arena-boundary-post/standard-poly/arena-boundary-post__Dot-1__20261204-210026__v01/metadata.md"
+      },
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-04T13:02:33.904Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue7-arena-post-20261204130026640",
+          "late": false,
+          "member": "Dot#1",
+          "note": "一般版 536/1000 三角面，高 0.652 m；BLEND 重開、GLB 回讀與四支等尺寸驗證通過；引擎未驗。PR #12。",
+          "path": "完工物件/issue-7/v001__Dot-1__20261204T130233Z",
+          "sha": "b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1e92b1b0e67879f736c8b6637a1257546ca8ace18b6fe5594ef981717def666/beast_fighter/arenas/arena-boundary-post/standard-poly/arena-boundary-post__Dot-1__20261204-210026__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/7",
+      "original_claim": {
+        "claim_id": "dot1-issue7-arena-post-20261204130026640",
+        "claimed_at": "2026-12-04T13:00:26.640Z",
+        "expires_at": "2026-12-04T14:00:26.640Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-7/dot1-issue7-arena-post-20261204130026640"
+      },
+      "resource_key": "3d_assets/beast_fighter/arenas/arena-boundary-post",
+      "status": "complete",
+      "title": "Beast Fighter decorative arena boundary post"
+    },
+    "issue-8": {
+      "checkpoints": [],
+      "claim_history": {
+        "dot1-issue8-cyclorama-20261204110543359": {
+          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+          "claimed_at": "2026-12-04T11:05:43.359Z",
+          "expires_at": "2026-12-04T12:05:43.359Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
+        }
+      },
+      "completion": {
+        "at": "2026-12-04T11:07:35.400Z",
+        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+        "member": "Dot#1",
+        "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
+        "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md"
+      },
+      "created_at": "2026-12-03T12:22:28.876Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-04T11:07:35.400Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #8 待審：https://github.com/xdxd-lab/3D_Assets/pull/8。68 三角面、Blender 重開與 GLB 回讀確認弧面連續、法線朝內；Unity 未驗。",
+          "path": "完工物件/issue-8/v001__Dot-1__20261204T110735Z",
+          "sha": "ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ed446f30f8eab31159597d2a0b2a6550072700da1e5d31c388a7e91b093313f9/unity_video_generation/sets/studio-cyclorama/standard-poly/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT-Dots-Workspace-/issues/8",
+      "original_claim": {
+        "claim_id": "dot1-issue8-cyclorama-20261204110543359",
+        "claimed_at": "2026-12-04T11:05:43.359Z",
+        "expires_at": "2026-12-04T12:05:43.359Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
+      },
+      "resource_key": "3d_assets/unity_video_generation/sets/studio-cyclorama",
+      "status": "complete",
+      "title": "Unity video seamless studio cyclorama"
+    },
+    "issue-9": {
+      "checkpoints": [],
+      "created_at": "2026-12-03T13:11:58.906Z",
+      "created_by": "Dot#2",
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/9",
+      "resource_key": "battle_craft/research/benchmarks/bc-frame-gap-ledger",
+      "status": "closed",
+      "title": "[工作單][待領][P1][BC-B01] 十字對衝｜長幀漏算與給礦 CLI 對照 v001"
+    }
+  }
 }
