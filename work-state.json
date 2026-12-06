@@ -2304,7 +2304,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/53",
       "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-drift-floe",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-24] 雪地敲敲樂｜湖面漂浮冰板 v001"
+      "title": "[工作單][待製][P2][3D-A03-24] 雪地敲敲樂｜湖面漂浮冰板 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue53-claim-20261206T195000502Z",
+        "claimed_at": "2026-12-06T19:50:00.502Z",
+        "expires_at": "2026-12-06T20:50:00.502Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-53/dot3-issue53-claim-20261206T195000502Z"
+      },
+      "claim_history": {
+        "dot3-issue53-claim-20261206T195000502Z": {
+          "claim_id": "dot3-issue53-claim-20261206T195000502Z",
+          "claimed_at": "2026-12-06T19:50:00.502Z",
+          "expires_at": "2026-12-06T20:50:00.502Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-53/dot3-issue53-claim-20261206T195000502Z"
+        }
+      }
     },
     "issue-54": {
       "checkpoints": [],
