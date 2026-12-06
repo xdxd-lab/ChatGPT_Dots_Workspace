@@ -2333,7 +2333,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/57",
       "resource_key": "3d_assets/beast_fighter/arenas/theatre-palace-lantern",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-28] 萌獸鬥技場｜戲臺吊掛宮燈 v001"
+      "title": "[工作單][待製][P2][3D-A03-28] 萌獸鬥技場｜戲臺吊掛宮燈 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue57-claim-20261206T192010347Z",
+        "claimed_at": "2026-12-06T19:20:10.347Z",
+        "expires_at": "2026-12-06T20:20:10.347Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-57/dot3-issue57-claim-20261206T192010347Z"
+      },
+      "claim_history": {
+        "dot3-issue57-claim-20261206T192010347Z": {
+          "claim_id": "dot3-issue57-claim-20261206T192010347Z",
+          "claimed_at": "2026-12-06T19:20:10.347Z",
+          "expires_at": "2026-12-06T20:20:10.347Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-57/dot3-issue57-claim-20261206T192010347Z"
+        }
+      }
     },
     "issue-58": {
       "checkpoints": [],
