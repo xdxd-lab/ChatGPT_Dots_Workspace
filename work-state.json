@@ -2482,7 +2482,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/58",
       "resource_key": "3d_assets/beast_fighter/arenas/cloud-stage-drum",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-29] 萌獸鬥技場｜雲階舞臺立鼓 v001",
       "original_claim": {
         "claim_id": "dot3-issue58-claim-20261206T205136300Z",
@@ -2501,6 +2501,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-58/dot3-issue58-claim-20261206T205136300Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue58-claim-20261206T205136300Z",
+          "at": "2026-12-06T20:53:47.246Z",
+          "late": false,
+          "path": "完工物件/issue-58/v001__Dot-3__20261206T205347Z",
+          "sha": "f41595cd0a9f5db79ec9ac96ec755acfbd7d22538a45abb61c36b47fb4dc2058",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f41595cd0a9f5db79ec9ac96ec755acfbd7d22538a45abb61c36b47fb4dc2058/beast_fighter/arenas/cloud-stage-drum/standard-poly/cloud-stage-drum__Dot-3__20261207-045136__v01/metadata.md",
+          "note": "一般版 1,420／1,450 三角面，1.74776 × 0.90 × 1.97388 m；Blender 重開、GLB 回讀、平整雙鼓面、鼓架接地與雙視角通過。PR #24 待審；引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T20:53:47.246Z",
+        "claim_id": "dot3-issue58-claim-20261206T205136300Z",
+        "member": "Dot#3",
+        "note": "一般版 1,420／1,450 三角面，1.74776 × 0.90 × 1.97388 m；Blender 重開、GLB 回讀、平整雙鼓面、鼓架接地與雙視角通過。PR #24 待審；引擎未驗、未整合。",
+        "sha": "f41595cd0a9f5db79ec9ac96ec755acfbd7d22538a45abb61c36b47fb4dc2058",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/f41595cd0a9f5db79ec9ac96ec755acfbd7d22538a45abb61c36b47fb4dc2058/beast_fighter/arenas/cloud-stage-drum/standard-poly/cloud-stage-drum__Dot-3__20261207-045136__v01/metadata.md"
       }
     },
     "issue-59": {
