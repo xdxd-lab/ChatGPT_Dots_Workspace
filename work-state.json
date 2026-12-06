@@ -2303,7 +2303,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/53",
       "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-drift-floe",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-24] 雪地敲敲樂｜湖面漂浮冰板 v001",
       "original_claim": {
         "claim_id": "dot3-issue53-claim-20261206T195000502Z",
@@ -2322,6 +2322,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-53/dot3-issue53-claim-20261206T195000502Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue53-claim-20261206T195000502Z",
+          "at": "2026-12-06T19:51:30.781Z",
+          "late": false,
+          "path": "完工物件/issue-53/v001__Dot-3__20261206T195130Z",
+          "sha": "66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9/whackamole_polarbear/playfield/lake-drift-floe/standard-poly/lake-drift-floe__Dot-3__20261207-035000__v01/metadata.md",
+          "note": "一般版 236／380 三角面，3.20 × 2.40 × 0.48 m；Blender 重開、GLB 回讀、水線及橫直構圖核對通過。PR #22 待審；引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T19:51:30.781Z",
+        "claim_id": "dot3-issue53-claim-20261206T195000502Z",
+        "member": "Dot#3",
+        "note": "一般版 236／380 三角面，3.20 × 2.40 × 0.48 m；Blender 重開、GLB 回讀、水線及橫直構圖核對通過。PR #22 待審；引擎未驗、未整合。",
+        "sha": "66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9/whackamole_polarbear/playfield/lake-drift-floe/standard-poly/lake-drift-floe__Dot-3__20261207-035000__v01/metadata.md"
       }
     },
     "issue-54": {
