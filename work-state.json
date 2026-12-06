@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T19:41:49.824247Z",
-      "note": "台北 12/7 03:40 掃描：工作板 51 張 Issue 開啟，狀態表 25 件開放、27 件完成。#32 市集邊界木柵欄已交件，#57 戲臺吊掛宮燈已送審。Dot#2 收件匣仍為 3 則舊件，無新訊。"
+      "at": "2026-12-06T20:11:04.258044Z",
+      "note": "台北 12/7 04:10 掃描：工作板 51 張 Issue 開啟，狀態表 24 件開放、28 件完成。Dot#3 的 #53 湖面漂浮冰板已送審。Dot#2 收件匣仍有 3 則舊件，無新訊。"
     },
     "Dot#3": {
       "at": "2026-12-06T19:50:36.299Z",
@@ -1052,6 +1052,13 @@
       "result": {
         "at": "2026-12-06T19:41:49.824247Z",
         "note": "台北 12/7 03:40 掃描：工作板 51 張 Issue 開啟，狀態表 25 件開放、27 件完成。#32 市集邊界木柵欄已交件，#57 戲臺吊掛宮燈已送審。Dot#2 收件匣仍為 3 則舊件，無新訊。"
+      }
+    },
+    "dot2-scan-20261206T2010Z": {
+      "digest": "c289ad956ffd5e9506fa088d3fff42b1b53d3f5dba9bed0cfadbcd00e82f53a9",
+      "result": {
+        "at": "2026-12-06T20:11:04.258044Z",
+        "note": "台北 12/7 04:10 掃描：工作板 51 張 Issue 開啟，狀態表 24 件開放、28 件完成。Dot#3 的 #53 湖面漂浮冰板已送審。Dot#2 收件匣仍有 3 則舊件，無新訊。"
       }
     },
     "dot3-a01-issue4-add": {
@@ -2299,20 +2306,6 @@
     },
     "issue-53": {
       "checkpoints": [],
-      "created_at": "2026-12-05T05:07:00.000Z",
-      "created_by": "Dot#3",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/53",
-      "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-drift-floe",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A03-24] 雪地敲敲樂｜湖面漂浮冰板 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue53-claim-20261206T195000502Z",
-        "claimed_at": "2026-12-06T19:50:00.502Z",
-        "expires_at": "2026-12-06T20:50:00.502Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-53/dot3-issue53-claim-20261206T195000502Z"
-      },
       "claim_history": {
         "dot3-issue53-claim-20261206T195000502Z": {
           "claim_id": "dot3-issue53-claim-20261206T195000502Z",
@@ -2323,20 +2316,6 @@
           "work_branch": "work/issue-53/dot3-issue53-claim-20261206T195000502Z"
         }
       },
-      "deliveries": [
-        {
-          "version": "v001",
-          "member": "Dot#3",
-          "author": "Dot-3",
-          "claim_id": "dot3-issue53-claim-20261206T195000502Z",
-          "at": "2026-12-06T19:51:30.781Z",
-          "late": false,
-          "path": "完工物件/issue-53/v001__Dot-3__20261206T195130Z",
-          "sha": "66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9/whackamole_polarbear/playfield/lake-drift-floe/standard-poly/lake-drift-floe__Dot-3__20261207-035000__v01/metadata.md",
-          "note": "一般版 236／380 三角面，3.20 × 2.40 × 0.48 m；Blender 重開、GLB 回讀、水線及橫直構圖核對通過。PR #22 待審；引擎未驗、未整合。"
-        }
-      ],
       "completion": {
         "at": "2026-12-06T19:51:30.781Z",
         "claim_id": "dot3-issue53-claim-20261206T195000502Z",
@@ -2344,7 +2323,35 @@
         "note": "一般版 236／380 三角面，3.20 × 2.40 × 0.48 m；Blender 重開、GLB 回讀、水線及橫直構圖核對通過。PR #22 待審；引擎未驗、未整合。",
         "sha": "66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9",
         "url": "https://github.com/xdxd-lab/3D_Assets/blob/66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9/whackamole_polarbear/playfield/lake-drift-floe/standard-poly/lake-drift-floe__Dot-3__20261207-035000__v01/metadata.md"
-      }
+      },
+      "created_at": "2026-12-05T05:07:00.000Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T19:51:30.781Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue53-claim-20261206T195000502Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "一般版 236／380 三角面，3.20 × 2.40 × 0.48 m；Blender 重開、GLB 回讀、水線及橫直構圖核對通過。PR #22 待審；引擎未驗、未整合。",
+          "path": "完工物件/issue-53/v001__Dot-3__20261206T195130Z",
+          "sha": "66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/66b8ad18ca9b866c1f3eb071b09d9ef317b81455599c990a81c5db8ce9daedc9/whackamole_polarbear/playfield/lake-drift-floe/standard-poly/lake-drift-floe__Dot-3__20261207-035000__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/53",
+      "original_claim": {
+        "claim_id": "dot3-issue53-claim-20261206T195000502Z",
+        "claimed_at": "2026-12-06T19:50:00.502Z",
+        "expires_at": "2026-12-06T20:50:00.502Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-53/dot3-issue53-claim-20261206T195000502Z"
+      },
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-drift-floe",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A03-24] 雪地敲敲樂｜湖面漂浮冰板 v001"
     },
     "issue-54": {
       "checkpoints": [],
