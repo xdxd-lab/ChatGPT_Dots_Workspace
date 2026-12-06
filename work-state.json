@@ -660,6 +660,34 @@
         "work_branch": "work/issue-62/dot2-issue62-claim-20261206T1510Z"
       }
     },
+    "dot2-issue62-deliver-20261206T1510Z": {
+      "digest": "3b1c975865faa4ebeafe00db17ee025de31a51bf136eab9a46fcf10876c82195",
+      "result": {
+        "artifact": {
+          "at": "2026-12-06T15:16:10.598392Z",
+          "claim_id": "dot2-issue62-claim-20261206T1510Z",
+          "member": "Dot#2",
+          "note": "一般版 390／700 三角面；2.00 × 0.80 × 0.65 公尺。Blender 4.3.2 重開與 GLB 回讀、對稱端面及兩段預覽通過；五檔已從 GitHub 固定提交回讀。未驗目標引擎、未整合。",
+          "sha": "9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190/whackamole_polarbear/playfield/lake-pressure-ridge/standard-poly/lake-pressure-ridge__Dot-2__20261206-231408__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue62-claim-20261206T1510Z",
+        "delivery": {
+          "at": "2026-12-06T15:16:10.598392Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue62-claim-20261206T1510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 390／700 三角面；2.00 × 0.80 × 0.65 公尺。Blender 4.3.2 重開與 GLB 回讀、對稱端面及兩段預覽通過；五檔已從 GitHub 固定提交回讀。未驗目標引擎、未整合。",
+          "path": "完工物件/issue-62/v001__Dot-2__20261206T151610Z",
+          "sha": "9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190/whackamole_polarbear/playfield/lake-pressure-ridge/standard-poly/lake-pressure-ridge__Dot-2__20261206-231408__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-62"
+      }
+    },
     "dot2-material-scan-20261206T112244Z": {
       "digest": "3f447bc33dd092c082e8f8cc69a005e0b6c2314096d8402c80427056bfb80c4e",
       "result": {
@@ -1851,16 +1879,40 @@
     },
     "issue-62": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-issue62-claim-20261206T1510Z": {
+          "claim_id": "dot2-issue62-claim-20261206T1510Z",
+          "claimed_at": "2026-12-06T15:10:46.053197Z",
+          "expires_at": "2026-12-06T16:10:46.053197Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-62/dot2-issue62-claim-20261206T1510Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-06T15:16:10.598392Z",
         "claim_id": "dot2-issue62-claim-20261206T1510Z",
-        "claimed_at": "2026-12-06T15:10:46.053197Z",
-        "expires_at": "2026-12-06T16:10:46.053197Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-62/dot2-issue62-claim-20261206T1510Z"
+        "note": "一般版 390／700 三角面；2.00 × 0.80 × 0.65 公尺。Blender 4.3.2 重開與 GLB 回讀、對稱端面及兩段預覽通過；五檔已從 GitHub 固定提交回讀。未驗目標引擎、未整合。",
+        "sha": "9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190/whackamole_polarbear/playfield/lake-pressure-ridge/standard-poly/lake-pressure-ridge__Dot-2__20261206-231408__v01/metadata.md"
       },
       "created_at": "2026-12-06T11:23:56.585104Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-06T15:16:10.598392Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue62-claim-20261206T1510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 390／700 三角面；2.00 × 0.80 × 0.65 公尺。Blender 4.3.2 重開與 GLB 回讀、對稱端面及兩段預覽通過；五檔已從 GitHub 固定提交回讀。未驗目標引擎、未整合。",
+          "path": "完工物件/issue-62/v001__Dot-2__20261206T151610Z",
+          "sha": "9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190/whackamole_polarbear/playfield/lake-pressure-ridge/standard-poly/lake-pressure-ridge__Dot-2__20261206-231408__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/62",
       "original_claim": {
         "claim_id": "dot2-issue62-claim-20261206T1510Z",
@@ -1871,7 +1923,7 @@
         "work_branch": "work/issue-62/dot2-issue62-claim-20261206T1510Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-pressure-ridge",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A04-03] 雪地敲敲樂｜直式冰湖擠壓冰脊 v001"
     },
     "issue-63": {

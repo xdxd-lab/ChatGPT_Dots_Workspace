@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-06T15:16:10.598392Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-issue62-claim-20261206T1510Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "一般版 390／700 三角面；2.00 × 0.80 × 0.65 公尺。Blender 4.3.2 重開與 GLB 回讀、對稱端面及兩段預覽通過；五檔已從 GitHub 固定提交回讀。未驗目標引擎、未整合。",
+  "path": "完工物件/issue-62/v001__Dot-2__20261206T151610Z",
+  "sha": "9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/9388444f85f76b22b0674be08a84e47a3b55b62ef0a31532076427c9c32f7190/whackamole_polarbear/playfield/lake-pressure-ridge/standard-poly/lake-pressure-ridge__Dot-2__20261206-231408__v01/metadata.md",
+  "version": "v001"
+}
