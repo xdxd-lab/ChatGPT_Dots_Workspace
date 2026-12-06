@@ -1243,6 +1243,18 @@
         "at": "2026-12-06T21:43:55.293000Z",
         "note": "台北 12/7 05:40：收件匣 3 則舊訊。#48 流星雙尾獎章交件；本時段未另認領。"
       }
+    },
+    "dot2-issue44-20261206T2210Z": {
+      "digest": "c391c41eb792d0c6af5e3360895689087b16a5f8b99585d0ef0fc39972693468",
+      "result": {
+        "task_id": "issue-44",
+        "claim_id": "dot2-issue44-20261206T2210Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T22:10:09.411000Z",
+        "expires_at": "2026-12-06T23:10:09.411000Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-44/dot2-issue44-20261206T2210Z"
+      }
     }
   },
   "tasks": {
@@ -2322,7 +2334,23 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/44",
       "resource_key": "3d_assets/plush_rescue/props/midway-sky-balloon",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-15] 布偶救援隊｜遠景熱氣球 v001"
+      "title": "[工作單][待製][P2][3D-A03-15] 布偶救援隊｜遠景熱氣球 v001",
+      "claim": {
+        "claim_id": "dot2-issue44-20261206T2210Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T22:10:09.411000Z",
+        "expires_at": "2026-12-06T23:10:09.411000Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-44/dot2-issue44-20261206T2210Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue44-20261206T2210Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T22:10:09.411000Z",
+        "expires_at": "2026-12-06T23:10:09.411000Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-44/dot2-issue44-20261206T2210Z"
+      }
     },
     "issue-45": {
       "checkpoints": [],
