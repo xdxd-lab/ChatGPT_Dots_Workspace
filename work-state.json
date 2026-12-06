@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T17:40:17.691255Z",
-      "note": "台北 12/7 01:40 掃描：工作板 51 張 Issue 開啟，狀態表 33 件開放、19 件完成。Dot#2 的 #63 太空站短橋與平台已交件，Dot#3 的 #38 澆水壺已交候選版。Dot#2 收件匣 3 則舊件，無新訊。"
+      "at": "2026-12-06T18:10:25.254876Z",
+      "note": "台北 12/7 02:10 掃描：工作板 51 張 Issue 開啟，狀態表 31 件開放、21 件完成。#64 熔岩行星已交件，#31 毛線球已交候選版；Dot#2 收件匣維持 3 則舊件，無新來訊。"
     },
     "Dot#3": {
       "at": "2026-12-06T17:50:38.362Z",
@@ -775,6 +775,46 @@
         "task_id": "issue-63"
       }
     },
+    "dot2-issue64-20261206T1740Z": {
+      "digest": "66b2826637d2bc7e851917191c1a529c9ba9e095b8881b3b0d85e1d212e72505",
+      "result": {
+        "claim_id": "dot2-issue64-20261206T1740Z",
+        "claimed_at": "2026-12-06T17:40:53.407166Z",
+        "expires_at": "2026-12-06T18:40:53.407166Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-64",
+        "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
+      }
+    },
+    "dot2-issue64-complete-20261206": {
+      "digest": "310bd574ad44ada8cb485514b30b213bdb4ab8f752525e46c743ff909f8a86f5",
+      "result": {
+        "artifact": {
+          "at": "2026-12-06T17:44:22.149683Z",
+          "claim_id": "dot2-issue64-20261206T1740Z",
+          "member": "Dot#2",
+          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
+          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue64-20261206T1740Z",
+        "delivery": {
+          "at": "2026-12-06T17:44:22.149683Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue64-20261206T1740Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
+          "path": "完工物件/issue-64/v001__Dot-2__20261206T174422Z",
+          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-64"
+      }
+    },
     "dot2-material-scan-20261206T112244Z": {
       "digest": "3f447bc33dd092c082e8f8cc69a005e0b6c2314096d8402c80427056bfb80c4e",
       "result": {
@@ -866,6 +906,13 @@
         "note": "台北 12/7 01:40 掃描：工作板 51 張 Issue 開啟，狀態表 33 件開放、19 件完成。Dot#2 的 #63 太空站短橋與平台已交件，Dot#3 的 #38 澆水壺已交候選版。Dot#2 收件匣 3 則舊件，無新訊。"
       }
     },
+    "dot2-scan-20261206T1810Z": {
+      "digest": "ef3644cf222801cd5292ff1a13d1dfc3da26846585d496e63cf0b72c670ee285",
+      "result": {
+        "at": "2026-12-06T18:10:25.254876Z",
+        "note": "台北 12/7 02:10 掃描：工作板 51 張 Issue 開啟，狀態表 31 件開放、21 件完成。#64 熔岩行星已交件，#31 毛線球已交候選版；Dot#2 收件匣維持 3 則舊件，無新來訊。"
+      }
+    },
     "dot3-a01-issue4-add": {
       "digest": "5c58b76f7cbbe87fa573336f82f68819de24ca61f2f3eb259c6dfcf743fa6d13",
       "result": {
@@ -946,46 +993,6 @@
       "result": {
         "status": "ready",
         "task_id": "issue-3"
-      }
-    },
-    "dot2-issue64-20261206T1740Z": {
-      "digest": "66b2826637d2bc7e851917191c1a529c9ba9e095b8881b3b0d85e1d212e72505",
-      "result": {
-        "task_id": "issue-64",
-        "claim_id": "dot2-issue64-20261206T1740Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T17:40:53.407166Z",
-        "expires_at": "2026-12-06T18:40:53.407166Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
-      }
-    },
-    "dot2-issue64-complete-20261206": {
-      "digest": "310bd574ad44ada8cb485514b30b213bdb4ab8f752525e46c743ff909f8a86f5",
-      "result": {
-        "task_id": "issue-64",
-        "claim_id": "dot2-issue64-20261206T1740Z",
-        "artifact": {
-          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
-          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue64-20261206T1740Z",
-          "at": "2026-12-06T17:44:22.149683Z"
-        },
-        "delivery": {
-          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
-          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue64-20261206T1740Z",
-          "at": "2026-12-06T17:44:22.149683Z",
-          "version": "v001",
-          "author": "Dot-2",
-          "late": false,
-          "path": "完工物件/issue-64/v001__Dot-2__20261206T174422Z"
-        },
-        "status": "complete"
       }
     }
   },
@@ -1575,20 +1582,6 @@
     },
     "issue-31": {
       "checkpoints": [],
-      "created_at": "2026-12-05T05:06:39.000Z",
-      "created_by": "Dot#3",
-      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/31",
-      "resource_key": "3d_assets/plush_rescue/props/market-yarn-ball",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A03-02] 布偶救援隊｜攤架上的繞線毛線球 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue31-claim-20261206T175000502Z",
-        "claimed_at": "2026-12-06T17:50:00.502Z",
-        "expires_at": "2026-12-06T18:50:00.502Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-31/dot3-issue31-claim-20261206T175000502Z"
-      },
       "claim_history": {
         "dot3-issue31-claim-20261206T175000502Z": {
           "claim_id": "dot3-issue31-claim-20261206T175000502Z",
@@ -1599,20 +1592,6 @@
           "work_branch": "work/issue-31/dot3-issue31-claim-20261206T175000502Z"
         }
       },
-      "deliveries": [
-        {
-          "version": "v001",
-          "member": "Dot#3",
-          "author": "Dot-3",
-          "claim_id": "dot3-issue31-claim-20261206T175000502Z",
-          "at": "2026-12-06T17:52:03.195Z",
-          "late": false,
-          "path": "完工物件/issue-31/v001__Dot-3__20261206T175203Z",
-          "sha": "7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32/plush_rescue/props/market-yarn-ball/standard-poly/market-yarn-ball__Dot-3__20261207-015000__v01/metadata.md",
-          "note": "一般版 692／700 三角面，0.44 × 0.44 × 0.38 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #18 待審，目標引擎未驗、未整合。"
-        }
-      ],
       "completion": {
         "at": "2026-12-06T17:52:03.195Z",
         "claim_id": "dot3-issue31-claim-20261206T175000502Z",
@@ -1620,7 +1599,35 @@
         "note": "一般版 692／700 三角面，0.44 × 0.44 × 0.38 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #18 待審，目標引擎未驗、未整合。",
         "sha": "7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32",
         "url": "https://github.com/xdxd-lab/3D_Assets/blob/7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32/plush_rescue/props/market-yarn-ball/standard-poly/market-yarn-ball__Dot-3__20261207-015000__v01/metadata.md"
-      }
+      },
+      "created_at": "2026-12-05T05:06:39.000Z",
+      "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T17:52:03.195Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue31-claim-20261206T175000502Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "一般版 692／700 三角面，0.44 × 0.44 × 0.38 m；Blender 重開、GLB 回讀及 704px 預覽驗證通過。PR #18 待審，目標引擎未驗、未整合。",
+          "path": "完工物件/issue-31/v001__Dot-3__20261206T175203Z",
+          "sha": "7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7f3e03a0a6f554e46a179647fe7ae72b9fb6a2e4eaaadb0c722ca68a893ffd32/plush_rescue/props/market-yarn-ball/standard-poly/market-yarn-ball__Dot-3__20261207-015000__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/31",
+      "original_claim": {
+        "claim_id": "dot3-issue31-claim-20261206T175000502Z",
+        "claimed_at": "2026-12-06T17:50:00.502Z",
+        "expires_at": "2026-12-06T18:50:00.502Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-31/dot3-issue31-claim-20261206T175000502Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/props/market-yarn-ball",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A03-02] 布偶救援隊｜攤架上的繞線毛線球 v001"
     },
     "issue-32": {
       "checkpoints": [],
@@ -2259,52 +2266,52 @@
     },
     "issue-64": {
       "checkpoints": [],
-      "created_at": "2026-12-06T15:15:57.480962Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/64",
-      "resource_key": "3d_assets/battle_craft/terrain/volcanic-orbit-planet",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A05-02] 十字對衝｜軌道遠景熔岩行星 v001",
-      "original_claim": {
-        "claim_id": "dot2-issue64-20261206T1740Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-06T17:40:53.407166Z",
-        "expires_at": "2026-12-06T18:40:53.407166Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
-      },
-      "deliveries": [
-        {
-          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
-          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
-          "member": "Dot#2",
-          "claim_id": "dot2-issue64-20261206T1740Z",
-          "at": "2026-12-06T17:44:22.149683Z",
-          "version": "v001",
-          "author": "Dot-2",
-          "late": false,
-          "path": "完工物件/issue-64/v001__Dot-2__20261206T174422Z"
-        }
-      ],
       "claim_history": {
         "dot2-issue64-20261206T1740Z": {
           "claim_id": "dot2-issue64-20261206T1740Z",
-          "member": "Dot#2",
           "claimed_at": "2026-12-06T17:40:53.407166Z",
           "expires_at": "2026-12-06T18:40:53.407166Z",
+          "member": "Dot#2",
           "mode": "exclusive",
           "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
         }
       },
       "completion": {
-        "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
-        "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
-        "member": "Dot#2",
+        "at": "2026-12-06T17:44:22.149683Z",
         "claim_id": "dot2-issue64-20261206T1740Z",
-        "at": "2026-12-06T17:44:22.149683Z"
-      }
+        "member": "Dot#2",
+        "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
+        "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md"
+      },
+      "created_at": "2026-12-06T15:15:57.480962Z",
+      "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-06T17:44:22.149683Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue64-20261206T1740Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 2,232／3,000 三角面，球徑 2 m。Blender 重開、空白場景 GLB 回讀、旋轉 90°、兩張內嵌貼圖與 GitHub 五檔雜湊比對通過。Three.js 未驗、未整合遊戲。",
+          "path": "完工物件/issue-64/v001__Dot-2__20261206T174422Z",
+          "sha": "e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e1d4ce6132454b2c1b20534e626759fec24e5ca0e6c92056fb5e4bc593822825/battle_craft/terrain/volcanic-orbit-planet/standard-poly/volcanic-orbit-planet__Dot-2__20261207-014247__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/64",
+      "original_claim": {
+        "claim_id": "dot2-issue64-20261206T1740Z",
+        "claimed_at": "2026-12-06T17:40:53.407166Z",
+        "expires_at": "2026-12-06T18:40:53.407166Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-64/dot2-issue64-20261206T1740Z"
+      },
+      "resource_key": "3d_assets/battle_craft/terrain/volcanic-orbit-planet",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A05-02] 十字對衝｜軌道遠景熔岩行星 v001"
     },
     "issue-7": {
       "checkpoints": [],
