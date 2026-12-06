@@ -627,6 +627,34 @@
         "work_branch": "work/issue-30/dot2-issue30-20261206T1840Z"
       }
     },
+    "dot2-issue30-complete-20261206": {
+      "digest": "7f7b719d1503e039e6a5050195193cf5414e571be276aa0cc64ec548106cdee7",
+      "result": {
+        "artifact": {
+          "at": "2026-12-06T18:45:29.861558Z",
+          "claim_id": "dot2-issue30-20261206T1840Z",
+          "member": "Dot#2",
+          "note": "一般版 420／460 三角面；1.10 × 1.10 × 1.00 m，原檔重開、GLB 回讀、堆疊貼合與 PNG 預覽驗證。引擎未驗。",
+          "sha": "f10dc92b34732d9b750bd85311adaa330d61b5df1b54d4b457f14625d4f7454b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f10dc92b34732d9b750bd85311adaa330d61b5df1b54d4b457f14625d4f7454b/plush_rescue/props/courtyard-shipping-crate/standard-poly/courtyard-shipping-crate__Dot-2__20261207-024402__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue30-20261206T1840Z",
+        "delivery": {
+          "at": "2026-12-06T18:45:29.861558Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue30-20261206T1840Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 420／460 三角面；1.10 × 1.10 × 1.00 m，原檔重開、GLB 回讀、堆疊貼合與 PNG 預覽驗證。引擎未驗。",
+          "path": "完工物件/issue-30/v001__Dot-2__20261206T184529Z",
+          "sha": "f10dc92b34732d9b750bd85311adaa330d61b5df1b54d4b457f14625d4f7454b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f10dc92b34732d9b750bd85311adaa330d61b5df1b54d4b457f14625d4f7454b/plush_rescue/props/courtyard-shipping-crate/standard-poly/courtyard-shipping-crate__Dot-2__20261207-024402__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-30"
+      }
+    },
     "dot2-issue40-20261206T1810Z": {
       "digest": "ebe6a771a6d464c1e79173090d21abb9ee084a2995daff68161ebbb4b2975952",
       "result": {
@@ -1632,16 +1660,40 @@
     },
     "issue-30": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-issue30-20261206T1840Z": {
+          "claim_id": "dot2-issue30-20261206T1840Z",
+          "claimed_at": "2026-12-06T18:42:41.873282Z",
+          "expires_at": "2026-12-06T19:42:41.873282Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-30/dot2-issue30-20261206T1840Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-06T18:45:29.861558Z",
         "claim_id": "dot2-issue30-20261206T1840Z",
-        "claimed_at": "2026-12-06T18:42:41.873282Z",
-        "expires_at": "2026-12-06T19:42:41.873282Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-30/dot2-issue30-20261206T1840Z"
+        "note": "一般版 420／460 三角面；1.10 × 1.10 × 1.00 m，原檔重開、GLB 回讀、堆疊貼合與 PNG 預覽驗證。引擎未驗。",
+        "sha": "f10dc92b34732d9b750bd85311adaa330d61b5df1b54d4b457f14625d4f7454b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/f10dc92b34732d9b750bd85311adaa330d61b5df1b54d4b457f14625d4f7454b/plush_rescue/props/courtyard-shipping-crate/standard-poly/courtyard-shipping-crate__Dot-2__20261207-024402__v01/metadata.md"
       },
       "created_at": "2026-12-05T05:06:35.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-06T18:45:29.861558Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue30-20261206T1840Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 420／460 三角面；1.10 × 1.10 × 1.00 m，原檔重開、GLB 回讀、堆疊貼合與 PNG 預覽驗證。引擎未驗。",
+          "path": "完工物件/issue-30/v001__Dot-2__20261206T184529Z",
+          "sha": "f10dc92b34732d9b750bd85311adaa330d61b5df1b54d4b457f14625d4f7454b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f10dc92b34732d9b750bd85311adaa330d61b5df1b54d4b457f14625d4f7454b/plush_rescue/props/courtyard-shipping-crate/standard-poly/courtyard-shipping-crate__Dot-2__20261207-024402__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/30",
       "original_claim": {
         "claim_id": "dot2-issue30-20261206T1840Z",
@@ -1652,7 +1704,7 @@
         "work_branch": "work/issue-30/dot2-issue30-20261206T1840Z"
       },
       "resource_key": "3d_assets/plush_rescue/props/courtyard-shipping-crate",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-01] 布偶救援隊｜院落疊放貨箱 v001"
     },
     "issue-31": {
