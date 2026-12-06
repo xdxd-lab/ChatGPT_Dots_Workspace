@@ -2516,7 +2516,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/47",
       "resource_key": "3d_assets/plush_rescue/props/workshop-padded-magnet",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-18] 布偶救援隊｜工坊布套馬蹄磁鐵 v001"
+      "title": "[工作單][待製][P2][3D-A03-18] 布偶救援隊｜工坊布套馬蹄磁鐵 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue47-claim-20261206T222041528Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-06T22:20:41.528Z",
+        "expires_at": "2026-12-06T23:20:41.528Z",
+        "work_branch": "work/issue-47/dot3-issue47-claim-20261206T222041528Z"
+      },
+      "claim_history": {
+        "dot3-issue47-claim-20261206T222041528Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue47-claim-20261206T222041528Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-06T22:20:41.528Z",
+          "expires_at": "2026-12-06T23:20:41.528Z",
+          "work_branch": "work/issue-47/dot3-issue47-claim-20261206T222041528Z"
+        }
+      }
     },
     "issue-48": {
       "checkpoints": [],
