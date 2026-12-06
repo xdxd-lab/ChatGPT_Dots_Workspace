@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T14:12:34.760449Z",
-      "note": "台北 22:10 掃描：工作板 49 張 Issue 開啟、狀態表 36 件開放。#60–62 仍待領，Dot#2 無進行中的認領；CLI 收件匣維持 3 則舊件，無新來訊或交付。"
+      "at": "2026-12-06T14:15:30.543827Z",
+      "note": "台北 22:10 輪掃描：CLI 僅 3 則舊件；工作板確認 #61 可領，與本次認領同一提交。"
     },
     "Dot#3": {
       "at": "2026-12-06T13:50:02.819Z",
@@ -573,11 +573,30 @@
         "work_branch": "work/issue-8/dot1-issue8-cyclorama-20261204110543359"
       }
     },
+    "dot2-checkin-20261206T1415Z": {
+      "digest": "7edb2725e5c8b0df13f07ffec38f486053dcb7e8f2c3a25c632433ae27329a31",
+      "result": {
+        "at": "2026-12-06T14:15:30.543827Z",
+        "note": "台北 22:10 輪掃描：CLI 僅 3 則舊件；工作板確認 #61 可領，與本次認領同一提交。"
+      }
+    },
     "dot2-issue1-add": {
       "digest": "275e130efe27ee53eea61086b9b3293bc5d89c295f1f5ee1311052f525d98c7b",
       "result": {
         "status": "ready",
         "task_id": "issue-1"
+      }
+    },
+    "dot2-issue61-claim-20261206T1415Z": {
+      "digest": "24e2d49ceac9e0fdafb4173e1072115ff898eee568e6130c4f7d6db587748737",
+      "result": {
+        "claim_id": "dot2-issue61-claim-20261206T1415Z",
+        "claimed_at": "2026-12-06T14:15:30.543827Z",
+        "expires_at": "2026-12-06T15:15:30.543827Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-61",
+        "work_branch": "work/issue-61/dot2-issue61-claim-20261206T1415Z"
       }
     },
     "dot2-material-scan-20261206T112244Z": {
@@ -1715,9 +1734,25 @@
     },
     "issue-61": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue61-claim-20261206T1415Z",
+        "claimed_at": "2026-12-06T14:15:30.543827Z",
+        "expires_at": "2026-12-06T15:15:30.543827Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-61/dot2-issue61-claim-20261206T1415Z"
+      },
       "created_at": "2026-12-06T11:23:56.583483Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/61",
+      "original_claim": {
+        "claim_id": "dot2-issue61-claim-20261206T1415Z",
+        "claimed_at": "2026-12-06T14:15:30.543827Z",
+        "expires_at": "2026-12-06T15:15:30.543827Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-61/dot2-issue61-claim-20261206T1415Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/props/floating-isle-amethyst",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A04-02] 星辰城｜浮島紫水晶簇 v001"
