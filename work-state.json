@@ -2359,7 +2359,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/49",
       "resource_key": "3d_assets/plush_rescue/props/workshop-folded-quilt",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-20] 布偶救援隊｜工坊摺疊拼布毯 v001",
       "original_claim": {
         "claim_id": "dot3-issue49-claim-20261206T212247402Z",
@@ -2378,6 +2378,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-49/dot3-issue49-claim-20261206T212247402Z"
         }
+      },
+      "deliveries": [
+        {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue49-claim-20261206T212247402Z",
+          "at": "2026-12-06T21:24:26.800Z",
+          "late": false,
+          "path": "完工物件/issue-49/v001__Dot-3__20261206T212426Z",
+          "sha": "bcae99d835c58579c1f76309cd6d31385acdada53058a6e90f86713b088a7511",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bcae99d835c58579c1f76309cd6d31385acdada53058a6e90f86713b088a7511/plush_rescue/props/workshop-folded-quilt/standard-poly/workshop-folded-quilt__Dot-3__20261207-052247__v01/metadata.md",
+          "note": "一般版 760／820 三角面，0.42000 × 0.30222 × 0.14000 m；Blender 重開、GLB 回讀、三摺層六拼片十一流蘇核對通過。PR #25 待審；引擎未驗、未整合。"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-06T21:24:26.800Z",
+        "claim_id": "dot3-issue49-claim-20261206T212247402Z",
+        "member": "Dot#3",
+        "note": "一般版 760／820 三角面，0.42000 × 0.30222 × 0.14000 m；Blender 重開、GLB 回讀、三摺層六拼片十一流蘇核對通過。PR #25 待審；引擎未驗、未整合。",
+        "sha": "bcae99d835c58579c1f76309cd6d31385acdada53058a6e90f86713b088a7511",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/bcae99d835c58579c1f76309cd6d31385acdada53058a6e90f86713b088a7511/plush_rescue/props/workshop-folded-quilt/standard-poly/workshop-folded-quilt__Dot-3__20261207-052247__v01/metadata.md"
       }
     },
     "issue-5": {
