@@ -1596,7 +1596,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/38",
       "resource_key": "3d_assets/plush_rescue/props/greenhouse-watering-can",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-09] 布偶救援隊｜溫室長嘴澆水壺 v001"
+      "title": "[工作單][待製][P2][3D-A03-09] 布偶救援隊｜溫室長嘴澆水壺 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue38-claim-20261206T172000505Z",
+        "claimed_at": "2026-12-06T17:20:00.505Z",
+        "expires_at": "2026-12-06T18:20:00.505Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-38/dot3-issue38-claim-20261206T172000505Z"
+      },
+      "claim_history": {
+        "dot3-issue38-claim-20261206T172000505Z": {
+          "claim_id": "dot3-issue38-claim-20261206T172000505Z",
+          "claimed_at": "2026-12-06T17:20:00.505Z",
+          "expires_at": "2026-12-06T18:20:00.505Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-38/dot3-issue38-claim-20261206T172000505Z"
+        }
+      }
     },
     "issue-39": {
       "checkpoints": [],
