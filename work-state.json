@@ -2270,7 +2270,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/37",
       "resource_key": "3d_assets/plush_rescue/environments/greenhouse-glazed-bay",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-08] 布偶救援隊｜溫室拱肋玻璃跨間 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -2289,6 +2289,28 @@
           "expires_at": "2026-12-07T00:22:22.798Z",
           "work_branch": "work/issue-37/dot3-issue37-claim-20261206T232222798Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue37-claim-20261206T232222798Z",
+          "at": "2026-12-06T23:23:52.073Z",
+          "late": false,
+          "path": "完工物件/issue-37/v001__Dot-3__20261206T232352Z",
+          "sha": "30dfc7f8da164c315842fda2a4c177e8b00241ffc1c98875525ecc23a209e82d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/30dfc7f8da164c315842fda2a4c177e8b00241ffc1c98875525ecc23a209e82d/plush_rescue/environments/greenhouse-glazed-bay/standard-poly/greenhouse-glazed-bay__Dot-3__20261207-072222__v01/metadata.md",
+          "note": "716／1050 三角面；原檔重開、GLB 回讀、兩跨九處拼接與25條通道測試通過。PR #29 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "30dfc7f8da164c315842fda2a4c177e8b00241ffc1c98875525ecc23a209e82d",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/30dfc7f8da164c315842fda2a4c177e8b00241ffc1c98875525ecc23a209e82d/plush_rescue/environments/greenhouse-glazed-bay/standard-poly/greenhouse-glazed-bay__Dot-3__20261207-072222__v01/metadata.md",
+        "note": "716／1050 三角面；原檔重開、GLB 回讀、兩跨九處拼接與25條通道測試通過。PR #29 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue37-claim-20261206T232222798Z",
+        "at": "2026-12-06T23:23:52.073Z"
       }
     },
     "issue-38": {
