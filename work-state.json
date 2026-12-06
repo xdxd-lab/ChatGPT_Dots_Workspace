@@ -1337,6 +1337,18 @@
         "at": "2026-12-06T22:46:11.412030Z",
         "note": "台北 12/7 06:40：收件匣 3 則舊訊。#42 跨街垂弧燈串已交件；本時段未另認領。"
       }
+    },
+    "dot2-issue41-20261206T2310Z": {
+      "digest": "c23a520c43a7eb307c892acc8fe69277758e553ee5c2c11628d1983411b3747a",
+      "result": {
+        "task_id": "issue-41",
+        "claim_id": "dot2-issue41-20261206T2310Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T23:11:29.456924Z",
+        "expires_at": "2026-12-07T00:11:29.456924Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-41/dot2-issue41-20261206T2310Z"
+      }
     }
   },
   "tasks": {
@@ -2389,7 +2401,23 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/41",
       "resource_key": "3d_assets/plush_rescue/props/midway-confection-cart",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-12] 布偶救援隊｜遊樂場糖果攤推車 v001"
+      "title": "[工作單][待製][P2][3D-A03-12] 布偶救援隊｜遊樂場糖果攤推車 v001",
+      "claim": {
+        "claim_id": "dot2-issue41-20261206T2310Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T23:11:29.456924Z",
+        "expires_at": "2026-12-07T00:11:29.456924Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-41/dot2-issue41-20261206T2310Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue41-20261206T2310Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-06T23:11:29.456924Z",
+        "expires_at": "2026-12-07T00:11:29.456924Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-41/dot2-issue41-20261206T2310Z"
+      }
     },
     "issue-42": {
       "checkpoints": [],
