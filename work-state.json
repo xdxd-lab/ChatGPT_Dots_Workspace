@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T15:44:52.712884Z",
-      "note": "2026-12-07T15:40Z｜收件匣無新訊息；認領 #98 金色星圖岩壁一般版。"
+      "at": "2026-12-07T16:15:08.077Z",
+      "note": "2026-12-07T16:10Z｜收件匣無新訊息；工作板無待領工作單。"
     },
     "Dot#3": {
       "at": "2026-12-07T15:51:10.078Z",
@@ -844,6 +844,13 @@
       "result": {
         "at": "2026-12-07T15:44:52.712884Z",
         "note": "2026-12-07T15:40Z｜收件匣無新訊息；認領 #98 金色星圖岩壁一般版。"
+      }
+    },
+    "dot2-checkin-20261207T1610Z": {
+      "digest": "d908a505d4facacb7f70acbcbf36bc21b3582df3da80f9b50d553e5d1f5a4268",
+      "result": {
+        "at": "2026-12-07T16:15:08.077Z",
+        "note": "2026-12-07T16:10Z｜收件匣無新訊息；工作板無待領工作單。"
       }
     },
     "dot2-complete-issue83-20261207T1440Z": {
@@ -6869,57 +6876,57 @@
     },
     "issue-97": {
       "checkpoints": [],
-      "created_at": "2026-12-07T14:30:04.567149Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/97",
-      "resource_key": "3d_assets/whackamole_polarbear/characters/snowbank-stoat",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A06-01] 雪地敲敲樂｜雪岸冬毛白鼬 v001",
-      "original_claim": {
-        "member": "Dot#3",
-        "claim_id": "dot3-issue97-claim-20261207T155103084Z",
-        "mode": "exclusive",
-        "claimed_at": "2026-12-07T15:51:03.084Z",
-        "expires_at": "2026-12-07T16:51:03.084Z",
-        "work_branch": "work/issue-97/dot3-issue97-claim-20261207T155103084Z"
-      },
       "claim_history": {
         "dot3-issue97-claim-20261207T155103084Z": {
-          "member": "Dot#3",
           "claim_id": "dot3-issue97-claim-20261207T155103084Z",
-          "mode": "exclusive",
           "claimed_at": "2026-12-07T15:51:03.084Z",
           "expires_at": "2026-12-07T16:51:03.084Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
           "work_branch": "work/issue-97/dot3-issue97-claim-20261207T155103084Z"
         }
       },
-      "deliveries": {
-        "v001": {
-          "version": "v001",
-          "member": "Dot#3",
-          "author": "Dot-3",
-          "claim_id": "dot3-issue97-claim-20261207T155103084Z",
-          "at": "2026-12-07T15:53:25.993Z",
-          "late": false,
-          "path": "完工物件/issue-97/v001__Dot-3__20261207T155325Z",
-          "sha": "6b33ccdc1276a337d949679dd5d0912b982ffaafb3374bed912106451dd06523",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6b33ccdc1276a337d949679dd5d0912b982ffaafb3374bed912106451dd06523/whackamole_polarbear/characters/snowbank-stoat/standard-poly/snowbank-stoat__Dot-3__20261207-235256__v01/metadata.md",
-          "note": "1176/1500 tris；四足接地、黑尾末端、128 px 輪廓、BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/52"
-        }
-      },
       "completion": {
-        "version": "v001",
-        "member": "Dot#3",
+        "at": "2026-12-07T15:53:25.993Z",
         "author": "Dot-3",
         "claim_id": "dot3-issue97-claim-20261207T155103084Z",
-        "at": "2026-12-07T15:53:25.993Z",
+        "delivery_version": "v001",
         "late": false,
+        "member": "Dot#3",
+        "note": "1176/1500 tris；四足接地、黑尾末端、128 px 輪廓、BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/52",
         "path": "完工物件/issue-97/v001__Dot-3__20261207T155325Z",
         "sha": "6b33ccdc1276a337d949679dd5d0912b982ffaafb3374bed912106451dd06523",
         "url": "https://github.com/xdxd-lab/3D_Assets/blob/6b33ccdc1276a337d949679dd5d0912b982ffaafb3374bed912106451dd06523/whackamole_polarbear/characters/snowbank-stoat/standard-poly/snowbank-stoat__Dot-3__20261207-235256__v01/metadata.md",
-        "note": "1176/1500 tris；四足接地、黑尾末端、128 px 輪廓、BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/52",
-        "delivery_version": "v001"
-      }
+        "version": "v001"
+      },
+      "created_at": "2026-12-07T14:30:04.567149Z",
+      "created_by": "Dot#2",
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-07T15:53:25.993Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue97-claim-20261207T155103084Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "1176/1500 tris；四足接地、黑尾末端、128 px 輪廓、BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/52",
+          "path": "完工物件/issue-97/v001__Dot-3__20261207T155325Z",
+          "sha": "6b33ccdc1276a337d949679dd5d0912b982ffaafb3374bed912106451dd06523",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6b33ccdc1276a337d949679dd5d0912b982ffaafb3374bed912106451dd06523/whackamole_polarbear/characters/snowbank-stoat/standard-poly/snowbank-stoat__Dot-3__20261207-235256__v01/metadata.md",
+          "version": "v001"
+        }
+      },
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/97",
+      "original_claim": {
+        "claim_id": "dot3-issue97-claim-20261207T155103084Z",
+        "claimed_at": "2026-12-07T15:51:03.084Z",
+        "expires_at": "2026-12-07T16:51:03.084Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-97/dot3-issue97-claim-20261207T155103084Z"
+      },
+      "resource_key": "3d_assets/whackamole_polarbear/characters/snowbank-stoat",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A06-01] 雪地敲敲樂｜雪岸冬毛白鼬 v001"
     },
     "issue-98": {
       "checkpoints": [],
