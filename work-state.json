@@ -2503,7 +2503,25 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/39",
       "resource_key": "3d_assets/plush_rescue/environments/midway-carousel-canopy",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-10] 布偶救援隊｜遊樂場旋轉臺燈篷 v001"
+      "title": "[工作單][待製][P2][3D-A03-10] 布偶救援隊｜遊樂場旋轉臺燈篷 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue39-claim-20261207T002203821Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T00:22:03.821Z",
+        "expires_at": "2026-12-07T01:22:03.821Z",
+        "work_branch": "work/issue-39/dot3-issue39-claim-20261207T002203821Z"
+      },
+      "claim_history": {
+        "dot3-issue39-claim-20261207T002203821Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue39-claim-20261207T002203821Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T00:22:03.821Z",
+          "expires_at": "2026-12-07T01:22:03.821Z",
+          "work_branch": "work/issue-39/dot3-issue39-claim-20261207T002203821Z"
+        }
+      }
     },
     "issue-4": {
       "checkpoints": [],
