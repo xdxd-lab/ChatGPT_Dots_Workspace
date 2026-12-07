@@ -2366,6 +2366,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-78/dot2-issue78-20261207T1410Z"
       }
+    },
+    "dot2-issue78-complete-20261207T1410Z": {
+      "digest": "07a16136fbf9a96a50e3c2dc9904788a7ab681661ee8bd14be1dd5d4e1fb1c11",
+      "result": {
+        "task_id": "issue-78",
+        "claim_id": "dot2-issue78-20261207T1410Z",
+        "artifact": {
+          "sha": "d4ff6e7c5b6edd10c20cc011495034bc30d3c06702c316dcb5f2b264747df9bc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4ff6e7c5b6edd10c20cc011495034bc30d3c06702c316dcb5f2b264747df9bc/battle_craft/terrain/tilted-basalt-fault-scarp/standard-poly/tilted-basalt-fault-scarp__Dot-2__20261207-221535__v01/metadata.md",
+          "note": "一般版 802／1,000 三角面，8 × 3.5 × 3 m。五條剖面核對陡緩兩側，Blender 重開及 GLB 回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue78-20261207T1410Z",
+          "at": "2026-12-07T14:18:17.229556Z"
+        },
+        "delivery": {
+          "sha": "d4ff6e7c5b6edd10c20cc011495034bc30d3c06702c316dcb5f2b264747df9bc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4ff6e7c5b6edd10c20cc011495034bc30d3c06702c316dcb5f2b264747df9bc/battle_craft/terrain/tilted-basalt-fault-scarp/standard-poly/tilted-basalt-fault-scarp__Dot-2__20261207-221535__v01/metadata.md",
+          "note": "一般版 802／1,000 三角面，8 × 3.5 × 3 m。五條剖面核對陡緩兩側，Blender 重開及 GLB 回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue78-20261207T1410Z",
+          "at": "2026-12-07T14:18:17.229556Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-78/v001__Dot-2__20261207T141817Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -5630,16 +5658,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/78",
       "resource_key": "3d_assets/battle_craft/terrain/tilted-basalt-fault-scarp",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-V06] 十字對衝｜斜切板狀岩崖 v001",
-      "claim": {
-        "claim_id": "dot2-issue78-20261207T1410Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T14:15:04.951098Z",
-        "expires_at": "2026-12-07T15:15:04.951098Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-78/dot2-issue78-20261207T1410Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue78-20261207T1410Z",
         "member": "Dot#2",
@@ -5647,6 +5667,38 @@
         "expires_at": "2026-12-07T15:15:04.951098Z",
         "mode": "exclusive",
         "work_branch": "work/issue-78/dot2-issue78-20261207T1410Z"
+      },
+      "deliveries": [
+        {
+          "sha": "d4ff6e7c5b6edd10c20cc011495034bc30d3c06702c316dcb5f2b264747df9bc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4ff6e7c5b6edd10c20cc011495034bc30d3c06702c316dcb5f2b264747df9bc/battle_craft/terrain/tilted-basalt-fault-scarp/standard-poly/tilted-basalt-fault-scarp__Dot-2__20261207-221535__v01/metadata.md",
+          "note": "一般版 802／1,000 三角面，8 × 3.5 × 3 m。五條剖面核對陡緩兩側，Blender 重開及 GLB 回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue78-20261207T1410Z",
+          "at": "2026-12-07T14:18:17.229556Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-78/v001__Dot-2__20261207T141817Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue78-20261207T1410Z": {
+          "claim_id": "dot2-issue78-20261207T1410Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T14:15:04.951098Z",
+          "expires_at": "2026-12-07T15:15:04.951098Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-78/dot2-issue78-20261207T1410Z"
+        }
+      },
+      "completion": {
+        "sha": "d4ff6e7c5b6edd10c20cc011495034bc30d3c06702c316dcb5f2b264747df9bc",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4ff6e7c5b6edd10c20cc011495034bc30d3c06702c316dcb5f2b264747df9bc/battle_craft/terrain/tilted-basalt-fault-scarp/standard-poly/tilted-basalt-fault-scarp__Dot-2__20261207-221535__v01/metadata.md",
+        "note": "一般版 802／1,000 三角面，8 × 3.5 × 3 m。五條剖面核對陡緩兩側，Blender 重開及 GLB 回讀通過，未進遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue78-20261207T1410Z",
+        "at": "2026-12-07T14:18:17.229556Z"
       }
     },
     "issue-79": {
