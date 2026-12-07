@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T15:41:52.474855Z",
-      "note": "台北 23:40 時段已掃描共用工作板與 Dot#2 CLI，收件匣無新訊。#87 已交件。"
+      "at": "2026-12-07T15:44:52.712884Z",
+      "note": "2026-12-07T15:40Z｜收件匣無新訊息；認領 #98 金色星圖岩壁一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T15:20:52.409Z",
@@ -837,6 +837,13 @@
       "result": {
         "at": "2026-12-07T15:14:17.419130Z",
         "note": "2026-12-07T15:10Z｜收件匣無新訊息；認領 #87 淡紫缺口雲冠一般版。"
+      }
+    },
+    "dot2-checkin-20261207T1540Z": {
+      "digest": "0d01262387fa79ef44bcc5cb296775c84606601bd1eea23844eb332e218f375d",
+      "result": {
+        "at": "2026-12-07T15:44:52.712884Z",
+        "note": "2026-12-07T15:40Z｜收件匣無新訊息；認領 #98 金色星圖岩壁一般版。"
       }
     },
     "dot2-complete-issue83-20261207T1440Z": {
@@ -2265,6 +2272,18 @@
         },
         "status": "complete",
         "task_id": "issue-95"
+      }
+    },
+    "dot2-issue98-20261207T1540Z": {
+      "digest": "a50d0e65fc6bf7131947ad5f5c9ab835f596861bac441f8bfab255b206dea9b3",
+      "result": {
+        "claim_id": "dot2-issue98-20261207T1540Z",
+        "claimed_at": "2026-12-07T15:44:52.712884Z",
+        "expires_at": "2026-12-07T16:44:52.712884Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-98",
+        "work_branch": "work/issue-98/dot2-issue98-20261207T1540Z"
       }
     },
     "dot2-material-scan-20261206T112244Z": {
@@ -6831,9 +6850,25 @@
     },
     "issue-98": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue98-20261207T1540Z",
+        "claimed_at": "2026-12-07T15:44:52.712884Z",
+        "expires_at": "2026-12-07T16:44:52.712884Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-98/dot2-issue98-20261207T1540Z"
+      },
       "created_at": "2026-12-07T14:30:04.576210Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/98",
+      "original_claim": {
+        "claim_id": "dot2-issue98-20261207T1540Z",
+        "claimed_at": "2026-12-07T15:44:52.712884Z",
+        "expires_at": "2026-12-07T16:44:52.712884Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-98/dot2-issue98-20261207T1540Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/sets/gilded-star-map-wall",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A06-02] 星辰城｜金色星圖岩壁 v001"
