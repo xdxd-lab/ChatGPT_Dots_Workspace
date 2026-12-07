@@ -1572,6 +1572,18 @@
         "at": "2026-12-07T01:14:31.511325Z",
         "note": "收件匣三則舊件；#59 北辰觀測器完成，未另領。"
       }
+    },
+    "dot2-issue52-20261207T0140Z": {
+      "digest": "015d572889f5f6f4b8407242312a7fdaac7a084d8e574e274622cfeb1383b9ac",
+      "result": {
+        "task_id": "issue-52",
+        "claim_id": "dot2-issue52-20261207T0140Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T01:43:13.916223Z",
+        "expires_at": "2026-12-07T02:43:13.916223Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-52/dot2-issue52-20261207T0140Z"
+      }
     }
   },
   "tasks": {
@@ -3332,7 +3344,23 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/52",
       "resource_key": "3d_assets/whackamole_polarbear/playfield/east-bank-ice-cave",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-23] 雪地敲敲樂｜東岸剖面藍冰洞 v001"
+      "title": "[工作單][待製][P2][3D-A03-23] 雪地敲敲樂｜東岸剖面藍冰洞 v001",
+      "claim": {
+        "claim_id": "dot2-issue52-20261207T0140Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T01:43:13.916223Z",
+        "expires_at": "2026-12-07T02:43:13.916223Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-52/dot2-issue52-20261207T0140Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue52-20261207T0140Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T01:43:13.916223Z",
+        "expires_at": "2026-12-07T02:43:13.916223Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-52/dot2-issue52-20261207T0140Z"
+      }
     },
     "issue-53": {
       "checkpoints": [],
