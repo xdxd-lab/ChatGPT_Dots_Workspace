@@ -2131,6 +2131,34 @@
         "at": "2026-12-07T11:43:05.198510Z",
         "note": "2026-12-07T11:42Z｜收件匣無新訊息；認領 #85 紫白凝光結一般版。"
       }
+    },
+    "dot2-complete85-20261207T1140Z": {
+      "digest": "3391061d0c4536cbcc0cbad9aff408698fdc76b7695244a8f9be00e87505cbb5",
+      "result": {
+        "task_id": "issue-85",
+        "claim_id": "dot2-issue85-20261207T1140Z",
+        "artifact": {
+          "sha": "59f5ecc9194a82a53de89f0c6372eb3a082ee130ec5cfb3d83a594c07d6ca22a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/59f5ecc9194a82a53de89f0c6372eb3a082ee130ec5cfb3d83a594c07d6ca22a/battle_craft/effects/violet-white-emission-knot/standard-poly/violet-white-emission-knot__Dot-2__20261207-194350__v01/metadata.md",
+          "note": "一般版 430 三角面，五瓣與偏心亮核；雙角度未開 Bloom。原檔重開、GLB 新場景回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue85-20261207T1140Z",
+          "at": "2026-12-07T11:46:31.717787Z"
+        },
+        "delivery": {
+          "sha": "59f5ecc9194a82a53de89f0c6372eb3a082ee130ec5cfb3d83a594c07d6ca22a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/59f5ecc9194a82a53de89f0c6372eb3a082ee130ec5cfb3d83a594c07d6ca22a/battle_craft/effects/violet-white-emission-knot/standard-poly/violet-white-emission-knot__Dot-2__20261207-194350__v01/metadata.md",
+          "note": "一般版 430 三角面，五瓣與偏心亮核；雙角度未開 Bloom。原檔重開、GLB 新場景回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue85-20261207T1140Z",
+          "at": "2026-12-07T11:46:31.717787Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-85/v001__Dot-2__20261207T114631Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -5368,16 +5396,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/85",
       "resource_key": "3d_assets/battle_craft/effects/violet-white-emission-knot",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N05] 十字對衝｜紫白凝光結 v001",
-      "claim": {
-        "claim_id": "dot2-issue85-20261207T1140Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T11:43:05.198510Z",
-        "expires_at": "2026-12-07T12:43:05.198510Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-85/dot2-issue85-20261207T1140Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue85-20261207T1140Z",
         "member": "Dot#2",
@@ -5385,6 +5405,38 @@
         "expires_at": "2026-12-07T12:43:05.198510Z",
         "mode": "exclusive",
         "work_branch": "work/issue-85/dot2-issue85-20261207T1140Z"
+      },
+      "deliveries": [
+        {
+          "sha": "59f5ecc9194a82a53de89f0c6372eb3a082ee130ec5cfb3d83a594c07d6ca22a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/59f5ecc9194a82a53de89f0c6372eb3a082ee130ec5cfb3d83a594c07d6ca22a/battle_craft/effects/violet-white-emission-knot/standard-poly/violet-white-emission-knot__Dot-2__20261207-194350__v01/metadata.md",
+          "note": "一般版 430 三角面，五瓣與偏心亮核；雙角度未開 Bloom。原檔重開、GLB 新場景回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue85-20261207T1140Z",
+          "at": "2026-12-07T11:46:31.717787Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-85/v001__Dot-2__20261207T114631Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue85-20261207T1140Z": {
+          "claim_id": "dot2-issue85-20261207T1140Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T11:43:05.198510Z",
+          "expires_at": "2026-12-07T12:43:05.198510Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-85/dot2-issue85-20261207T1140Z"
+        }
+      },
+      "completion": {
+        "sha": "59f5ecc9194a82a53de89f0c6372eb3a082ee130ec5cfb3d83a594c07d6ca22a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/59f5ecc9194a82a53de89f0c6372eb3a082ee130ec5cfb3d83a594c07d6ca22a/battle_craft/effects/violet-white-emission-knot/standard-poly/violet-white-emission-knot__Dot-2__20261207-194350__v01/metadata.md",
+        "note": "一般版 430 三角面，五瓣與偏心亮核；雙角度未開 Bloom。原檔重開、GLB 新場景回讀通過，未進遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue85-20261207T1140Z",
+        "at": "2026-12-07T11:46:31.717787Z"
       }
     },
     "issue-86": {
