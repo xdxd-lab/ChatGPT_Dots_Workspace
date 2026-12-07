@@ -2794,7 +2794,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/43",
       "resource_key": "3d_assets/plush_rescue/environments/midway-ferris-wheel",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-14] 布偶救援隊｜天際線摩天輪 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -2813,6 +2813,28 @@
           "expires_at": "2026-12-07T01:51:10.731Z",
           "work_branch": "work/issue-43/dot3-issue43-claim-20261207T005110731Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue43-claim-20261207T005110731Z",
+          "at": "2026-12-07T00:52:50.674Z",
+          "late": false,
+          "path": "完工物件/issue-43/v001__Dot-3__20261207T005250Z",
+          "sha": "43d1093a2ef2400dbd7b1015998b9566b8dc7c915634090d3f285cc4c06e5edb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/43d1093a2ef2400dbd7b1015998b9566b8dc7c915634090d3f285cc4c06e5edb/plush_rescue/environments/midway-ferris-wheel/standard-poly/midway-ferris-wheel__Dot-3__20261207-085110__v01/metadata.md",
+          "note": "1852／2200 三角面；原檔重開、GLB 回讀、八廂下垂與64像素輪廓驗證通過。PR #32 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "43d1093a2ef2400dbd7b1015998b9566b8dc7c915634090d3f285cc4c06e5edb",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/43d1093a2ef2400dbd7b1015998b9566b8dc7c915634090d3f285cc4c06e5edb/plush_rescue/environments/midway-ferris-wheel/standard-poly/midway-ferris-wheel__Dot-3__20261207-085110__v01/metadata.md",
+        "note": "1852／2200 三角面；原檔重開、GLB 回讀、八廂下垂與64像素輪廓驗證通過。PR #32 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue43-claim-20261207T005110731Z",
+        "at": "2026-12-07T00:52:50.674Z"
       }
     },
     "issue-44": {
