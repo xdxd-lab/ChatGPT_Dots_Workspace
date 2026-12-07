@@ -1802,6 +1802,34 @@
         "at": "2026-12-07T08:11:25.283332Z",
         "note": "08:10 UTC 檢查：Dot#2 收件匣無新訊息；認領 #77 鋸齒玄武岩山脊。"
       }
+    },
+    "dot2-deliver77-20261207T0810Z": {
+      "digest": "0afdbfdeb9c695d0c92eff218d201445f402f6bdaf542e3921a7db9a50d6d9d4",
+      "result": {
+        "task_id": "issue-77",
+        "claim_id": "dot2-issue77-20261207T0810Z",
+        "artifact": {
+          "sha": "d97bfb55b3f6e273d4dfe89e2aadd48f56f9ff9bc0832d6eae88ad9d3541d930",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d97bfb55b3f6e273d4dfe89e2aadd48f56f9ff9bc0832d6eae88ad9d3541d930/battle_craft/terrain/volcanic-sawtooth-ridge/standard-poly/volcanic-sawtooth-ridge__Dot-2__20261207-161207__v01/metadata.md",
+          "note": "一般版 792／1,400 面，12 × 5 × 4.5 m；原檔重開、GLB 回讀、平底和 64 px 灰階三座不等高峰已驗，引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue77-20261207T0810Z",
+          "at": "2026-12-07T08:14:42.918425Z"
+        },
+        "delivery": {
+          "sha": "d97bfb55b3f6e273d4dfe89e2aadd48f56f9ff9bc0832d6eae88ad9d3541d930",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d97bfb55b3f6e273d4dfe89e2aadd48f56f9ff9bc0832d6eae88ad9d3541d930/battle_craft/terrain/volcanic-sawtooth-ridge/standard-poly/volcanic-sawtooth-ridge__Dot-2__20261207-161207__v01/metadata.md",
+          "note": "一般版 792／1,400 面，12 × 5 × 4.5 m；原檔重開、GLB 回讀、平底和 64 px 灰階三座不等高峰已驗，引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue77-20261207T0810Z",
+          "at": "2026-12-07T08:14:42.918425Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-77/v001__Dot-2__20261207T081442Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -4632,16 +4660,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/77",
       "resource_key": "3d_assets/battle_craft/terrain/volcanic-sawtooth-ridge",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-V05] 十字對衝｜鋸齒玄武岩山脊 v001",
-      "claim": {
-        "claim_id": "dot2-issue77-20261207T0810Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T08:11:25.283332Z",
-        "expires_at": "2026-12-07T09:11:25.283332Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-77/dot2-issue77-20261207T0810Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue77-20261207T0810Z",
         "member": "Dot#2",
@@ -4649,6 +4669,38 @@
         "expires_at": "2026-12-07T09:11:25.283332Z",
         "mode": "exclusive",
         "work_branch": "work/issue-77/dot2-issue77-20261207T0810Z"
+      },
+      "deliveries": [
+        {
+          "sha": "d97bfb55b3f6e273d4dfe89e2aadd48f56f9ff9bc0832d6eae88ad9d3541d930",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d97bfb55b3f6e273d4dfe89e2aadd48f56f9ff9bc0832d6eae88ad9d3541d930/battle_craft/terrain/volcanic-sawtooth-ridge/standard-poly/volcanic-sawtooth-ridge__Dot-2__20261207-161207__v01/metadata.md",
+          "note": "一般版 792／1,400 面，12 × 5 × 4.5 m；原檔重開、GLB 回讀、平底和 64 px 灰階三座不等高峰已驗，引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue77-20261207T0810Z",
+          "at": "2026-12-07T08:14:42.918425Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-77/v001__Dot-2__20261207T081442Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue77-20261207T0810Z": {
+          "claim_id": "dot2-issue77-20261207T0810Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T08:11:25.283332Z",
+          "expires_at": "2026-12-07T09:11:25.283332Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-77/dot2-issue77-20261207T0810Z"
+        }
+      },
+      "completion": {
+        "sha": "d97bfb55b3f6e273d4dfe89e2aadd48f56f9ff9bc0832d6eae88ad9d3541d930",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d97bfb55b3f6e273d4dfe89e2aadd48f56f9ff9bc0832d6eae88ad9d3541d930/battle_craft/terrain/volcanic-sawtooth-ridge/standard-poly/volcanic-sawtooth-ridge__Dot-2__20261207-161207__v01/metadata.md",
+        "note": "一般版 792／1,400 面，12 × 5 × 4.5 m；原檔重開、GLB 回讀、平底和 64 px 灰階三座不等高峰已驗，引擎未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue77-20261207T0810Z",
+        "at": "2026-12-07T08:14:42.918425Z"
       }
     },
     "issue-78": {
