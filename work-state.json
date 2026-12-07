@@ -5854,7 +5854,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/79",
       "resource_key": "3d_assets/battle_craft/effects/volcanic-ash-haze-bank",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-V07] 十字對衝｜低空灰霧片組 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5873,6 +5873,33 @@
           "expires_at": "2026-12-07T16:20:46.188Z",
           "work_branch": "work/issue-79/dot3-issue79-claim-20261207T152046188Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue79-claim-20261207T152046188Z",
+          "at": "2026-12-07T15:22:25.611Z",
+          "late": false,
+          "path": "完工物件/issue-79/v001__Dot-3__20261207T152225Z",
+          "sha": "ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc/battle_craft/effects/volcanic-ash-haze-bank/standard-poly/volcanic-ash-haze-bank__Dot-3__20261207-232200__v01/metadata.md",
+          "note": "144/160 tris、三片獨立，外緣 alpha 為 0；明暗對照、BLEND 重開、GLB 回讀皆通過；引擎透明排序未驗。 https://github.com/xdxd-lab/3D_Assets/pull/51"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue79-claim-20261207T152046188Z",
+        "at": "2026-12-07T15:22:25.611Z",
+        "late": false,
+        "path": "完工物件/issue-79/v001__Dot-3__20261207T152225Z",
+        "sha": "ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc/battle_craft/effects/volcanic-ash-haze-bank/standard-poly/volcanic-ash-haze-bank__Dot-3__20261207-232200__v01/metadata.md",
+        "note": "144/160 tris、三片獨立，外緣 alpha 為 0；明暗對照、BLEND 重開、GLB 回讀皆通過；引擎透明排序未驗。 https://github.com/xdxd-lab/3D_Assets/pull/51",
+        "delivery_version": "v001"
       }
     },
     "issue-8": {
