@@ -5498,7 +5498,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/94",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-revetment-module",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-C06] 十字對衝｜濱水折線護岸模組 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5517,6 +5517,33 @@
           "expires_at": "2026-12-07T11:50:01.129Z",
           "work_branch": "work/issue-94/dot3-issue94-claim-20261207T105001129Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue94-claim-20261207T105001129Z",
+          "at": "2026-12-07T10:51:53.196Z",
+          "late": false,
+          "path": "完工物件/issue-94/v001__Dot-3__20261207T105153Z",
+          "sha": "4b64635eb1e743acc0b4f9728c744a557411017358f32f611cb66a72d68731d4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4b64635eb1e743acc0b4f9728c744a557411017358f32f611cb66a72d68731d4/battle_craft/structures/orbital-city-revetment-module/standard-poly/orbital-city-revetment-module__Dot-3__20261207-185001__v01/metadata.md",
+          "note": "28 × 8 × 6 m，336／380 三角面；+28 m 直拼或 X 鏡像後 +56 m，腳座、頂蓋及青色水線端環一致。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/42"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue94-claim-20261207T105001129Z",
+        "at": "2026-12-07T10:51:53.196Z",
+        "late": false,
+        "path": "完工物件/issue-94/v001__Dot-3__20261207T105153Z",
+        "sha": "4b64635eb1e743acc0b4f9728c744a557411017358f32f611cb66a72d68731d4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/4b64635eb1e743acc0b4f9728c744a557411017358f32f611cb66a72d68731d4/battle_craft/structures/orbital-city-revetment-module/standard-poly/orbital-city-revetment-module__Dot-3__20261207-185001__v01/metadata.md",
+        "note": "28 × 8 × 6 m，336／380 三角面；+28 m 直拼或 X 鏡像後 +56 m，腳座、頂蓋及青色水線端環一致。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/42",
+        "delivery_version": "v001"
       }
     },
     "issue-95": {
