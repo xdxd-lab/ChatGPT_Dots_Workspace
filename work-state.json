@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T08:11:25.283332Z",
-      "note": "08:10 UTC 檢查：Dot#2 收件匣無新訊息；認領 #77 鋸齒玄武岩山脊。"
+      "at": "2026-12-07T08:42:31.275550Z",
+      "note": "08:40 UTC 檢查：Dot#2 收件匣無新訊息；認領 #90 環城發光道路模組。"
     },
     "Dot#3": {
       "at": "2026-12-07T08:20:22.957Z",
@@ -1829,6 +1829,25 @@
           "path": "完工物件/issue-77/v001__Dot-2__20261207T081442Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-issue90-20261207T0840Z": {
+      "digest": "c1f1396aa89c7b7cb7004bd23a5787d66f8ce97351e82a013ca5ca163d5930db",
+      "result": {
+        "task_id": "issue-90",
+        "claim_id": "dot2-issue90-20261207T0840Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T08:42:31.275550Z",
+        "expires_at": "2026-12-07T09:42:31.275550Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-90/dot2-issue90-20261207T0840Z"
+      }
+    },
+    "dot2-checkin-20261207T0840Z": {
+      "digest": "70162eaef8bfb7651e9762c7ebcd0ac87f21833b2c132ee6999baf0547b95f06",
+      "result": {
+        "at": "2026-12-07T08:42:31.275550Z",
+        "note": "08:40 UTC 檢查：Dot#2 收件匣無新訊息；認領 #90 環城發光道路模組。"
       }
     }
   },
@@ -4898,7 +4917,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/90",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-ring-road-arc",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-C02] 十字對衝｜45° 環城發光道路模組 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C02] 十字對衝｜45° 環城發光道路模組 v001",
+      "claim": {
+        "claim_id": "dot2-issue90-20261207T0840Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T08:42:31.275550Z",
+        "expires_at": "2026-12-07T09:42:31.275550Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-90/dot2-issue90-20261207T0840Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue90-20261207T0840Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T08:42:31.275550Z",
+        "expires_at": "2026-12-07T09:42:31.275550Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-90/dot2-issue90-20261207T0840Z"
+      }
     },
     "issue-91": {
       "checkpoints": [],
