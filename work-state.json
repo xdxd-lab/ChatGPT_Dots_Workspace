@@ -5099,7 +5099,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/82",
       "resource_key": "3d_assets/battle_craft/effects/sparse-star-parallax-cluster",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-N02] 十字對衝｜疏星視差點群 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N02] 十字對衝｜疏星視差點群 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue82-claim-20261207T102009668Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T10:20:09.668Z",
+        "expires_at": "2026-12-07T11:20:09.668Z",
+        "work_branch": "work/issue-82/dot3-issue82-claim-20261207T102009668Z"
+      },
+      "claim_history": {
+        "dot3-issue82-claim-20261207T102009668Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue82-claim-20261207T102009668Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T10:20:09.668Z",
+          "expires_at": "2026-12-07T11:20:09.668Z",
+          "work_branch": "work/issue-82/dot3-issue82-claim-20261207T102009668Z"
+        }
+      }
     },
     "issue-83": {
       "checkpoints": [],
