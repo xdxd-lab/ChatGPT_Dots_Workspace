@@ -2173,7 +2173,7 @@
         "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
       },
       "resource_key": "3d_assets/battle_craft/effects/spore-colony-spore",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A02] battle_craft｜孢子菌落投射孢子 v001",
       "parallel_claims": {
         "Dot#3": {
@@ -2202,6 +2202,28 @@
           "expires_at": "2026-12-07T03:25:27.321Z",
           "work_branch": "work/issue-27/dot3-issue27-claim-20261207T022527321Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue27-claim-20261207T022527321Z",
+          "at": "2026-12-07T02:27:16.713Z",
+          "late": false,
+          "path": "完工物件/issue-27/v001__Dot-3__20261207T022716Z",
+          "sha": "8b76d93c9cbecf370970ef3ee56083a71d44c6e5ca9917ecd84bd1bd9314cac3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b76d93c9cbecf370970ef3ee56083a71d44c6e5ca9917ecd84bd1bd9314cac3/battle_craft/effects/spore-colony-spore/standard-poly/spore-colony-spore__Dot-3__20261207-102527__v01/metadata.md",
+          "note": "262／300 三角面；原檔重開、GLB 回讀通過。附同倍率紫球對照（非原 GLB）。PR #35 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "8b76d93c9cbecf370970ef3ee56083a71d44c6e5ca9917ecd84bd1bd9314cac3",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b76d93c9cbecf370970ef3ee56083a71d44c6e5ca9917ecd84bd1bd9314cac3/battle_craft/effects/spore-colony-spore/standard-poly/spore-colony-spore__Dot-3__20261207-102527__v01/metadata.md",
+        "note": "262／300 三角面；原檔重開、GLB 回讀通過。附同倍率紫球對照（非原 GLB）。PR #35 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue27-claim-20261207T022527321Z",
+        "at": "2026-12-07T02:27:16.713Z"
       }
     },
     "issue-28": {
