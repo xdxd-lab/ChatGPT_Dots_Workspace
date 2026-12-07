@@ -5183,7 +5183,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/68",
       "resource_key": "3d_assets/battle_craft/effects/orbit-earth-stratocumulus-shelf",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-E04] 十字對衝｜曙光側層積雲段 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5202,6 +5202,33 @@
           "expires_at": "2026-12-07T15:21:44.711Z",
           "work_branch": "work/issue-68/dot3-issue68-claim-20261207T142144711Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue68-claim-20261207T142144711Z",
+          "at": "2026-12-07T14:23:29.790Z",
+          "late": false,
+          "path": "完工物件/issue-68/v001__Dot-3__20261207T142329Z",
+          "sha": "6b331435ef22c7e0efc53026203eba91d7ada1f23784b20c34932158f28ab979",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6b331435ef22c7e0efc53026203eba91d7ada1f23784b20c34932158f28ab979/battle_craft/effects/orbit-earth-stratocumulus-shelf/standard-poly/orbit-earth-stratocumulus-shelf__Dot-3__20261207-222144__v01/metadata.md",
+          "note": "18 × 6 × 2 m，600／760 三角面，三簇團瓣，尾側較低 0.54–0.75 m，明暗底輪廓均可辨。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/49"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue68-claim-20261207T142144711Z",
+        "at": "2026-12-07T14:23:29.790Z",
+        "late": false,
+        "path": "完工物件/issue-68/v001__Dot-3__20261207T142329Z",
+        "sha": "6b331435ef22c7e0efc53026203eba91d7ada1f23784b20c34932158f28ab979",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/6b331435ef22c7e0efc53026203eba91d7ada1f23784b20c34932158f28ab979/battle_craft/effects/orbit-earth-stratocumulus-shelf/standard-poly/orbit-earth-stratocumulus-shelf__Dot-3__20261207-222144__v01/metadata.md",
+        "note": "18 × 6 × 2 m，600／760 三角面，三簇團瓣，尾側較低 0.54–0.75 m，明暗底輪廓均可辨。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/49",
+        "delivery_version": "v001"
       }
     },
     "issue-69": {
