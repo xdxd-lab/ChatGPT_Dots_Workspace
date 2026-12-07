@@ -4869,7 +4869,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/86",
       "resource_key": "3d_assets/battle_craft/effects/dark-dust-occlusion-tongue",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-N06] 十字對衝｜暗塵遮光舌 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N06] 十字對衝｜暗塵遮光舌 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue86-claim-20261207T085156500Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T08:51:56.500Z",
+        "expires_at": "2026-12-07T09:51:56.500Z",
+        "work_branch": "work/issue-86/dot3-issue86-claim-20261207T085156500Z"
+      },
+      "claim_history": {
+        "dot3-issue86-claim-20261207T085156500Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue86-claim-20261207T085156500Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T08:51:56.500Z",
+          "expires_at": "2026-12-07T09:51:56.500Z",
+          "work_branch": "work/issue-86/dot3-issue86-claim-20261207T085156500Z"
+        }
+      }
     },
     "issue-87": {
       "checkpoints": [],
