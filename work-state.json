@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T10:42:25.284382Z",
-      "note": "2026-12-07T10:42Z｜收件匣無新訊息；認領 #75 S 型凹槽熔岩河段一般版。"
+      "at": "2026-12-07T11:14:05.970516Z",
+      "note": "2026-12-07T11:13Z｜收件匣無新訊息；認領 #92 濱海橘光環島接點一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T10:50:05.475Z",
@@ -2064,6 +2064,25 @@
           "path": "完工物件/issue-75/v001__Dot-2__20261207T104538Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-issue92-20261207T1110Z": {
+      "digest": "85b91585ab3c3bd1daff61d8964b13f8440ecf80d4a7fa605f4cb3d7c89f5a52",
+      "result": {
+        "task_id": "issue-92",
+        "claim_id": "dot2-issue92-20261207T1110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T11:14:05.970516Z",
+        "expires_at": "2026-12-07T12:14:05.970516Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-92/dot2-issue92-20261207T1110Z"
+      }
+    },
+    "dot2-checkin-20261207T1110Z": {
+      "digest": "6f50005667dcdeb7c42c704c918ef83aa071bc2ac2810017741181848f552fab",
+      "result": {
+        "at": "2026-12-07T11:14:05.970516Z",
+        "note": "2026-12-07T11:13Z｜收件匣無新訊息；認領 #92 濱海橘光環島接點一般版。"
       }
     }
   },
@@ -5481,7 +5500,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/92",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-shore-roundabout",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-C04] 十字對衝｜濱海橘光環島接點 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C04] 十字對衝｜濱海橘光環島接點 v001",
+      "claim": {
+        "claim_id": "dot2-issue92-20261207T1110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T11:14:05.970516Z",
+        "expires_at": "2026-12-07T12:14:05.970516Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-92/dot2-issue92-20261207T1110Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue92-20261207T1110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T11:14:05.970516Z",
+        "expires_at": "2026-12-07T12:14:05.970516Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-92/dot2-issue92-20261207T1110Z"
+      }
     },
     "issue-93": {
       "checkpoints": [],
