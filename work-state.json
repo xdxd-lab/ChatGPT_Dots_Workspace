@@ -4868,7 +4868,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/86",
       "resource_key": "3d_assets/battle_craft/effects/dark-dust-occlusion-tongue",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N06] 十字對衝｜暗塵遮光舌 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -4887,6 +4887,28 @@
           "expires_at": "2026-12-07T09:51:56.500Z",
           "work_branch": "work/issue-86/dot3-issue86-claim-20261207T085156500Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue86-claim-20261207T085156500Z",
+          "at": "2026-12-07T08:53:31.486Z",
+          "late": false,
+          "path": "完工物件/issue-86/v001__Dot-3__20261207T085331Z",
+          "sha": "8a6ee28a5f39a67b3c74be58ec9f5b37464497f389409cfa73bd9f8ca14a77b7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8a6ee28a5f39a67b3c74be58ec9f5b37464497f389409cfa73bd9f8ca14a77b7/battle_craft/effects/dark-dust-occlusion-tongue/standard-poly/dark-dust-occlusion-tongue__Dot-3__20261207-165156__v01/metadata.md",
+          "note": "416／620 三角面；原檔重開、GLB 回讀、三尖輪廓與非發光性通過。PR #38 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "8a6ee28a5f39a67b3c74be58ec9f5b37464497f389409cfa73bd9f8ca14a77b7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8a6ee28a5f39a67b3c74be58ec9f5b37464497f389409cfa73bd9f8ca14a77b7/battle_craft/effects/dark-dust-occlusion-tongue/standard-poly/dark-dust-occlusion-tongue__Dot-3__20261207-165156__v01/metadata.md",
+        "note": "416／620 三角面；原檔重開、GLB 回讀、三尖輪廓與非發光性通過。PR #38 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue86-claim-20261207T085156500Z",
+        "at": "2026-12-07T08:53:31.486Z"
       }
     },
     "issue-87": {
