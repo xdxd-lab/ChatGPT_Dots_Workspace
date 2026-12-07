@@ -4957,7 +4957,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/69",
       "resource_key": "3d_assets/battle_craft/terrain/orbit-earth-snowline-ridge",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-E05] 十字對衝｜海岸雪線山脊 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -4976,6 +4976,33 @@
           "expires_at": "2026-12-07T12:52:09.389Z",
           "work_branch": "work/issue-69/dot3-issue69-claim-20261207T115209389Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue69-claim-20261207T115209389Z",
+          "at": "2026-12-07T11:54:22.037Z",
+          "late": false,
+          "path": "完工物件/issue-69/v001__Dot-3__20261207T115422Z",
+          "sha": "ead12342a8f0dba50a5f15e7e1bc751e1205c166a7771f1276f487ef3805516f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ead12342a8f0dba50a5f15e7e1bc751e1205c166a7771f1276f487ef3805516f/battle_craft/terrain/orbit-earth-snowline-ridge/standard-poly/orbit-earth-snowline-ridge__Dot-3__20261207-195209__v01/metadata.md",
+          "note": "15 × 9 × 4 m，932／1150 三角面。三峰高 3.25、4.00、2.91 m；正面及背側各量得兩處次稜，附正面和斜側雪線預覽。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/44"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue69-claim-20261207T115209389Z",
+        "at": "2026-12-07T11:54:22.037Z",
+        "late": false,
+        "path": "完工物件/issue-69/v001__Dot-3__20261207T115422Z",
+        "sha": "ead12342a8f0dba50a5f15e7e1bc751e1205c166a7771f1276f487ef3805516f",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ead12342a8f0dba50a5f15e7e1bc751e1205c166a7771f1276f487ef3805516f/battle_craft/terrain/orbit-earth-snowline-ridge/standard-poly/orbit-earth-snowline-ridge__Dot-3__20261207-195209__v01/metadata.md",
+        "note": "15 × 9 × 4 m，932／1150 三角面。三峰高 3.25、4.00、2.91 m；正面及背側各量得兩處次稜，附正面和斜側雪線預覽。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/44",
+        "delivery_version": "v001"
       }
     },
     "issue-70": {
