@@ -4796,7 +4796,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/72",
       "resource_key": "3d_assets/battle_craft/terrain/orbit-earth-offshore-islet-chain",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-E08] 十字對衝｜外海低礁島鏈 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -4815,6 +4815,33 @@
           "expires_at": "2026-12-07T10:52:18.977Z",
           "work_branch": "work/issue-72/dot3-issue72-claim-20261207T095218977Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue72-claim-20261207T095218977Z",
+          "at": "2026-12-07T09:54:42.333Z",
+          "late": false,
+          "path": "完工物件/issue-72/v001__Dot-3__20261207T095442Z",
+          "sha": "569e2cf436c3f538ca0315a7525e653c9dd85ed16cd2113720152e0b1caa0cb3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/569e2cf436c3f538ca0315a7525e653c9dd85ed16cd2113720152e0b1caa0cb3/battle_craft/terrain/orbit-earth-offshore-islet-chain/standard-poly/orbit-earth-offshore-islet-chain__Dot-3__20261207-175218__v01/metadata.md",
+          "note": "四片獨立低礁；12 × 7 × 0.8 m，624／780 三角面，俯視水隙保守下限 1.318 m，BLEND 重開及 GLB 全新場景回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/40"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue72-claim-20261207T095218977Z",
+        "at": "2026-12-07T09:54:42.333Z",
+        "late": false,
+        "path": "完工物件/issue-72/v001__Dot-3__20261207T095442Z",
+        "sha": "569e2cf436c3f538ca0315a7525e653c9dd85ed16cd2113720152e0b1caa0cb3",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/569e2cf436c3f538ca0315a7525e653c9dd85ed16cd2113720152e0b1caa0cb3/battle_craft/terrain/orbit-earth-offshore-islet-chain/standard-poly/orbit-earth-offshore-islet-chain__Dot-3__20261207-175218__v01/metadata.md",
+        "note": "四片獨立低礁；12 × 7 × 0.8 m，624／780 三角面，俯視水隙保守下限 1.318 m，BLEND 重開及 GLB 全新場景回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/40",
+        "delivery_version": "v001"
       }
     },
     "issue-73": {
