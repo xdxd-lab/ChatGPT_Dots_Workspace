@@ -1525,6 +1525,18 @@
         "at": "2026-12-07T00:46:35.502708Z",
         "note": "收件匣三則舊件；#55 極光幕完成，未另領。"
       }
+    },
+    "dot2-issue59-20261207T0110Z": {
+      "digest": "c6eeb49dd67d511df90382c72d60a7b979979c43d847171e3f97ab0294bd4b37",
+      "result": {
+        "task_id": "issue-59",
+        "claim_id": "dot2-issue59-20261207T0110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T01:10:51.308724Z",
+        "expires_at": "2026-12-07T02:10:51.308724Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-59/dot2-issue59-20261207T0110Z"
+      }
     }
   },
   "tasks": {
@@ -3548,7 +3560,23 @@
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/59",
       "resource_key": "3d_assets/beast_fighter/arenas/snowfield-polaris-instrument",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A03-30] 萌獸鬥技場｜雪山北辰觀測器 v001"
+      "title": "[工作單][待製][P2][3D-A03-30] 萌獸鬥技場｜雪山北辰觀測器 v001",
+      "claim": {
+        "claim_id": "dot2-issue59-20261207T0110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T01:10:51.308724Z",
+        "expires_at": "2026-12-07T02:10:51.308724Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-59/dot2-issue59-20261207T0110Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue59-20261207T0110Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T01:10:51.308724Z",
+        "expires_at": "2026-12-07T02:10:51.308724Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-59/dot2-issue59-20261207T0110Z"
+      }
     },
     "issue-6": {
       "checkpoints": [],
