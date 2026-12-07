@@ -5855,7 +5855,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/79",
       "resource_key": "3d_assets/battle_craft/effects/volcanic-ash-haze-bank",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-V07] 十字對衝｜低空灰霧片組 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V07] 十字對衝｜低空灰霧片組 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue79-claim-20261207T152046188Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T15:20:46.188Z",
+        "expires_at": "2026-12-07T16:20:46.188Z",
+        "work_branch": "work/issue-79/dot3-issue79-claim-20261207T152046188Z"
+      },
+      "claim_history": {
+        "dot3-issue79-claim-20261207T152046188Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue79-claim-20261207T152046188Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T15:20:46.188Z",
+          "expires_at": "2026-12-07T16:20:46.188Z",
+          "work_branch": "work/issue-79/dot3-issue79-claim-20261207T152046188Z"
+        }
+      }
     },
     "issue-8": {
       "checkpoints": [],
