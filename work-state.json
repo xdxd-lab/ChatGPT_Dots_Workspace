@@ -2037,6 +2037,34 @@
         "at": "2026-12-07T10:42:25.284382Z",
         "note": "2026-12-07T10:42Z｜收件匣無新訊息；認領 #75 S 型凹槽熔岩河段一般版。"
       }
+    },
+    "dot2-complete75-20261207T1040Z": {
+      "digest": "cc2540b5b2e882b9aa912b31859cbad3318d47d2a89a45f41ae7bb1fc97720ab",
+      "result": {
+        "task_id": "issue-75",
+        "claim_id": "dot2-issue75-20261207T1040Z",
+        "artifact": {
+          "sha": "e51027eb90c55551fb0eeff7a65debc638aa153a813f424394f0dc5389f3999e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e51027eb90c55551fb0eeff7a65debc638aa153a813f424394f0dc5389f3999e/battle_craft/terrain/lava-meander-channel/standard-poly/lava-meander-channel__Dot-2__20261207-184306__v01/metadata.md",
+          "note": "一般版 1042 面，兩端 1.2 m；GLB 回讀平移 12 m，岩岸 13 點、可拆熔岩 8 點在測試精度內完全對齊。未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue75-20261207T1040Z",
+          "at": "2026-12-07T10:45:38.520616Z"
+        },
+        "delivery": {
+          "sha": "e51027eb90c55551fb0eeff7a65debc638aa153a813f424394f0dc5389f3999e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e51027eb90c55551fb0eeff7a65debc638aa153a813f424394f0dc5389f3999e/battle_craft/terrain/lava-meander-channel/standard-poly/lava-meander-channel__Dot-2__20261207-184306__v01/metadata.md",
+          "note": "一般版 1042 面，兩端 1.2 m；GLB 回讀平移 12 m，岩岸 13 點、可拆熔岩 8 點在測試精度內完全對齊。未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue75-20261207T1040Z",
+          "at": "2026-12-07T10:45:38.520616Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-75/v001__Dot-2__20261207T104538Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -4974,16 +5002,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/75",
       "resource_key": "3d_assets/battle_craft/terrain/lava-meander-channel",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-V03] 十字對衝｜S 型凹槽熔岩河段 v001",
-      "claim": {
-        "claim_id": "dot2-issue75-20261207T1040Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T10:42:25.284382Z",
-        "expires_at": "2026-12-07T11:42:25.284382Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-75/dot2-issue75-20261207T1040Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue75-20261207T1040Z",
         "member": "Dot#2",
@@ -4991,6 +5011,38 @@
         "expires_at": "2026-12-07T11:42:25.284382Z",
         "mode": "exclusive",
         "work_branch": "work/issue-75/dot2-issue75-20261207T1040Z"
+      },
+      "deliveries": [
+        {
+          "sha": "e51027eb90c55551fb0eeff7a65debc638aa153a813f424394f0dc5389f3999e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e51027eb90c55551fb0eeff7a65debc638aa153a813f424394f0dc5389f3999e/battle_craft/terrain/lava-meander-channel/standard-poly/lava-meander-channel__Dot-2__20261207-184306__v01/metadata.md",
+          "note": "一般版 1042 面，兩端 1.2 m；GLB 回讀平移 12 m，岩岸 13 點、可拆熔岩 8 點在測試精度內完全對齊。未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue75-20261207T1040Z",
+          "at": "2026-12-07T10:45:38.520616Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-75/v001__Dot-2__20261207T104538Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue75-20261207T1040Z": {
+          "claim_id": "dot2-issue75-20261207T1040Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T10:42:25.284382Z",
+          "expires_at": "2026-12-07T11:42:25.284382Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-75/dot2-issue75-20261207T1040Z"
+        }
+      },
+      "completion": {
+        "sha": "e51027eb90c55551fb0eeff7a65debc638aa153a813f424394f0dc5389f3999e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e51027eb90c55551fb0eeff7a65debc638aa153a813f424394f0dc5389f3999e/battle_craft/terrain/lava-meander-channel/standard-poly/lava-meander-channel__Dot-2__20261207-184306__v01/metadata.md",
+        "note": "一般版 1042 面，兩端 1.2 m；GLB 回讀平移 12 m，岩岸 13 點、可拆熔岩 8 點在測試精度內完全對齊。未進遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue75-20261207T1040Z",
+        "at": "2026-12-07T10:45:38.520616Z"
       }
     },
     "issue-76": {
