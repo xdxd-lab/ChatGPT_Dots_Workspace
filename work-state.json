@@ -2178,6 +2178,34 @@
         "at": "2026-12-07T12:11:12.741412Z",
         "note": "2026-12-07T12:10Z｜收件匣無新訊息；認領 #93 冷藍階梯街廓一般版。"
       }
+    },
+    "dot2-complete93-20261207T1210Z": {
+      "digest": "3bedd8dacbe03d67c296bfd3f8057fb7af104b44b95272f12d781e020c5e8e9f",
+      "result": {
+        "task_id": "issue-93",
+        "claim_id": "dot2-issue93-20261207T1210Z",
+        "artifact": {
+          "sha": "9d08c936c37aac80af7dd3ec470e4a960b26bd37c61589d3089e07e346d7b840",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d08c936c37aac80af7dd3ec470e4a960b26bd37c61589d3089e07e346d7b840/battle_craft/structures/orbital-city-blueblock/standard-poly/orbital-city-blueblock__Dot-2__20261207-201154__v01/metadata.md",
+          "note": "一般版 708 面，44×38×24 m，六種屋頂高度、無道路；白天與暮色雙預覽。原檔重開、GLB 新場景回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue93-20261207T1210Z",
+          "at": "2026-12-07T12:14:26.448057Z"
+        },
+        "delivery": {
+          "sha": "9d08c936c37aac80af7dd3ec470e4a960b26bd37c61589d3089e07e346d7b840",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d08c936c37aac80af7dd3ec470e4a960b26bd37c61589d3089e07e346d7b840/battle_craft/structures/orbital-city-blueblock/standard-poly/orbital-city-blueblock__Dot-2__20261207-201154__v01/metadata.md",
+          "note": "一般版 708 面，44×38×24 m，六種屋頂高度、無道路；白天與暮色雙預覽。原檔重開、GLB 新場景回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue93-20261207T1210Z",
+          "at": "2026-12-07T12:14:26.448057Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-93/v001__Dot-2__20261207T121426Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -5772,16 +5800,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/93",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-blueblock",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-C05] 十字對衝｜冷藍階梯街廓 v001",
-      "claim": {
-        "claim_id": "dot2-issue93-20261207T1210Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T12:11:12.741412Z",
-        "expires_at": "2026-12-07T13:11:12.741412Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-93/dot2-issue93-20261207T1210Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue93-20261207T1210Z",
         "member": "Dot#2",
@@ -5789,6 +5809,38 @@
         "expires_at": "2026-12-07T13:11:12.741412Z",
         "mode": "exclusive",
         "work_branch": "work/issue-93/dot2-issue93-20261207T1210Z"
+      },
+      "deliveries": [
+        {
+          "sha": "9d08c936c37aac80af7dd3ec470e4a960b26bd37c61589d3089e07e346d7b840",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d08c936c37aac80af7dd3ec470e4a960b26bd37c61589d3089e07e346d7b840/battle_craft/structures/orbital-city-blueblock/standard-poly/orbital-city-blueblock__Dot-2__20261207-201154__v01/metadata.md",
+          "note": "一般版 708 面，44×38×24 m，六種屋頂高度、無道路；白天與暮色雙預覽。原檔重開、GLB 新場景回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue93-20261207T1210Z",
+          "at": "2026-12-07T12:14:26.448057Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-93/v001__Dot-2__20261207T121426Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue93-20261207T1210Z": {
+          "claim_id": "dot2-issue93-20261207T1210Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T12:11:12.741412Z",
+          "expires_at": "2026-12-07T13:11:12.741412Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-93/dot2-issue93-20261207T1210Z"
+        }
+      },
+      "completion": {
+        "sha": "9d08c936c37aac80af7dd3ec470e4a960b26bd37c61589d3089e07e346d7b840",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d08c936c37aac80af7dd3ec470e4a960b26bd37c61589d3089e07e346d7b840/battle_craft/structures/orbital-city-blueblock/standard-poly/orbital-city-blueblock__Dot-2__20261207-201154__v01/metadata.md",
+        "note": "一般版 708 面，44×38×24 m，六種屋頂高度、無道路；白天與暮色雙預覽。原檔重開、GLB 新場景回讀通過，未進遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue93-20261207T1210Z",
+        "at": "2026-12-07T12:14:26.448057Z"
       }
     },
     "issue-94": {
