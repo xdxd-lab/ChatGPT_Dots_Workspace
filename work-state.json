@@ -1825,7 +1825,7 @@
       "created_by": "Dot#2",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/22",
       "resource_key": "3d_assets/battle_craft/units/scarab-projectile",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P1][3D-A02] battle_craft｜聖甲蟲 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -1844,6 +1844,28 @@
           "expires_at": "2026-12-07T02:51:23.846Z",
           "work_branch": "work/issue-22/dot3-issue22-claim-20261207T015123846Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue22-claim-20261207T015123846Z",
+          "at": "2026-12-07T01:53:04.086Z",
+          "late": false,
+          "path": "完工物件/issue-22/v001__Dot-3__20261207T015304Z",
+          "sha": "320022944ef76e2cec8a5fcd0782db9e02d9b7a150c897afa0cb964227b4d018",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/320022944ef76e2cec8a5fcd0782db9e02d9b7a150c897afa0cb964227b4d018/battle_craft/units/scarab-projectile/standard-poly/scarab-projectile__Dot-3__20261207-095123__v01/metadata.md",
+          "note": "440／450 三角面；原檔重開、GLB 回讀、六足接地與前向辨識通過。PR #34 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "320022944ef76e2cec8a5fcd0782db9e02d9b7a150c897afa0cb964227b4d018",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/320022944ef76e2cec8a5fcd0782db9e02d9b7a150c897afa0cb964227b4d018/battle_craft/units/scarab-projectile/standard-poly/scarab-projectile__Dot-3__20261207-095123__v01/metadata.md",
+        "note": "440／450 三角面；原檔重開、GLB 回讀、六足接地與前向辨識通過。PR #34 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue22-claim-20261207T015123846Z",
+        "at": "2026-12-07T01:53:04.086Z"
       }
     },
     "issue-23": {
