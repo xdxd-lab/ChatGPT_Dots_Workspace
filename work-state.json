@@ -5254,7 +5254,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/71",
       "resource_key": "3d_assets/battle_craft/effects/orbit-earth-coastal-night-grid",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-E07] 十字對衝｜濱海夜燈地表網 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E07] 十字對衝｜濱海夜燈地表網 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue71-claim-20261207T135059912Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T13:50:59.912Z",
+        "expires_at": "2026-12-07T14:50:59.912Z",
+        "work_branch": "work/issue-71/dot3-issue71-claim-20261207T135059912Z"
+      },
+      "claim_history": {
+        "dot3-issue71-claim-20261207T135059912Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue71-claim-20261207T135059912Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T13:50:59.912Z",
+          "expires_at": "2026-12-07T14:50:59.912Z",
+          "work_branch": "work/issue-71/dot3-issue71-claim-20261207T135059912Z"
+        }
+      }
     },
     "issue-72": {
       "checkpoints": [],
