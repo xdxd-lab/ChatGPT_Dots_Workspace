@@ -5358,7 +5358,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/80",
       "resource_key": "3d_assets/battle_craft/terrain/lava-crust-raft-cluster",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-V08] 十字對衝｜玄武熔殼浮板組 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5377,6 +5377,33 @@
           "expires_at": "2026-12-07T13:22:10.403Z",
           "work_branch": "work/issue-80/dot3-issue80-claim-20261207T122210403Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue80-claim-20261207T122210403Z",
+          "at": "2026-12-07T12:23:54.246Z",
+          "late": false,
+          "path": "完工物件/issue-80/v001__Dot-3__20261207T122354Z",
+          "sha": "ac966a681039d7b683582203dabb70fafb7cc6dd598a69380950ecab57424a49",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ac966a681039d7b683582203dabb70fafb7cc6dd598a69380950ecab57424a49/battle_craft/terrain/lava-crust-raft-cluster/standard-poly/lava-crust-raft-cluster__Dot-3__20261207-202210__v01/metadata.md",
+          "note": "五塊獨立底面原點，沒有共用底板；5 × 4 × 0.55 m，588／750 三角面，冷殼覆蓋暖色底緣。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/45"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue80-claim-20261207T122210403Z",
+        "at": "2026-12-07T12:23:54.246Z",
+        "late": false,
+        "path": "完工物件/issue-80/v001__Dot-3__20261207T122354Z",
+        "sha": "ac966a681039d7b683582203dabb70fafb7cc6dd598a69380950ecab57424a49",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ac966a681039d7b683582203dabb70fafb7cc6dd598a69380950ecab57424a49/battle_craft/terrain/lava-crust-raft-cluster/standard-poly/lava-crust-raft-cluster__Dot-3__20261207-202210__v01/metadata.md",
+        "note": "五塊獨立底面原點，沒有共用底板；5 × 4 × 0.55 m，588／750 三角面，冷殼覆蓋暖色底緣。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/45",
+        "delivery_version": "v001"
       }
     },
     "issue-81": {
