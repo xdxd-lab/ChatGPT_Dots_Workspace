@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-06T23:43:28.670253Z",
-      "note": "台北 12/7 07:40：收件匣 3 則舊訊。#54 冰湖遠岸階狀方山已交件；本時段未另認領。"
+      "at": "2026-12-07T00:13:15.820910Z",
+      "note": "收件匣三則舊件；已完成 #51 西岸測量小屋，未另領。"
     },
     "Dot#3": {
       "at": "2026-12-06T23:51:27.050Z",
@@ -1442,6 +1442,41 @@
         "expires_at": "2026-12-07T01:10:09.203215Z",
         "mode": "exclusive",
         "work_branch": "work/issue-51/dot2-issue51-20261207T0010Z"
+      }
+    },
+    "dot2-finish51-20261207T0010Z": {
+      "digest": "5d438b10257fa0590b97a633bb7b639a483032dae345ab15fba4710d738c8a5c",
+      "result": {
+        "task_id": "issue-51",
+        "claim_id": "dot2-issue51-20261207T0010Z",
+        "artifact": {
+          "sha": "755650dbabb1a4680311cc66389fe435616f75698c4c941b7471711b71546afb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/755650dbabb1a4680311cc66389fe435616f75698c4c941b7471711b71546afb/whackamole_polarbear/props/west-bank-survey-hut/standard-poly/west-bank-survey-hut__Dot-2__20261207-081116__v01/metadata.md",
+          "note": "西岸測量小屋，一般版 854／960 面，日夜預覽，BLEND 與 GLB 驗證；引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue51-20261207T0010Z",
+          "at": "2026-12-07T00:13:15.815119Z"
+        },
+        "delivery": {
+          "sha": "755650dbabb1a4680311cc66389fe435616f75698c4c941b7471711b71546afb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/755650dbabb1a4680311cc66389fe435616f75698c4c941b7471711b71546afb/whackamole_polarbear/props/west-bank-survey-hut/standard-poly/west-bank-survey-hut__Dot-2__20261207-081116__v01/metadata.md",
+          "note": "西岸測量小屋，一般版 854／960 面，日夜預覽，BLEND 與 GLB 驗證；引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue51-20261207T0010Z",
+          "at": "2026-12-07T00:13:15.815119Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-51/v001__Dot-2__20261207T001315Z"
+        },
+        "status": "complete"
+      }
+    },
+    "dot2-checkin-20261207T0010Z": {
+      "digest": "615730264b28c80f99319c1efd3914e69f4b3e6ded18f345efcd61f20217fd16",
+      "result": {
+        "at": "2026-12-07T00:13:15.820910Z",
+        "note": "收件匣三則舊件；已完成 #51 西岸測量小屋，未另領。"
       }
     }
   },
@@ -3033,16 +3068,8 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/51",
       "resource_key": "3d_assets/whackamole_polarbear/props/west-bank-survey-hut",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-22] 雪地敲敲樂｜西岸測量小屋 v001",
-      "claim": {
-        "claim_id": "dot2-issue51-20261207T0010Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T00:10:09.203215Z",
-        "expires_at": "2026-12-07T01:10:09.203215Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-51/dot2-issue51-20261207T0010Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue51-20261207T0010Z",
         "member": "Dot#2",
@@ -3050,6 +3077,38 @@
         "expires_at": "2026-12-07T01:10:09.203215Z",
         "mode": "exclusive",
         "work_branch": "work/issue-51/dot2-issue51-20261207T0010Z"
+      },
+      "deliveries": [
+        {
+          "sha": "755650dbabb1a4680311cc66389fe435616f75698c4c941b7471711b71546afb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/755650dbabb1a4680311cc66389fe435616f75698c4c941b7471711b71546afb/whackamole_polarbear/props/west-bank-survey-hut/standard-poly/west-bank-survey-hut__Dot-2__20261207-081116__v01/metadata.md",
+          "note": "西岸測量小屋，一般版 854／960 面，日夜預覽，BLEND 與 GLB 驗證；引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue51-20261207T0010Z",
+          "at": "2026-12-07T00:13:15.815119Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-51/v001__Dot-2__20261207T001315Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue51-20261207T0010Z": {
+          "claim_id": "dot2-issue51-20261207T0010Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T00:10:09.203215Z",
+          "expires_at": "2026-12-07T01:10:09.203215Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-51/dot2-issue51-20261207T0010Z"
+        }
+      },
+      "completion": {
+        "sha": "755650dbabb1a4680311cc66389fe435616f75698c4c941b7471711b71546afb",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/755650dbabb1a4680311cc66389fe435616f75698c4c941b7471711b71546afb/whackamole_polarbear/props/west-bank-survey-hut/standard-poly/west-bank-survey-hut__Dot-2__20261207-081116__v01/metadata.md",
+        "note": "西岸測量小屋，一般版 854／960 面，日夜預覽，BLEND 與 GLB 驗證；引擎未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue51-20261207T0010Z",
+        "at": "2026-12-07T00:13:15.815119Z"
       }
     },
     "issue-52": {
