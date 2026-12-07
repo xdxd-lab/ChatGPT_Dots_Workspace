@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T14:15:04.951098Z",
-      "note": "2026-12-07T14:10Z｜收件匣無新訊息；認領 #78 斜切板狀岩崖一般版。"
+      "at": "2026-12-07T14:40:21.229419Z",
+      "note": "2026-12-07T14:40Z｜收件匣無新訊息；認領 #83 靛藍分叉雲絲一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T14:21:49.618Z",
@@ -823,6 +823,13 @@
       "result": {
         "at": "2026-12-07T14:15:04.951098Z",
         "note": "2026-12-07T14:10Z｜收件匣無新訊息；認領 #78 斜切板狀岩崖一般版。"
+      }
+    },
+    "dot2-checkin-20261207T1440Z": {
+      "digest": "918589ba39416cca3f951e4c0aa5c482eac518cc585e9af71d075ae740f21033",
+      "result": {
+        "at": "2026-12-07T14:40:21.229419Z",
+        "note": "2026-12-07T14:40Z｜收件匣無新訊息；認領 #83 靛藍分叉雲絲一般版。"
       }
     },
     "dot2-complete67-20261207T0910Z": {
@@ -2019,6 +2026,18 @@
         },
         "status": "complete",
         "task_id": "issue-78"
+      }
+    },
+    "dot2-issue83-20261207T1440Z": {
+      "digest": "29b2a0f8515630dcec9aab8fc06bf7dbaf2e31181806dbf16d5a82caaf1df09b",
+      "result": {
+        "claim_id": "dot2-issue83-20261207T1440Z",
+        "claimed_at": "2026-12-07T14:40:21.229419Z",
+        "expires_at": "2026-12-07T15:40:21.229419Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-83",
+        "work_branch": "work/issue-83/dot2-issue83-20261207T1440Z"
       }
     },
     "dot2-issue84-20261207T1340Z": {
@@ -5919,9 +5938,25 @@
     },
     "issue-83": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue83-20261207T1440Z",
+        "claimed_at": "2026-12-07T14:40:21.229419Z",
+        "expires_at": "2026-12-07T15:40:21.229419Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-83/dot2-issue83-20261207T1440Z"
+      },
       "created_at": "2026-12-07T07:34:19Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/83",
+      "original_claim": {
+        "claim_id": "dot2-issue83-20261207T1440Z",
+        "claimed_at": "2026-12-07T14:40:21.229419Z",
+        "expires_at": "2026-12-07T15:40:21.229419Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-83/dot2-issue83-20261207T1440Z"
+      },
       "resource_key": "3d_assets/battle_craft/effects/indigo-forked-nebula-filament",
       "status": "open",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N03] 十字對衝｜靛藍分叉雲絲 v001"
