@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T08:42:31.275550Z",
-      "note": "08:40 UTC 檢查：Dot#2 收件匣無新訊息；認領 #90 環城發光道路模組。"
+      "at": "2026-12-07T09:11:03.442182Z",
+      "note": "2026-12-07T09:10Z｜收件匣無新訊息；認領 #67 海上旋雲一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T08:52:02.248Z",
@@ -1876,6 +1876,25 @@
           "path": "完工物件/issue-90/v001__Dot-2__20261207T084645Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-issue67-20261207T0910Z": {
+      "digest": "5c4e2e1221fb8b72f5729b299e6c9be0e2c5f6c5afb2c13314bc2e27503634ba",
+      "result": {
+        "task_id": "issue-67",
+        "claim_id": "dot2-issue67-20261207T0910Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T09:11:03.442182Z",
+        "expires_at": "2026-12-07T10:11:03.442182Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-67/dot2-issue67-20261207T0910Z"
+      }
+    },
+    "dot2-checkin-20261207T0910Z": {
+      "digest": "4fbe4bd4e0c4af290a2ac653d48c4e744de2a800786ad31f4e4d60d7c72843b8",
+      "result": {
+        "at": "2026-12-07T09:11:03.442182Z",
+        "note": "2026-12-07T09:10Z｜收件匣無新訊息；認領 #67 海上旋雲一般版。"
       }
     }
   },
@@ -4618,7 +4637,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/67",
       "resource_key": "3d_assets/battle_craft/effects/orbit-earth-cyclone-cloud",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-E03] 十字對衝｜海上旋雲 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E03] 十字對衝｜海上旋雲 v001",
+      "claim": {
+        "claim_id": "dot2-issue67-20261207T0910Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T09:11:03.442182Z",
+        "expires_at": "2026-12-07T10:11:03.442182Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-67/dot2-issue67-20261207T0910Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue67-20261207T0910Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T09:11:03.442182Z",
+        "expires_at": "2026-12-07T10:11:03.442182Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-67/dot2-issue67-20261207T0910Z"
+      }
     },
     "issue-68": {
       "checkpoints": [],
