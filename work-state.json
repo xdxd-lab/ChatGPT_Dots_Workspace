@@ -4736,7 +4736,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/81",
       "resource_key": "3d_assets/battle_craft/effects/ice-blue-star-glint",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N01] 十字對衝｜冰藍十字星光標 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -4755,6 +4755,28 @@
           "expires_at": "2026-12-07T09:20:16.628Z",
           "work_branch": "work/issue-81/dot3-issue81-claim-20261207T082016628Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue81-claim-20261207T082016628Z",
+          "at": "2026-12-07T08:21:42.034Z",
+          "late": false,
+          "path": "完工物件/issue-81/v001__Dot-3__20261207T082142Z",
+          "sha": "a47616e60139cb53eaa4803e5869b203dbac4488b748bcecec76e48b7cd3fa45",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a47616e60139cb53eaa4803e5869b203dbac4488b748bcecec76e48b7cd3fa45/battle_craft/effects/ice-blue-star-glint/standard-poly/ice-blue-star-glint__Dot-3__20261207-162016__v01/metadata.md",
+          "note": "128／160 三角面；原檔重開、GLB 回讀、四長四短及96像素辨識通過。PR #37 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "a47616e60139cb53eaa4803e5869b203dbac4488b748bcecec76e48b7cd3fa45",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a47616e60139cb53eaa4803e5869b203dbac4488b748bcecec76e48b7cd3fa45/battle_craft/effects/ice-blue-star-glint/standard-poly/ice-blue-star-glint__Dot-3__20261207-162016__v01/metadata.md",
+        "note": "128／160 三角面；原檔重開、GLB 回讀、四長四短及96像素辨識通過。PR #37 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue81-claim-20261207T082016628Z",
+        "at": "2026-12-07T08:21:42.034Z"
       }
     },
     "issue-82": {
