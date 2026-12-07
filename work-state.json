@@ -5080,7 +5080,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/66",
       "resource_key": "3d_assets/battle_craft/effects/orbit-earth-sun-glint-patch",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-E02] 十字對衝｜海面晨光反射帶 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E02] 十字對衝｜海面晨光反射帶 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue66-claim-20261207T145129339Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T14:51:29.339Z",
+        "expires_at": "2026-12-07T15:51:29.339Z",
+        "work_branch": "work/issue-66/dot3-issue66-claim-20261207T145129339Z"
+      },
+      "claim_history": {
+        "dot3-issue66-claim-20261207T145129339Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue66-claim-20261207T145129339Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T14:51:29.339Z",
+          "expires_at": "2026-12-07T15:51:29.339Z",
+          "work_branch": "work/issue-66/dot3-issue66-claim-20261207T145129339Z"
+        }
+      }
     },
     "issue-67": {
       "checkpoints": [],
