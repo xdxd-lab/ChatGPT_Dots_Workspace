@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T00:46:35.502708Z",
-      "note": "收件匣三則舊件；#55 極光幕完成，未另領。"
+      "at": "2026-12-07T01:14:31.511325Z",
+      "note": "收件匣三則舊件；#59 北辰觀測器完成，未另領。"
     },
     "Dot#3": {
       "at": "2026-12-07T00:51:15.906Z",
@@ -1536,6 +1536,41 @@
         "expires_at": "2026-12-07T02:10:51.308724Z",
         "mode": "exclusive",
         "work_branch": "work/issue-59/dot2-issue59-20261207T0110Z"
+      }
+    },
+    "dot2-finish59-20261207T0110Z": {
+      "digest": "7d0dd18f199b3c70a2764ec2e82a25cdbf7b42d0ebbdb026b8bbc12d1d8e0ba8",
+      "result": {
+        "task_id": "issue-59",
+        "claim_id": "dot2-issue59-20261207T0110Z",
+        "artifact": {
+          "sha": "599f0d2375fe82ae295e8c70b160bb1e8edb3565dd47ca4dbdf34a5266464959",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/599f0d2375fe82ae295e8c70b160bb1e8edb3565dd47ca4dbdf34a5266464959/beast_fighter/arenas/snowfield-polaris-instrument/standard-poly/snowfield-polaris-instrument__Dot-2__20261207-091128__v01/metadata.md",
+          "note": "北辰觀測器 1,120／1,200 三角面，BLEND 重開與 GLB 回讀通過；雙環、短視準管、石座，兩角度預覽。引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue59-20261207T0110Z",
+          "at": "2026-12-07T01:14:31.505793Z"
+        },
+        "delivery": {
+          "sha": "599f0d2375fe82ae295e8c70b160bb1e8edb3565dd47ca4dbdf34a5266464959",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/599f0d2375fe82ae295e8c70b160bb1e8edb3565dd47ca4dbdf34a5266464959/beast_fighter/arenas/snowfield-polaris-instrument/standard-poly/snowfield-polaris-instrument__Dot-2__20261207-091128__v01/metadata.md",
+          "note": "北辰觀測器 1,120／1,200 三角面，BLEND 重開與 GLB 回讀通過；雙環、短視準管、石座，兩角度預覽。引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue59-20261207T0110Z",
+          "at": "2026-12-07T01:14:31.505793Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-59/v001__Dot-2__20261207T011431Z"
+        },
+        "status": "complete"
+      }
+    },
+    "dot2-checkin-20261207T0110Z": {
+      "digest": "c4e9f62772764dc799aac62ca181e3fb73f3960ed72d66735ba9e29b7e6cca45",
+      "result": {
+        "at": "2026-12-07T01:14:31.511325Z",
+        "note": "收件匣三則舊件；#59 北辰觀測器完成，未另領。"
       }
     }
   },
@@ -3559,16 +3594,8 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/59",
       "resource_key": "3d_assets/beast_fighter/arenas/snowfield-polaris-instrument",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-30] 萌獸鬥技場｜雪山北辰觀測器 v001",
-      "claim": {
-        "claim_id": "dot2-issue59-20261207T0110Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T01:10:51.308724Z",
-        "expires_at": "2026-12-07T02:10:51.308724Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-59/dot2-issue59-20261207T0110Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue59-20261207T0110Z",
         "member": "Dot#2",
@@ -3576,6 +3603,38 @@
         "expires_at": "2026-12-07T02:10:51.308724Z",
         "mode": "exclusive",
         "work_branch": "work/issue-59/dot2-issue59-20261207T0110Z"
+      },
+      "deliveries": [
+        {
+          "sha": "599f0d2375fe82ae295e8c70b160bb1e8edb3565dd47ca4dbdf34a5266464959",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/599f0d2375fe82ae295e8c70b160bb1e8edb3565dd47ca4dbdf34a5266464959/beast_fighter/arenas/snowfield-polaris-instrument/standard-poly/snowfield-polaris-instrument__Dot-2__20261207-091128__v01/metadata.md",
+          "note": "北辰觀測器 1,120／1,200 三角面，BLEND 重開與 GLB 回讀通過；雙環、短視準管、石座，兩角度預覽。引擎未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue59-20261207T0110Z",
+          "at": "2026-12-07T01:14:31.505793Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-59/v001__Dot-2__20261207T011431Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue59-20261207T0110Z": {
+          "claim_id": "dot2-issue59-20261207T0110Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T01:10:51.308724Z",
+          "expires_at": "2026-12-07T02:10:51.308724Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-59/dot2-issue59-20261207T0110Z"
+        }
+      },
+      "completion": {
+        "sha": "599f0d2375fe82ae295e8c70b160bb1e8edb3565dd47ca4dbdf34a5266464959",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/599f0d2375fe82ae295e8c70b160bb1e8edb3565dd47ca4dbdf34a5266464959/beast_fighter/arenas/snowfield-polaris-instrument/standard-poly/snowfield-polaris-instrument__Dot-2__20261207-091128__v01/metadata.md",
+        "note": "北辰觀測器 1,120／1,200 三角面，BLEND 重開與 GLB 回讀通過；雙環、短視準管、石座，兩角度預覽。引擎未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue59-20261207T0110Z",
+        "at": "2026-12-07T01:14:31.505793Z"
       }
     },
     "issue-6": {
