@@ -832,6 +832,34 @@
         "note": "2026-12-07T14:40Z｜收件匣無新訊息；認領 #83 靛藍分叉雲絲一般版。"
       }
     },
+    "dot2-complete-issue83-20261207T1440Z": {
+      "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
+      "result": {
+        "artifact": {
+          "at": "2026-12-07T14:43:12.658504Z",
+          "claim_id": "dot2-issue83-20261207T1440Z",
+          "member": "Dot#2",
+          "note": "靛藍分叉雲絲一般版 258 三角面；4×1.2×2.4 m、單一封閉網格；Blender 原檔與 GLB 回讀通過，兩角度預覽，未接入遊戲。",
+          "sha": "e6dd645934d949d83db10e4db6ccff791d4d2152b9590aaec8d0d7b0d85db410",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e6dd645934d949d83db10e4db6ccff791d4d2152b9590aaec8d0d7b0d85db410/battle_craft/effects/indigo-forked-nebula-filament/standard-poly/indigo-forked-nebula-filament__Dot-2__20261207-224139__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue83-20261207T1440Z",
+        "delivery": {
+          "at": "2026-12-07T14:43:12.658504Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue83-20261207T1440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "靛藍分叉雲絲一般版 258 三角面；4×1.2×2.4 m、單一封閉網格；Blender 原檔與 GLB 回讀通過，兩角度預覽，未接入遊戲。",
+          "path": "完工物件/issue-83/v001__Dot-2__20261207T144312Z",
+          "sha": "e6dd645934d949d83db10e4db6ccff791d4d2152b9590aaec8d0d7b0d85db410",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e6dd645934d949d83db10e4db6ccff791d4d2152b9590aaec8d0d7b0d85db410/battle_craft/effects/indigo-forked-nebula-filament/standard-poly/indigo-forked-nebula-filament__Dot-2__20261207-224139__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-83"
+      }
+    },
     "dot2-complete67-20261207T0910Z": {
       "digest": "a6ffac49fff09d0a793ea8a807c0a078408df9f0bb092031648cd7eab6a1c4e7",
       "result": {
@@ -5938,16 +5966,40 @@
     },
     "issue-83": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-issue83-20261207T1440Z": {
+          "claim_id": "dot2-issue83-20261207T1440Z",
+          "claimed_at": "2026-12-07T14:40:21.229419Z",
+          "expires_at": "2026-12-07T15:40:21.229419Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-83/dot2-issue83-20261207T1440Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-07T14:43:12.658504Z",
         "claim_id": "dot2-issue83-20261207T1440Z",
-        "claimed_at": "2026-12-07T14:40:21.229419Z",
-        "expires_at": "2026-12-07T15:40:21.229419Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-83/dot2-issue83-20261207T1440Z"
+        "note": "靛藍分叉雲絲一般版 258 三角面；4×1.2×2.4 m、單一封閉網格；Blender 原檔與 GLB 回讀通過，兩角度預覽，未接入遊戲。",
+        "sha": "e6dd645934d949d83db10e4db6ccff791d4d2152b9590aaec8d0d7b0d85db410",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e6dd645934d949d83db10e4db6ccff791d4d2152b9590aaec8d0d7b0d85db410/battle_craft/effects/indigo-forked-nebula-filament/standard-poly/indigo-forked-nebula-filament__Dot-2__20261207-224139__v01/metadata.md"
       },
       "created_at": "2026-12-07T07:34:19Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-07T14:43:12.658504Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue83-20261207T1440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "靛藍分叉雲絲一般版 258 三角面；4×1.2×2.4 m、單一封閉網格；Blender 原檔與 GLB 回讀通過，兩角度預覽，未接入遊戲。",
+          "path": "完工物件/issue-83/v001__Dot-2__20261207T144312Z",
+          "sha": "e6dd645934d949d83db10e4db6ccff791d4d2152b9590aaec8d0d7b0d85db410",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e6dd645934d949d83db10e4db6ccff791d4d2152b9590aaec8d0d7b0d85db410/battle_craft/effects/indigo-forked-nebula-filament/standard-poly/indigo-forked-nebula-filament__Dot-2__20261207-224139__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/83",
       "original_claim": {
         "claim_id": "dot2-issue83-20261207T1440Z",
@@ -5958,7 +6010,7 @@
         "work_branch": "work/issue-83/dot2-issue83-20261207T1440Z"
       },
       "resource_key": "3d_assets/battle_craft/effects/indigo-forked-nebula-filament",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N03] 十字對衝｜靛藍分叉雲絲 v001"
     },
     "issue-84": {
