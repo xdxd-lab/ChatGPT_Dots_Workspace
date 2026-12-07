@@ -5040,7 +5040,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/74",
       "resource_key": "3d_assets/battle_craft/terrain/lava-skylight-vent",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-V02] 十字對衝｜低矮熔岩明窗 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5059,6 +5059,33 @@
           "expires_at": "2026-12-07T12:22:00.141Z",
           "work_branch": "work/issue-74/dot3-issue74-claim-20261207T112200141Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue74-claim-20261207T112200141Z",
+          "at": "2026-12-07T11:23:55.163Z",
+          "late": false,
+          "path": "完工物件/issue-74/v001__Dot-3__20261207T112355Z",
+          "sha": "9e167d1d72e150f95f2fed1f17925f0a988fac728a33c334757f3eed4398ff22",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9e167d1d72e150f95f2fed1f17925f0a988fac728a33c334757f3eed4398ff22/battle_craft/terrain/lava-skylight-vent/standard-poly/lava-skylight-vent__Dot-3__20261207-192200__v01/metadata.md",
+          "note": "6 × 5 × 2.5 m，718／900 三角面；兩側岩緣支撐厚岩棚，熔岩最高點低於棚底至少 0.883 m，射線確認凹窗前方開放。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/43"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue74-claim-20261207T112200141Z",
+        "at": "2026-12-07T11:23:55.163Z",
+        "late": false,
+        "path": "完工物件/issue-74/v001__Dot-3__20261207T112355Z",
+        "sha": "9e167d1d72e150f95f2fed1f17925f0a988fac728a33c334757f3eed4398ff22",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9e167d1d72e150f95f2fed1f17925f0a988fac728a33c334757f3eed4398ff22/battle_craft/terrain/lava-skylight-vent/standard-poly/lava-skylight-vent__Dot-3__20261207-192200__v01/metadata.md",
+        "note": "6 × 5 × 2.5 m，718／900 三角面；兩側岩緣支撐厚岩棚，熔岩最高點低於棚底至少 0.883 m，射線確認凹窗前方開放。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/43",
+        "delivery_version": "v001"
       }
     },
     "issue-75": {
