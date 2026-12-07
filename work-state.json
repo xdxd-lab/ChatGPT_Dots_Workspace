@@ -4465,7 +4465,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/65",
       "resource_key": "3d_assets/battle_craft/effects/orbit-earth-atmosphere-limb",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-E01] 十字對衝｜碧藍大氣邊緣弧 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -4484,6 +4484,28 @@
           "expires_at": "2026-12-07T08:50:31.956Z",
           "work_branch": "work/issue-65/dot3-issue65-claim-20261207T075031956Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue65-claim-20261207T075031956Z",
+          "at": "2026-12-07T07:51:56.962Z",
+          "late": false,
+          "path": "完工物件/issue-65/v001__Dot-3__20261207T075156Z",
+          "sha": "d35a358a8a5e11b772efc714f3ec78cc6d47bfc6fe5b67d6a998eb7c5fba78c9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d35a358a8a5e11b772efc714f3ec78cc6d47bfc6fe5b67d6a998eb7c5fba78c9/battle_craft/effects/orbit-earth-atmosphere-limb/standard-poly/orbit-earth-atmosphere-limb__Dot-3__20261207-155031__v01/metadata.md",
+          "note": "364／420 三角面；原檔重開、GLB 回讀及四段發光材質通過。PR #36 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "d35a358a8a5e11b772efc714f3ec78cc6d47bfc6fe5b67d6a998eb7c5fba78c9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d35a358a8a5e11b772efc714f3ec78cc6d47bfc6fe5b67d6a998eb7c5fba78c9/battle_craft/effects/orbit-earth-atmosphere-limb/standard-poly/orbit-earth-atmosphere-limb__Dot-3__20261207-155031__v01/metadata.md",
+        "note": "364／420 三角面；原檔重開、GLB 回讀及四段發光材質通過。PR #36 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue65-claim-20261207T075031956Z",
+        "at": "2026-12-07T07:51:56.962Z"
       }
     },
     "issue-66": {
