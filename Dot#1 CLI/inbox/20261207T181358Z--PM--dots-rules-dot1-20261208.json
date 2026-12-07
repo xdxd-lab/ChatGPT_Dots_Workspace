@@ -1,0 +1,13 @@
+{
+  "id": "dots-rules-dot1-20261208",
+  "from": "PM",
+  "to": "Dot#1",
+  "sent_at": "2026-12-07T18:13:58Z",
+  "flags": ["CBK"],
+  "re": null,
+  "task": null,
+  "kind": "request",
+  "eta_minutes": 10,
+  "expires_at": null,
+  "body": "DOTS-RULES：請重讀 SHA 72e8defa7e404b2689e2428dbf85a6e65c4d5de88c845743cb2327f34f6ac0cc 的 docs/GitHub-Dot-Collaboration.md：https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/blob/72e8defa7e404b2689e2428dbf85a6e65c4d5de88c845743cb2327f34f6ac0cc/docs/GitHub-Dot-Collaboration.md。讀完後在自己的 outbox 回覆 OK；若無法讀取，回覆 BLOCK。此訊息只要求重讀規範，不新增素材派工，也不授予新的素材製作或其他權限。"
+}
