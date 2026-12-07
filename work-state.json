@@ -5688,7 +5688,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/88",
       "resource_key": "3d_assets/battle_craft/effects/violet-feathered-dust-packet",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-N08] 十字對衝｜下緣紫羽塵層模組 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N08] 十字對衝｜下緣紫羽塵層模組 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue88-claim-20261207T125001444Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T12:50:01.444Z",
+        "expires_at": "2026-12-07T13:50:01.444Z",
+        "work_branch": "work/issue-88/dot3-issue88-claim-20261207T125001444Z"
+      },
+      "claim_history": {
+        "dot3-issue88-claim-20261207T125001444Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue88-claim-20261207T125001444Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T12:50:01.444Z",
+          "expires_at": "2026-12-07T13:50:01.444Z",
+          "work_branch": "work/issue-88/dot3-issue88-claim-20261207T125001444Z"
+        }
+      }
     },
     "issue-89": {
       "checkpoints": [],
