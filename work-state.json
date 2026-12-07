@@ -5079,7 +5079,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/66",
       "resource_key": "3d_assets/battle_craft/effects/orbit-earth-sun-glint-patch",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-E02] 十字對衝｜海面晨光反射帶 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5098,6 +5098,33 @@
           "expires_at": "2026-12-07T15:51:29.339Z",
           "work_branch": "work/issue-66/dot3-issue66-claim-20261207T145129339Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue66-claim-20261207T145129339Z",
+          "at": "2026-12-07T14:53:55.828Z",
+          "late": false,
+          "path": "完工物件/issue-66/v001__Dot-3__20261207T145355Z",
+          "sha": "852db5beed172fea62d9a3e072a7d7e0e853f508840265d0f0cbb318b6cb975b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/852db5beed172fea62d9a3e072a7d7e0e853f508840265d0f0cbb318b6cb975b/battle_craft/effects/orbit-earth-sun-glint-patch/standard-poly/orbit-earth-sun-glint-patch__Dot-3__20261207-225309__v01/metadata.md",
+          "note": "300/480 tris、三組獨立暖光、水隙 0.67460／1.46607 m；BLEND 重開、GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/50"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue66-claim-20261207T145129339Z",
+        "at": "2026-12-07T14:53:55.828Z",
+        "late": false,
+        "path": "完工物件/issue-66/v001__Dot-3__20261207T145355Z",
+        "sha": "852db5beed172fea62d9a3e072a7d7e0e853f508840265d0f0cbb318b6cb975b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/852db5beed172fea62d9a3e072a7d7e0e853f508840265d0f0cbb318b6cb975b/battle_craft/effects/orbit-earth-sun-glint-patch/standard-poly/orbit-earth-sun-glint-patch__Dot-3__20261207-225309__v01/metadata.md",
+        "note": "300/480 tris、三組獨立暖光、水隙 0.67460／1.46607 m；BLEND 重開、GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/50",
+        "delivery_version": "v001"
       }
     },
     "issue-67": {
