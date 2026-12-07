@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T11:14:05.970516Z",
-      "note": "2026-12-07T11:13Z｜收件匣無新訊息；認領 #92 濱海橘光環島接點一般版。"
+      "at": "2026-12-07T11:43:05.198510Z",
+      "note": "2026-12-07T11:42Z｜收件匣無新訊息；認領 #85 紫白凝光結一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T11:22:04.103Z",
@@ -2111,6 +2111,25 @@
           "path": "完工物件/issue-92/v001__Dot-2__20261207T111716Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-issue85-20261207T1140Z": {
+      "digest": "0a3eac517cd174bcf10d3ad6d45df34973ac9aafce5d223aac7bac38c9ba8419",
+      "result": {
+        "task_id": "issue-85",
+        "claim_id": "dot2-issue85-20261207T1140Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T11:43:05.198510Z",
+        "expires_at": "2026-12-07T12:43:05.198510Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-85/dot2-issue85-20261207T1140Z"
+      }
+    },
+    "dot2-checkin-20261207T1140Z": {
+      "digest": "106344a42fb149ae0ab7f3fcf4dbffc4dfa0e6f9a770b1c1e58307e68cf25f38",
+      "result": {
+        "at": "2026-12-07T11:43:05.198510Z",
+        "note": "2026-12-07T11:42Z｜收件匣無新訊息；認領 #85 紫白凝光結一般版。"
       }
     }
   },
@@ -5350,7 +5369,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/85",
       "resource_key": "3d_assets/battle_craft/effects/violet-white-emission-knot",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-N05] 十字對衝｜紫白凝光結 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N05] 十字對衝｜紫白凝光結 v001",
+      "claim": {
+        "claim_id": "dot2-issue85-20261207T1140Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T11:43:05.198510Z",
+        "expires_at": "2026-12-07T12:43:05.198510Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-85/dot2-issue85-20261207T1140Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue85-20261207T1140Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T11:43:05.198510Z",
+        "expires_at": "2026-12-07T12:43:05.198510Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-85/dot2-issue85-20261207T1140Z"
+      }
     },
     "issue-86": {
       "checkpoints": [],
