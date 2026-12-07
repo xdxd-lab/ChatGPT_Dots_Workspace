@@ -5499,7 +5499,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/94",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-revetment-module",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-C06] 十字對衝｜濱水折線護岸模組 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C06] 十字對衝｜濱水折線護岸模組 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue94-claim-20261207T105001129Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T10:50:01.129Z",
+        "expires_at": "2026-12-07T11:50:01.129Z",
+        "work_branch": "work/issue-94/dot3-issue94-claim-20261207T105001129Z"
+      },
+      "claim_history": {
+        "dot3-issue94-claim-20261207T105001129Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue94-claim-20261207T105001129Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T10:50:01.129Z",
+          "expires_at": "2026-12-07T11:50:01.129Z",
+          "work_branch": "work/issue-94/dot3-issue94-claim-20261207T105001129Z"
+        }
+      }
     },
     "issue-95": {
       "checkpoints": [],
