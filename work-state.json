@@ -4411,6 +4411,294 @@
       "resource_key": "battle_craft/research/benchmarks/bc-frame-gap-ledger",
       "status": "closed",
       "title": "[工作單][待領][P1][BC-B01] 十字對衝｜長幀漏算與給礦 CLI 對照 v001"
+    },
+    "issue-65": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:33:49Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/65",
+      "resource_key": "3d_assets/battle_craft/effects/orbit-earth-atmosphere-limb",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E01] 十字對衝｜碧藍大氣邊緣弧 v001"
+    },
+    "issue-66": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:04Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/66",
+      "resource_key": "3d_assets/battle_craft/effects/orbit-earth-sun-glint-patch",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E02] 十字對衝｜海面晨光反射帶 v001"
+    },
+    "issue-67": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:05Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/67",
+      "resource_key": "3d_assets/battle_craft/effects/orbit-earth-cyclone-cloud",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E03] 十字對衝｜海上旋雲 v001"
+    },
+    "issue-68": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:06Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/68",
+      "resource_key": "3d_assets/battle_craft/effects/orbit-earth-stratocumulus-shelf",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E04] 十字對衝｜曙光側層積雲段 v001"
+    },
+    "issue-69": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:06Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/69",
+      "resource_key": "3d_assets/battle_craft/terrain/orbit-earth-snowline-ridge",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E05] 十字對衝｜海岸雪線山脊 v001"
+    },
+    "issue-70": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:07Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/70",
+      "resource_key": "3d_assets/battle_craft/terrain/orbit-earth-double-bay-peninsula",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E06] 十字對衝｜半島雙灣地形 v001"
+    },
+    "issue-71": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:08Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/71",
+      "resource_key": "3d_assets/battle_craft/effects/orbit-earth-coastal-night-grid",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E07] 十字對衝｜濱海夜燈地表網 v001"
+    },
+    "issue-72": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:09Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/72",
+      "resource_key": "3d_assets/battle_craft/terrain/orbit-earth-offshore-islet-chain",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E08] 十字對衝｜外海低礁島鏈 v001"
+    },
+    "issue-73": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:10Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/73",
+      "resource_key": "3d_assets/battle_craft/terrain/basalt-breached-caldera",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V01] 十字對衝｜環形破口火山口 v001"
+    },
+    "issue-74": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:11Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/74",
+      "resource_key": "3d_assets/battle_craft/terrain/lava-skylight-vent",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V02] 十字對衝｜低矮熔岩明窗 v001"
+    },
+    "issue-75": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:12Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/75",
+      "resource_key": "3d_assets/battle_craft/terrain/lava-meander-channel",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V03] 十字對衝｜S 型凹槽熔岩河段 v001"
+    },
+    "issue-76": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:13Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/76",
+      "resource_key": "3d_assets/battle_craft/terrain/basalt-y-fissure-insert",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V04] 十字對衝｜分叉熱裂縫嵌片 v001"
+    },
+    "issue-77": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:13Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/77",
+      "resource_key": "3d_assets/battle_craft/terrain/volcanic-sawtooth-ridge",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V05] 十字對衝｜鋸齒玄武岩山脊 v001"
+    },
+    "issue-78": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:14Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/78",
+      "resource_key": "3d_assets/battle_craft/terrain/tilted-basalt-fault-scarp",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V06] 十字對衝｜斜切板狀岩崖 v001"
+    },
+    "issue-79": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:15Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/79",
+      "resource_key": "3d_assets/battle_craft/effects/volcanic-ash-haze-bank",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V07] 十字對衝｜低空灰霧片組 v001"
+    },
+    "issue-80": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:16Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/80",
+      "resource_key": "3d_assets/battle_craft/terrain/lava-crust-raft-cluster",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V08] 十字對衝｜玄武熔殼浮板組 v001"
+    },
+    "issue-81": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:17Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/81",
+      "resource_key": "3d_assets/battle_craft/effects/ice-blue-star-glint",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N01] 十字對衝｜冰藍十字星光標 v001"
+    },
+    "issue-82": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:18Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/82",
+      "resource_key": "3d_assets/battle_craft/effects/sparse-star-parallax-cluster",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N02] 十字對衝｜疏星視差點群 v001"
+    },
+    "issue-83": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:19Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/83",
+      "resource_key": "3d_assets/battle_craft/effects/indigo-forked-nebula-filament",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N03] 十字對衝｜靛藍分叉雲絲 v001"
+    },
+    "issue-84": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:20Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/84",
+      "resource_key": "3d_assets/battle_craft/effects/cyan-nebula-saddle-ridge",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N04] 十字對衝｜青藍星雲脊橋 v001"
+    },
+    "issue-85": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:20Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/85",
+      "resource_key": "3d_assets/battle_craft/effects/violet-white-emission-knot",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N05] 十字對衝｜紫白凝光結 v001"
+    },
+    "issue-86": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:21Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/86",
+      "resource_key": "3d_assets/battle_craft/effects/dark-dust-occlusion-tongue",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N06] 十字對衝｜暗塵遮光舌 v001"
+    },
+    "issue-87": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:22Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/87",
+      "resource_key": "3d_assets/battle_craft/effects/lavender-open-nebula-crown",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N07] 十字對衝｜淡紫缺口雲冠 v001"
+    },
+    "issue-88": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:23Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/88",
+      "resource_key": "3d_assets/battle_craft/effects/violet-feathered-dust-packet",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-N08] 十字對衝｜下緣紫羽塵層模組 v001"
+    },
+    "issue-89": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:24Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/89",
+      "resource_key": "3d_assets/battle_craft/structures/orbital-city-civic-spire",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C01] 十字對衝｜環城中樞尖塔 v001"
+    },
+    "issue-90": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:25Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/90",
+      "resource_key": "3d_assets/battle_craft/structures/orbital-city-ring-road-arc",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C02] 十字對衝｜45° 環城發光道路模組 v001"
+    },
+    "issue-91": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:25Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/91",
+      "resource_key": "3d_assets/battle_craft/structures/orbital-city-causeway-pylon",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C03] 十字對衝｜跨灣纜索橋塔節段 v001"
+    },
+    "issue-92": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:27Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/92",
+      "resource_key": "3d_assets/battle_craft/structures/orbital-city-shore-roundabout",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C04] 十字對衝｜濱海橘光環島接點 v001"
+    },
+    "issue-93": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:27Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/93",
+      "resource_key": "3d_assets/battle_craft/structures/orbital-city-blueblock",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C05] 十字對衝｜冷藍階梯街廓 v001"
+    },
+    "issue-94": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:28Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/94",
+      "resource_key": "3d_assets/battle_craft/structures/orbital-city-revetment-module",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C06] 十字對衝｜濱水折線護岸模組 v001"
+    },
+    "issue-95": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:29Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/95",
+      "resource_key": "3d_assets/battle_craft/structures/orbital-city-harbor-service-islet",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C07] 十字對衝｜港灣獨立維修島平台 v001"
+    },
+    "issue-96": {
+      "checkpoints": [],
+      "created_at": "2026-12-07T07:34:30Z",
+      "created_by": "Dot#3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/96",
+      "resource_key": "3d_assets/battle_craft/structures/orbital-city-roof-fin-bank",
+      "status": "open",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C08] 十字對衝｜屋頂冷卻翼片陣列 v001"
     }
   }
 }
