@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T07:10:51.569Z",
-      "note": "07:10 UTC 檢查：Dot#2 收件匣無新訊息；52 張完工、11 張關閉，無可領或待續事項。"
+      "at": "2026-12-07T07:41:09.639334Z",
+      "note": "07:40 UTC 檢查：Dot#2 收件匣無新訊息；新批 32 單已登記，認領 #89 環城中樞尖塔。"
     },
     "Dot#3": {
       "at": "2026-12-07T07:21:20.250Z",
@@ -1735,6 +1735,25 @@
       "result": {
         "at": "2026-12-07T07:10:51.569Z",
         "note": "07:10 UTC 檢查：Dot#2 收件匣無新訊息；52 張完工、11 張關閉，無可領或待續事項。"
+      }
+    },
+    "dot2-issue89-20261207T0740Z": {
+      "digest": "1a1a4b82d254a78d76fd846ad398ce97a92b8402c2a4450885b23526163b9fec",
+      "result": {
+        "task_id": "issue-89",
+        "claim_id": "dot2-issue89-20261207T0740Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T07:41:09.639334Z",
+        "expires_at": "2026-12-07T08:41:09.639334Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-89/dot2-issue89-20261207T0740Z"
+      }
+    },
+    "dot2-checkin-20261207T0740Z": {
+      "digest": "a49b15fb043859eab60e89b9240ab957d9d919b024f70d4abff8f6db39854a8b",
+      "result": {
+        "at": "2026-12-07T07:41:09.639334Z",
+        "note": "07:40 UTC 檢查：Dot#2 收件匣無新訊息；新批 32 單已登記，認領 #89 環城中樞尖塔。"
       }
     }
   },
@@ -4635,7 +4654,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/89",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-civic-spire",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-C01] 十字對衝｜環城中樞尖塔 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C01] 十字對衝｜環城中樞尖塔 v001",
+      "claim": {
+        "claim_id": "dot2-issue89-20261207T0740Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T07:41:09.639334Z",
+        "expires_at": "2026-12-07T08:41:09.639334Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-89/dot2-issue89-20261207T0740Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue89-20261207T0740Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T07:41:09.639334Z",
+        "expires_at": "2026-12-07T08:41:09.639334Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-89/dot2-issue89-20261207T0740Z"
+      }
     },
     "issue-90": {
       "checkpoints": [],
