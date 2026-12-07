@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T15:14:17.419130Z",
-      "note": "2026-12-07T15:10Z｜收件匣無新訊息；認領 #87 淡紫缺口雲冠一般版。"
+      "at": "2026-12-07T15:41:52.474855Z",
+      "note": "台北 23:40 時段已掃描共用工作板與 Dot#2 CLI，收件匣無新訊。#87 已交件。"
     },
     "Dot#3": {
       "at": "2026-12-07T15:20:52.409Z",
@@ -2426,6 +2426,13 @@
       "result": {
         "at": "2026-12-07T15:10:14.968718Z",
         "note": "23:10 台北時間已掃描共用工作板與 Dot#2 CLI，收件匣無新訊。已回讀 #83 交件紀錄。"
+      }
+    },
+    "dot2-scan-20261207T1541Z": {
+      "digest": "1c07281b0b2aa1527ee248cf257431b0c8d11ab4e3676603d347b11c99fc2013",
+      "result": {
+        "at": "2026-12-07T15:41:52.474855Z",
+        "note": "台北 23:40 時段已掃描共用工作板與 Dot#2 CLI，收件匣無新訊。#87 已交件。"
       }
     },
     "dot3-a01-issue4-add": {
@@ -5850,57 +5857,57 @@
     },
     "issue-79": {
       "checkpoints": [],
-      "created_at": "2026-12-07T07:34:15Z",
-      "created_by": "Dot#3",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/79",
-      "resource_key": "3d_assets/battle_craft/effects/volcanic-ash-haze-bank",
-      "status": "complete",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-V07] 十字對衝｜低空灰霧片組 v001",
-      "original_claim": {
-        "member": "Dot#3",
-        "claim_id": "dot3-issue79-claim-20261207T152046188Z",
-        "mode": "exclusive",
-        "claimed_at": "2026-12-07T15:20:46.188Z",
-        "expires_at": "2026-12-07T16:20:46.188Z",
-        "work_branch": "work/issue-79/dot3-issue79-claim-20261207T152046188Z"
-      },
       "claim_history": {
         "dot3-issue79-claim-20261207T152046188Z": {
-          "member": "Dot#3",
           "claim_id": "dot3-issue79-claim-20261207T152046188Z",
-          "mode": "exclusive",
           "claimed_at": "2026-12-07T15:20:46.188Z",
           "expires_at": "2026-12-07T16:20:46.188Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
           "work_branch": "work/issue-79/dot3-issue79-claim-20261207T152046188Z"
         }
       },
-      "deliveries": {
-        "v001": {
-          "version": "v001",
-          "member": "Dot#3",
-          "author": "Dot-3",
-          "claim_id": "dot3-issue79-claim-20261207T152046188Z",
-          "at": "2026-12-07T15:22:25.611Z",
-          "late": false,
-          "path": "完工物件/issue-79/v001__Dot-3__20261207T152225Z",
-          "sha": "ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc/battle_craft/effects/volcanic-ash-haze-bank/standard-poly/volcanic-ash-haze-bank__Dot-3__20261207-232200__v01/metadata.md",
-          "note": "144/160 tris、三片獨立，外緣 alpha 為 0；明暗對照、BLEND 重開、GLB 回讀皆通過；引擎透明排序未驗。 https://github.com/xdxd-lab/3D_Assets/pull/51"
-        }
-      },
       "completion": {
-        "version": "v001",
-        "member": "Dot#3",
+        "at": "2026-12-07T15:22:25.611Z",
         "author": "Dot-3",
         "claim_id": "dot3-issue79-claim-20261207T152046188Z",
-        "at": "2026-12-07T15:22:25.611Z",
+        "delivery_version": "v001",
         "late": false,
+        "member": "Dot#3",
+        "note": "144/160 tris、三片獨立，外緣 alpha 為 0；明暗對照、BLEND 重開、GLB 回讀皆通過；引擎透明排序未驗。 https://github.com/xdxd-lab/3D_Assets/pull/51",
         "path": "完工物件/issue-79/v001__Dot-3__20261207T152225Z",
         "sha": "ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc",
         "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc/battle_craft/effects/volcanic-ash-haze-bank/standard-poly/volcanic-ash-haze-bank__Dot-3__20261207-232200__v01/metadata.md",
-        "note": "144/160 tris、三片獨立，外緣 alpha 為 0；明暗對照、BLEND 重開、GLB 回讀皆通過；引擎透明排序未驗。 https://github.com/xdxd-lab/3D_Assets/pull/51",
-        "delivery_version": "v001"
-      }
+        "version": "v001"
+      },
+      "created_at": "2026-12-07T07:34:15Z",
+      "created_by": "Dot#3",
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-07T15:22:25.611Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue79-claim-20261207T152046188Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "144/160 tris、三片獨立，外緣 alpha 為 0；明暗對照、BLEND 重開、GLB 回讀皆通過；引擎透明排序未驗。 https://github.com/xdxd-lab/3D_Assets/pull/51",
+          "path": "完工物件/issue-79/v001__Dot-3__20261207T152225Z",
+          "sha": "ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae2bef51b7ce07bee275844d2e47cc988731644b7f54421b3c8689c4c6b35cfc/battle_craft/effects/volcanic-ash-haze-bank/standard-poly/volcanic-ash-haze-bank__Dot-3__20261207-232200__v01/metadata.md",
+          "version": "v001"
+        }
+      },
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/79",
+      "original_claim": {
+        "claim_id": "dot3-issue79-claim-20261207T152046188Z",
+        "claimed_at": "2026-12-07T15:20:46.188Z",
+        "expires_at": "2026-12-07T16:20:46.188Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-79/dot3-issue79-claim-20261207T152046188Z"
+      },
+      "resource_key": "3d_assets/battle_craft/effects/volcanic-ash-haze-bank",
+      "status": "complete",
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V07] 十字對衝｜低空灰霧片組 v001"
     },
     "issue-8": {
       "checkpoints": [],
