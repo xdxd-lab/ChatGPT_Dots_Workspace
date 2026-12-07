@@ -5165,7 +5165,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/96",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-roof-fin-bank",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-C08] 十字對衝｜屋頂冷卻翼片陣列 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5184,6 +5184,28 @@
           "expires_at": "2026-12-07T10:20:01.541Z",
           "work_branch": "work/issue-96/dot3-issue96-claim-20261207T092001541Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue96-claim-20261207T092001541Z",
+          "at": "2026-12-07T09:21:31.202Z",
+          "late": false,
+          "path": "完工物件/issue-96/v001__Dot-3__20261207T092131Z",
+          "sha": "060ce1360fb9ee29c527145666765790ec14c43cbedc5595889f6bc1460405d1",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/060ce1360fb9ee29c527145666765790ec14c43cbedc5595889f6bc1460405d1/battle_craft/structures/orbital-city-roof-fin-bank/standard-poly/orbital-city-roof-fin-bank__Dot-3__20261207-172001__v01/metadata.md",
+          "note": "304／380 三角面；原檔重開、GLB 回讀、六翼片等距及接軌驗證通過。PR #39 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "060ce1360fb9ee29c527145666765790ec14c43cbedc5595889f6bc1460405d1",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/060ce1360fb9ee29c527145666765790ec14c43cbedc5595889f6bc1460405d1/battle_craft/structures/orbital-city-roof-fin-bank/standard-poly/orbital-city-roof-fin-bank__Dot-3__20261207-172001__v01/metadata.md",
+        "note": "304／380 三角面；原檔重開、GLB 回讀、六翼片等距及接軌驗證通過。PR #39 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue96-claim-20261207T092001541Z",
+        "at": "2026-12-07T09:21:31.202Z"
       }
     }
   }
