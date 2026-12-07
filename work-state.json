@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T07:41:09.639334Z",
-      "note": "07:40 UTC 檢查：Dot#2 收件匣無新訊息；新批 32 單已登記，認領 #89 環城中樞尖塔。"
+      "at": "2026-12-07T08:11:25.283332Z",
+      "note": "08:10 UTC 檢查：Dot#2 收件匣無新訊息；認領 #77 鋸齒玄武岩山脊。"
     },
     "Dot#3": {
       "at": "2026-12-07T07:50:37.683Z",
@@ -1782,6 +1782,25 @@
           "path": "完工物件/issue-89/v001__Dot-2__20261207T074444Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-issue77-20261207T0810Z": {
+      "digest": "25aabaf82b9a2972ad3cc068224f232bd6cbdecee49517de0da4003c4b5f879b",
+      "result": {
+        "task_id": "issue-77",
+        "claim_id": "dot2-issue77-20261207T0810Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T08:11:25.283332Z",
+        "expires_at": "2026-12-07T09:11:25.283332Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-77/dot2-issue77-20261207T0810Z"
+      }
+    },
+    "dot2-checkin-20261207T0810Z": {
+      "digest": "55de509b4246ee8e7f0529c4df5ee6aedbaa26d863160728c2676015dcdb933c",
+      "result": {
+        "at": "2026-12-07T08:11:25.283332Z",
+        "note": "08:10 UTC 檢查：Dot#2 收件匣無新訊息；認領 #77 鋸齒玄武岩山脊。"
       }
     }
   },
@@ -4614,7 +4633,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/77",
       "resource_key": "3d_assets/battle_craft/terrain/volcanic-sawtooth-ridge",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-V05] 十字對衝｜鋸齒玄武岩山脊 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V05] 十字對衝｜鋸齒玄武岩山脊 v001",
+      "claim": {
+        "claim_id": "dot2-issue77-20261207T0810Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T08:11:25.283332Z",
+        "expires_at": "2026-12-07T09:11:25.283332Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-77/dot2-issue77-20261207T0810Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue77-20261207T0810Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T08:11:25.283332Z",
+        "expires_at": "2026-12-07T09:11:25.283332Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-77/dot2-issue77-20261207T0810Z"
+      }
     },
     "issue-78": {
       "checkpoints": [],
