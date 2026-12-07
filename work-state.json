@@ -3233,7 +3233,7 @@
       "created_by": "Dot#3",
       "description": "See https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/50",
       "resource_key": "3d_assets/plush_rescue/props/workshop-courier-boot",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A03-21] 布偶救援隊｜快遞員繫帶短靴 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -3252,6 +3252,28 @@
           "expires_at": "2026-12-07T02:21:22.259Z",
           "work_branch": "work/issue-50/dot3-issue50-claim-20261207T012122259Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue50-claim-20261207T012122259Z",
+          "at": "2026-12-07T01:22:50.856Z",
+          "late": false,
+          "path": "完工物件/issue-50/v001__Dot-3__20261207T012250Z",
+          "sha": "1567eabba100199e5f0d3dfc157bd394123d51c9167435352b9ef342a20828f6",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/1567eabba100199e5f0d3dfc157bd394123d51c9167435352b9ef342a20828f6/plush_rescue/props/workshop-courier-boot/standard-poly/workshop-courier-boot__Dot-3__20261207-092122__v01/metadata.md",
+          "note": "544／780 三角面；原檔重開、GLB 回讀、鞋口深度與鞋帶交叉驗證通過。PR #33 待審，引擎未驗。"
+        }
+      },
+      "completion": {
+        "sha": "1567eabba100199e5f0d3dfc157bd394123d51c9167435352b9ef342a20828f6",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/1567eabba100199e5f0d3dfc157bd394123d51c9167435352b9ef342a20828f6/plush_rescue/props/workshop-courier-boot/standard-poly/workshop-courier-boot__Dot-3__20261207-092122__v01/metadata.md",
+        "note": "544／780 三角面；原檔重開、GLB 回讀、鞋口深度與鞋帶交叉驗證通過。PR #33 待審，引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue50-claim-20261207T012122259Z",
+        "at": "2026-12-07T01:22:50.856Z"
       }
     },
     "issue-51": {
