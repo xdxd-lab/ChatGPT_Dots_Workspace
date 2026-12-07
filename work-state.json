@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T13:43:29.816711Z",
-      "note": "2026-12-07T13:40Z｜收件匣無新訊息；認領 #84 青藍星雲脊橋一般版。"
+      "at": "2026-12-07T14:15:04.951098Z",
+      "note": "2026-12-07T14:10Z｜收件匣無新訊息；認領 #78 斜切板狀岩崖一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T13:51:06.064Z",
@@ -2346,6 +2346,25 @@
           "path": "完工物件/issue-84/v001__Dot-2__20261207T134645Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261207T1410Z": {
+      "digest": "fa1384153c6c205dfe6dda96e47c5c01d7ff2b131bd55620a72f80aa5dcf5790",
+      "result": {
+        "at": "2026-12-07T14:15:04.951098Z",
+        "note": "2026-12-07T14:10Z｜收件匣無新訊息；認領 #78 斜切板狀岩崖一般版。"
+      }
+    },
+    "dot2-issue78-20261207T1410Z": {
+      "digest": "597c19dfa0a1f2466b6dd7c68a186729b15ff25a756bb653bfad62960b103fa9",
+      "result": {
+        "task_id": "issue-78",
+        "claim_id": "dot2-issue78-20261207T1410Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T14:15:04.951098Z",
+        "expires_at": "2026-12-07T15:15:04.951098Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-78/dot2-issue78-20261207T1410Z"
       }
     }
   },
@@ -5612,7 +5631,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/78",
       "resource_key": "3d_assets/battle_craft/terrain/tilted-basalt-fault-scarp",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-V06] 十字對衝｜斜切板狀岩崖 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V06] 十字對衝｜斜切板狀岩崖 v001",
+      "claim": {
+        "claim_id": "dot2-issue78-20261207T1410Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T14:15:04.951098Z",
+        "expires_at": "2026-12-07T15:15:04.951098Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-78/dot2-issue78-20261207T1410Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue78-20261207T1410Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T14:15:04.951098Z",
+        "expires_at": "2026-12-07T15:15:04.951098Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-78/dot2-issue78-20261207T1410Z"
+      }
     },
     "issue-79": {
       "checkpoints": [],
