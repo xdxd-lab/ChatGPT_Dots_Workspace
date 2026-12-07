@@ -2084,6 +2084,34 @@
         "at": "2026-12-07T11:14:05.970516Z",
         "note": "2026-12-07T11:13Z｜收件匣無新訊息；認領 #92 濱海橘光環島接點一般版。"
       }
+    },
+    "dot2-complete92-20261207T1110Z": {
+      "digest": "15c45dcbd04195e1bceb558b664d1b103031f3424c2c0a278005b11ff0989d71",
+      "result": {
+        "task_id": "issue-92",
+        "claim_id": "dot2-issue92-20261207T1110Z",
+        "artifact": {
+          "sha": "c8058a1412b876d73530a0ec5b75c8ebcd294a699e29412e876a8ba4409a10b8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c8058a1412b876d73530a0ec5b75c8ebcd294a699e29412e876a8ba4409a10b8/battle_craft/structures/orbital-city-shore-roundabout/standard-poly/orbital-city-shore-roundabout__Dot-2__20261207-191445__v01/metadata.md",
+          "note": "一般版 432 三角面，54×54 m，四個同規格的 12 m 接口；中央島、燈帶和標線可辨。Blender 原檔重開與 GLB 回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue92-20261207T1110Z",
+          "at": "2026-12-07T11:17:16.878473Z"
+        },
+        "delivery": {
+          "sha": "c8058a1412b876d73530a0ec5b75c8ebcd294a699e29412e876a8ba4409a10b8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c8058a1412b876d73530a0ec5b75c8ebcd294a699e29412e876a8ba4409a10b8/battle_craft/structures/orbital-city-shore-roundabout/standard-poly/orbital-city-shore-roundabout__Dot-2__20261207-191445__v01/metadata.md",
+          "note": "一般版 432 三角面，54×54 m，四個同規格的 12 m 接口；中央島、燈帶和標線可辨。Blender 原檔重開與 GLB 回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue92-20261207T1110Z",
+          "at": "2026-12-07T11:17:16.878473Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-92/v001__Dot-2__20261207T111716Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -5499,16 +5527,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/92",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-shore-roundabout",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-C04] 十字對衝｜濱海橘光環島接點 v001",
-      "claim": {
-        "claim_id": "dot2-issue92-20261207T1110Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T11:14:05.970516Z",
-        "expires_at": "2026-12-07T12:14:05.970516Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-92/dot2-issue92-20261207T1110Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue92-20261207T1110Z",
         "member": "Dot#2",
@@ -5516,6 +5536,38 @@
         "expires_at": "2026-12-07T12:14:05.970516Z",
         "mode": "exclusive",
         "work_branch": "work/issue-92/dot2-issue92-20261207T1110Z"
+      },
+      "deliveries": [
+        {
+          "sha": "c8058a1412b876d73530a0ec5b75c8ebcd294a699e29412e876a8ba4409a10b8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c8058a1412b876d73530a0ec5b75c8ebcd294a699e29412e876a8ba4409a10b8/battle_craft/structures/orbital-city-shore-roundabout/standard-poly/orbital-city-shore-roundabout__Dot-2__20261207-191445__v01/metadata.md",
+          "note": "一般版 432 三角面，54×54 m，四個同規格的 12 m 接口；中央島、燈帶和標線可辨。Blender 原檔重開與 GLB 回讀通過，未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue92-20261207T1110Z",
+          "at": "2026-12-07T11:17:16.878473Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-92/v001__Dot-2__20261207T111716Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue92-20261207T1110Z": {
+          "claim_id": "dot2-issue92-20261207T1110Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T11:14:05.970516Z",
+          "expires_at": "2026-12-07T12:14:05.970516Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-92/dot2-issue92-20261207T1110Z"
+        }
+      },
+      "completion": {
+        "sha": "c8058a1412b876d73530a0ec5b75c8ebcd294a699e29412e876a8ba4409a10b8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c8058a1412b876d73530a0ec5b75c8ebcd294a699e29412e876a8ba4409a10b8/battle_craft/structures/orbital-city-shore-roundabout/standard-poly/orbital-city-shore-roundabout__Dot-2__20261207-191445__v01/metadata.md",
+        "note": "一般版 432 三角面，54×54 m，四個同規格的 12 m 接口；中央島、燈帶和標線可辨。Blender 原檔重開與 GLB 回讀通過，未進遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue92-20261207T1110Z",
+        "at": "2026-12-07T11:17:16.878473Z"
       }
     },
     "issue-93": {
