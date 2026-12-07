@@ -5098,7 +5098,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/82",
       "resource_key": "3d_assets/battle_craft/effects/sparse-star-parallax-cluster",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N02] 十字對衝｜疏星視差點群 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5117,6 +5117,33 @@
           "expires_at": "2026-12-07T11:20:09.668Z",
           "work_branch": "work/issue-82/dot3-issue82-claim-20261207T102009668Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue82-claim-20261207T102009668Z",
+          "at": "2026-12-07T10:22:08.238Z",
+          "late": false,
+          "path": "完工物件/issue-82/v001__Dot-3__20261207T102208Z",
+          "sha": "b7e17c5beca3f0fb28b0eb87fa2021e355386dbf9d9131d52fc877fbc93616f6",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7e17c5beca3f0fb28b0eb87fa2021e355386dbf9d9131d52fc877fbc93616f6/battle_craft/effects/sparse-star-parallax-cluster/standard-poly/sparse-star-parallax-cluster__Dot-3__20261207-182009__v01/metadata.md",
+          "note": "雙層各 11 顆、三種大小；8 × 2.4 × 6 m，176／480 三角面，從 −15° 到 +15°，兩層相對位移改變 85.4 px（720 px 正交取景）。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/41"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue82-claim-20261207T102009668Z",
+        "at": "2026-12-07T10:22:08.238Z",
+        "late": false,
+        "path": "完工物件/issue-82/v001__Dot-3__20261207T102208Z",
+        "sha": "b7e17c5beca3f0fb28b0eb87fa2021e355386dbf9d9131d52fc877fbc93616f6",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b7e17c5beca3f0fb28b0eb87fa2021e355386dbf9d9131d52fc877fbc93616f6/battle_craft/effects/sparse-star-parallax-cluster/standard-poly/sparse-star-parallax-cluster__Dot-3__20261207-182009__v01/metadata.md",
+        "note": "雙層各 11 顆、三種大小；8 × 2.4 × 6 m，176／480 三角面，從 −15° 到 +15°，兩層相對位移改變 85.4 px（720 px 正交取景）。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/41",
+        "delivery_version": "v001"
       }
     },
     "issue-83": {
