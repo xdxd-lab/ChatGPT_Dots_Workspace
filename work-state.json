@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T10:11:23.550505Z",
-      "note": "2026-12-07T10:11Z｜收件匣無新訊息；認領 #73 環形破口火山口一般版。"
+      "at": "2026-12-07T10:42:25.284382Z",
+      "note": "2026-12-07T10:42Z｜收件匣無新訊息；認領 #75 S 型凹槽熔岩河段一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T10:20:13.259Z",
@@ -2017,6 +2017,25 @@
           "path": "完工物件/issue-73/v001__Dot-2__20261207T101525Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-issue75-20261207T1040Z": {
+      "digest": "865a92e57a1e62ee6c01986490263b45102e14dfc19995d119743af0adc5480b",
+      "result": {
+        "task_id": "issue-75",
+        "claim_id": "dot2-issue75-20261207T1040Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T10:42:25.284382Z",
+        "expires_at": "2026-12-07T11:42:25.284382Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-75/dot2-issue75-20261207T1040Z"
+      }
+    },
+    "dot2-checkin-20261207T1040Z": {
+      "digest": "d25cfbdbadd54c690ec9f06b3ff4d6a053d4a691572ae47b0fc150fa68f871bd",
+      "result": {
+        "at": "2026-12-07T10:42:25.284382Z",
+        "note": "2026-12-07T10:42Z｜收件匣無新訊息；認領 #75 S 型凹槽熔岩河段一般版。"
       }
     }
   },
@@ -4956,7 +4975,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/75",
       "resource_key": "3d_assets/battle_craft/terrain/lava-meander-channel",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-V03] 十字對衝｜S 型凹槽熔岩河段 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V03] 十字對衝｜S 型凹槽熔岩河段 v001",
+      "claim": {
+        "claim_id": "dot2-issue75-20261207T1040Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T10:42:25.284382Z",
+        "expires_at": "2026-12-07T11:42:25.284382Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-75/dot2-issue75-20261207T1040Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue75-20261207T1040Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T10:42:25.284382Z",
+        "expires_at": "2026-12-07T11:42:25.284382Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-75/dot2-issue75-20261207T1040Z"
+      }
     },
     "issue-76": {
       "checkpoints": [],
