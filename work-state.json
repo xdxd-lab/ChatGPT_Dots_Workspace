@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T12:45:55.352304Z",
-      "note": "2026-12-07T12:40Z｜收件匣無新訊息；認領 #95 港灣獨立維修島平台一般版。"
+      "at": "2026-12-07T13:10:00.419090Z",
+      "note": "2026-12-07T13:10Z｜收件匣無新訊息；認領 #76 分叉熱裂縫嵌片一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T12:50:05.728Z",
@@ -2252,6 +2252,25 @@
           "path": "完工物件/issue-95/v001__Dot-2__20261207T124900Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261207T1310Z": {
+      "digest": "672892d359270ddbf6e9a4825ce763df7b352c438c3f033aad3aa6c0a2f06536",
+      "result": {
+        "at": "2026-12-07T13:10:00.419090Z",
+        "note": "2026-12-07T13:10Z｜收件匣無新訊息；認領 #76 分叉熱裂縫嵌片一般版。"
+      }
+    },
+    "dot2-issue76-20261207T1310Z": {
+      "digest": "1d52f358ba91d7413dd07a4d8c6f5651826fa11218606cc01f63f0046c1b456d",
+      "result": {
+        "task_id": "issue-76",
+        "claim_id": "dot2-issue76-20261207T1310Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T13:10:00.419090Z",
+        "expires_at": "2026-12-07T14:10:00.419090Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-76/dot2-issue76-20261207T1310Z"
       }
     }
   },
@@ -5330,7 +5349,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/76",
       "resource_key": "3d_assets/battle_craft/terrain/basalt-y-fissure-insert",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-V04] 十字對衝｜分叉熱裂縫嵌片 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-V04] 十字對衝｜分叉熱裂縫嵌片 v001",
+      "claim": {
+        "claim_id": "dot2-issue76-20261207T1310Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T13:10:00.419090Z",
+        "expires_at": "2026-12-07T14:10:00.419090Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-76/dot2-issue76-20261207T1310Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue76-20261207T1310Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T13:10:00.419090Z",
+        "expires_at": "2026-12-07T14:10:00.419090Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-76/dot2-issue76-20261207T1310Z"
+      }
     },
     "issue-77": {
       "checkpoints": [],
