@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T09:11:03.442182Z",
-      "note": "2026-12-07T09:10Z｜收件匣無新訊息；認領 #67 海上旋雲一般版。"
+      "at": "2026-12-07T09:40:10.855527Z",
+      "note": "2026-12-07T09:40Z｜收件匣無新訊息；認領 #91 跨灣纜索橋塔節段一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T09:20:05.717Z",
@@ -1923,6 +1923,25 @@
           "path": "完工物件/issue-67/v001__Dot-2__20261207T091440Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-issue91-20261207T0940Z": {
+      "digest": "667b521d9d9bb98654dbf948b1d4336f9a86d50b5bc5aa6cd5b30b7d8f8217a6",
+      "result": {
+        "task_id": "issue-91",
+        "claim_id": "dot2-issue91-20261207T0940Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T09:40:10.855527Z",
+        "expires_at": "2026-12-07T10:40:10.855527Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-91/dot2-issue91-20261207T0940Z"
+      }
+    },
+    "dot2-checkin-20261207T0940Z": {
+      "digest": "2b74bf970e3a23171001acd070bd86c9a3f7b6eb72827cf3b0d14bd97cdf2c51",
+      "result": {
+        "at": "2026-12-07T09:40:10.855527Z",
+        "note": "2026-12-07T09:40Z｜收件匣無新訊息；認領 #91 跨灣纜索橋塔節段一般版。"
       }
     }
   },
@@ -5121,7 +5140,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/91",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-causeway-pylon",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-C03] 十字對衝｜跨灣纜索橋塔節段 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C03] 十字對衝｜跨灣纜索橋塔節段 v001",
+      "claim": {
+        "claim_id": "dot2-issue91-20261207T0940Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T09:40:10.855527Z",
+        "expires_at": "2026-12-07T10:40:10.855527Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-91/dot2-issue91-20261207T0940Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue91-20261207T0940Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T09:40:10.855527Z",
+        "expires_at": "2026-12-07T10:40:10.855527Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-91/dot2-issue91-20261207T0940Z"
+      }
     },
     "issue-92": {
       "checkpoints": [],
