@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T12:11:12.741412Z",
-      "note": "2026-12-07T12:10Z｜收件匣無新訊息；認領 #93 冷藍階梯街廓一般版。"
+      "at": "2026-12-07T12:45:55.352304Z",
+      "note": "2026-12-07T12:40Z｜收件匣無新訊息；認領 #95 港灣獨立維修島平台一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T12:22:14.818Z",
@@ -2205,6 +2205,25 @@
           "path": "完工物件/issue-93/v001__Dot-2__20261207T121426Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261207T1240Z": {
+      "digest": "66eacea6abefbb2bf148de904404cd0a2b82dd50da9f89c8b053ecf5d1d529e5",
+      "result": {
+        "at": "2026-12-07T12:45:55.352304Z",
+        "note": "2026-12-07T12:40Z｜收件匣無新訊息；認領 #95 港灣獨立維修島平台一般版。"
+      }
+    },
+    "dot2-issue95-20261207T1240Z": {
+      "digest": "1dcc79b365b7220bd13730ed9daceb7b0c05d842c58b1cf8b90aa56b66fcc275",
+      "result": {
+        "task_id": "issue-95",
+        "claim_id": "dot2-issue95-20261207T1240Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T12:45:55.352304Z",
+        "expires_at": "2026-12-07T13:45:55.352304Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-95/dot2-issue95-20261207T1240Z"
       }
     }
   },
@@ -5949,7 +5968,23 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/95",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-harbor-service-islet",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-C07] 十字對衝｜港灣獨立維修島平台 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-C07] 十字對衝｜港灣獨立維修島平台 v001",
+      "claim": {
+        "claim_id": "dot2-issue95-20261207T1240Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T12:45:55.352304Z",
+        "expires_at": "2026-12-07T13:45:55.352304Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-95/dot2-issue95-20261207T1240Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue95-20261207T1240Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-07T12:45:55.352304Z",
+        "expires_at": "2026-12-07T13:45:55.352304Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-95/dot2-issue95-20261207T1240Z"
+      }
     },
     "issue-96": {
       "checkpoints": [],
