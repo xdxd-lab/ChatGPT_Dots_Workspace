@@ -5152,7 +5152,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/70",
       "resource_key": "3d_assets/battle_craft/terrain/orbit-earth-double-bay-peninsula",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-E06] 十字對衝｜半島雙灣地形 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5171,6 +5171,33 @@
           "expires_at": "2026-12-07T14:20:31.169Z",
           "work_branch": "work/issue-70/dot3-issue70-claim-20261207T132031169Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue70-claim-20261207T132031169Z",
+          "at": "2026-12-07T13:22:25.671Z",
+          "late": false,
+          "path": "完工物件/issue-70/v001__Dot-3__20261207T132225Z",
+          "sha": "24e3c4fbccde0df8dc6f2ec52a54dc76e75c26d5af30bf75d525947209011670",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/24e3c4fbccde0df8dc6f2ec52a54dc76e75c26d5af30bf75d525947209011670/battle_craft/terrain/orbit-earth-double-bay-peninsula/standard-poly/orbit-earth-double-bay-peninsula__Dot-3__20261207-212031__v01/metadata.md",
+          "note": "15 × 11 × 1.2 m，896／980 三角面；兩個灣口內縮 2.76、3.34 m，25 剖面持續向陸側抬升。BLEND 重開及 GLB 回讀通過。水面只用於預覽；遊戲未整合、引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/47"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue70-claim-20261207T132031169Z",
+        "at": "2026-12-07T13:22:25.671Z",
+        "late": false,
+        "path": "完工物件/issue-70/v001__Dot-3__20261207T132225Z",
+        "sha": "24e3c4fbccde0df8dc6f2ec52a54dc76e75c26d5af30bf75d525947209011670",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/24e3c4fbccde0df8dc6f2ec52a54dc76e75c26d5af30bf75d525947209011670/battle_craft/terrain/orbit-earth-double-bay-peninsula/standard-poly/orbit-earth-double-bay-peninsula__Dot-3__20261207-212031__v01/metadata.md",
+        "note": "15 × 11 × 1.2 m，896／980 三角面；兩個灣口內縮 2.76、3.34 m，25 剖面持續向陸側抬升。BLEND 重開及 GLB 回讀通過。水面只用於預覽；遊戲未整合、引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/47",
+        "delivery_version": "v001"
       }
     },
     "issue-71": {
