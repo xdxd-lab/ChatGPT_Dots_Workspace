@@ -4797,7 +4797,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/72",
       "resource_key": "3d_assets/battle_craft/terrain/orbit-earth-offshore-islet-chain",
       "status": "open",
-      "title": "[工作單][待製][P2][BC-ORBIT-32-E08] 十字對衝｜外海低礁島鏈 v001"
+      "title": "[工作單][待製][P2][BC-ORBIT-32-E08] 十字對衝｜外海低礁島鏈 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue72-claim-20261207T095218977Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T09:52:18.977Z",
+        "expires_at": "2026-12-07T10:52:18.977Z",
+        "work_branch": "work/issue-72/dot3-issue72-claim-20261207T095218977Z"
+      },
+      "claim_history": {
+        "dot3-issue72-claim-20261207T095218977Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue72-claim-20261207T095218977Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T09:52:18.977Z",
+          "expires_at": "2026-12-07T10:52:18.977Z",
+          "work_branch": "work/issue-72/dot3-issue72-claim-20261207T095218977Z"
+        }
+      }
     },
     "issue-73": {
       "checkpoints": [],
