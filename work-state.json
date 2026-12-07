@@ -867,6 +867,34 @@
         "task_id": "issue-83"
       }
     },
+    "dot2-complete-issue87-20261207T1510Z": {
+      "digest": "ca931ea02573189ffcd00b4b4d668f9f2a93e7143931481e590d20fcc0a2f192",
+      "result": {
+        "artifact": {
+          "at": "2026-12-07T15:16:50.792658Z",
+          "claim_id": "dot2-issue87-20261207T1510Z",
+          "member": "Dot#2",
+          "note": "淡紫缺口雲冠一般版，540 個三角面、開口約 56°，正面與 20° 斜視中心透空。Blender 原檔與 GLB 回讀通過；未入遊戲。",
+          "sha": "f7d2efe3080145138b5dab91ba8260b9b02dd31c2d32f95d0e4e9c1ea24d30f2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f7d2efe3080145138b5dab91ba8260b9b02dd31c2d32f95d0e4e9c1ea24d30f2/battle_craft/effects/lavender-open-nebula-crown/standard-poly/lavender-open-nebula-crown__Dot-2__20261207-231526__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue87-20261207T1510Z",
+        "delivery": {
+          "at": "2026-12-07T15:16:50.792658Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue87-20261207T1510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "淡紫缺口雲冠一般版，540 個三角面、開口約 56°，正面與 20° 斜視中心透空。Blender 原檔與 GLB 回讀通過；未入遊戲。",
+          "path": "完工物件/issue-87/v001__Dot-2__20261207T151650Z",
+          "sha": "f7d2efe3080145138b5dab91ba8260b9b02dd31c2d32f95d0e4e9c1ea24d30f2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f7d2efe3080145138b5dab91ba8260b9b02dd31c2d32f95d0e4e9c1ea24d30f2/battle_craft/effects/lavender-open-nebula-crown/standard-poly/lavender-open-nebula-crown__Dot-2__20261207-231526__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-87"
+      }
+    },
     "dot2-complete67-20261207T0910Z": {
       "digest": "a6ffac49fff09d0a793ea8a807c0a078408df9f0bb092031648cd7eab6a1c4e7",
       "result": {
@@ -6233,16 +6261,40 @@
     },
     "issue-87": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-issue87-20261207T1510Z": {
+          "claim_id": "dot2-issue87-20261207T1510Z",
+          "claimed_at": "2026-12-07T15:14:17.419130Z",
+          "expires_at": "2026-12-07T16:14:17.419130Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-87/dot2-issue87-20261207T1510Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-07T15:16:50.792658Z",
         "claim_id": "dot2-issue87-20261207T1510Z",
-        "claimed_at": "2026-12-07T15:14:17.419130Z",
-        "expires_at": "2026-12-07T16:14:17.419130Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-87/dot2-issue87-20261207T1510Z"
+        "note": "淡紫缺口雲冠一般版，540 個三角面、開口約 56°，正面與 20° 斜視中心透空。Blender 原檔與 GLB 回讀通過；未入遊戲。",
+        "sha": "f7d2efe3080145138b5dab91ba8260b9b02dd31c2d32f95d0e4e9c1ea24d30f2",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/f7d2efe3080145138b5dab91ba8260b9b02dd31c2d32f95d0e4e9c1ea24d30f2/battle_craft/effects/lavender-open-nebula-crown/standard-poly/lavender-open-nebula-crown__Dot-2__20261207-231526__v01/metadata.md"
       },
       "created_at": "2026-12-07T07:34:22Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-07T15:16:50.792658Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue87-20261207T1510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "淡紫缺口雲冠一般版，540 個三角面、開口約 56°，正面與 20° 斜視中心透空。Blender 原檔與 GLB 回讀通過；未入遊戲。",
+          "path": "完工物件/issue-87/v001__Dot-2__20261207T151650Z",
+          "sha": "f7d2efe3080145138b5dab91ba8260b9b02dd31c2d32f95d0e4e9c1ea24d30f2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f7d2efe3080145138b5dab91ba8260b9b02dd31c2d32f95d0e4e9c1ea24d30f2/battle_craft/effects/lavender-open-nebula-crown/standard-poly/lavender-open-nebula-crown__Dot-2__20261207-231526__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/87",
       "original_claim": {
         "claim_id": "dot2-issue87-20261207T1510Z",
@@ -6253,7 +6305,7 @@
         "work_branch": "work/issue-87/dot2-issue87-20261207T1510Z"
       },
       "resource_key": "3d_assets/battle_craft/effects/lavender-open-nebula-crown",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N07] 十字對衝｜淡紫缺口雲冠 v001"
     },
     "issue-88": {
