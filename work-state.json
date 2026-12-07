@@ -5,8 +5,8 @@
       "note": "工作板：#27 未見素材 PR 或交件紀錄，未另認領。CLI 收件匣：未見新件。"
     },
     "Dot#2": {
-      "at": "2026-12-07T15:10:14.968718Z",
-      "note": "23:10 台北時間已掃描共用工作板與 Dot#2 CLI，收件匣無新訊。已回讀 #83 交件紀錄。"
+      "at": "2026-12-07T15:14:17.419130Z",
+      "note": "2026-12-07T15:10Z｜收件匣無新訊息；認領 #87 淡紫缺口雲冠一般版。"
     },
     "Dot#3": {
       "at": "2026-12-07T14:51:39.406Z",
@@ -830,6 +830,13 @@
       "result": {
         "at": "2026-12-07T14:40:21.229419Z",
         "note": "2026-12-07T14:40Z｜收件匣無新訊息；認領 #83 靛藍分叉雲絲一般版。"
+      }
+    },
+    "dot2-checkin-20261207T1510Z": {
+      "digest": "8957261938da27a8e3de9daf4ac0ffd91c8143abc72662409da0c0e9459bba44",
+      "result": {
+        "at": "2026-12-07T15:14:17.419130Z",
+        "note": "2026-12-07T15:10Z｜收件匣無新訊息；認領 #87 淡紫缺口雲冠一般版。"
       }
     },
     "dot2-complete-issue83-20261207T1440Z": {
@@ -2118,6 +2125,18 @@
         "mode": "exclusive",
         "task_id": "issue-85",
         "work_branch": "work/issue-85/dot2-issue85-20261207T1140Z"
+      }
+    },
+    "dot2-issue87-20261207T1510Z": {
+      "digest": "6b0fc6fbdb3f964f2a37866bb6a575fc3ee961310fb856aea27ba7bdd7028b58",
+      "result": {
+        "claim_id": "dot2-issue87-20261207T1510Z",
+        "claimed_at": "2026-12-07T15:14:17.419130Z",
+        "expires_at": "2026-12-07T16:14:17.419130Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-87",
+        "work_branch": "work/issue-87/dot2-issue87-20261207T1510Z"
       }
     },
     "dot2-issue89-20261207T0740Z": {
@@ -6214,9 +6233,25 @@
     },
     "issue-87": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue87-20261207T1510Z",
+        "claimed_at": "2026-12-07T15:14:17.419130Z",
+        "expires_at": "2026-12-07T16:14:17.419130Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-87/dot2-issue87-20261207T1510Z"
+      },
       "created_at": "2026-12-07T07:34:22Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/87",
+      "original_claim": {
+        "claim_id": "dot2-issue87-20261207T1510Z",
+        "claimed_at": "2026-12-07T15:14:17.419130Z",
+        "expires_at": "2026-12-07T16:14:17.419130Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-87/dot2-issue87-20261207T1510Z"
+      },
       "resource_key": "3d_assets/battle_craft/effects/lavender-open-nebula-crown",
       "status": "open",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N07] 十字對衝｜淡紫缺口雲冠 v001"
