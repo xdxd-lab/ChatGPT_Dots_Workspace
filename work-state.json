@@ -1990,6 +1990,34 @@
         "at": "2026-12-07T10:11:23.550505Z",
         "note": "2026-12-07T10:11Z｜收件匣無新訊息；認領 #73 環形破口火山口一般版。"
       }
+    },
+    "dot2-complete73-20261207T1010Z": {
+      "digest": "ff63e37bc33d16308bff612487c71bf76825bc837f74d4d68be9bdf472e92cf5",
+      "result": {
+        "task_id": "issue-73",
+        "claim_id": "dot2-issue73-20261207T1010Z",
+        "artifact": {
+          "sha": "5291a1975139e8b1634554f2bfbeda3b25c9f15163fec3441f6d379d81a74ad4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5291a1975139e8b1634554f2bfbeda3b25c9f15163fec3441f6d379d81a74ad4/battle_craft/terrain/basalt-breached-caldera/standard-poly/basalt-breached-caldera__Dot-2__20261207-181203__v01/metadata.md",
+          "note": "一般版 1664 三角面，24×20×7 m，岩體與發光盆底獨立，破口約 1.69 m。BLEND 重開與 GLB 回讀驗證通過；未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue73-20261207T1010Z",
+          "at": "2026-12-07T10:15:25.311279Z"
+        },
+        "delivery": {
+          "sha": "5291a1975139e8b1634554f2bfbeda3b25c9f15163fec3441f6d379d81a74ad4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5291a1975139e8b1634554f2bfbeda3b25c9f15163fec3441f6d379d81a74ad4/battle_craft/terrain/basalt-breached-caldera/standard-poly/basalt-breached-caldera__Dot-2__20261207-181203__v01/metadata.md",
+          "note": "一般版 1664 三角面，24×20×7 m，岩體與發光盆底獨立，破口約 1.69 m。BLEND 重開與 GLB 回讀驗證通過；未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue73-20261207T1010Z",
+          "at": "2026-12-07T10:15:25.311279Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-73/v001__Dot-2__20261207T101525Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -4869,16 +4897,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/73",
       "resource_key": "3d_assets/battle_craft/terrain/basalt-breached-caldera",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-V01] 十字對衝｜環形破口火山口 v001",
-      "claim": {
-        "claim_id": "dot2-issue73-20261207T1010Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T10:11:23.550505Z",
-        "expires_at": "2026-12-07T11:11:23.550505Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-73/dot2-issue73-20261207T1010Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue73-20261207T1010Z",
         "member": "Dot#2",
@@ -4886,6 +4906,38 @@
         "expires_at": "2026-12-07T11:11:23.550505Z",
         "mode": "exclusive",
         "work_branch": "work/issue-73/dot2-issue73-20261207T1010Z"
+      },
+      "deliveries": [
+        {
+          "sha": "5291a1975139e8b1634554f2bfbeda3b25c9f15163fec3441f6d379d81a74ad4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5291a1975139e8b1634554f2bfbeda3b25c9f15163fec3441f6d379d81a74ad4/battle_craft/terrain/basalt-breached-caldera/standard-poly/basalt-breached-caldera__Dot-2__20261207-181203__v01/metadata.md",
+          "note": "一般版 1664 三角面，24×20×7 m，岩體與發光盆底獨立，破口約 1.69 m。BLEND 重開與 GLB 回讀驗證通過；未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue73-20261207T1010Z",
+          "at": "2026-12-07T10:15:25.311279Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-73/v001__Dot-2__20261207T101525Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue73-20261207T1010Z": {
+          "claim_id": "dot2-issue73-20261207T1010Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T10:11:23.550505Z",
+          "expires_at": "2026-12-07T11:11:23.550505Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-73/dot2-issue73-20261207T1010Z"
+        }
+      },
+      "completion": {
+        "sha": "5291a1975139e8b1634554f2bfbeda3b25c9f15163fec3441f6d379d81a74ad4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/5291a1975139e8b1634554f2bfbeda3b25c9f15163fec3441f6d379d81a74ad4/battle_craft/terrain/basalt-breached-caldera/standard-poly/basalt-breached-caldera__Dot-2__20261207-181203__v01/metadata.md",
+        "note": "一般版 1664 三角面，24×20×7 m，岩體與發光盆底獨立，破口約 1.69 m。BLEND 重開與 GLB 回讀驗證通過；未進遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue73-20261207T1010Z",
+        "at": "2026-12-07T10:15:25.311279Z"
       }
     },
     "issue-74": {
