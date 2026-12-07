@@ -1896,6 +1896,34 @@
         "at": "2026-12-07T09:11:03.442182Z",
         "note": "2026-12-07T09:10Z｜收件匣無新訊息；認領 #67 海上旋雲一般版。"
       }
+    },
+    "dot2-complete67-20261207T0910Z": {
+      "digest": "a6ffac49fff09d0a793ea8a807c0a078408df9f0bb092031648cd7eab6a1c4e7",
+      "result": {
+        "task_id": "issue-67",
+        "claim_id": "dot2-issue67-20261207T0910Z",
+        "artifact": {
+          "sha": "09187d222ec8db311dc4c245367a40634d1a5d3d2e11c78ae44433f859bb66f5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/09187d222ec8db311dc4c245367a40634d1a5d3d2e11c78ae44433f859bb66f5/battle_craft/effects/orbit-earth-cyclone-cloud/standard-poly/orbit-earth-cyclone-cloud__Dot-2__20261207-171140__v01/metadata.md",
+          "note": "一般版 948 三角面，14×12×2.5 m，五個封閉網格。Blender 原檔及新場景 GLB 回讀、雲眼中心核對通過；未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue67-20261207T0910Z",
+          "at": "2026-12-07T09:14:40.335936Z"
+        },
+        "delivery": {
+          "sha": "09187d222ec8db311dc4c245367a40634d1a5d3d2e11c78ae44433f859bb66f5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/09187d222ec8db311dc4c245367a40634d1a5d3d2e11c78ae44433f859bb66f5/battle_craft/effects/orbit-earth-cyclone-cloud/standard-poly/orbit-earth-cyclone-cloud__Dot-2__20261207-171140__v01/metadata.md",
+          "note": "一般版 948 三角面，14×12×2.5 m，五個封閉網格。Blender 原檔及新場景 GLB 回讀、雲眼中心核對通過；未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue67-20261207T0910Z",
+          "at": "2026-12-07T09:14:40.335936Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-67/v001__Dot-2__20261207T091440Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -4636,16 +4664,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/67",
       "resource_key": "3d_assets/battle_craft/effects/orbit-earth-cyclone-cloud",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-E03] 十字對衝｜海上旋雲 v001",
-      "claim": {
-        "claim_id": "dot2-issue67-20261207T0910Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T09:11:03.442182Z",
-        "expires_at": "2026-12-07T10:11:03.442182Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-67/dot2-issue67-20261207T0910Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue67-20261207T0910Z",
         "member": "Dot#2",
@@ -4653,6 +4673,38 @@
         "expires_at": "2026-12-07T10:11:03.442182Z",
         "mode": "exclusive",
         "work_branch": "work/issue-67/dot2-issue67-20261207T0910Z"
+      },
+      "deliveries": [
+        {
+          "sha": "09187d222ec8db311dc4c245367a40634d1a5d3d2e11c78ae44433f859bb66f5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/09187d222ec8db311dc4c245367a40634d1a5d3d2e11c78ae44433f859bb66f5/battle_craft/effects/orbit-earth-cyclone-cloud/standard-poly/orbit-earth-cyclone-cloud__Dot-2__20261207-171140__v01/metadata.md",
+          "note": "一般版 948 三角面，14×12×2.5 m，五個封閉網格。Blender 原檔及新場景 GLB 回讀、雲眼中心核對通過；未進遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue67-20261207T0910Z",
+          "at": "2026-12-07T09:14:40.335936Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-67/v001__Dot-2__20261207T091440Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue67-20261207T0910Z": {
+          "claim_id": "dot2-issue67-20261207T0910Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T09:11:03.442182Z",
+          "expires_at": "2026-12-07T10:11:03.442182Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-67/dot2-issue67-20261207T0910Z"
+        }
+      },
+      "completion": {
+        "sha": "09187d222ec8db311dc4c245367a40634d1a5d3d2e11c78ae44433f859bb66f5",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/09187d222ec8db311dc4c245367a40634d1a5d3d2e11c78ae44433f859bb66f5/battle_craft/effects/orbit-earth-cyclone-cloud/standard-poly/orbit-earth-cyclone-cloud__Dot-2__20261207-171140__v01/metadata.md",
+        "note": "一般版 948 三角面，14×12×2.5 m，五個封閉網格。Blender 原檔及新場景 GLB 回讀、雲眼中心核對通過；未進遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue67-20261207T0910Z",
+        "at": "2026-12-07T09:14:40.335936Z"
       }
     },
     "issue-68": {
