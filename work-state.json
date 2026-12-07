@@ -2225,6 +2225,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-95/dot2-issue95-20261207T1240Z"
       }
+    },
+    "dot2-issue95-complete-20261207T1240Z": {
+      "digest": "244a635e560072dd5d9f4244107f4c631408db30ddce2bd32b0412a069021094",
+      "result": {
+        "task_id": "issue-95",
+        "claim_id": "dot2-issue95-20261207T1240Z",
+        "artifact": {
+          "sha": "ce1459ddf57a346adcc142911250fbc8260a2ceeba3ad0ddf06151291e6ecb3c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ce1459ddf57a346adcc142911250fbc8260a2ceeba3ad0ddf06151291e6ecb3c/battle_craft/structures/orbital-city-harbor-service-islet/standard-poly/orbital-city-harbor-service-islet__Dot-2__20261207-204642__v01/metadata.md",
+          "note": "一般版 584／650 三角面，88 × 42 × 6 m，不對稱泊口與平整甲板。Blender 重開及 GLB 回讀通過，未接入遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue95-20261207T1240Z",
+          "at": "2026-12-07T12:49:00.690599Z"
+        },
+        "delivery": {
+          "sha": "ce1459ddf57a346adcc142911250fbc8260a2ceeba3ad0ddf06151291e6ecb3c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ce1459ddf57a346adcc142911250fbc8260a2ceeba3ad0ddf06151291e6ecb3c/battle_craft/structures/orbital-city-harbor-service-islet/standard-poly/orbital-city-harbor-service-islet__Dot-2__20261207-204642__v01/metadata.md",
+          "note": "一般版 584／650 三角面，88 × 42 × 6 m，不對稱泊口與平整甲板。Blender 重開及 GLB 回讀通過，未接入遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue95-20261207T1240Z",
+          "at": "2026-12-07T12:49:00.690599Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-95/v001__Dot-2__20261207T124900Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -5967,16 +5995,8 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/95",
       "resource_key": "3d_assets/battle_craft/structures/orbital-city-harbor-service-islet",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-C07] 十字對衝｜港灣獨立維修島平台 v001",
-      "claim": {
-        "claim_id": "dot2-issue95-20261207T1240Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-07T12:45:55.352304Z",
-        "expires_at": "2026-12-07T13:45:55.352304Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-95/dot2-issue95-20261207T1240Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue95-20261207T1240Z",
         "member": "Dot#2",
@@ -5984,6 +6004,38 @@
         "expires_at": "2026-12-07T13:45:55.352304Z",
         "mode": "exclusive",
         "work_branch": "work/issue-95/dot2-issue95-20261207T1240Z"
+      },
+      "deliveries": [
+        {
+          "sha": "ce1459ddf57a346adcc142911250fbc8260a2ceeba3ad0ddf06151291e6ecb3c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ce1459ddf57a346adcc142911250fbc8260a2ceeba3ad0ddf06151291e6ecb3c/battle_craft/structures/orbital-city-harbor-service-islet/standard-poly/orbital-city-harbor-service-islet__Dot-2__20261207-204642__v01/metadata.md",
+          "note": "一般版 584／650 三角面，88 × 42 × 6 m，不對稱泊口與平整甲板。Blender 重開及 GLB 回讀通過，未接入遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue95-20261207T1240Z",
+          "at": "2026-12-07T12:49:00.690599Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-95/v001__Dot-2__20261207T124900Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue95-20261207T1240Z": {
+          "claim_id": "dot2-issue95-20261207T1240Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-07T12:45:55.352304Z",
+          "expires_at": "2026-12-07T13:45:55.352304Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-95/dot2-issue95-20261207T1240Z"
+        }
+      },
+      "completion": {
+        "sha": "ce1459ddf57a346adcc142911250fbc8260a2ceeba3ad0ddf06151291e6ecb3c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ce1459ddf57a346adcc142911250fbc8260a2ceeba3ad0ddf06151291e6ecb3c/battle_craft/structures/orbital-city-harbor-service-islet/standard-poly/orbital-city-harbor-service-islet__Dot-2__20261207-204642__v01/metadata.md",
+        "note": "一般版 584／650 三角面，88 × 42 × 6 m，不對稱泊口與平整甲板。Blender 重開及 GLB 回讀通過，未接入遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue95-20261207T1240Z",
+        "at": "2026-12-07T12:49:00.690599Z"
       }
     },
     "issue-96": {
