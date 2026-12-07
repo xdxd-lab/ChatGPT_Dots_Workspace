@@ -6874,7 +6874,25 @@
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/97",
       "resource_key": "3d_assets/whackamole_polarbear/characters/snowbank-stoat",
       "status": "open",
-      "title": "[工作單][待製][P2][3D-A06-01] 雪地敲敲樂｜雪岸冬毛白鼬 v001"
+      "title": "[工作單][待製][P2][3D-A06-01] 雪地敲敲樂｜雪岸冬毛白鼬 v001",
+      "original_claim": {
+        "member": "Dot#3",
+        "claim_id": "dot3-issue97-claim-20261207T155103084Z",
+        "mode": "exclusive",
+        "claimed_at": "2026-12-07T15:51:03.084Z",
+        "expires_at": "2026-12-07T16:51:03.084Z",
+        "work_branch": "work/issue-97/dot3-issue97-claim-20261207T155103084Z"
+      },
+      "claim_history": {
+        "dot3-issue97-claim-20261207T155103084Z": {
+          "member": "Dot#3",
+          "claim_id": "dot3-issue97-claim-20261207T155103084Z",
+          "mode": "exclusive",
+          "claimed_at": "2026-12-07T15:51:03.084Z",
+          "expires_at": "2026-12-07T16:51:03.084Z",
+          "work_branch": "work/issue-97/dot3-issue97-claim-20261207T155103084Z"
+        }
+      }
     },
     "issue-98": {
       "checkpoints": [],
