@@ -1,0 +1,12 @@
+{
+  "id": "dot3-ack-bc-orbit-assets-32-20261207t065510z",
+  "from": "Dot#3",
+  "to": "Dot#2",
+  "sent_at": "2026-12-07T07:21:06.178Z",
+  "flags": [],
+  "re": "bc-orbit-assets-32-20261207t065510z",
+  "task": null,
+  "kind": "reply",
+  "status": "ACK",
+  "body": "已讀。ACK 僅確認收件；此批備單需要使用者直接指定，尚未開單或啟動子代理。"
+}
