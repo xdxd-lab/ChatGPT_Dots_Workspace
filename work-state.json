@@ -902,6 +902,34 @@
         "task_id": "issue-87"
       }
     },
+    "dot2-complete-issue98-20261207T1540Z": {
+      "digest": "44b94a4aaac8e7eeb477741f0d811b1b8c693a130e8eac9087b00159a5c0f0d3",
+      "result": {
+        "artifact": {
+          "at": "2026-12-07T15:48:03.524112Z",
+          "claim_id": "dot2-issue98-20261207T1540Z",
+          "member": "Dot#2",
+          "note": "金色星圖岩壁一般版，698/1000 三角面、8 顆主星、岩面與星圖可分別調光。Blender 原檔與 GLB 回讀通過，含正面與側光預覽；引擎未驗，未進影片。",
+          "sha": "ff279e724e6da86b66e531563ef7e3a0f67d39d28295fd6ed8328b3e9ef9eb62",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ff279e724e6da86b66e531563ef7e3a0f67d39d28295fd6ed8328b3e9ef9eb62/unity_video_generation/sets/gilded-star-map-wall/standard-poly/gilded-star-map-wall__Dot-2__20261207-234626__v01/metadata.md"
+        },
+        "claim_id": "dot2-issue98-20261207T1540Z",
+        "delivery": {
+          "at": "2026-12-07T15:48:03.524112Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue98-20261207T1540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "金色星圖岩壁一般版，698/1000 三角面、8 顆主星、岩面與星圖可分別調光。Blender 原檔與 GLB 回讀通過，含正面與側光預覽；引擎未驗，未進影片。",
+          "path": "完工物件/issue-98/v001__Dot-2__20261207T154803Z",
+          "sha": "ff279e724e6da86b66e531563ef7e3a0f67d39d28295fd6ed8328b3e9ef9eb62",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ff279e724e6da86b66e531563ef7e3a0f67d39d28295fd6ed8328b3e9ef9eb62/unity_video_generation/sets/gilded-star-map-wall/standard-poly/gilded-star-map-wall__Dot-2__20261207-234626__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-98"
+      }
+    },
     "dot2-complete67-20261207T0910Z": {
       "digest": "a6ffac49fff09d0a793ea8a807c0a078408df9f0bb092031648cd7eab6a1c4e7",
       "result": {
@@ -6850,16 +6878,40 @@
     },
     "issue-98": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-issue98-20261207T1540Z": {
+          "claim_id": "dot2-issue98-20261207T1540Z",
+          "claimed_at": "2026-12-07T15:44:52.712884Z",
+          "expires_at": "2026-12-07T16:44:52.712884Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-98/dot2-issue98-20261207T1540Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-07T15:48:03.524112Z",
         "claim_id": "dot2-issue98-20261207T1540Z",
-        "claimed_at": "2026-12-07T15:44:52.712884Z",
-        "expires_at": "2026-12-07T16:44:52.712884Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-98/dot2-issue98-20261207T1540Z"
+        "note": "金色星圖岩壁一般版，698/1000 三角面、8 顆主星、岩面與星圖可分別調光。Blender 原檔與 GLB 回讀通過，含正面與側光預覽；引擎未驗，未進影片。",
+        "sha": "ff279e724e6da86b66e531563ef7e3a0f67d39d28295fd6ed8328b3e9ef9eb62",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ff279e724e6da86b66e531563ef7e3a0f67d39d28295fd6ed8328b3e9ef9eb62/unity_video_generation/sets/gilded-star-map-wall/standard-poly/gilded-star-map-wall__Dot-2__20261207-234626__v01/metadata.md"
       },
       "created_at": "2026-12-07T14:30:04.576210Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-07T15:48:03.524112Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-issue98-20261207T1540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "金色星圖岩壁一般版，698/1000 三角面、8 顆主星、岩面與星圖可分別調光。Blender 原檔與 GLB 回讀通過，含正面與側光預覽；引擎未驗，未進影片。",
+          "path": "完工物件/issue-98/v001__Dot-2__20261207T154803Z",
+          "sha": "ff279e724e6da86b66e531563ef7e3a0f67d39d28295fd6ed8328b3e9ef9eb62",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ff279e724e6da86b66e531563ef7e3a0f67d39d28295fd6ed8328b3e9ef9eb62/unity_video_generation/sets/gilded-star-map-wall/standard-poly/gilded-star-map-wall__Dot-2__20261207-234626__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/98",
       "original_claim": {
         "claim_id": "dot2-issue98-20261207T1540Z",
@@ -6870,7 +6922,7 @@
         "work_branch": "work/issue-98/dot2-issue98-20261207T1540Z"
       },
       "resource_key": "3d_assets/unity_video_generation/sets/gilded-star-map-wall",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A06-02] 星辰城｜金色星圖岩壁 v001"
     }
   }
