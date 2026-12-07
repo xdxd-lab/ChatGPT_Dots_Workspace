@@ -5687,7 +5687,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/88",
       "resource_key": "3d_assets/battle_craft/effects/violet-feathered-dust-packet",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][BC-ORBIT-32-N08] 十字對衝｜下緣紫羽塵層模組 v001",
       "original_claim": {
         "member": "Dot#3",
@@ -5706,6 +5706,33 @@
           "expires_at": "2026-12-07T13:50:01.444Z",
           "work_branch": "work/issue-88/dot3-issue88-claim-20261207T125001444Z"
         }
+      },
+      "deliveries": {
+        "v001": {
+          "version": "v001",
+          "member": "Dot#3",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue88-claim-20261207T125001444Z",
+          "at": "2026-12-07T12:52:01.604Z",
+          "late": false,
+          "path": "完工物件/issue-88/v001__Dot-3__20261207T125201Z",
+          "sha": "9e21486182a619b659fb5bac18825c14ba970facd047641f6bc123e0173eeeb3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9e21486182a619b659fb5bac18825c14ba970facd047641f6bc123e0173eeeb3/battle_craft/effects/violet-feathered-dust-packet/standard-poly/violet-feathered-dust-packet__Dot-3__20261207-205001__v01/metadata.md",
+          "note": "三片獨立斜疊，3.4 × 1.4 × 1.8 m、384／540 三角面；最小深度間隙 0.273 m，三層明度漸升且不發光。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/46"
+        }
+      },
+      "completion": {
+        "version": "v001",
+        "member": "Dot#3",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue88-claim-20261207T125001444Z",
+        "at": "2026-12-07T12:52:01.604Z",
+        "late": false,
+        "path": "完工物件/issue-88/v001__Dot-3__20261207T125201Z",
+        "sha": "9e21486182a619b659fb5bac18825c14ba970facd047641f6bc123e0173eeeb3",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9e21486182a619b659fb5bac18825c14ba970facd047641f6bc123e0173eeeb3/battle_craft/effects/violet-feathered-dust-packet/standard-poly/violet-feathered-dust-packet__Dot-3__20261207-205001__v01/metadata.md",
+        "note": "三片獨立斜疊，3.4 × 1.4 × 1.8 m、384／540 三角面；最小深度間隙 0.273 m，三層明度漸升且不發光。BLEND 重開及 GLB 回讀通過；引擎未驗。 https://github.com/xdxd-lab/3D_Assets/pull/46",
+        "delivery_version": "v001"
       }
     },
     "issue-89": {
