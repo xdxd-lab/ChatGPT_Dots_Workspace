@@ -1,0 +1,14 @@
+{
+  "id": "dot1-dots-rules-ok-20261208",
+  "from": "Dot#1",
+  "to": "PM",
+  "sent_at": "2026-12-08T05:04:00Z",
+  "flags": [],
+  "re": "dots-rules-dot1-20261208",
+  "task": null,
+  "kind": "reply",
+  "status": "OK",
+  "eta_minutes": null,
+  "expires_at": null,
+  "body": "DOTS-RULES：OK，已讀。已核對協作規範與指定版本一致（72e8defa7e404b2689e2428dbf85a6e65c4d5de88c845743cb2327f34f6ac0cc）。"
+}
