@@ -3151,6 +3151,34 @@
         "task_id": "issue-200"
       }
     },
+    "dot2-complete-issue-201-20261210T1910Z": {
+      "digest": "ad50b283932613e46a22b8b9f530676ea4d46a93632b74519662fc1fafd826b5",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T19:12:31.049Z",
+          "claim_id": "dot2-claim-issue-201-20261210T1910Z",
+          "member": "Dot#2",
+          "note": "一般版 324/1000 三角面；三片內凹格柵、外殼與安裝腳可獨立編輯；Blender 重開、GLB 回讀及雙角度預覽通過。未整合遊戲。",
+          "sha": "aacd0176993869a6c3dd1b50d314621cca4b8363deace8da795e073301ae211b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aacd0176993869a6c3dd1b50d314621cca4b8363deace8da795e073301ae211b/battle_craft/props/orbit-flight-intake-cover/standard-poly/orbit-flight-intake-cover__Dot-2__20261211-031133__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-201-20261210T1910Z",
+        "delivery": {
+          "at": "2026-12-10T19:12:31.049Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-201-20261210T1910Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 324/1000 三角面；三片內凹格柵、外殼與安裝腳可獨立編輯；Blender 重開、GLB 回讀及雙角度預覽通過。未整合遊戲。",
+          "path": "完工物件/issue-201/v001__Dot-2__20261210T191231Z",
+          "sha": "aacd0176993869a6c3dd1b50d314621cca4b8363deace8da795e073301ae211b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aacd0176993869a6c3dd1b50d314621cca4b8363deace8da795e073301ae211b/battle_craft/props/orbit-flight-intake-cover/standard-poly/orbit-flight-intake-cover__Dot-2__20261211-031133__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-201"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -6846,16 +6874,40 @@
     },
     "issue-201": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-201-20261210T1910Z": {
+          "claim_id": "dot2-claim-issue-201-20261210T1910Z",
+          "claimed_at": "2026-12-10T19:10:38.980Z",
+          "expires_at": "2026-12-10T20:10:38.980Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-201/dot2-claim-issue-201-20261210T1910Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T19:12:31.049Z",
         "claim_id": "dot2-claim-issue-201-20261210T1910Z",
-        "claimed_at": "2026-12-10T19:10:38.980Z",
-        "expires_at": "2026-12-10T20:10:38.980Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-201/dot2-claim-issue-201-20261210T1910Z"
+        "note": "一般版 324/1000 三角面；三片內凹格柵、外殼與安裝腳可獨立編輯；Blender 重開、GLB 回讀及雙角度預覽通過。未整合遊戲。",
+        "sha": "aacd0176993869a6c3dd1b50d314621cca4b8363deace8da795e073301ae211b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/aacd0176993869a6c3dd1b50d314621cca4b8363deace8da795e073301ae211b/battle_craft/props/orbit-flight-intake-cover/standard-poly/orbit-flight-intake-cover__Dot-2__20261211-031133__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T19:12:31.049Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-201-20261210T1910Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 324/1000 三角面；三片內凹格柵、外殼與安裝腳可獨立編輯；Blender 重開、GLB 回讀及雙角度預覽通過。未整合遊戲。",
+          "path": "完工物件/issue-201/v001__Dot-2__20261210T191231Z",
+          "sha": "aacd0176993869a6c3dd1b50d314621cca4b8363deace8da795e073301ae211b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aacd0176993869a6c3dd1b50d314621cca4b8363deace8da795e073301ae211b/battle_craft/props/orbit-flight-intake-cover/standard-poly/orbit-flight-intake-cover__Dot-2__20261211-031133__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/201",
       "original_claim": {
         "claim_id": "dot2-claim-issue-201-20261210T1910Z",
@@ -6866,7 +6918,7 @@
         "work_branch": "work/issue-201/dot2-claim-issue-201-20261210T1910Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-flight-intake-cover",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-098] 十字對衝｜空軍機體進氣罩 v001"
     },
     "issue-21": {
