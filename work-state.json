@@ -1474,6 +1474,18 @@
         "task_id": "issue-132"
       }
     },
+    "dot1-issue134-claim-20261210T230431806Z": {
+      "digest": "c13dcc942f85b44f7273a7f7c8c177a55c18afbf91994c8f051076da0ed5551f",
+      "result": {
+        "claim_id": "dot1-issue134-claim-20261210T230431806Z",
+        "claimed_at": "2026-12-10T23:04:31.806Z",
+        "expires_at": "2026-12-11T00:04:31.806Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-134",
+        "work_branch": "work/issue-134/dot1-issue134-claim-20261210T230431806Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -7259,20 +7271,6 @@
     },
     "issue-133": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/133",
-      "resource_key": "3d_assets/plush_rescue/characters/plush-windup-key",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-032] 布偶救援隊｜衝刺布偶背部發條鑰匙 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue133-claim-20261210T225058209Z",
-        "claimed_at": "2026-12-10T22:50:58.209Z",
-        "expires_at": "2026-12-10T23:50:58.209Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-133/dot3-issue133-claim-20261210T225058209Z"
-      },
       "claim_history": {
         "dot3-issue133-claim-20261210T225058209Z": {
           "claim_id": "dot3-issue133-claim-20261210T225058209Z",
@@ -7283,40 +7281,70 @@
           "work_branch": "work/issue-133/dot3-issue133-claim-20261210T225058209Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T22:52:24.858Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue133-claim-20261210T225058209Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "872/1000 三角面；96 條雙通孔射線、獨立插軸與 BLEND／GLB 回讀通過。PR 待審，未和原布偶或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/85",
+        "path": "完工物件/issue-133/v001__Dot-3__20261210T225224Z",
+        "sha": "4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd/plush_rescue/characters/plush-windup-key/standard-poly/plush-windup-key__Dot-3__20261211-065209__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T22:52:24.858Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue133-claim-20261210T225058209Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "872/1000 三角面；96 條雙通孔射線、獨立插軸與 BLEND／GLB 回讀通過。PR 待審，未和原布偶或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/85",
           "path": "完工物件/issue-133/v001__Dot-3__20261210T225224Z",
           "sha": "4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd/plush_rescue/characters/plush-windup-key/standard-poly/plush-windup-key__Dot-3__20261211-065209__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd/plush_rescue/characters/plush-windup-key/standard-poly/plush-windup-key__Dot-3__20261211-065209__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T22:52:24.858Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/133",
+      "original_claim": {
         "claim_id": "dot3-issue133-claim-20261210T225058209Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T22:50:58.209Z",
+        "expires_at": "2026-12-10T23:50:58.209Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "872/1000 三角面；96 條雙通孔射線、獨立插軸與 BLEND／GLB 回讀通過。PR 待審，未和原布偶或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/85",
-        "path": "完工物件/issue-133/v001__Dot-3__20261210T225224Z",
-        "sha": "4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd/plush_rescue/characters/plush-windup-key/standard-poly/plush-windup-key__Dot-3__20261211-065209__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-133/dot3-issue133-claim-20261210T225058209Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/characters/plush-windup-key",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-032] 布偶救援隊｜衝刺布偶背部發條鑰匙 v001"
     },
     "issue-134": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue134-claim-20261210T230431806Z",
+        "claimed_at": "2026-12-10T23:04:31.806Z",
+        "expires_at": "2026-12-11T00:04:31.806Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-134/dot1-issue134-claim-20261210T230431806Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/134",
+      "original_claim": {
+        "claim_id": "dot1-issue134-claim-20261210T230431806Z",
+        "claimed_at": "2026-12-10T23:04:31.806Z",
+        "expires_at": "2026-12-11T00:04:31.806Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-134/dot1-issue134-claim-20261210T230431806Z"
+      },
       "resource_key": "3d_assets/plush_rescue/props/garden-potting-tray",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-035] 布偶救援隊｜荒廢溫室分格育苗盤 v001"
