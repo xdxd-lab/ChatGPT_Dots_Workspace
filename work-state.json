@@ -4562,7 +4562,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/104",
       "resource_key": "3d_assets/beast_fighter/characters/panda-hindpaw",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-005] 萌獸鬥技場｜貓熊後掌 v001",
       "original_claim": {
         "claim_id": "dot3-issue104-claim-20261210T152024026Z",
@@ -4581,6 +4581,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-104/dot3-issue104-claim-20261210T152024026Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T15:22:16.949Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue104-claim-20261210T152024026Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "524/1000 三角面；BLEND 重開、GLB 回讀、接地面與正面斜側 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/56",
+          "path": "完工物件/issue-104/v001__Dot-3__20261210T152216Z",
+          "sha": "755bbd838371b1d90cd3f48a753323b156058c6215ae1f90f27bb57a711f19c4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/755bbd838371b1d90cd3f48a753323b156058c6215ae1f90f27bb57a711f19c4/beast_fighter/characters/panda-hindpaw/standard-poly/panda-hindpaw__Dot-3__20261210-232204__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T15:22:16.949Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue104-claim-20261210T152024026Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "524/1000 三角面；BLEND 重開、GLB 回讀、接地面與正面斜側 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/56",
+        "path": "完工物件/issue-104/v001__Dot-3__20261210T152216Z",
+        "sha": "755bbd838371b1d90cd3f48a753323b156058c6215ae1f90f27bb57a711f19c4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/755bbd838371b1d90cd3f48a753323b156058c6215ae1f90f27bb57a711f19c4/beast_fighter/characters/panda-hindpaw/standard-poly/panda-hindpaw__Dot-3__20261210-232204__v01/metadata.md"
       }
     },
     "issue-105": {
