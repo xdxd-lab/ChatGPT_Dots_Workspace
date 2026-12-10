@@ -6858,7 +6858,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/129",
       "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-neck-scarf",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-028] 布偶救援隊｜救援北極熊短圍巾 v001",
       "original_claim": {
         "claim_id": "dot3-issue129-claim-20261210T215128918Z",
@@ -6877,6 +6877,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-129/dot3-issue129-claim-20261210T215128918Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T21:53:05.690Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue129-claim-20261210T215128918Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "796/1000 三角面；頸孔淨空、兩件獨立、BLEND／GLB 回讀通過。PR 待審，未和原角色或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/81",
+          "path": "完工物件/issue-129/v001__Dot-3__20261210T215305Z",
+          "sha": "caedcb086d7fc2e4c3263617508ebe3af7b453547a6c380aa90e34128cdc1d33",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/caedcb086d7fc2e4c3263617508ebe3af7b453547a6c380aa90e34128cdc1d33/plush_rescue/characters/rescue-bear-neck-scarf/standard-poly/rescue-bear-neck-scarf__Dot-3__20261211-055245__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T21:53:05.690Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue129-claim-20261210T215128918Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "796/1000 三角面；頸孔淨空、兩件獨立、BLEND／GLB 回讀通過。PR 待審，未和原角色或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/81",
+        "path": "完工物件/issue-129/v001__Dot-3__20261210T215305Z",
+        "sha": "caedcb086d7fc2e4c3263617508ebe3af7b453547a6c380aa90e34128cdc1d33",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/caedcb086d7fc2e4c3263617508ebe3af7b453547a6c380aa90e34128cdc1d33/plush_rescue/characters/rescue-bear-neck-scarf/standard-poly/rescue-bear-neck-scarf__Dot-3__20261211-055245__v01/metadata.md"
       }
     },
     "issue-13": {
