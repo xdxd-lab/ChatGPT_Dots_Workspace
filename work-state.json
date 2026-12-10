@@ -1305,6 +1305,34 @@
         "work_branch": "work/issue-126/dot1-issue126-claim-20261210T210423429Z"
       }
     },
+    "dot1-issue126-claim-20261210T210423429Z-complete": {
+      "digest": "469cbaac690f994586616996a4a1f8a73eee6f03d6d9784e4fb5d63bfb77d583",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T21:06:30.505Z",
+          "claim_id": "dot1-issue126-claim-20261210T210423429Z",
+          "member": "Dot#1",
+          "note": "PR #78 open; 800 tris, BLEND/GLB re-read and two previews passed.",
+          "sha": "2206696bd1f7a83852f9d2556f09178c4e4cfbb767bddd7a20cc198715b9813f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2206696bd1f7a83852f9d2556f09178c4e4cfbb767bddd7a20cc198715b9813f/plush_rescue/characters/pup-rounded-muzzle/standard-poly/pup-rounded-muzzle__Dot-1__20261210T210423Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue126-claim-20261210T210423429Z",
+        "delivery": {
+          "at": "2026-12-10T21:06:30.505Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue126-claim-20261210T210423429Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #78 open; 800 tris, BLEND/GLB re-read and two previews passed.",
+          "path": "完工物件/issue-126/v001__Dot-1__20261210T210630Z",
+          "sha": "2206696bd1f7a83852f9d2556f09178c4e4cfbb767bddd7a20cc198715b9813f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2206696bd1f7a83852f9d2556f09178c4e4cfbb767bddd7a20cc198715b9813f/plush_rescue/characters/pup-rounded-muzzle/standard-poly/pup-rounded-muzzle__Dot-1__20261210T210423Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-126"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -6532,16 +6560,40 @@
     },
     "issue-126": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue126-claim-20261210T210423429Z": {
+          "claim_id": "dot1-issue126-claim-20261210T210423429Z",
+          "claimed_at": "2026-12-10T21:04:23.429Z",
+          "expires_at": "2026-12-10T22:04:23.429Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-126/dot1-issue126-claim-20261210T210423429Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T21:06:30.505Z",
         "claim_id": "dot1-issue126-claim-20261210T210423429Z",
-        "claimed_at": "2026-12-10T21:04:23.429Z",
-        "expires_at": "2026-12-10T22:04:23.429Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-126/dot1-issue126-claim-20261210T210423429Z"
+        "note": "PR #78 open; 800 tris, BLEND/GLB re-read and two previews passed.",
+        "sha": "2206696bd1f7a83852f9d2556f09178c4e4cfbb767bddd7a20cc198715b9813f",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2206696bd1f7a83852f9d2556f09178c4e4cfbb767bddd7a20cc198715b9813f/plush_rescue/characters/pup-rounded-muzzle/standard-poly/pup-rounded-muzzle__Dot-1__20261210T210423Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T21:06:30.505Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue126-claim-20261210T210423429Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #78 open; 800 tris, BLEND/GLB re-read and two previews passed.",
+          "path": "完工物件/issue-126/v001__Dot-1__20261210T210630Z",
+          "sha": "2206696bd1f7a83852f9d2556f09178c4e4cfbb767bddd7a20cc198715b9813f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2206696bd1f7a83852f9d2556f09178c4e4cfbb767bddd7a20cc198715b9813f/plush_rescue/characters/pup-rounded-muzzle/standard-poly/pup-rounded-muzzle__Dot-1__20261210T210423Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/126",
       "original_claim": {
         "claim_id": "dot1-issue126-claim-20261210T210423429Z",
@@ -6552,7 +6604,7 @@
         "work_branch": "work/issue-126/dot1-issue126-claim-20261210T210423429Z"
       },
       "resource_key": "3d_assets/plush_rescue/characters/pup-rounded-muzzle",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-023] 布偶救援隊｜救援小狗口鼻墊 v001"
     },
     "issue-127": {
