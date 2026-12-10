@@ -3689,6 +3689,34 @@
         "task_id": "issue-182"
       }
     },
+    "dot2-complete-issue-184-20261210T2340Z": {
+      "digest": "46e818509b9106f13d3905757dcc754faf85494667346e4e8e103a4c4c934f75",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T23:43:10.282Z",
+          "claim_id": "dot2-claim-issue-184-20261210T2340Z",
+          "member": "Dot#2",
+          "note": "太空站維修櫃抽屜標準版，184／1,000 三角面；Blender 4.3.2 重開、GLB 回讀及九點槽深檢查通過。可拆把手和雙滑軌，不含整櫃，未接入遊戲。",
+          "sha": "9a33fc6b4b932a05aabe3a7304c1376d895e57f4af5bc9ce93796903ce8d8429",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9a33fc6b4b932a05aabe3a7304c1376d895e57f4af5bc9ce93796903ce8d8429/battle_craft/environment/orbit-service-locker-pan/standard-poly/orbit-service-locker-pan__Dot-2__20261211-074159__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-184-20261210T2340Z",
+        "delivery": {
+          "at": "2026-12-10T23:43:10.282Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-184-20261210T2340Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "太空站維修櫃抽屜標準版，184／1,000 三角面；Blender 4.3.2 重開、GLB 回讀及九點槽深檢查通過。可拆把手和雙滑軌，不含整櫃，未接入遊戲。",
+          "path": "完工物件/issue-184/v001__Dot-2__20261210T234310Z",
+          "sha": "9a33fc6b4b932a05aabe3a7304c1376d895e57f4af5bc9ce93796903ce8d8429",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9a33fc6b4b932a05aabe3a7304c1376d895e57f4af5bc9ce93796903ce8d8429/battle_craft/environment/orbit-service-locker-pan/standard-poly/orbit-service-locker-pan__Dot-2__20261211-074159__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-184"
+      }
+    },
     "dot2-complete-issue-185-20261210T1510Z": {
       "digest": "aba64a378a7118fb431b37992c44e6f9803dceef36ad719ea8654a94b1d54d15",
       "result": {
@@ -8175,16 +8203,40 @@
     },
     "issue-184": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-184-20261210T2340Z": {
+          "claim_id": "dot2-claim-issue-184-20261210T2340Z",
+          "claimed_at": "2026-12-10T23:40:49.371Z",
+          "expires_at": "2026-12-11T00:40:49.371Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-184/dot2-claim-issue-184-20261210T2340Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T23:43:10.282Z",
         "claim_id": "dot2-claim-issue-184-20261210T2340Z",
-        "claimed_at": "2026-12-10T23:40:49.371Z",
-        "expires_at": "2026-12-11T00:40:49.371Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-184/dot2-claim-issue-184-20261210T2340Z"
+        "note": "太空站維修櫃抽屜標準版，184／1,000 三角面；Blender 4.3.2 重開、GLB 回讀及九點槽深檢查通過。可拆把手和雙滑軌，不含整櫃，未接入遊戲。",
+        "sha": "9a33fc6b4b932a05aabe3a7304c1376d895e57f4af5bc9ce93796903ce8d8429",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9a33fc6b4b932a05aabe3a7304c1376d895e57f4af5bc9ce93796903ce8d8429/battle_craft/environment/orbit-service-locker-pan/standard-poly/orbit-service-locker-pan__Dot-2__20261211-074159__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T23:43:10.282Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-184-20261210T2340Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "太空站維修櫃抽屜標準版，184／1,000 三角面；Blender 4.3.2 重開、GLB 回讀及九點槽深檢查通過。可拆把手和雙滑軌，不含整櫃，未接入遊戲。",
+          "path": "完工物件/issue-184/v001__Dot-2__20261210T234310Z",
+          "sha": "9a33fc6b4b932a05aabe3a7304c1376d895e57f4af5bc9ce93796903ce8d8429",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9a33fc6b4b932a05aabe3a7304c1376d895e57f4af5bc9ce93796903ce8d8429/battle_craft/environment/orbit-service-locker-pan/standard-poly/orbit-service-locker-pan__Dot-2__20261211-074159__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/184",
       "original_claim": {
         "claim_id": "dot2-claim-issue-184-20261210T2340Z",
@@ -8195,7 +8247,7 @@
         "work_branch": "work/issue-184/dot2-claim-issue-184-20261210T2340Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-service-locker-pan",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-085] 十字對衝｜太空站維修櫃抽屜 v001"
     },
     "issue-185": {
