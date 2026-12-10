@@ -3057,6 +3057,18 @@
         "work_branch": "work/issue-185/dot2-claim-issue-185-20261210T1510Z"
       }
     },
+    "dot2-claim-issue-198-20261210T1940Z": {
+      "digest": "27f7f946e2a282ca8538c8bbe5881d6133441d0aa627685a8d7d69baffe60593",
+      "result": {
+        "claim_id": "dot2-claim-issue-198-20261210T1940Z",
+        "claimed_at": "2026-12-10T19:41:29.720Z",
+        "expires_at": "2026-12-10T20:41:29.720Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-198",
+        "work_branch": "work/issue-198/dot2-claim-issue-198-20261210T1940Z"
+      }
+    },
     "dot2-claim-issue-199-20261210T1840Z": {
       "digest": "d4781a34437325b3ce2da6b2fe0f34662747f0d5ffec71b0d9c071eeab33feee",
       "result": {
@@ -6858,9 +6870,25 @@
     },
     "issue-198": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-198-20261210T1940Z",
+        "claimed_at": "2026-12-10T19:41:29.720Z",
+        "expires_at": "2026-12-10T20:41:29.720Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-198/dot2-claim-issue-198-20261210T1940Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/198",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-198-20261210T1940Z",
+        "claimed_at": "2026-12-10T19:41:29.720Z",
+        "expires_at": "2026-12-10T20:41:29.720Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-198/dot2-claim-issue-198-20261210T1940Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-flight-canopy-frame",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-100] 十字對衝｜空軍座艙窗框 v001"
