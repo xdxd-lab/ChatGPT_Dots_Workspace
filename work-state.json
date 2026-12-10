@@ -1352,6 +1352,34 @@
         "work_branch": "work/issue-128/dot1-issue128-claim-20261210T213457609Z"
       }
     },
+    "dot1-issue128-claim-20261210T213457609Z-complete": {
+      "digest": "55bce311a2005863b9823c7c6146d03e68c4b4cd9562442b7119f7e2a8e0f8e5",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T21:36:37.112Z",
+          "claim_id": "dot1-issue128-claim-20261210T213457609Z",
+          "member": "Dot#1",
+          "note": "PR #80 open; 796 tris, BLEND/GLB re-read, cavity rays and both previews passed.",
+          "sha": "8a6bfe6864b03570a0498119c4dfeb53fcfad3c464febb6cc488fadae4cfb87b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8a6bfe6864b03570a0498119c4dfeb53fcfad3c464febb6cc488fadae4cfb87b/plush_rescue/characters/rescue-companion-crown/standard-poly/rescue-companion-crown__Dot-1__20261210T213457Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue128-claim-20261210T213457609Z",
+        "delivery": {
+          "at": "2026-12-10T21:36:37.112Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue128-claim-20261210T213457609Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #80 open; 796 tris, BLEND/GLB re-read, cavity rays and both previews passed.",
+          "path": "完工物件/issue-128/v001__Dot-1__20261210T213637Z",
+          "sha": "8a6bfe6864b03570a0498119c4dfeb53fcfad3c464febb6cc488fadae4cfb87b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8a6bfe6864b03570a0498119c4dfeb53fcfad3c464febb6cc488fadae4cfb87b/plush_rescue/characters/rescue-companion-crown/standard-poly/rescue-companion-crown__Dot-1__20261210T213457Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-128"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -6730,16 +6758,40 @@
     },
     "issue-128": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue128-claim-20261210T213457609Z": {
+          "claim_id": "dot1-issue128-claim-20261210T213457609Z",
+          "claimed_at": "2026-12-10T21:34:57.609Z",
+          "expires_at": "2026-12-10T22:34:57.609Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-128/dot1-issue128-claim-20261210T213457609Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T21:36:37.112Z",
         "claim_id": "dot1-issue128-claim-20261210T213457609Z",
-        "claimed_at": "2026-12-10T21:34:57.609Z",
-        "expires_at": "2026-12-10T22:34:57.609Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-128/dot1-issue128-claim-20261210T213457609Z"
+        "note": "PR #80 open; 796 tris, BLEND/GLB re-read, cavity rays and both previews passed.",
+        "sha": "8a6bfe6864b03570a0498119c4dfeb53fcfad3c464febb6cc488fadae4cfb87b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8a6bfe6864b03570a0498119c4dfeb53fcfad3c464febb6cc488fadae4cfb87b/plush_rescue/characters/rescue-companion-crown/standard-poly/rescue-companion-crown__Dot-1__20261210T213457Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T21:36:37.112Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue128-claim-20261210T213457609Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #80 open; 796 tris, BLEND/GLB re-read, cavity rays and both previews passed.",
+          "path": "完工物件/issue-128/v001__Dot-1__20261210T213637Z",
+          "sha": "8a6bfe6864b03570a0498119c4dfeb53fcfad3c464febb6cc488fadae4cfb87b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8a6bfe6864b03570a0498119c4dfeb53fcfad3c464febb6cc488fadae4cfb87b/plush_rescue/characters/rescue-companion-crown/standard-poly/rescue-companion-crown__Dot-1__20261210T213457Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/128",
       "original_claim": {
         "claim_id": "dot1-issue128-claim-20261210T213457609Z",
@@ -6750,7 +6802,7 @@
         "work_branch": "work/issue-128/dot1-issue128-claim-20261210T213457609Z"
       },
       "resource_key": "3d_assets/plush_rescue/characters/rescue-companion-crown",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-030] 布偶救援隊｜救援夥伴小皇冠 v001"
     },
     "issue-129": {
