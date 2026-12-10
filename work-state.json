@@ -5107,7 +5107,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/111",
       "resource_key": "3d_assets/beast_fighter/characters/elephant-trunk",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-009] 萌獸鬥技場｜小象彎鼻 v001",
       "original_claim": {
         "claim_id": "dot3-issue111-claim-20261210T172047526Z",
@@ -5126,6 +5126,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-111/dot3-issue111-claim-20261210T172047526Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T17:22:09.701Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue111-claim-20261210T172047526Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "956/1000 三角面；鼻根平面、彎曲輪廓、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/63",
+          "path": "完工物件/issue-111/v001__Dot-3__20261210T172209Z",
+          "sha": "49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db/beast_fighter/characters/elephant-trunk/standard-poly/elephant-trunk__Dot-3__20261211-012153__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T17:22:09.701Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue111-claim-20261210T172047526Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "956/1000 三角面；鼻根平面、彎曲輪廓、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/63",
+        "path": "完工物件/issue-111/v001__Dot-3__20261210T172209Z",
+        "sha": "49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db/beast_fighter/characters/elephant-trunk/standard-poly/elephant-trunk__Dot-3__20261211-012153__v01/metadata.md"
       }
     },
     "issue-112": {
