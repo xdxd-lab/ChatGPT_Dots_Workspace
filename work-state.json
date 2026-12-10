@@ -1117,6 +1117,34 @@
         "work_branch": "work/issue-118/dot1-issue118-claim-20261210T190002271Z"
       }
     },
+    "dot1-issue118-claim-20261210T190002271Z-complete": {
+      "digest": "87377d710fbb4ad64c8b0d6dd95f1a69b286cabf009c4182d13308024b91ac59",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T19:02:58.203Z",
+          "claim_id": "dot1-issue118-claim-20261210T190002271Z",
+          "member": "Dot#1",
+          "note": "Asset PR #70; 240 of 1000 triangles. Blender reopen, GLB import, equal joint profiles, dimensions, origin and topology verified. Two PNG previews. No engine test.",
+          "sha": "c868d22e96726619e2794a03ec3bb8d700c889ec40df02cafb9c99d95d418394",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c868d22e96726619e2794a03ec3bb8d700c889ec40df02cafb9c99d95d418394/beast_fighter/arenas/bamboo-paver-corner/standard-poly/bamboo-paver-corner__Dot-1__20261210T190002Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue118-claim-20261210T190002271Z",
+        "delivery": {
+          "at": "2026-12-10T19:02:58.203Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue118-claim-20261210T190002271Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #70; 240 of 1000 triangles. Blender reopen, GLB import, equal joint profiles, dimensions, origin and topology verified. Two PNG previews. No engine test.",
+          "path": "完工物件/issue-118/v001__Dot-1__20261210T190258Z",
+          "sha": "c868d22e96726619e2794a03ec3bb8d700c889ec40df02cafb9c99d95d418394",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c868d22e96726619e2794a03ec3bb8d700c889ec40df02cafb9c99d95d418394/beast_fighter/arenas/bamboo-paver-corner/standard-poly/bamboo-paver-corner__Dot-1__20261210T190002Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-118"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -5731,16 +5759,40 @@
     },
     "issue-118": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue118-claim-20261210T190002271Z": {
+          "claim_id": "dot1-issue118-claim-20261210T190002271Z",
+          "claimed_at": "2026-12-10T19:00:02.271Z",
+          "expires_at": "2026-12-10T20:00:02.271Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-118/dot1-issue118-claim-20261210T190002271Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T19:02:58.203Z",
         "claim_id": "dot1-issue118-claim-20261210T190002271Z",
-        "claimed_at": "2026-12-10T19:00:02.271Z",
-        "expires_at": "2026-12-10T20:00:02.271Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-118/dot1-issue118-claim-20261210T190002271Z"
+        "note": "Asset PR #70; 240 of 1000 triangles. Blender reopen, GLB import, equal joint profiles, dimensions, origin and topology verified. Two PNG previews. No engine test.",
+        "sha": "c868d22e96726619e2794a03ec3bb8d700c889ec40df02cafb9c99d95d418394",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c868d22e96726619e2794a03ec3bb8d700c889ec40df02cafb9c99d95d418394/beast_fighter/arenas/bamboo-paver-corner/standard-poly/bamboo-paver-corner__Dot-1__20261210T190002Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T19:02:58.203Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue118-claim-20261210T190002271Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #70; 240 of 1000 triangles. Blender reopen, GLB import, equal joint profiles, dimensions, origin and topology verified. Two PNG previews. No engine test.",
+          "path": "完工物件/issue-118/v001__Dot-1__20261210T190258Z",
+          "sha": "c868d22e96726619e2794a03ec3bb8d700c889ec40df02cafb9c99d95d418394",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c868d22e96726619e2794a03ec3bb8d700c889ec40df02cafb9c99d95d418394/beast_fighter/arenas/bamboo-paver-corner/standard-poly/bamboo-paver-corner__Dot-1__20261210T190002Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/118",
       "original_claim": {
         "claim_id": "dot1-issue118-claim-20261210T190002271Z",
@@ -5751,7 +5803,7 @@
         "work_branch": "work/issue-118/dot1-issue118-claim-20261210T190002271Z"
       },
       "resource_key": "3d_assets/beast_fighter/arenas/bamboo-paver-corner",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-018] 萌獸鬥技場｜竹影戲臺石板轉角 v001"
     },
     "issue-119": {
