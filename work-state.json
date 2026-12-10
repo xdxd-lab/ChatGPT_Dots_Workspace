@@ -5265,8 +5265,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/113",
       "resource_key": "3d_assets/beast_fighter/arenas/harbor-roof-ridge-cap",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-013] 萌獸鬥技場｜玻璃港屋脊封帽 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-013] 萌獸鬥技場｜玻璃港屋脊封帽 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue113-claim-20261210T175001285Z",
+        "claimed_at": "2026-12-10T17:50:01.285Z",
+        "expires_at": "2026-12-10T18:50:01.285Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-113/dot3-issue113-claim-20261210T175001285Z"
+      },
+      "claim_history": {
+        "dot3-issue113-claim-20261210T175001285Z": {
+          "claim_id": "dot3-issue113-claim-20261210T175001285Z",
+          "claimed_at": "2026-12-10T17:50:01.285Z",
+          "expires_at": "2026-12-10T18:50:01.285Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-113/dot3-issue113-claim-20261210T175001285Z"
+        }
+      }
     },
     "issue-114": {
       "checkpoints": [],
