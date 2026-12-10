@@ -6066,7 +6066,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/121",
       "resource_key": "3d_assets/beast_fighter/arenas/thunder-pavilion-corner-bracket",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-019] 萌獸鬥技場｜雷鼓台亭角托架 v001",
       "original_claim": {
         "claim_id": "dot3-issue121-claim-20261210T195000897Z",
@@ -6085,6 +6085,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-121/dot3-issue121-claim-20261210T195000897Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T19:51:25.591Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue121-claim-20261210T195000897Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "884/1000 三角面；雙向梁面 48 點與獨立底漆 16 點通過 Blender／GLB 驗證。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/73",
+          "path": "完工物件/issue-121/v001__Dot-3__20261210T195125Z",
+          "sha": "695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984/beast_fighter/arenas/thunder-pavilion-corner-bracket/standard-poly/thunder-pavilion-corner-bracket__Dot-3__20261211-035106__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T19:51:25.591Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue121-claim-20261210T195000897Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "884/1000 三角面；雙向梁面 48 點與獨立底漆 16 點通過 Blender／GLB 驗證。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/73",
+        "path": "完工物件/issue-121/v001__Dot-3__20261210T195125Z",
+        "sha": "695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984/beast_fighter/arenas/thunder-pavilion-corner-bracket/standard-poly/thunder-pavilion-corner-bracket__Dot-3__20261211-035106__v01/metadata.md"
       }
     },
     "issue-122": {
