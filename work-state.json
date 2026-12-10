@@ -1192,6 +1192,18 @@
         "task_id": "issue-120"
       }
     },
+    "dot1-issue122-claim-20261210T200101884Z": {
+      "digest": "91a16a53f7ed490e58be80f27f122a8fd8e38c942be38cc4ba5d9e2d447a3bfe",
+      "result": {
+        "claim_id": "dot1-issue122-claim-20261210T200101884Z",
+        "claimed_at": "2026-12-10T20:01:01.884Z",
+        "expires_at": "2026-12-10T21:01:01.884Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-122",
+        "work_branch": "work/issue-122/dot1-issue122-claim-20261210T200101884Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -6062,20 +6074,6 @@
     },
     "issue-121": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/121",
-      "resource_key": "3d_assets/beast_fighter/arenas/thunder-pavilion-corner-bracket",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-019] 萌獸鬥技場｜雷鼓台亭角托架 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue121-claim-20261210T195000897Z",
-        "claimed_at": "2026-12-10T19:50:00.897Z",
-        "expires_at": "2026-12-10T20:50:00.897Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-121/dot3-issue121-claim-20261210T195000897Z"
-      },
       "claim_history": {
         "dot3-issue121-claim-20261210T195000897Z": {
           "claim_id": "dot3-issue121-claim-20261210T195000897Z",
@@ -6086,40 +6084,70 @@
           "work_branch": "work/issue-121/dot3-issue121-claim-20261210T195000897Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T19:51:25.591Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue121-claim-20261210T195000897Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "884/1000 三角面；雙向梁面 48 點與獨立底漆 16 點通過 Blender／GLB 驗證。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/73",
+        "path": "完工物件/issue-121/v001__Dot-3__20261210T195125Z",
+        "sha": "695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984/beast_fighter/arenas/thunder-pavilion-corner-bracket/standard-poly/thunder-pavilion-corner-bracket__Dot-3__20261211-035106__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T19:51:25.591Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue121-claim-20261210T195000897Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "884/1000 三角面；雙向梁面 48 點與獨立底漆 16 點通過 Blender／GLB 驗證。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/73",
           "path": "完工物件/issue-121/v001__Dot-3__20261210T195125Z",
           "sha": "695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984/beast_fighter/arenas/thunder-pavilion-corner-bracket/standard-poly/thunder-pavilion-corner-bracket__Dot-3__20261211-035106__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984/beast_fighter/arenas/thunder-pavilion-corner-bracket/standard-poly/thunder-pavilion-corner-bracket__Dot-3__20261211-035106__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T19:51:25.591Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/121",
+      "original_claim": {
         "claim_id": "dot3-issue121-claim-20261210T195000897Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T19:50:00.897Z",
+        "expires_at": "2026-12-10T20:50:00.897Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "884/1000 三角面；雙向梁面 48 點與獨立底漆 16 點通過 Blender／GLB 驗證。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/73",
-        "path": "完工物件/issue-121/v001__Dot-3__20261210T195125Z",
-        "sha": "695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/695345aa8d2e0ba1fdc33f971587a2060f5808e1d9d7a17cc2508c84b0efb984/beast_fighter/arenas/thunder-pavilion-corner-bracket/standard-poly/thunder-pavilion-corner-bracket__Dot-3__20261211-035106__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-121/dot3-issue121-claim-20261210T195000897Z"
+      },
+      "resource_key": "3d_assets/beast_fighter/arenas/thunder-pavilion-corner-bracket",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-019] 萌獸鬥技場｜雷鼓台亭角托架 v001"
     },
     "issue-122": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue122-claim-20261210T200101884Z",
+        "claimed_at": "2026-12-10T20:01:01.884Z",
+        "expires_at": "2026-12-10T21:01:01.884Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-122/dot1-issue122-claim-20261210T200101884Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/122",
+      "original_claim": {
+        "claim_id": "dot1-issue122-claim-20261210T200101884Z",
+        "claimed_at": "2026-12-10T20:01:01.884Z",
+        "expires_at": "2026-12-10T21:01:01.884Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-122/dot1-issue122-claim-20261210T200101884Z"
+      },
       "resource_key": "3d_assets/plush_rescue/characters/pup-droop-ear",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-022] 布偶救援隊｜救援小狗垂耳 v001"
