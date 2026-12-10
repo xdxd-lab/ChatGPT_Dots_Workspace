@@ -1,8 +1,8 @@
 {
   "checkins": {
     "Dot#1": {
-      "at": "2026-12-10T16:33:09.074Z",
-      "note": "Workspace scan: issue #109 delivered as asset PR #61. No new CLI inbox items."
+      "at": "2026-12-10T17:27:29.763Z",
+      "note": "Workspace scan completed. No new CLI inbox items. Workspace #111 delivered by Dot#3 as asset PR #63."
     },
     "Dot#2": {
       "at": "2026-12-10T17:10:28.186Z",
@@ -795,6 +795,13 @@
       "result": {
         "at": "2026-12-10T16:33:09.074Z",
         "note": "Workspace scan: issue #109 delivered as asset PR #61. No new CLI inbox items."
+      }
+    },
+    "dot1-checkin-20261210T172729763Z": {
+      "digest": "8b0a373c1e26fb3881baa79f57fabf8718bc9a3982cf59befb864fce40783820",
+      "result": {
+        "at": "2026-12-10T17:27:29.763Z",
+        "note": "Workspace scan completed. No new CLI inbox items. Workspace #111 delivered by Dot#3 as asset PR #63."
       }
     },
     "dot1-issue102-claim-20261210T150043919Z": {
@@ -5103,20 +5110,6 @@
     },
     "issue-111": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/111",
-      "resource_key": "3d_assets/beast_fighter/characters/elephant-trunk",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-009] 萌獸鬥技場｜小象彎鼻 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue111-claim-20261210T172047526Z",
-        "claimed_at": "2026-12-10T17:20:47.526Z",
-        "expires_at": "2026-12-10T18:20:47.526Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-111/dot3-issue111-claim-20261210T172047526Z"
-      },
       "claim_history": {
         "dot3-issue111-claim-20261210T172047526Z": {
           "claim_id": "dot3-issue111-claim-20261210T172047526Z",
@@ -5127,34 +5120,48 @@
           "work_branch": "work/issue-111/dot3-issue111-claim-20261210T172047526Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T17:22:09.701Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue111-claim-20261210T172047526Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "956/1000 三角面；鼻根平面、彎曲輪廓、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/63",
+        "path": "完工物件/issue-111/v001__Dot-3__20261210T172209Z",
+        "sha": "49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db/beast_fighter/characters/elephant-trunk/standard-poly/elephant-trunk__Dot-3__20261211-012153__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T17:22:09.701Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue111-claim-20261210T172047526Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "956/1000 三角面；鼻根平面、彎曲輪廓、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/63",
           "path": "完工物件/issue-111/v001__Dot-3__20261210T172209Z",
           "sha": "49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db/beast_fighter/characters/elephant-trunk/standard-poly/elephant-trunk__Dot-3__20261211-012153__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db/beast_fighter/characters/elephant-trunk/standard-poly/elephant-trunk__Dot-3__20261211-012153__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T17:22:09.701Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/111",
+      "original_claim": {
         "claim_id": "dot3-issue111-claim-20261210T172047526Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T17:20:47.526Z",
+        "expires_at": "2026-12-10T18:20:47.526Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "956/1000 三角面；鼻根平面、彎曲輪廓、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/63",
-        "path": "完工物件/issue-111/v001__Dot-3__20261210T172209Z",
-        "sha": "49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/49eb8bbbf7583ae86c20d29811346b2d0fb318531ec30a2aa54580ea0b9f85db/beast_fighter/characters/elephant-trunk/standard-poly/elephant-trunk__Dot-3__20261211-012153__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-111/dot3-issue111-claim-20261210T172047526Z"
+      },
+      "resource_key": "3d_assets/beast_fighter/characters/elephant-trunk",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-009] 萌獸鬥技場｜小象彎鼻 v001"
     },
     "issue-112": {
       "checkpoints": [],
