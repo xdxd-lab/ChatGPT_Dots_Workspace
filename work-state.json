@@ -1246,6 +1246,18 @@
         "task_id": "issue-122"
       }
     },
+    "dot1-issue124-claim-20261210T203001881Z": {
+      "digest": "45eab0cd7c52f86be82e8e213cb10652333b4dc4d2b4fa0f5c209279f397ace8",
+      "result": {
+        "claim_id": "dot1-issue124-claim-20261210T203001881Z",
+        "claimed_at": "2026-12-10T20:30:01.881Z",
+        "expires_at": "2026-12-10T21:30:01.881Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-124",
+        "work_branch": "work/issue-124/dot1-issue124-claim-20261210T203001881Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -6322,9 +6334,25 @@
     },
     "issue-124": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue124-claim-20261210T203001881Z",
+        "claimed_at": "2026-12-10T20:30:01.881Z",
+        "expires_at": "2026-12-10T21:30:01.881Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-124/dot1-issue124-claim-20261210T203001881Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/124",
+      "original_claim": {
+        "claim_id": "dot1-issue124-claim-20261210T203001881Z",
+        "claimed_at": "2026-12-10T20:30:01.881Z",
+        "expires_at": "2026-12-10T21:30:01.881Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-124/dot1-issue124-claim-20261210T203001881Z"
+      },
       "resource_key": "3d_assets/plush_rescue/characters/pup-wrist-wrap",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-025] 布偶救援隊｜救援小狗護腕 v001"
