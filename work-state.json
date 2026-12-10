@@ -1286,6 +1286,18 @@
         "task_id": "issue-124"
       }
     },
+    "dot1-issue126-claim-20261210T210423429Z": {
+      "digest": "31fd3ee2660925c5c12e95e6fb240f8f5b005103720573438d089937b750c508",
+      "result": {
+        "claim_id": "dot1-issue126-claim-20261210T210423429Z",
+        "claimed_at": "2026-12-10T21:04:23.429Z",
+        "expires_at": "2026-12-10T22:04:23.429Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-126",
+        "work_branch": "work/issue-126/dot1-issue126-claim-20261210T210423429Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -6458,20 +6470,6 @@
     },
     "issue-125": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/125",
-      "resource_key": "3d_assets/plush_rescue/characters/pup-tail-loop",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-024] 布偶救援隊｜救援小狗短尾 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue125-claim-20261210T205049970Z",
-        "claimed_at": "2026-12-10T20:50:49.970Z",
-        "expires_at": "2026-12-10T21:50:49.970Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-125/dot3-issue125-claim-20261210T205049970Z"
-      },
       "claim_history": {
         "dot3-issue125-claim-20261210T205049970Z": {
           "claim_id": "dot3-issue125-claim-20261210T205049970Z",
@@ -6482,40 +6480,70 @@
           "work_branch": "work/issue-125/dot3-issue125-claim-20261210T205049970Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T20:52:21.381Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue125-claim-20261210T205049970Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "856/1000 三角面；18 點平坦尾根、上捲剪影、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/77",
+        "path": "完工物件/issue-125/v001__Dot-3__20261210T205221Z",
+        "sha": "0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003/plush_rescue/characters/pup-tail-loop/standard-poly/pup-tail-loop__Dot-3__20261211-045204__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T20:52:21.381Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue125-claim-20261210T205049970Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "856/1000 三角面；18 點平坦尾根、上捲剪影、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/77",
           "path": "完工物件/issue-125/v001__Dot-3__20261210T205221Z",
           "sha": "0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003/plush_rescue/characters/pup-tail-loop/standard-poly/pup-tail-loop__Dot-3__20261211-045204__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003/plush_rescue/characters/pup-tail-loop/standard-poly/pup-tail-loop__Dot-3__20261211-045204__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T20:52:21.381Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/125",
+      "original_claim": {
         "claim_id": "dot3-issue125-claim-20261210T205049970Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T20:50:49.970Z",
+        "expires_at": "2026-12-10T21:50:49.970Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "856/1000 三角面；18 點平坦尾根、上捲剪影、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/77",
-        "path": "完工物件/issue-125/v001__Dot-3__20261210T205221Z",
-        "sha": "0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003/plush_rescue/characters/pup-tail-loop/standard-poly/pup-tail-loop__Dot-3__20261211-045204__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-125/dot3-issue125-claim-20261210T205049970Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/characters/pup-tail-loop",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-024] 布偶救援隊｜救援小狗短尾 v001"
     },
     "issue-126": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue126-claim-20261210T210423429Z",
+        "claimed_at": "2026-12-10T21:04:23.429Z",
+        "expires_at": "2026-12-10T22:04:23.429Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-126/dot1-issue126-claim-20261210T210423429Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/126",
+      "original_claim": {
+        "claim_id": "dot1-issue126-claim-20261210T210423429Z",
+        "claimed_at": "2026-12-10T21:04:23.429Z",
+        "expires_at": "2026-12-10T22:04:23.429Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-126/dot1-issue126-claim-20261210T210423429Z"
+      },
       "resource_key": "3d_assets/plush_rescue/characters/pup-rounded-muzzle",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-023] 布偶救援隊｜救援小狗口鼻墊 v001"
