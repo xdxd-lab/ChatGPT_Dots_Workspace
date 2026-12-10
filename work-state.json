@@ -6264,7 +6264,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/123",
       "resource_key": "3d_assets/plush_rescue/characters/pup-beret",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-021] 布偶救援隊｜救援小狗貝雷帽 v001",
       "original_claim": {
         "claim_id": "dot3-issue123-claim-20261210T202250374Z",
@@ -6283,6 +6283,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-123/dot3-issue123-claim-20261210T202250374Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T20:24:52.232Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue123-claim-20261210T202250374Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "840/1000 三角面；開口與內襯、通用布偶頭橢球取樣、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/75",
+          "path": "完工物件/issue-123/v001__Dot-3__20261210T202452Z",
+          "sha": "a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4/plush_rescue/characters/pup-beret/standard-poly/pup-beret__Dot-3__20261211-042434__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T20:24:52.232Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue123-claim-20261210T202250374Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "840/1000 三角面；開口與內襯、通用布偶頭橢球取樣、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/75",
+        "path": "完工物件/issue-123/v001__Dot-3__20261210T202452Z",
+        "sha": "a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4/plush_rescue/characters/pup-beret/standard-poly/pup-beret__Dot-3__20261211-042434__v01/metadata.md"
       }
     },
     "issue-124": {
