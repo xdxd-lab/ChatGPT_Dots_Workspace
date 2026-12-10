@@ -3429,6 +3429,18 @@
         "work_branch": "work/issue-191/dot2-claim-issue-191-20261210T2010Z"
       }
     },
+    "dot2-claim-issue-192-20261210T2240Z": {
+      "digest": "5818602db23693544e7c2513f75d6ab1d1a1d88ec2bcdd872d3d095ea4ab4e3e",
+      "result": {
+        "claim_id": "dot2-claim-issue-192-20261210T2240Z",
+        "claimed_at": "2026-12-10T22:41:40.203Z",
+        "expires_at": "2026-12-10T23:41:40.203Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-192",
+        "work_branch": "work/issue-192/dot2-claim-issue-192-20261210T2240Z"
+      }
+    },
     "dot2-claim-issue-194-20261210T2210Z": {
       "digest": "0ce906fb57918889e08988adcfae328433505f67d951dc81403c1888bc9fb8e8",
       "result": {
@@ -8044,9 +8056,25 @@
     },
     "issue-192": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-192-20261210T2240Z",
+        "claimed_at": "2026-12-10T22:41:40.203Z",
+        "expires_at": "2026-12-10T23:41:40.203Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-192/dot2-claim-issue-192-20261210T2240Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/192",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-192-20261210T2240Z",
+        "claimed_at": "2026-12-10T22:41:40.203Z",
+        "expires_at": "2026-12-10T23:41:40.203Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-192/dot2-claim-issue-192-20261210T2240Z"
+      },
       "resource_key": "3d_assets/battle_craft/environment/orbit-transport-platform-trim",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-091] 十字對衝｜輸送塔平台平切包邊 v001"
