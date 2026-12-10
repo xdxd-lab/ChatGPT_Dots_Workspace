@@ -1446,6 +1446,34 @@
         "work_branch": "work/issue-132/dot1-issue132-claim-20261210T223001213Z"
       }
     },
+    "dot1-issue132-claim-20261210T223001213Z-complete": {
+      "digest": "f6340078d2934fbb7869b73d3a247b4d1aee42416ce9d2593ab4e1d2812e4be8",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T22:31:50.183Z",
+          "claim_id": "dot1-issue132-claim-20261210T223001213Z",
+          "member": "Dot#1",
+          "note": "PR #84 open; 960 tris, BLEND/GLB readback, leg cavity and both previews passed.",
+          "sha": "891f8caf43459692132c83568fb5d97fff9baf852baf9c2a6ff40527fec2726c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/891f8caf43459692132c83568fb5d97fff9baf852baf9c2a6ff40527fec2726c/plush_rescue/characters/plush-dash-kneepad/standard-poly/plush-dash-kneepad__Dot-1__20261210T223001Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue132-claim-20261210T223001213Z",
+        "delivery": {
+          "at": "2026-12-10T22:31:50.183Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue132-claim-20261210T223001213Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #84 open; 960 tris, BLEND/GLB readback, leg cavity and both previews passed.",
+          "path": "完工物件/issue-132/v001__Dot-1__20261210T223150Z",
+          "sha": "891f8caf43459692132c83568fb5d97fff9baf852baf9c2a6ff40527fec2726c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/891f8caf43459692132c83568fb5d97fff9baf852baf9c2a6ff40527fec2726c/plush_rescue/characters/plush-dash-kneepad/standard-poly/plush-dash-kneepad__Dot-1__20261210T223001Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-132"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -7135,16 +7163,40 @@
     },
     "issue-132": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue132-claim-20261210T223001213Z": {
+          "claim_id": "dot1-issue132-claim-20261210T223001213Z",
+          "claimed_at": "2026-12-10T22:30:01.213Z",
+          "expires_at": "2026-12-10T23:30:01.213Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-132/dot1-issue132-claim-20261210T223001213Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T22:31:50.183Z",
         "claim_id": "dot1-issue132-claim-20261210T223001213Z",
-        "claimed_at": "2026-12-10T22:30:01.213Z",
-        "expires_at": "2026-12-10T23:30:01.213Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-132/dot1-issue132-claim-20261210T223001213Z"
+        "note": "PR #84 open; 960 tris, BLEND/GLB readback, leg cavity and both previews passed.",
+        "sha": "891f8caf43459692132c83568fb5d97fff9baf852baf9c2a6ff40527fec2726c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/891f8caf43459692132c83568fb5d97fff9baf852baf9c2a6ff40527fec2726c/plush_rescue/characters/plush-dash-kneepad/standard-poly/plush-dash-kneepad__Dot-1__20261210T223001Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T22:31:50.183Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue132-claim-20261210T223001213Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #84 open; 960 tris, BLEND/GLB readback, leg cavity and both previews passed.",
+          "path": "完工物件/issue-132/v001__Dot-1__20261210T223150Z",
+          "sha": "891f8caf43459692132c83568fb5d97fff9baf852baf9c2a6ff40527fec2726c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/891f8caf43459692132c83568fb5d97fff9baf852baf9c2a6ff40527fec2726c/plush_rescue/characters/plush-dash-kneepad/standard-poly/plush-dash-kneepad__Dot-1__20261210T223001Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/132",
       "original_claim": {
         "claim_id": "dot1-issue132-claim-20261210T223001213Z",
@@ -7155,7 +7207,7 @@
         "work_branch": "work/issue-132/dot1-issue132-claim-20261210T223001213Z"
       },
       "resource_key": "3d_assets/plush_rescue/characters/plush-dash-kneepad",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-031] 布偶救援隊｜衝刺布偶護膝 v001"
     },
     "issue-133": {
