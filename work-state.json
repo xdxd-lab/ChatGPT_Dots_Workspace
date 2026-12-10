@@ -5661,8 +5661,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/117",
       "resource_key": "3d_assets/beast_fighter/arenas/thunder-drum-cradle",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-020] 萌獸鬥技場｜雷鼓承托座 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-020] 萌獸鬥技場｜雷鼓承托座 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue117-claim-20261210T185124934Z",
+        "claimed_at": "2026-12-10T18:51:24.934Z",
+        "expires_at": "2026-12-10T19:51:24.934Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-117/dot3-issue117-claim-20261210T185124934Z"
+      },
+      "claim_history": {
+        "dot3-issue117-claim-20261210T185124934Z": {
+          "claim_id": "dot3-issue117-claim-20261210T185124934Z",
+          "claimed_at": "2026-12-10T18:51:24.934Z",
+          "expires_at": "2026-12-10T19:51:24.934Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-117/dot3-issue117-claim-20261210T185124934Z"
+        }
+      }
     },
     "issue-118": {
       "checkpoints": [],
