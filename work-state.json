@@ -2963,6 +2963,34 @@
         "task_id": "issue-185"
       }
     },
+    "dot2-complete-issue-200-20261210T1810Z": {
+      "digest": "6a2724142651825c493bd990fae37589191914aaadbf500ecf3f66bb63eb46c9",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T18:15:52.412Z",
+          "claim_id": "dot2-claim-issue-200-20261210T1810Z",
+          "member": "Dot#2",
+          "note": "一般版 596/600 三角面；Blender 4.3.2 重開與 GLB 回讀通過；正面、斜側預覽均已查視。未接入遊戲，高面數細節留後續獨立版本。",
+          "sha": "13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c/battle_craft/props/orbit-flight-antenna-socket/standard-poly/orbit-flight-antenna-socket__Dot-2__20261211-021456__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-200-20261210T1810Z",
+        "delivery": {
+          "at": "2026-12-10T18:15:52.412Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-200-20261210T1810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 596/600 三角面；Blender 4.3.2 重開與 GLB 回讀通過；正面、斜側預覽均已查視。未接入遊戲，高面數細節留後續獨立版本。",
+          "path": "完工物件/issue-200/v001__Dot-2__20261210T181552Z",
+          "sha": "13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c/battle_craft/props/orbit-flight-antenna-socket/standard-poly/orbit-flight-antenna-socket__Dot-2__20261211-021456__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-200"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -6397,16 +6425,40 @@
     },
     "issue-200": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-200-20261210T1810Z": {
+          "claim_id": "dot2-claim-issue-200-20261210T1810Z",
+          "claimed_at": "2026-12-10T18:13:44.010Z",
+          "expires_at": "2026-12-10T19:13:44.010Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-200/dot2-claim-issue-200-20261210T1810Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T18:15:52.412Z",
         "claim_id": "dot2-claim-issue-200-20261210T1810Z",
-        "claimed_at": "2026-12-10T18:13:44.010Z",
-        "expires_at": "2026-12-10T19:13:44.010Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-200/dot2-claim-issue-200-20261210T1810Z"
+        "note": "一般版 596/600 三角面；Blender 4.3.2 重開與 GLB 回讀通過；正面、斜側預覽均已查視。未接入遊戲，高面數細節留後續獨立版本。",
+        "sha": "13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c/battle_craft/props/orbit-flight-antenna-socket/standard-poly/orbit-flight-antenna-socket__Dot-2__20261211-021456__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T18:15:52.412Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-200-20261210T1810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 596/600 三角面；Blender 4.3.2 重開與 GLB 回讀通過；正面、斜側預覽均已查視。未接入遊戲，高面數細節留後續獨立版本。",
+          "path": "完工物件/issue-200/v001__Dot-2__20261210T181552Z",
+          "sha": "13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c/battle_craft/props/orbit-flight-antenna-socket/standard-poly/orbit-flight-antenna-socket__Dot-2__20261211-021456__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/200",
       "original_claim": {
         "claim_id": "dot2-claim-issue-200-20261210T1810Z",
@@ -6417,7 +6469,7 @@
         "work_branch": "work/issue-200/dot2-claim-issue-200-20261210T1810Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-flight-antenna-socket",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-099] 十字對衝｜空軍感測天線座 v001"
     },
     "issue-201": {

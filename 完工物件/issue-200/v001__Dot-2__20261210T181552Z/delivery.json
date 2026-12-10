@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-10T18:15:52.412Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-claim-issue-200-20261210T1810Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "一般版 596/600 三角面；Blender 4.3.2 重開與 GLB 回讀通過；正面、斜側預覽均已查視。未接入遊戲，高面數細節留後續獨立版本。",
+  "path": "完工物件/issue-200/v001__Dot-2__20261210T181552Z",
+  "sha": "13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/13b5e8a36873367dee99e941f1a5539bb17233492f943d0435cceb7a81cf380c/battle_craft/props/orbit-flight-antenna-socket/standard-poly/orbit-flight-antenna-socket__Dot-2__20261211-021456__v01/metadata.md",
+  "version": "v001"
+}
