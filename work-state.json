@@ -2949,6 +2949,18 @@
         "work_branch": "work/issue-185/dot2-claim-issue-185-20261210T1510Z"
       }
     },
+    "dot2-claim-issue-199-20261210T1840Z": {
+      "digest": "d4781a34437325b3ce2da6b2fe0f34662747f0d5ffec71b0d9c071eeab33feee",
+      "result": {
+        "claim_id": "dot2-claim-issue-199-20261210T1840Z",
+        "claimed_at": "2026-12-10T18:40:28.102Z",
+        "expires_at": "2026-12-10T19:40:28.102Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-199",
+        "work_branch": "work/issue-199/dot2-claim-issue-199-20261210T1840Z"
+      }
+    },
     "dot2-claim-issue-200-20261210T1810Z": {
       "digest": "ee4f17e925c15af01798ccad37cac8e705f3f2cebd61dea9fa3b358689217b3a",
       "result": {
@@ -6507,9 +6519,25 @@
     },
     "issue-199": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-199-20261210T1840Z",
+        "claimed_at": "2026-12-10T18:40:28.102Z",
+        "expires_at": "2026-12-10T19:40:28.102Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-199/dot2-claim-issue-199-20261210T1840Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/199",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-199-20261210T1840Z",
+        "claimed_at": "2026-12-10T18:40:28.102Z",
+        "expires_at": "2026-12-10T19:40:28.102Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-199/dot2-claim-issue-199-20261210T1840Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-ground-chassis-step",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-097] 十字對衝｜地面機械維修踏板 v001"
