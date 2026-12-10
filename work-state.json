@@ -4720,7 +4720,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/106",
       "resource_key": "3d_assets/beast_fighter/characters/panda-eye-mark",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-002] 萌獸鬥技場｜貓熊眼圈貼片 v001",
       "original_claim": {
         "claim_id": "dot3-issue106-claim-20261210T155011638Z",
@@ -4739,6 +4739,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-106/dot3-issue106-claim-20261210T155011638Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T15:51:59.600Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue106-claim-20261210T155011638Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "960/1000 三角面；BLEND 重開、GLB 回讀、通孔、曲面及正面斜側 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/58",
+          "path": "完工物件/issue-106/v001__Dot-3__20261210T155159Z",
+          "sha": "0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834/beast_fighter/characters/panda-eye-mark/standard-poly/panda-eye-mark__Dot-3__20261210-235145__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T15:51:59.600Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue106-claim-20261210T155011638Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "960/1000 三角面；BLEND 重開、GLB 回讀、通孔、曲面及正面斜側 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/58",
+        "path": "完工物件/issue-106/v001__Dot-3__20261210T155159Z",
+        "sha": "0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834/beast_fighter/characters/panda-eye-mark/standard-poly/panda-eye-mark__Dot-3__20261210-235145__v01/metadata.md"
       }
     },
     "issue-107": {
