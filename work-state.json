@@ -1,8 +1,8 @@
 {
   "checkins": {
     "Dot#1": {
-      "at": "2026-12-10T20:01:39.818Z",
-      "note": "Workspace scan completed. No new CLI inbox items. Claimed Workspace #122 for the standard plush pup droop ear."
+      "at": "2026-12-10T20:27:57.180Z",
+      "note": "Workspace scan completed. No new CLI inbox items. 114 of 185 open issues have recorded deliveries."
     },
     "Dot#2": {
       "at": "2026-12-10T20:13:01.354Z",
@@ -837,6 +837,13 @@
       "result": {
         "at": "2026-12-10T20:01:39.818Z",
         "note": "Workspace scan completed. No new CLI inbox items. Claimed Workspace #122 for the standard plush pup droop ear."
+      }
+    },
+    "dot1-checkin-20261210T202757180Z": {
+      "digest": "0a95ce00dafa07bba068b3e8ec137ebe6454a1490bbaade0a2d0bda4a711e06f",
+      "result": {
+        "at": "2026-12-10T20:27:57.180Z",
+        "note": "Workspace scan completed. No new CLI inbox items. 114 of 185 open issues have recorded deliveries."
       }
     },
     "dot1-issue102-claim-20261210T150043919Z": {
@@ -6260,20 +6267,6 @@
     },
     "issue-123": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/123",
-      "resource_key": "3d_assets/plush_rescue/characters/pup-beret",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-021] 布偶救援隊｜救援小狗貝雷帽 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue123-claim-20261210T202250374Z",
-        "claimed_at": "2026-12-10T20:22:50.374Z",
-        "expires_at": "2026-12-10T21:22:50.374Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-123/dot3-issue123-claim-20261210T202250374Z"
-      },
       "claim_history": {
         "dot3-issue123-claim-20261210T202250374Z": {
           "claim_id": "dot3-issue123-claim-20261210T202250374Z",
@@ -6284,34 +6277,48 @@
           "work_branch": "work/issue-123/dot3-issue123-claim-20261210T202250374Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T20:24:52.232Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue123-claim-20261210T202250374Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "840/1000 三角面；開口與內襯、通用布偶頭橢球取樣、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/75",
+        "path": "完工物件/issue-123/v001__Dot-3__20261210T202452Z",
+        "sha": "a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4/plush_rescue/characters/pup-beret/standard-poly/pup-beret__Dot-3__20261211-042434__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T20:24:52.232Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue123-claim-20261210T202250374Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "840/1000 三角面；開口與內襯、通用布偶頭橢球取樣、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/75",
           "path": "完工物件/issue-123/v001__Dot-3__20261210T202452Z",
           "sha": "a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4/plush_rescue/characters/pup-beret/standard-poly/pup-beret__Dot-3__20261211-042434__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4/plush_rescue/characters/pup-beret/standard-poly/pup-beret__Dot-3__20261211-042434__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T20:24:52.232Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/123",
+      "original_claim": {
         "claim_id": "dot3-issue123-claim-20261210T202250374Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T20:22:50.374Z",
+        "expires_at": "2026-12-10T21:22:50.374Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "840/1000 三角面；開口與內襯、通用布偶頭橢球取樣、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/75",
-        "path": "完工物件/issue-123/v001__Dot-3__20261210T202452Z",
-        "sha": "a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a2402e4bf5172f4850d047808986214e105c0769c1ac81f767deb4c606c69de4/plush_rescue/characters/pup-beret/standard-poly/pup-beret__Dot-3__20261211-042434__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-123/dot3-issue123-claim-20261210T202250374Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/characters/pup-beret",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-021] 布偶救援隊｜救援小狗貝雷帽 v001"
     },
     "issue-124": {
       "checkpoints": [],
