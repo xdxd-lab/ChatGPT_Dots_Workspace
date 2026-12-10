@@ -863,6 +863,18 @@
         "task_id": "issue-105"
       }
     },
+    "dot1-issue107-claim-20261210T160029970Z": {
+      "digest": "1c54b26c4f3bbb30c4f5d219573d1cad7c5adcf38018fb06416aae2cb9e9ec50",
+      "result": {
+        "claim_id": "dot1-issue107-claim-20261210T160029970Z",
+        "claimed_at": "2026-12-10T16:00:29.970Z",
+        "expires_at": "2026-12-10T17:00:29.970Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-107",
+        "work_branch": "work/issue-107/dot1-issue107-claim-20261210T160029970Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -4716,20 +4728,6 @@
     },
     "issue-106": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/106",
-      "resource_key": "3d_assets/beast_fighter/characters/panda-eye-mark",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-002] 萌獸鬥技場｜貓熊眼圈貼片 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue106-claim-20261210T155011638Z",
-        "claimed_at": "2026-12-10T15:50:11.638Z",
-        "expires_at": "2026-12-10T16:50:11.638Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-106/dot3-issue106-claim-20261210T155011638Z"
-      },
       "claim_history": {
         "dot3-issue106-claim-20261210T155011638Z": {
           "claim_id": "dot3-issue106-claim-20261210T155011638Z",
@@ -4740,40 +4738,70 @@
           "work_branch": "work/issue-106/dot3-issue106-claim-20261210T155011638Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T15:51:59.600Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue106-claim-20261210T155011638Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "960/1000 三角面；BLEND 重開、GLB 回讀、通孔、曲面及正面斜側 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/58",
+        "path": "完工物件/issue-106/v001__Dot-3__20261210T155159Z",
+        "sha": "0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834/beast_fighter/characters/panda-eye-mark/standard-poly/panda-eye-mark__Dot-3__20261210-235145__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T15:51:59.600Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue106-claim-20261210T155011638Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "960/1000 三角面；BLEND 重開、GLB 回讀、通孔、曲面及正面斜側 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/58",
           "path": "完工物件/issue-106/v001__Dot-3__20261210T155159Z",
           "sha": "0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834/beast_fighter/characters/panda-eye-mark/standard-poly/panda-eye-mark__Dot-3__20261210-235145__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834/beast_fighter/characters/panda-eye-mark/standard-poly/panda-eye-mark__Dot-3__20261210-235145__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T15:51:59.600Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/106",
+      "original_claim": {
         "claim_id": "dot3-issue106-claim-20261210T155011638Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T15:50:11.638Z",
+        "expires_at": "2026-12-10T16:50:11.638Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "960/1000 三角面；BLEND 重開、GLB 回讀、通孔、曲面及正面斜側 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/58",
-        "path": "完工物件/issue-106/v001__Dot-3__20261210T155159Z",
-        "sha": "0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0bd6b48f28ea5b0e0fcd110b035f56e8da73b16817a6fc941dbd60bd857a7834/beast_fighter/characters/panda-eye-mark/standard-poly/panda-eye-mark__Dot-3__20261210-235145__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-106/dot3-issue106-claim-20261210T155011638Z"
+      },
+      "resource_key": "3d_assets/beast_fighter/characters/panda-eye-mark",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-002] 萌獸鬥技場｜貓熊眼圈貼片 v001"
     },
     "issue-107": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue107-claim-20261210T160029970Z",
+        "claimed_at": "2026-12-10T16:00:29.970Z",
+        "expires_at": "2026-12-10T17:00:29.970Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-107/dot1-issue107-claim-20261210T160029970Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/107",
+      "original_claim": {
+        "claim_id": "dot1-issue107-claim-20261210T160029970Z",
+        "claimed_at": "2026-12-10T16:00:29.970Z",
+        "expires_at": "2026-12-10T17:00:29.970Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-107/dot1-issue107-claim-20261210T160029970Z"
+      },
       "resource_key": "3d_assets/beast_fighter/characters/bear-flame-bib",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-006] 萌獸鬥技場｜波洛火焰胸兜 v001"
