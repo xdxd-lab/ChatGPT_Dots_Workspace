@@ -828,6 +828,34 @@
         "work_branch": "work/issue-105/dot1-issue105-claim-20261210T153019361Z"
       }
     },
+    "dot1-issue105-claim-20261210T153019361Z-complete": {
+      "digest": "f38b3ed013a10a05a9bf69efc220d1c636c74f91b916c3af6310cba3f0b1a370",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T15:34:05.443Z",
+          "claim_id": "dot1-issue105-claim-20261210T153019361Z",
+          "member": "Dot#1",
+          "note": "Asset PR #57 open. 880/1000 triangles; BLEND reopen, GLB readback, two PNG previews and mirrored wrist origin verified. No engine test.",
+          "sha": "400835aa25efe45ac2ec7882d68ee8c63115b825001c2a1c4a8414eb5880e7f0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/400835aa25efe45ac2ec7882d68ee8c63115b825001c2a1c4a8414eb5880e7f0/beast_fighter/characters/panda-forepaw/standard-poly/panda-forepaw__Dot-1__20261210T153019Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue105-claim-20261210T153019361Z",
+        "delivery": {
+          "at": "2026-12-10T15:34:05.443Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue105-claim-20261210T153019361Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #57 open. 880/1000 triangles; BLEND reopen, GLB readback, two PNG previews and mirrored wrist origin verified. No engine test.",
+          "path": "完工物件/issue-105/v001__Dot-1__20261210T153405Z",
+          "sha": "400835aa25efe45ac2ec7882d68ee8c63115b825001c2a1c4a8414eb5880e7f0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/400835aa25efe45ac2ec7882d68ee8c63115b825001c2a1c4a8414eb5880e7f0/beast_fighter/characters/panda-forepaw/standard-poly/panda-forepaw__Dot-1__20261210T153019Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-105"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -4625,16 +4653,40 @@
     },
     "issue-105": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue105-claim-20261210T153019361Z": {
+          "claim_id": "dot1-issue105-claim-20261210T153019361Z",
+          "claimed_at": "2026-12-10T15:30:19.361Z",
+          "expires_at": "2026-12-10T16:30:19.361Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-105/dot1-issue105-claim-20261210T153019361Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T15:34:05.443Z",
         "claim_id": "dot1-issue105-claim-20261210T153019361Z",
-        "claimed_at": "2026-12-10T15:30:19.361Z",
-        "expires_at": "2026-12-10T16:30:19.361Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-105/dot1-issue105-claim-20261210T153019361Z"
+        "note": "Asset PR #57 open. 880/1000 triangles; BLEND reopen, GLB readback, two PNG previews and mirrored wrist origin verified. No engine test.",
+        "sha": "400835aa25efe45ac2ec7882d68ee8c63115b825001c2a1c4a8414eb5880e7f0",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/400835aa25efe45ac2ec7882d68ee8c63115b825001c2a1c4a8414eb5880e7f0/beast_fighter/characters/panda-forepaw/standard-poly/panda-forepaw__Dot-1__20261210T153019Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T15:34:05.443Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue105-claim-20261210T153019361Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #57 open. 880/1000 triangles; BLEND reopen, GLB readback, two PNG previews and mirrored wrist origin verified. No engine test.",
+          "path": "完工物件/issue-105/v001__Dot-1__20261210T153405Z",
+          "sha": "400835aa25efe45ac2ec7882d68ee8c63115b825001c2a1c4a8414eb5880e7f0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/400835aa25efe45ac2ec7882d68ee8c63115b825001c2a1c4a8414eb5880e7f0/beast_fighter/characters/panda-forepaw/standard-poly/panda-forepaw__Dot-1__20261210T153019Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/105",
       "original_claim": {
         "claim_id": "dot1-issue105-claim-20261210T153019361Z",
@@ -4645,7 +4697,7 @@
         "work_branch": "work/issue-105/dot1-issue105-claim-20261210T153019361Z"
       },
       "resource_key": "3d_assets/beast_fighter/characters/panda-forepaw",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-004] 萌獸鬥技場｜貓熊前掌 v001"
     },
     "issue-106": {
