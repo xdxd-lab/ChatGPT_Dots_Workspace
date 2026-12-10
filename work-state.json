@@ -922,6 +922,34 @@
         "work_branch": "work/issue-109/dot1-issue109-claim-20261210T163011763Z"
       }
     },
+    "dot1-issue109-claim-20261210T163011763Z-complete": {
+      "digest": "4ee079e9ba0b1f6c1d480fdce346972bc487448559f84403bd7265731201d90b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T16:32:51.949Z",
+          "claim_id": "dot1-issue109-claim-20261210T163011763Z",
+          "member": "Dot#1",
+          "note": "Asset PR #61 open. 880/1000 triangles; BLEND reopen, GLB readback, root anchor, concave shell and both previews verified. No engine test.",
+          "sha": "fcc4bcd3c455fe807d2001f41f3a00efc4a7c0d56146ae4cf574bcd464e41b83",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fcc4bcd3c455fe807d2001f41f3a00efc4a7c0d56146ae4cf574bcd464e41b83/beast_fighter/characters/bear-round-ear/standard-poly/bear-round-ear__Dot-1__20261210T163011Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue109-claim-20261210T163011763Z",
+        "delivery": {
+          "at": "2026-12-10T16:32:51.949Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue109-claim-20261210T163011763Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #61 open. 880/1000 triangles; BLEND reopen, GLB readback, root anchor, concave shell and both previews verified. No engine test.",
+          "path": "完工物件/issue-109/v001__Dot-1__20261210T163251Z",
+          "sha": "fcc4bcd3c455fe807d2001f41f3a00efc4a7c0d56146ae4cf574bcd464e41b83",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fcc4bcd3c455fe807d2001f41f3a00efc4a7c0d56146ae4cf574bcd464e41b83/beast_fighter/characters/bear-round-ear/standard-poly/bear-round-ear__Dot-1__20261210T163011Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-109"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -4941,16 +4969,40 @@
     },
     "issue-109": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue109-claim-20261210T163011763Z": {
+          "claim_id": "dot1-issue109-claim-20261210T163011763Z",
+          "claimed_at": "2026-12-10T16:30:11.763Z",
+          "expires_at": "2026-12-10T17:30:11.763Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-109/dot1-issue109-claim-20261210T163011763Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T16:32:51.949Z",
         "claim_id": "dot1-issue109-claim-20261210T163011763Z",
-        "claimed_at": "2026-12-10T16:30:11.763Z",
-        "expires_at": "2026-12-10T17:30:11.763Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-109/dot1-issue109-claim-20261210T163011763Z"
+        "note": "Asset PR #61 open. 880/1000 triangles; BLEND reopen, GLB readback, root anchor, concave shell and both previews verified. No engine test.",
+        "sha": "fcc4bcd3c455fe807d2001f41f3a00efc4a7c0d56146ae4cf574bcd464e41b83",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/fcc4bcd3c455fe807d2001f41f3a00efc4a7c0d56146ae4cf574bcd464e41b83/beast_fighter/characters/bear-round-ear/standard-poly/bear-round-ear__Dot-1__20261210T163011Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T16:32:51.949Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue109-claim-20261210T163011763Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #61 open. 880/1000 triangles; BLEND reopen, GLB readback, root anchor, concave shell and both previews verified. No engine test.",
+          "path": "完工物件/issue-109/v001__Dot-1__20261210T163251Z",
+          "sha": "fcc4bcd3c455fe807d2001f41f3a00efc4a7c0d56146ae4cf574bcd464e41b83",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fcc4bcd3c455fe807d2001f41f3a00efc4a7c0d56146ae4cf574bcd464e41b83/beast_fighter/characters/bear-round-ear/standard-poly/bear-round-ear__Dot-1__20261210T163011Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/109",
       "original_claim": {
         "claim_id": "dot1-issue109-claim-20261210T163011763Z",
@@ -4961,7 +5013,7 @@
         "work_branch": "work/issue-109/dot1-issue109-claim-20261210T163011763Z"
       },
       "resource_key": "3d_assets/beast_fighter/characters/bear-round-ear",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-007] 萌獸鬥技場｜波洛圓耳 v001"
     },
     "issue-11": {
