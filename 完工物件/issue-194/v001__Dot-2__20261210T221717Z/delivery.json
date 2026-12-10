@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-10T22:17:17.161Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-claim-issue-194-20261210T2210Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "展示台轉盤底座標準版，556／600 三角面；Blender 4.3.2 重開與 GLB 回讀，轉盤旋轉 90° 時六枚刻記隨動、固定標記不動。未接入遊戲。高精度方向見 metadata。",
+  "path": "完工物件/issue-194/v001__Dot-2__20261210T221717Z",
+  "sha": "35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be/battle_craft/environment/orbit-model-dossier-base/standard-poly/orbit-model-dossier-base__Dot-2__20261211-061602__v01/metadata.md",
+  "version": "v001"
+}

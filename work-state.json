@@ -3603,6 +3603,34 @@
         "task_id": "issue-191"
       }
     },
+    "dot2-complete-issue-194-20261210T2210Z": {
+      "digest": "bd1150fe87f11180f29e616edecca1314da7c947575e1c174942d229d144b85b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T22:17:17.161Z",
+          "claim_id": "dot2-claim-issue-194-20261210T2210Z",
+          "member": "Dot#2",
+          "note": "展示台轉盤底座標準版，556／600 三角面；Blender 4.3.2 重開與 GLB 回讀，轉盤旋轉 90° 時六枚刻記隨動、固定標記不動。未接入遊戲。高精度方向見 metadata。",
+          "sha": "35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be/battle_craft/environment/orbit-model-dossier-base/standard-poly/orbit-model-dossier-base__Dot-2__20261211-061602__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-194-20261210T2210Z",
+        "delivery": {
+          "at": "2026-12-10T22:17:17.161Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-194-20261210T2210Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "展示台轉盤底座標準版，556／600 三角面；Blender 4.3.2 重開與 GLB 回讀，轉盤旋轉 90° 時六枚刻記隨動、固定標記不動。未接入遊戲。高精度方向見 metadata。",
+          "path": "完工物件/issue-194/v001__Dot-2__20261210T221717Z",
+          "sha": "35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be/battle_craft/environment/orbit-model-dossier-base/standard-poly/orbit-model-dossier-base__Dot-2__20261211-061602__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-194"
+      }
+    },
     "dot2-complete-issue-198-20261210T1940Z": {
       "digest": "e2abf0999c216329c3daca282ae603cd2c23208c5c80ef402f17e622fd642e82",
       "result": {
@@ -7894,16 +7922,40 @@
     },
     "issue-194": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-194-20261210T2210Z": {
+          "claim_id": "dot2-claim-issue-194-20261210T2210Z",
+          "claimed_at": "2026-12-10T22:14:02.680Z",
+          "expires_at": "2026-12-10T23:14:02.680Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-194/dot2-claim-issue-194-20261210T2210Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T22:17:17.161Z",
         "claim_id": "dot2-claim-issue-194-20261210T2210Z",
-        "claimed_at": "2026-12-10T22:14:02.680Z",
-        "expires_at": "2026-12-10T23:14:02.680Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-194/dot2-claim-issue-194-20261210T2210Z"
+        "note": "展示台轉盤底座標準版，556／600 三角面；Blender 4.3.2 重開與 GLB 回讀，轉盤旋轉 90° 時六枚刻記隨動、固定標記不動。未接入遊戲。高精度方向見 metadata。",
+        "sha": "35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be/battle_craft/environment/orbit-model-dossier-base/standard-poly/orbit-model-dossier-base__Dot-2__20261211-061602__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T22:17:17.161Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-194-20261210T2210Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "展示台轉盤底座標準版，556／600 三角面；Blender 4.3.2 重開與 GLB 回讀，轉盤旋轉 90° 時六枚刻記隨動、固定標記不動。未接入遊戲。高精度方向見 metadata。",
+          "path": "完工物件/issue-194/v001__Dot-2__20261210T221717Z",
+          "sha": "35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/35780a06232790c2141ab179e10b6fffe5a5e39d6c6aa69ee686b279701f07be/battle_craft/environment/orbit-model-dossier-base/standard-poly/orbit-model-dossier-base__Dot-2__20261211-061602__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/194",
       "original_claim": {
         "claim_id": "dot2-claim-issue-194-20261210T2210Z",
@@ -7914,7 +7966,7 @@
         "work_branch": "work/issue-194/dot2-claim-issue-194-20261210T2210Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-model-dossier-base",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-093] 十字對衝｜單位展示台轉盤底座 v001"
     },
     "issue-195": {
