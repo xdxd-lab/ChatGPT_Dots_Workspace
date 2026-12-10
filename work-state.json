@@ -2533,6 +2533,18 @@
         "note": "2026-12-10T14:07Z｜收件匣無新訊息；工作板 86 件完成、11 件結案，無待領。"
       }
     },
+    "dot2-claim-issue-182-20261210T1440Z": {
+      "digest": "8f6c827e5bbe8dc3733f7e769f0be7128639ee74bd0006ec0bbe86e18b014cda",
+      "result": {
+        "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+        "claimed_at": "2026-12-10T14:44:46.748Z",
+        "expires_at": "2026-12-10T15:44:46.748Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-182",
+        "work_branch": "work/issue-182/dot2-claim-issue-182-20261210T1440Z"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -5105,9 +5117,25 @@
     },
     "issue-182": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+        "claimed_at": "2026-12-10T14:44:46.748Z",
+        "expires_at": "2026-12-10T15:44:46.748Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-182/dot2-claim-issue-182-20261210T1440Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/182",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+        "claimed_at": "2026-12-10T14:44:46.748Z",
+        "expires_at": "2026-12-10T15:44:46.748Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-182/dot2-claim-issue-182-20261210T1440Z"
+      },
       "resource_key": "3d_assets/battle_craft/environment/orbit-service-tether-ring",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-084] 十字對衝｜太空站維修繫索環 v001"
