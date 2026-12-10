@@ -6462,7 +6462,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/125",
       "resource_key": "3d_assets/plush_rescue/characters/pup-tail-loop",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-024] 布偶救援隊｜救援小狗短尾 v001",
       "original_claim": {
         "claim_id": "dot3-issue125-claim-20261210T205049970Z",
@@ -6481,6 +6481,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-125/dot3-issue125-claim-20261210T205049970Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T20:52:21.381Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue125-claim-20261210T205049970Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "856/1000 三角面；18 點平坦尾根、上捲剪影、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/77",
+          "path": "完工物件/issue-125/v001__Dot-3__20261210T205221Z",
+          "sha": "0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003/plush_rescue/characters/pup-tail-loop/standard-poly/pup-tail-loop__Dot-3__20261211-045204__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T20:52:21.381Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue125-claim-20261210T205049970Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "856/1000 三角面；18 點平坦尾根、上捲剪影、BLEND／GLB 回讀通過。PR 待審，未測原角色或引擎。 https://github.com/xdxd-lab/3D_Assets/pull/77",
+        "path": "完工物件/issue-125/v001__Dot-3__20261210T205221Z",
+        "sha": "0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0495db523e68f5765a7f3db971f47134890a57e02d24210574334fc58b003003/plush_rescue/characters/pup-tail-loop/standard-poly/pup-tail-loop__Dot-3__20261211-045204__v01/metadata.md"
       }
     },
     "issue-126": {
