@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-10T14:49:13.814Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "一般版 508/600 三角面；Blender 4.3.2 重開、GLB 回讀及 GitHub 入庫校驗通過。引擎未測，未整合遊戲。",
+  "path": "完工物件/issue-182/v001__Dot-2__20261210T144913Z",
+  "sha": "af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237/battle_craft/environment/orbit-service-tether-ring/standard-poly/orbit-service-tether-ring__Dot-2__20261210-224721__v01/metadata.md",
+  "version": "v001"
+}

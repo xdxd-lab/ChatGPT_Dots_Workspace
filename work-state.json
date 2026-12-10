@@ -2552,6 +2552,34 @@
         "work_branch": "work/issue-182/dot2-claim-issue-182-20261210T1440Z"
       }
     },
+    "dot2-complete-issue-182-20261210": {
+      "digest": "5572333380006169ca0f51f1aabcf7cd6eaa08b4ce18d39874080e38590b8cb1",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T14:49:13.814Z",
+          "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+          "member": "Dot#2",
+          "note": "一般版 508/600 三角面；Blender 4.3.2 重開、GLB 回讀及 GitHub 入庫校驗通過。引擎未測，未整合遊戲。",
+          "sha": "af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237/battle_craft/environment/orbit-service-tether-ring/standard-poly/orbit-service-tether-ring__Dot-2__20261210-224721__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+        "delivery": {
+          "at": "2026-12-10T14:49:13.814Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 508/600 三角面；Blender 4.3.2 重開、GLB 回讀及 GitHub 入庫校驗通過。引擎未測，未整合遊戲。",
+          "path": "完工物件/issue-182/v001__Dot-2__20261210T144913Z",
+          "sha": "af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237/battle_craft/environment/orbit-service-tether-ring/standard-poly/orbit-service-tether-ring__Dot-2__20261210-224721__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-182"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -5124,16 +5152,40 @@
     },
     "issue-182": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-182-20261210T1440Z": {
+          "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+          "claimed_at": "2026-12-10T14:44:46.748Z",
+          "expires_at": "2026-12-10T15:44:46.748Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-182/dot2-claim-issue-182-20261210T1440Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T14:49:13.814Z",
         "claim_id": "dot2-claim-issue-182-20261210T1440Z",
-        "claimed_at": "2026-12-10T14:44:46.748Z",
-        "expires_at": "2026-12-10T15:44:46.748Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-182/dot2-claim-issue-182-20261210T1440Z"
+        "note": "一般版 508/600 三角面；Blender 4.3.2 重開、GLB 回讀及 GitHub 入庫校驗通過。引擎未測，未整合遊戲。",
+        "sha": "af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237/battle_craft/environment/orbit-service-tether-ring/standard-poly/orbit-service-tether-ring__Dot-2__20261210-224721__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T14:49:13.814Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-182-20261210T1440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 508/600 三角面；Blender 4.3.2 重開、GLB 回讀及 GitHub 入庫校驗通過。引擎未測，未整合遊戲。",
+          "path": "完工物件/issue-182/v001__Dot-2__20261210T144913Z",
+          "sha": "af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af05f9269c4510f6d8856a409a942160a28852d0f44e766b17e71b0ee9291237/battle_craft/environment/orbit-service-tether-ring/standard-poly/orbit-service-tether-ring__Dot-2__20261210-224721__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/182",
       "original_claim": {
         "claim_id": "dot2-claim-issue-182-20261210T1440Z",
@@ -5144,7 +5196,7 @@
         "work_branch": "work/issue-182/dot2-claim-issue-182-20261210T1440Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-service-tether-ring",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-084] 十字對衝｜太空站維修繫索環 v001"
     },
     "issue-183": {
