@@ -6660,7 +6660,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/127",
       "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-paw-pad",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-026] 布偶救援隊｜救援北極熊掌墊 v001",
       "original_claim": {
         "claim_id": "dot3-issue127-claim-20261210T212203763Z",
@@ -6679,6 +6679,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-127/dot3-issue127-claim-20261210T212203763Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T21:23:24.245Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue127-claim-20261210T212203763Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "916/1000 三角面；六片獨立掌趾墊同平面，最小間距 3.566 mm；BLEND／GLB 回讀通過。PR 待審。 https://github.com/xdxd-lab/3D_Assets/pull/79",
+          "path": "完工物件/issue-127/v001__Dot-3__20261210T212324Z",
+          "sha": "d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8/plush_rescue/characters/rescue-bear-paw-pad/standard-poly/rescue-bear-paw-pad__Dot-3__20261211-052308__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T21:23:24.245Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue127-claim-20261210T212203763Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "916/1000 三角面；六片獨立掌趾墊同平面，最小間距 3.566 mm；BLEND／GLB 回讀通過。PR 待審。 https://github.com/xdxd-lab/3D_Assets/pull/79",
+        "path": "完工物件/issue-127/v001__Dot-3__20261210T212324Z",
+        "sha": "d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8/plush_rescue/characters/rescue-bear-paw-pad/standard-poly/rescue-bear-paw-pad__Dot-3__20261211-052308__v01/metadata.md"
       }
     },
     "issue-128": {
