@@ -1,8 +1,8 @@
 {
   "checkins": {
     "Dot#1": {
-      "at": "2026-12-10T18:58:16.851Z",
-      "note": "Workspace scan completed. No new CLI inbox items. 105 of 185 open issues have recorded deliveries."
+      "at": "2026-12-10T19:31:24.954Z",
+      "note": "Workspace scan completed. No new CLI inbox items. Claimed Workspace #120 for the standard bamboo roof eave cap."
     },
     "Dot#2": {
       "at": "2026-12-10T19:10:23.670Z",
@@ -823,6 +823,13 @@
       "result": {
         "at": "2026-12-10T18:58:16.851Z",
         "note": "Workspace scan completed. No new CLI inbox items. 105 of 185 open issues have recorded deliveries."
+      }
+    },
+    "dot1-checkin-20261210T193124954Z": {
+      "digest": "3bf6fdee776edf34140981f9d5b8386482742c0336adaba6e2a41ee45b5f917d",
+      "result": {
+        "at": "2026-12-10T19:31:24.954Z",
+        "note": "Workspace scan completed. No new CLI inbox items. Claimed Workspace #120 for the standard bamboo roof eave cap."
       }
     },
     "dot1-issue102-claim-20261210T150043919Z": {
