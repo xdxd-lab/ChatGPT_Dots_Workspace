@@ -5107,8 +5107,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/111",
       "resource_key": "3d_assets/beast_fighter/characters/elephant-trunk",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-009] 萌獸鬥技場｜小象彎鼻 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-009] 萌獸鬥技場｜小象彎鼻 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue111-claim-20261210T172047526Z",
+        "claimed_at": "2026-12-10T17:20:47.526Z",
+        "expires_at": "2026-12-10T18:20:47.526Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-111/dot3-issue111-claim-20261210T172047526Z"
+      },
+      "claim_history": {
+        "dot3-issue111-claim-20261210T172047526Z": {
+          "claim_id": "dot3-issue111-claim-20261210T172047526Z",
+          "claimed_at": "2026-12-10T17:20:47.526Z",
+          "expires_at": "2026-12-10T18:20:47.526Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-111/dot3-issue111-claim-20261210T172047526Z"
+        }
+      }
     },
     "issue-112": {
       "checkpoints": [],
