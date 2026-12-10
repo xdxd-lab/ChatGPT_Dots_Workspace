@@ -964,6 +964,18 @@
         "task_id": "issue-109"
       }
     },
+    "dot1-issue112-claim-20261210T173054932Z": {
+      "digest": "30587ff587b860ab6f76bda25d9f40cd7843fe48be794594e178b79e8b6d4aa3",
+      "result": {
+        "claim_id": "dot1-issue112-claim-20261210T173054932Z",
+        "claimed_at": "2026-12-10T17:30:54.932Z",
+        "expires_at": "2026-12-10T18:30:54.932Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-112",
+        "work_branch": "work/issue-112/dot1-issue112-claim-20261210T173054932Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -5165,9 +5177,25 @@
     },
     "issue-112": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue112-claim-20261210T173054932Z",
+        "claimed_at": "2026-12-10T17:30:54.932Z",
+        "expires_at": "2026-12-10T18:30:54.932Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-112/dot1-issue112-claim-20261210T173054932Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/112",
+      "original_claim": {
+        "claim_id": "dot1-issue112-claim-20261210T173054932Z",
+        "claimed_at": "2026-12-10T17:30:54.932Z",
+        "expires_at": "2026-12-10T18:30:54.932Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-112/dot1-issue112-claim-20261210T173054932Z"
+      },
       "resource_key": "3d_assets/beast_fighter/arenas/snow-arena-ice-arch-keystone",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-011] 萌獸鬥技場｜雪山冰拱頂石 v001"
