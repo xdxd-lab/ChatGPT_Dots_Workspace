@@ -5859,7 +5859,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/119",
       "resource_key": "3d_assets/beast_fighter/arenas/bamboo-crane-wing",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-017] 萌獸鬥技場｜竹影戲臺鶴翼雕件 v001",
       "original_claim": {
         "claim_id": "dot3-issue119-claim-20261210T192051710Z",
@@ -5878,6 +5878,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-119/dot3-issue119-claim-20261210T192051710Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T19:22:11.052Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue119-claim-20261210T192051710Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "948/1000 三角面；14 獨立羽片，雙向 48 條孔緣射線，BLEND／GLB 通過。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/71",
+          "path": "完工物件/issue-119/v001__Dot-3__20261210T192211Z",
+          "sha": "92dd123d0e49f9db66fa5034d406898998704e8b9e7b0725127accb32232346e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/92dd123d0e49f9db66fa5034d406898998704e8b9e7b0725127accb32232346e/beast_fighter/arenas/bamboo-crane-wing/standard-poly/bamboo-crane-wing__Dot-3__20261211-032155__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T19:22:11.052Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue119-claim-20261210T192051710Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "948/1000 三角面；14 獨立羽片，雙向 48 條孔緣射線，BLEND／GLB 通過。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/71",
+        "path": "完工物件/issue-119/v001__Dot-3__20261210T192211Z",
+        "sha": "92dd123d0e49f9db66fa5034d406898998704e8b9e7b0725127accb32232346e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/92dd123d0e49f9db66fa5034d406898998704e8b9e7b0725127accb32232346e/beast_fighter/arenas/bamboo-crane-wing/standard-poly/bamboo-crane-wing__Dot-3__20261211-032155__v01/metadata.md"
       }
     },
     "issue-12": {
