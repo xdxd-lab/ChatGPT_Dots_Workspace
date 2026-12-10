@@ -5661,7 +5661,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/117",
       "resource_key": "3d_assets/beast_fighter/arenas/thunder-drum-cradle",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-020] 萌獸鬥技場｜雷鼓承托座 v001",
       "original_claim": {
         "claim_id": "dot3-issue117-claim-20261210T185124934Z",
@@ -5680,6 +5680,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-117/dot3-issue117-claim-20261210T185124934Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T18:52:41.727Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue117-claim-20261210T185124934Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "224/600 三角面；BLEND／GLB 通過，雙弧面 98 點取樣、最大誤差 1.524 mm。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/69",
+          "path": "完工物件/issue-117/v001__Dot-3__20261210T185241Z",
+          "sha": "86080148db728cb7049d9f7b76209ac3d93c4eb5c53898d87012908509ae828f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/86080148db728cb7049d9f7b76209ac3d93c4eb5c53898d87012908509ae828f/beast_fighter/arenas/thunder-drum-cradle/standard-poly/thunder-drum-cradle__Dot-3__20261211-025225__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T18:52:41.727Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue117-claim-20261210T185124934Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "224/600 三角面；BLEND／GLB 通過，雙弧面 98 點取樣、最大誤差 1.524 mm。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/69",
+        "path": "完工物件/issue-117/v001__Dot-3__20261210T185241Z",
+        "sha": "86080148db728cb7049d9f7b76209ac3d93c4eb5c53898d87012908509ae828f",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/86080148db728cb7049d9f7b76209ac3d93c4eb5c53898d87012908509ae828f/beast_fighter/arenas/thunder-drum-cradle/standard-poly/thunder-drum-cradle__Dot-3__20261211-025225__v01/metadata.md"
       }
     },
     "issue-118": {
