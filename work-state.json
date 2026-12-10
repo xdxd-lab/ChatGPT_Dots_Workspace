@@ -7263,8 +7263,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/133",
       "resource_key": "3d_assets/plush_rescue/characters/plush-windup-key",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-032] 布偶救援隊｜衝刺布偶背部發條鑰匙 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-032] 布偶救援隊｜衝刺布偶背部發條鑰匙 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue133-claim-20261210T225058209Z",
+        "claimed_at": "2026-12-10T22:50:58.209Z",
+        "expires_at": "2026-12-10T23:50:58.209Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-133/dot3-issue133-claim-20261210T225058209Z"
+      },
+      "claim_history": {
+        "dot3-issue133-claim-20261210T225058209Z": {
+          "claim_id": "dot3-issue133-claim-20261210T225058209Z",
+          "claimed_at": "2026-12-10T22:50:58.209Z",
+          "expires_at": "2026-12-10T23:50:58.209Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-133/dot3-issue133-claim-20261210T225058209Z"
+        }
+      }
     },
     "issue-134": {
       "checkpoints": [],
