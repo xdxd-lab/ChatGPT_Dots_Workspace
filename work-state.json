@@ -1427,6 +1427,18 @@
         "task_id": "issue-130"
       }
     },
+    "dot1-issue132-claim-20261210T223001213Z": {
+      "digest": "1cc42d7a6fddd2d10d58fd96a18a96718cdc0ece9763938f731ec62c320500db",
+      "result": {
+        "claim_id": "dot1-issue132-claim-20261210T223001213Z",
+        "claimed_at": "2026-12-10T22:30:01.213Z",
+        "expires_at": "2026-12-10T23:30:01.213Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-132",
+        "work_branch": "work/issue-132/dot1-issue132-claim-20261210T223001213Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -7061,20 +7073,6 @@
     },
     "issue-131": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/131",
-      "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-snout",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-029] 布偶救援隊｜救援北極熊鼻吻 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue131-claim-20261210T222000941Z",
-        "claimed_at": "2026-12-10T22:20:00.941Z",
-        "expires_at": "2026-12-10T23:20:00.941Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-131/dot3-issue131-claim-20261210T222000941Z"
-      },
       "claim_history": {
         "dot3-issue131-claim-20261210T222000941Z": {
           "claim_id": "dot3-issue131-claim-20261210T222000941Z",
@@ -7085,40 +7083,70 @@
           "work_branch": "work/issue-131/dot3-issue131-claim-20261210T222000941Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T22:21:11.583Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue131-claim-20261210T222000941Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "768/1000 三角面；54 點無孔背面、獨立鼻頭與 BLEND／GLB 回讀通過。PR 待審，未和原角色或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/83",
+        "path": "完工物件/issue-131/v001__Dot-3__20261210T222111Z",
+        "sha": "40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61/plush_rescue/characters/rescue-bear-snout/standard-poly/rescue-bear-snout__Dot-3__20261211-062057__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T22:21:11.583Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue131-claim-20261210T222000941Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "768/1000 三角面；54 點無孔背面、獨立鼻頭與 BLEND／GLB 回讀通過。PR 待審，未和原角色或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/83",
           "path": "完工物件/issue-131/v001__Dot-3__20261210T222111Z",
           "sha": "40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61/plush_rescue/characters/rescue-bear-snout/standard-poly/rescue-bear-snout__Dot-3__20261211-062057__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61/plush_rescue/characters/rescue-bear-snout/standard-poly/rescue-bear-snout__Dot-3__20261211-062057__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T22:21:11.583Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/131",
+      "original_claim": {
         "claim_id": "dot3-issue131-claim-20261210T222000941Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T22:20:00.941Z",
+        "expires_at": "2026-12-10T23:20:00.941Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "768/1000 三角面；54 點無孔背面、獨立鼻頭與 BLEND／GLB 回讀通過。PR 待審，未和原角色或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/83",
-        "path": "完工物件/issue-131/v001__Dot-3__20261210T222111Z",
-        "sha": "40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61/plush_rescue/characters/rescue-bear-snout/standard-poly/rescue-bear-snout__Dot-3__20261211-062057__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-131/dot3-issue131-claim-20261210T222000941Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-snout",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-029] 布偶救援隊｜救援北極熊鼻吻 v001"
     },
     "issue-132": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue132-claim-20261210T223001213Z",
+        "claimed_at": "2026-12-10T22:30:01.213Z",
+        "expires_at": "2026-12-10T23:30:01.213Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-132/dot1-issue132-claim-20261210T223001213Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/132",
+      "original_claim": {
+        "claim_id": "dot1-issue132-claim-20261210T223001213Z",
+        "claimed_at": "2026-12-10T22:30:01.213Z",
+        "expires_at": "2026-12-10T23:30:01.213Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-132/dot1-issue132-claim-20261210T223001213Z"
+      },
       "resource_key": "3d_assets/plush_rescue/characters/plush-dash-kneepad",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-031] 布偶救援隊｜衝刺布偶護膝 v001"
