@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-10T23:18:22.752Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-claim-issue-179-20261210T2310Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "星儀金環短軸標準版，576／600 三角面。Blender 4.3.2 重開與 GLB 回讀通過；旋轉 90° 驗證金色方位刻記隨動、兩端固定套不動。未接入 Unity；高精度建議已入 metadata。",
+  "path": "完工物件/issue-179/v001__Dot-2__20261210T231822Z",
+  "sha": "8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0/unity_video_generation/props/star-observatory-orbit-axle/standard-poly/star-observatory-orbit-axle__Dot-2__20261211-071720__v01/metadata.md",
+  "version": "v001"
+}

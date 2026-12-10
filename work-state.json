@@ -3567,6 +3567,34 @@
         "work_branch": "work/issue-201/dot2-claim-issue-201-20261210T1910Z"
       }
     },
+    "dot2-complete-issue-179-20261210T2310Z": {
+      "digest": "3b8cc31d00ce28c8121f3873d363d5f449c95f5830f99a03385b00c08e5539d6",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T23:18:22.752Z",
+          "claim_id": "dot2-claim-issue-179-20261210T2310Z",
+          "member": "Dot#2",
+          "note": "星儀金環短軸標準版，576／600 三角面。Blender 4.3.2 重開與 GLB 回讀通過；旋轉 90° 驗證金色方位刻記隨動、兩端固定套不動。未接入 Unity；高精度建議已入 metadata。",
+          "sha": "8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0/unity_video_generation/props/star-observatory-orbit-axle/standard-poly/star-observatory-orbit-axle__Dot-2__20261211-071720__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-179-20261210T2310Z",
+        "delivery": {
+          "at": "2026-12-10T23:18:22.752Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-179-20261210T2310Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "星儀金環短軸標準版，576／600 三角面。Blender 4.3.2 重開與 GLB 回讀通過；旋轉 90° 驗證金色方位刻記隨動、兩端固定套不動。未接入 Unity；高精度建議已入 metadata。",
+          "path": "完工物件/issue-179/v001__Dot-2__20261210T231822Z",
+          "sha": "8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0/unity_video_generation/props/star-observatory-orbit-axle/standard-poly/star-observatory-orbit-axle__Dot-2__20261211-071720__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-179"
+      }
+    },
     "dot2-complete-issue-182-20261210": {
       "digest": "5572333380006169ca0f51f1aabcf7cd6eaa08b4ce18d39874080e38590b8cb1",
       "result": {
@@ -7861,16 +7889,40 @@
     },
     "issue-179": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-179-20261210T2310Z": {
+          "claim_id": "dot2-claim-issue-179-20261210T2310Z",
+          "claimed_at": "2026-12-10T23:15:16.871Z",
+          "expires_at": "2026-12-11T00:15:16.871Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-179/dot2-claim-issue-179-20261210T2310Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T23:18:22.752Z",
         "claim_id": "dot2-claim-issue-179-20261210T2310Z",
-        "claimed_at": "2026-12-10T23:15:16.871Z",
-        "expires_at": "2026-12-11T00:15:16.871Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-179/dot2-claim-issue-179-20261210T2310Z"
+        "note": "星儀金環短軸標準版，576／600 三角面。Blender 4.3.2 重開與 GLB 回讀通過；旋轉 90° 驗證金色方位刻記隨動、兩端固定套不動。未接入 Unity；高精度建議已入 metadata。",
+        "sha": "8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0/unity_video_generation/props/star-observatory-orbit-axle/standard-poly/star-observatory-orbit-axle__Dot-2__20261211-071720__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T23:18:22.752Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-179-20261210T2310Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "星儀金環短軸標準版，576／600 三角面。Blender 4.3.2 重開與 GLB 回讀通過；旋轉 90° 驗證金色方位刻記隨動、兩端固定套不動。未接入 Unity；高精度建議已入 metadata。",
+          "path": "完工物件/issue-179/v001__Dot-2__20261210T231822Z",
+          "sha": "8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8b07f7f2988110f0fee750215eea6b690ae08156cd3fd312220fdcd381b6d5d0/unity_video_generation/props/star-observatory-orbit-axle/standard-poly/star-observatory-orbit-axle__Dot-2__20261211-071720__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/179",
       "original_claim": {
         "claim_id": "dot2-claim-issue-179-20261210T2310Z",
@@ -7881,7 +7933,7 @@
         "work_branch": "work/issue-179/dot2-claim-issue-179-20261210T2310Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-orbit-axle",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-080] 星辰城｜星儀金環短軸 v001"
     },
     "issue-18": {
