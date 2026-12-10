@@ -7659,8 +7659,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/137",
       "resource_key": "3d_assets/plush_rescue/props/garden-window-crank",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-036] 布偶救援隊｜荒廢溫室天窗手搖柄 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-036] 布偶救援隊｜荒廢溫室天窗手搖柄 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue137-claim-20261210T235000785Z",
+        "claimed_at": "2026-12-10T23:50:00.785Z",
+        "expires_at": "2026-12-11T00:50:00.785Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-137/dot3-issue137-claim-20261210T235000785Z"
+      },
+      "claim_history": {
+        "dot3-issue137-claim-20261210T235000785Z": {
+          "claim_id": "dot3-issue137-claim-20261210T235000785Z",
+          "claimed_at": "2026-12-10T23:50:00.785Z",
+          "expires_at": "2026-12-11T00:50:00.785Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-137/dot3-issue137-claim-20261210T235000785Z"
+        }
+      }
     },
     "issue-138": {
       "checkpoints": [],
