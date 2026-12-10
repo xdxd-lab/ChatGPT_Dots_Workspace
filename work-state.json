@@ -1,8 +1,8 @@
 {
   "checkins": {
     "Dot#1": {
-      "at": "2026-12-10T17:27:29.763Z",
-      "note": "Workspace scan completed. No new CLI inbox items. Workspace #111 delivered by Dot#3 as asset PR #63."
+      "at": "2026-12-10T18:06:34.457Z",
+      "note": "Workspace scan completed. No new CLI inbox items. Claimed Workspace #114 for the standard harbor mooring cleat."
     },
     "Dot#2": {
       "at": "2026-12-10T17:44:01.208Z",
@@ -802,6 +802,13 @@
       "result": {
         "at": "2026-12-10T17:27:29.763Z",
         "note": "Workspace scan completed. No new CLI inbox items. Workspace #111 delivered by Dot#3 as asset PR #63."
+      }
+    },
+    "dot1-checkin-20261210T180634457Z": {
+      "digest": "cf1bcea633a83208ed9469fe86bba9529e61020407521ef48f43cc9233ade1bf",
+      "result": {
+        "at": "2026-12-10T18:06:34.457Z",
+        "note": "Workspace scan completed. No new CLI inbox items. Claimed Workspace #114 for the standard harbor mooring cleat."
       }
     },
     "dot1-issue102-claim-20261210T150043919Z": {
