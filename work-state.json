@@ -7263,7 +7263,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/133",
       "resource_key": "3d_assets/plush_rescue/characters/plush-windup-key",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-032] 布偶救援隊｜衝刺布偶背部發條鑰匙 v001",
       "original_claim": {
         "claim_id": "dot3-issue133-claim-20261210T225058209Z",
@@ -7282,6 +7282,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-133/dot3-issue133-claim-20261210T225058209Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T22:52:24.858Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue133-claim-20261210T225058209Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "872/1000 三角面；96 條雙通孔射線、獨立插軸與 BLEND／GLB 回讀通過。PR 待審，未和原布偶或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/85",
+          "path": "完工物件/issue-133/v001__Dot-3__20261210T225224Z",
+          "sha": "4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd/plush_rescue/characters/plush-windup-key/standard-poly/plush-windup-key__Dot-3__20261211-065209__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T22:52:24.858Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue133-claim-20261210T225058209Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "872/1000 三角面；96 條雙通孔射線、獨立插軸與 BLEND／GLB 回讀通過。PR 待審，未和原布偶或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/85",
+        "path": "完工物件/issue-133/v001__Dot-3__20261210T225224Z",
+        "sha": "4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/4117bb0b99baa7bfbbfed49319d05518c724bbe0668387f29edda5923c395ebd/plush_rescue/characters/plush-windup-key/standard-poly/plush-windup-key__Dot-3__20261211-065209__v01/metadata.md"
       }
     },
     "issue-134": {
