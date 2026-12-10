@@ -1399,6 +1399,34 @@
         "work_branch": "work/issue-130/dot1-issue130-claim-20261210T220001028Z"
       }
     },
+    "dot1-issue130-claim-20261210T220001028Z-complete": {
+      "digest": "0093a2968aedab6d0f06597f8475d3e8d230ab1e457540a723ce4e6207b092f8",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T22:01:37.323Z",
+          "claim_id": "dot1-issue130-claim-20261210T220001028Z",
+          "member": "Dot#1",
+          "note": "PR #82 open; 576 tris, BLEND/GLB re-read, two open channels and both previews passed.",
+          "sha": "7632ede3b948f324fa3b80652ae355ca1e8f1650d5ff93fba46243893b893f03",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7632ede3b948f324fa3b80652ae355ca1e8f1650d5ff93fba46243893b893f03/plush_rescue/characters/rescue-bear-scarf-clasp/standard-poly/rescue-bear-scarf-clasp__Dot-1__20261210T220001Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue130-claim-20261210T220001028Z",
+        "delivery": {
+          "at": "2026-12-10T22:01:37.323Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue130-claim-20261210T220001028Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #82 open; 576 tris, BLEND/GLB re-read, two open channels and both previews passed.",
+          "path": "完工物件/issue-130/v001__Dot-1__20261210T220137Z",
+          "sha": "7632ede3b948f324fa3b80652ae355ca1e8f1650d5ff93fba46243893b893f03",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7632ede3b948f324fa3b80652ae355ca1e8f1650d5ff93fba46243893b893f03/plush_rescue/characters/rescue-bear-scarf-clasp/standard-poly/rescue-bear-scarf-clasp__Dot-1__20261210T220001Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-130"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -6937,16 +6965,40 @@
     },
     "issue-130": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue130-claim-20261210T220001028Z": {
+          "claim_id": "dot1-issue130-claim-20261210T220001028Z",
+          "claimed_at": "2026-12-10T22:00:01.028Z",
+          "expires_at": "2026-12-10T23:00:01.028Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-130/dot1-issue130-claim-20261210T220001028Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T22:01:37.323Z",
         "claim_id": "dot1-issue130-claim-20261210T220001028Z",
-        "claimed_at": "2026-12-10T22:00:01.028Z",
-        "expires_at": "2026-12-10T23:00:01.028Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-130/dot1-issue130-claim-20261210T220001028Z"
+        "note": "PR #82 open; 576 tris, BLEND/GLB re-read, two open channels and both previews passed.",
+        "sha": "7632ede3b948f324fa3b80652ae355ca1e8f1650d5ff93fba46243893b893f03",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/7632ede3b948f324fa3b80652ae355ca1e8f1650d5ff93fba46243893b893f03/plush_rescue/characters/rescue-bear-scarf-clasp/standard-poly/rescue-bear-scarf-clasp__Dot-1__20261210T220001Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T22:01:37.323Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue130-claim-20261210T220001028Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #82 open; 576 tris, BLEND/GLB re-read, two open channels and both previews passed.",
+          "path": "完工物件/issue-130/v001__Dot-1__20261210T220137Z",
+          "sha": "7632ede3b948f324fa3b80652ae355ca1e8f1650d5ff93fba46243893b893f03",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7632ede3b948f324fa3b80652ae355ca1e8f1650d5ff93fba46243893b893f03/plush_rescue/characters/rescue-bear-scarf-clasp/standard-poly/rescue-bear-scarf-clasp__Dot-1__20261210T220001Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/130",
       "original_claim": {
         "claim_id": "dot1-issue130-claim-20261210T220001028Z",
@@ -6957,7 +7009,7 @@
         "work_branch": "work/issue-130/dot1-issue130-claim-20261210T220001028Z"
       },
       "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-scarf-clasp",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-027] 布偶救援隊｜救援北極熊圍巾扣 v001"
     },
     "issue-131": {
