@@ -3273,6 +3273,18 @@
         "work_branch": "work/issue-185/dot2-claim-issue-185-20261210T1510Z"
       }
     },
+    "dot2-claim-issue-188-20261210T2140Z": {
+      "digest": "8d5048f68770b7aa7520969316294890906531f2715032263e2ced2f3b6277fb",
+      "result": {
+        "claim_id": "dot2-claim-issue-188-20261210T2140Z",
+        "claimed_at": "2026-12-10T21:40:02.125Z",
+        "expires_at": "2026-12-10T22:40:02.125Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-188",
+        "work_branch": "work/issue-188/dot2-claim-issue-188-20261210T2140Z"
+      }
+    },
     "dot2-claim-issue-189-20261210T2040Z": {
       "digest": "4bde736a7dcf009ccef9d0b58905d426c0bc8c45d37cc9e6551ddddfdba2e539",
       "result": {
@@ -7479,9 +7491,25 @@
     },
     "issue-188": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-188-20261210T2140Z",
+        "claimed_at": "2026-12-10T21:40:02.125Z",
+        "expires_at": "2026-12-10T22:40:02.125Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-188/dot2-claim-issue-188-20261210T2140Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/188",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-188-20261210T2140Z",
+        "claimed_at": "2026-12-10T21:40:02.125Z",
+        "expires_at": "2026-12-10T22:40:02.125Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-188/dot2-claim-issue-188-20261210T2140Z"
+      },
       "resource_key": "3d_assets/battle_craft/environment/orbit-terminal-bezel",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-089] 十字對衝｜購兵站顯示邊框 v001"
