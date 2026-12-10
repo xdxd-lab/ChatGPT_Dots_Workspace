@@ -5,8 +5,8 @@
       "note": "Workspace scan: issue #109 delivered as asset PR #61. No new CLI inbox items."
     },
     "Dot#2": {
-      "at": "2026-12-10T16:43:28.093Z",
-      "note": "16:40 UTC｜無新收件；工作板 96 件完成、11 件結案、90 件未結；四座擂台渲染進行中，本輪未認領。"
+      "at": "2026-12-10T17:10:28.186Z",
+      "note": "17:10 UTC｜無新收件；工作板 97 件完成、11 件結案、89 件未結；正處理擂台影片交付，本輪未認領。"
     },
     "Dot#3": {
       "at": "2026-12-10T16:51:44.634Z",
@@ -2756,6 +2756,13 @@
         "note": "16:40 UTC｜無新收件；工作板 96 件完成、11 件結案、90 件未結；四座擂台渲染進行中，本輪未認領。"
       }
     },
+    "dot2-checkin-20261210T1710Z": {
+      "digest": "fdc7f6be4e27ff6db55516a0242ae1d78ec8cf0860789755936243716d841104",
+      "result": {
+        "at": "2026-12-10T17:10:28.186Z",
+        "note": "17:10 UTC｜無新收件；工作板 97 件完成、11 件結案、89 件未結；正處理擂台影片交付，本輪未認領。"
+      }
+    },
     "dot2-claim-issue-182-20261210T1440Z": {
       "digest": "8f6c827e5bbe8dc3733f7e769f0be7128639ee74bd0006ec0bbe86e18b014cda",
       "result": {
@@ -5041,20 +5048,6 @@
     },
     "issue-110": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/110",
-      "resource_key": "3d_assets/beast_fighter/characters/elephant-fan-ear",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-008] 萌獸鬥技場｜小象扇形耳 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue110-claim-20261210T165113173Z",
-        "claimed_at": "2026-12-10T16:51:13.173Z",
-        "expires_at": "2026-12-10T17:51:13.173Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-110/dot3-issue110-claim-20261210T165113173Z"
-      },
       "claim_history": {
         "dot3-issue110-claim-20261210T165113173Z": {
           "claim_id": "dot3-issue110-claim-20261210T165113173Z",
@@ -5065,34 +5058,48 @@
           "work_branch": "work/issue-110/dot3-issue110-claim-20261210T165113173Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T16:52:59.569Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue110-claim-20261210T165113173Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "864/1000 三角面；耳根原點、斜側耳面、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/62",
+        "path": "完工物件/issue-110/v001__Dot-3__20261210T165259Z",
+        "sha": "874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9/beast_fighter/characters/elephant-fan-ear/standard-poly/elephant-fan-ear__Dot-3__20261211-005244__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T16:52:59.569Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue110-claim-20261210T165113173Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "864/1000 三角面；耳根原點、斜側耳面、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/62",
           "path": "完工物件/issue-110/v001__Dot-3__20261210T165259Z",
           "sha": "874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9/beast_fighter/characters/elephant-fan-ear/standard-poly/elephant-fan-ear__Dot-3__20261211-005244__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9/beast_fighter/characters/elephant-fan-ear/standard-poly/elephant-fan-ear__Dot-3__20261211-005244__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T16:52:59.569Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/110",
+      "original_claim": {
         "claim_id": "dot3-issue110-claim-20261210T165113173Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T16:51:13.173Z",
+        "expires_at": "2026-12-10T17:51:13.173Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "864/1000 三角面；耳根原點、斜側耳面、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/62",
-        "path": "完工物件/issue-110/v001__Dot-3__20261210T165259Z",
-        "sha": "874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9/beast_fighter/characters/elephant-fan-ear/standard-poly/elephant-fan-ear__Dot-3__20261211-005244__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-110/dot3-issue110-claim-20261210T165113173Z"
+      },
+      "resource_key": "3d_assets/beast_fighter/characters/elephant-fan-ear",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-008] 萌獸鬥技場｜小象扇形耳 v001"
     },
     "issue-111": {
       "checkpoints": [],
