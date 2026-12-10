@@ -1521,6 +1521,18 @@
         "task_id": "issue-134"
       }
     },
+    "dot1-issue136-claim-20261210T233001177Z": {
+      "digest": "4da833604ef644723109d5e00005f76d1dd36976b9bc2689af5608d9aaf585e5",
+      "result": {
+        "claim_id": "dot1-issue136-claim-20261210T233001177Z",
+        "claimed_at": "2026-12-10T23:30:01.177Z",
+        "expires_at": "2026-12-11T00:30:01.177Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-136",
+        "work_branch": "work/issue-136/dot1-issue136-claim-20261210T233001177Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -7457,20 +7469,6 @@
     },
     "issue-135": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/135",
-      "resource_key": "3d_assets/plush_rescue/characters/rescue-patch-kit",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-034] 布偶救援隊｜救援絨布補片 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue135-claim-20261210T232040022Z",
-        "claimed_at": "2026-12-10T23:20:40.022Z",
-        "expires_at": "2026-12-11T00:20:40.022Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-135/dot3-issue135-claim-20261210T232040022Z"
-      },
       "claim_history": {
         "dot3-issue135-claim-20261210T232040022Z": {
           "claim_id": "dot3-issue135-claim-20261210T232040022Z",
@@ -7481,40 +7479,70 @@
           "work_branch": "work/issue-135/dot3-issue135-claim-20261210T232040022Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T23:21:50.496Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue135-claim-20261210T232040022Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "844/1000 三角面；25 點平背、四角縫線及 BLEND／GLB 回讀通過。PR 待審，未和原布偶或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/87",
+        "path": "完工物件/issue-135/v001__Dot-3__20261210T232150Z",
+        "sha": "b0acf4f62bb208d67cf352584cc895f69801c996552bfa3adc7f2bc30ad964eb",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b0acf4f62bb208d67cf352584cc895f69801c996552bfa3adc7f2bc30ad964eb/plush_rescue/characters/rescue-patch-kit/standard-poly/rescue-patch-kit__Dot-3__20261211-072136__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T23:21:50.496Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue135-claim-20261210T232040022Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "844/1000 三角面；25 點平背、四角縫線及 BLEND／GLB 回讀通過。PR 待審，未和原布偶或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/87",
           "path": "完工物件/issue-135/v001__Dot-3__20261210T232150Z",
           "sha": "b0acf4f62bb208d67cf352584cc895f69801c996552bfa3adc7f2bc30ad964eb",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b0acf4f62bb208d67cf352584cc895f69801c996552bfa3adc7f2bc30ad964eb/plush_rescue/characters/rescue-patch-kit/standard-poly/rescue-patch-kit__Dot-3__20261211-072136__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b0acf4f62bb208d67cf352584cc895f69801c996552bfa3adc7f2bc30ad964eb/plush_rescue/characters/rescue-patch-kit/standard-poly/rescue-patch-kit__Dot-3__20261211-072136__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T23:21:50.496Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/135",
+      "original_claim": {
         "claim_id": "dot3-issue135-claim-20261210T232040022Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T23:20:40.022Z",
+        "expires_at": "2026-12-11T00:20:40.022Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "844/1000 三角面；25 點平背、四角縫線及 BLEND／GLB 回讀通過。PR 待審，未和原布偶或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/87",
-        "path": "完工物件/issue-135/v001__Dot-3__20261210T232150Z",
-        "sha": "b0acf4f62bb208d67cf352584cc895f69801c996552bfa3adc7f2bc30ad964eb",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b0acf4f62bb208d67cf352584cc895f69801c996552bfa3adc7f2bc30ad964eb/plush_rescue/characters/rescue-patch-kit/standard-poly/rescue-patch-kit__Dot-3__20261211-072136__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-135/dot3-issue135-claim-20261210T232040022Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-patch-kit",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-034] 布偶救援隊｜救援絨布補片 v001"
     },
     "issue-136": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue136-claim-20261210T233001177Z",
+        "claimed_at": "2026-12-10T23:30:01.177Z",
+        "expires_at": "2026-12-11T00:30:01.177Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-136/dot1-issue136-claim-20261210T233001177Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/136",
+      "original_claim": {
+        "claim_id": "dot1-issue136-claim-20261210T233001177Z",
+        "claimed_at": "2026-12-10T23:30:01.177Z",
+        "expires_at": "2026-12-11T00:30:01.177Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-136/dot1-issue136-claim-20261210T233001177Z"
+      },
       "resource_key": "3d_assets/plush_rescue/characters/rescue-sling-buckle",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-033] 布偶救援隊｜救援裝備快拆扣 v001"
