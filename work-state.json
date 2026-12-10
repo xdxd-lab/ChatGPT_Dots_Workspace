@@ -4562,8 +4562,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/104",
       "resource_key": "3d_assets/beast_fighter/characters/panda-hindpaw",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-005] 萌獸鬥技場｜貓熊後掌 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-005] 萌獸鬥技場｜貓熊後掌 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue104-claim-20261210T152024026Z",
+        "claimed_at": "2026-12-10T15:20:24.026Z",
+        "expires_at": "2026-12-10T16:20:24.026Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-104/dot3-issue104-claim-20261210T152024026Z"
+      },
+      "claim_history": {
+        "dot3-issue104-claim-20261210T152024026Z": {
+          "claim_id": "dot3-issue104-claim-20261210T152024026Z",
+          "claimed_at": "2026-12-10T15:20:24.026Z",
+          "expires_at": "2026-12-10T16:20:24.026Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-104/dot3-issue104-claim-20261210T152024026Z"
+        }
+      }
     },
     "issue-105": {
       "checkpoints": [],
