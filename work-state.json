@@ -5859,8 +5859,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/119",
       "resource_key": "3d_assets/beast_fighter/arenas/bamboo-crane-wing",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-017] 萌獸鬥技場｜竹影戲臺鶴翼雕件 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-017] 萌獸鬥技場｜竹影戲臺鶴翼雕件 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue119-claim-20261210T192051710Z",
+        "claimed_at": "2026-12-10T19:20:51.710Z",
+        "expires_at": "2026-12-10T20:20:51.710Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-119/dot3-issue119-claim-20261210T192051710Z"
+      },
+      "claim_history": {
+        "dot3-issue119-claim-20261210T192051710Z": {
+          "claim_id": "dot3-issue119-claim-20261210T192051710Z",
+          "claimed_at": "2026-12-10T19:20:51.710Z",
+          "expires_at": "2026-12-10T20:20:51.710Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-119/dot3-issue119-claim-20261210T192051710Z"
+        }
+      }
     },
     "issue-12": {
       "checkpoints": [],
