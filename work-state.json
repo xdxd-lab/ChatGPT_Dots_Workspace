@@ -69,6 +69,706 @@
         "task_id": "issue-98"
       }
     },
+    "3d-a07-001-dot2-add": {
+      "digest": "fd8bcecad183df85fe172f2bc3ec4f9c3edfc637698223fd3ed29e8cee4466fb",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-103"
+      }
+    },
+    "3d-a07-002-dot2-add": {
+      "digest": "03aa385b21b1b6fad42ccf095b37b49b78e4faa4ac35bc0729c58b75ff64867f",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-106"
+      }
+    },
+    "3d-a07-003-dot2-add": {
+      "digest": "0752d3a8193533fcfdd9e7ef585c053ef9ba843f3ffce2464d2b4feb2f254889",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-102"
+      }
+    },
+    "3d-a07-004-dot2-add": {
+      "digest": "a876ee1864c38b40f94758998f7dbd278afb759aee009c4190ea64f39e7a7920",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-105"
+      }
+    },
+    "3d-a07-005-dot2-add": {
+      "digest": "fa3feedc4c26771cf25bc7d5d61a52775cf5cb0e1237cd5ed31e677421556eef",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-104"
+      }
+    },
+    "3d-a07-006-dot2-add": {
+      "digest": "06b3a050c738247d6d8b77723314fac3a490f2e19b07a00efeb974edc3c08aaa",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-107"
+      }
+    },
+    "3d-a07-007-dot2-add": {
+      "digest": "710d9d6368b046019643c5d86cfbddcb22bbaa4aa4ae6f23047d01b0a83074e3",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-109"
+      }
+    },
+    "3d-a07-008-dot2-add": {
+      "digest": "e2b89b891ae2e7c7f9777e3dd5664ad85788911a563f6ee955b4d31bf33ab022",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-110"
+      }
+    },
+    "3d-a07-009-dot2-add": {
+      "digest": "3ab1d190b88a67f3920dbc3f090e2e49719b3ae0f11a7f1baeb2ae9e51a01bf7",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-111"
+      }
+    },
+    "3d-a07-010-dot2-add": {
+      "digest": "388416210f15c04165da07260dcb2be763c9d078555ffbf7d1ecf210bc4de535",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-108"
+      }
+    },
+    "3d-a07-011-dot2-add": {
+      "digest": "45d37d5157ccb50389667fcc7fad11f2494e806a0840e68158ebc34f4f86d8e8",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-112"
+      }
+    },
+    "3d-a07-012-dot2-add": {
+      "digest": "9ccef0b14b2d08b52572c03bfc397c0b1caae7f0fc090f64ce18affe3eee9b6b",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-115"
+      }
+    },
+    "3d-a07-013-dot2-add": {
+      "digest": "3390c8c56e7fa3bf57eec3928fe9e5e3cf652bb39821dc8b415c3d7e8d6d70ae",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-113"
+      }
+    },
+    "3d-a07-014-dot2-add": {
+      "digest": "69dba59eced1ac4795cd53f1952982342417290e0267090f224a8d45528a6461",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-114"
+      }
+    },
+    "3d-a07-015-dot2-add": {
+      "digest": "42a2b982a8e466ccbd446a99901e3e296775c5c69fc1b6e9c5bbdcfeb3f8334b",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-116"
+      }
+    },
+    "3d-a07-016-dot2-add": {
+      "digest": "2e428040a44601264bfbc129126f2cbb031256bdae905503bcd0399ccc3f699a",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-120"
+      }
+    },
+    "3d-a07-017-dot2-add": {
+      "digest": "c320528c657b49808ac294e095ed589dcc3817d4b992f25f95239480ec9ed256",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-119"
+      }
+    },
+    "3d-a07-018-dot2-add": {
+      "digest": "e6b75264c79fac78f9965adb832483abded0da874af7e1fecfd4f277b0a03f3e",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-118"
+      }
+    },
+    "3d-a07-019-dot2-add": {
+      "digest": "c2e42d839db6b090c57930146ebb63360d800d6679ea4df4ad2d0089e653369d",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-121"
+      }
+    },
+    "3d-a07-020-dot2-add": {
+      "digest": "1287cefbc1ba30436b28cd6414e724174acb97008a107b4be58d7c3d3f339e09",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-117"
+      }
+    },
+    "3d-a07-021-dot2-add": {
+      "digest": "2ea9b9dae0c4666e7ceceec72e25c6614eee6b49c1f480920d995bf7096c45d1",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-123"
+      }
+    },
+    "3d-a07-022-dot2-add": {
+      "digest": "3cf91e396fccf27ace54402d53bb0a8019bc113caae9e00942cf0e4e64c74c6d",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-122"
+      }
+    },
+    "3d-a07-023-dot2-add": {
+      "digest": "85fe1c7e53f41fda53165808cd4bccfb253be22c3b788f8544b83de6f2cd8929",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-126"
+      }
+    },
+    "3d-a07-024-dot2-add": {
+      "digest": "60dcaa0620fa94126c0ec980d3fca6b2937a8172690830f0930640cdb91df05e",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-125"
+      }
+    },
+    "3d-a07-025-dot2-add": {
+      "digest": "7bd12016830d219d625350a4d9429fb74f3009ca247c8769c8fa6f7cfa6d0f5d",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-124"
+      }
+    },
+    "3d-a07-026-dot2-add": {
+      "digest": "83ef6fa7baf0a456575b85e702c88bb36be58b2fb4d9341742f46cf7b9d4ab57",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-127"
+      }
+    },
+    "3d-a07-027-dot2-add": {
+      "digest": "38d0ae030eeb6ecb4272cb2e50f0b234c1caad342ad5d7e815d0e71a1382f65d",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-130"
+      }
+    },
+    "3d-a07-028-dot2-add": {
+      "digest": "68fd3b2474846744599a1eb7550da283a793808cbb37c9821b5e9527ff9f1375",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-129"
+      }
+    },
+    "3d-a07-029-dot2-add": {
+      "digest": "da992c1502d5c5a05117db0d623238661317773041b66d8a910f24b3f9e1425d",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-131"
+      }
+    },
+    "3d-a07-030-dot2-add": {
+      "digest": "8218cc6887a43a583aed729ed7da41adb9746b7946fd360274eeeeca567f44b2",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-128"
+      }
+    },
+    "3d-a07-031-dot2-add": {
+      "digest": "d577426500611f967f951b6e30fca69d3fd798da5d25abd6616d2dd54c312399",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-132"
+      }
+    },
+    "3d-a07-032-dot2-add": {
+      "digest": "57fc4d7d301a082f2614de8ecf5147a95a51269291668b7a3df72dfd3578fc34",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-133"
+      }
+    },
+    "3d-a07-033-dot2-add": {
+      "digest": "a3172912878b937125110260b5a3441c52a86f875a3bea0260f5d4d9292ed377",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-136"
+      }
+    },
+    "3d-a07-034-dot2-add": {
+      "digest": "8dd987d8ac1e746463e1735e1ae6e5fee564d048924958235aae432b5f7b8f86",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-135"
+      }
+    },
+    "3d-a07-035-dot2-add": {
+      "digest": "e6332e9afd3a032c733001e137ceeef06aa6bff026dd707b5dd4362d62dd175c",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-134"
+      }
+    },
+    "3d-a07-036-dot2-add": {
+      "digest": "bf1c31d07a90f8c8373615390a4226738038c6ab8cfa9c557b1a30b53ed9b624",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-137"
+      }
+    },
+    "3d-a07-037-dot2-add": {
+      "digest": "ba62e982eb685ac2ae607d2ad306798d254e279f2427621ee1cd7a4143ba02f1",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-139"
+      }
+    },
+    "3d-a07-038-dot2-add": {
+      "digest": "e6d31d99f85e27a26331187d7914d5a100eca1017af4586b5e1210d0a45cff22",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-141"
+      }
+    },
+    "3d-a07-039-dot2-add": {
+      "digest": "e1e15f77e3bd770dcc0c1fd0278e5b3c7a555c45cb99a845c8be7a99adee322c",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-140"
+      }
+    },
+    "3d-a07-040-dot2-add": {
+      "digest": "c5c6de1d2bf553581e70e1c62ea333e4a68ffa5cd91cce08972c4e0074e83be0",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-138"
+      }
+    },
+    "3d-a07-041-dot2-add": {
+      "digest": "4bda143f210827f9c8e27fcbe0cbf02d1004b077c60b3527c04e1c011c9c4961",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-143"
+      }
+    },
+    "3d-a07-042-dot2-add": {
+      "digest": "b1341261d46e998578ac7e084475e47fc274faf2ea16d27a92406400aa37256b",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-142"
+      }
+    },
+    "3d-a07-043-dot2-add": {
+      "digest": "3fe378362777be018a7ab786074d4ae2f4ef5fd5734f5f7aebe08cb6e77a6477",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-145"
+      }
+    },
+    "3d-a07-044-dot2-add": {
+      "digest": "6cd99b1e5099e7f4ea6bd577e873c7981aeb8eec2249435da0b1838c060f49c2",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-144"
+      }
+    },
+    "3d-a07-045-dot2-add": {
+      "digest": "c83fda0dcad4ac1302d6454701c16b18715291915e7af35819e1b65b6f2b1077",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-146"
+      }
+    },
+    "3d-a07-046-dot2-add": {
+      "digest": "4a154bb6bcab17439e36e1c4d916596485746ada016a04374718373475764a02",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-149"
+      }
+    },
+    "3d-a07-047-dot2-add": {
+      "digest": "3a1d713b77494006c781320733be409b181ff7557e023847f68556cd7d4c0ff7",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-147"
+      }
+    },
+    "3d-a07-048-dot2-add": {
+      "digest": "317e502ed62d9321eebd1df53cbdeb4b7819f45c2a8a73fd73ac6654a372549a",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-148"
+      }
+    },
+    "3d-a07-049-dot2-add": {
+      "digest": "ef019367dcd18699ebe5565ff59de93c8aea447d3126e914204d9685f41ad2bc",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-150"
+      }
+    },
+    "3d-a07-050-dot2-add": {
+      "digest": "14f2085518120ee5199f02271eaf45a7e8962851063ed853d273b0855566e6fe",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-151"
+      }
+    },
+    "3d-a07-051-dot2-add": {
+      "digest": "df04aa7fe30468e7951115a0ae37cdc8eb42e9aa0408bd30c2fb5f43c00d3599",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-156"
+      }
+    },
+    "3d-a07-052-dot2-add": {
+      "digest": "7590af6dbe7a7181dd594c5259ef11ed25a183f80d99398f1b3fbd56025a3a2c",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-153"
+      }
+    },
+    "3d-a07-053-dot2-add": {
+      "digest": "9718aa0ca5b94b66d8a13bcbebd05ff8283014fc73d7cd43a2a734b28fa0ae36",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-154"
+      }
+    },
+    "3d-a07-054-dot2-add": {
+      "digest": "507005b2c1891c67f6bc6fd58792ac8ac4ca7568c9dc4e6d1824fdb326b141fd",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-155"
+      }
+    },
+    "3d-a07-055-dot2-add": {
+      "digest": "d496084ad081444f0dcb13096d73dc85eeb88ae05ef7e0b6a89d3b5c0dda3f17",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-152"
+      }
+    },
+    "3d-a07-056-dot2-add": {
+      "digest": "07810c86c70ddfb58ac795eacb19ffd850e228d7967a226469401cd7bed8553d",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-161"
+      }
+    },
+    "3d-a07-057-dot2-add": {
+      "digest": "f7e22e10a9d796f76801c4a93dc1c79e2199bb12c43862e52ac3de012b98762e",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-157"
+      }
+    },
+    "3d-a07-058-dot2-add": {
+      "digest": "3e0b9cfa5f3a91ea8ced434b6a2afecc0e84a0a201dcdc0b5c0d0881d8d1c84f",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-160"
+      }
+    },
+    "3d-a07-059-dot2-add": {
+      "digest": "63467323ece1f6b27ac4d89273c1fafd1daef87c3d411fadfe357f36bf80b05c",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-158"
+      }
+    },
+    "3d-a07-060-dot2-add": {
+      "digest": "50bdab614cd56482b28d043cf16366dd7917ae25d8900df72ddb8a12e55a865c",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-159"
+      }
+    },
+    "3d-a07-061-dot2-add": {
+      "digest": "1b21f7eebd9ceb3a6dabb8a1e07b72f1ada7fb68528c0c54abf59adfd2bbdbc1",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-162"
+      }
+    },
+    "3d-a07-062-dot2-add": {
+      "digest": "f486cc2eb552ed59cdc3853b78efeb1734e76d18f5ef106adcdb1b6d53642923",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-163"
+      }
+    },
+    "3d-a07-063-dot2-add": {
+      "digest": "e6c2a694ba79516989e7b36d4d4f7c256074e8eee08235ee1f4b1c5c5ef5d227",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-166"
+      }
+    },
+    "3d-a07-064-dot2-add": {
+      "digest": "ca14384e7ec68f11d0b75e57a135891b79662dea4d7c9c1e004bec1d0678e5a5",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-165"
+      }
+    },
+    "3d-a07-065-dot2-add": {
+      "digest": "862051f0be4f6c96da6d2bc1cda9bf07859073ac908b8ae85c786d962308ec34",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-164"
+      }
+    },
+    "3d-a07-066-dot2-add": {
+      "digest": "3fee6a0c43b7e87eb0b935087ea871a25b8be7acafc9fb9069e5773320e7f5e4",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-167"
+      }
+    },
+    "3d-a07-067-dot2-add": {
+      "digest": "c1095a9c74c9e4aaa661d065cacd3ae97f9d7e71af08e3acf8068e0bbd88df2a",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-169"
+      }
+    },
+    "3d-a07-068-dot2-add": {
+      "digest": "5dbe580fe96bc1416877e830b90db94dad3db827acbc2571f85c385b2e53875f",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-170"
+      }
+    },
+    "3d-a07-069-dot2-add": {
+      "digest": "fd8e66919257036909b8ed7b341bc22a88d38eeeb8e315a8dc7158910f3f94e4",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-171"
+      }
+    },
+    "3d-a07-070-dot2-add": {
+      "digest": "b8c7b4f79dd76ac8dea3e71e0f16ae1580d63def823e4ab25aa52b9b9cf12c4c",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-168"
+      }
+    },
+    "3d-a07-071-dot2-add": {
+      "digest": "f0cc81e5088212a970550f7c2de3166ea0ba9d018253dc4af0e13c0693c94bbe",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-172"
+      }
+    },
+    "3d-a07-072-dot2-add": {
+      "digest": "2877a63e08042375f7fd807d5d82cf69e6914253ecfcc06172f232f53dbb0cd9",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-174"
+      }
+    },
+    "3d-a07-073-dot2-add": {
+      "digest": "9a5f3bebed06682cbcff9942e8a4d75d08e429a59a6f7b2fe1f5cd5a34bd6a76",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-176"
+      }
+    },
+    "3d-a07-074-dot2-add": {
+      "digest": "3600a6198337ae4ce8aa119bc5759d281ae45c12f8eeb0d95f9f742bc71e5753",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-175"
+      }
+    },
+    "3d-a07-075-dot2-add": {
+      "digest": "7cbe7054ae7827ff05d59bdc1334caba965a616ae84dc5a905b11a2c4e214aa9",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-173"
+      }
+    },
+    "3d-a07-076-dot2-add": {
+      "digest": "521239801dd1ffc94b34f95510a0a024da03feda37289a5877311d8036de9cde",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-177"
+      }
+    },
+    "3d-a07-077-dot2-add": {
+      "digest": "68c10948fcaeb1ac72e7f021262cbdba58b1b8a24f153decf74eca3918a31331",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-180"
+      }
+    },
+    "3d-a07-078-dot2-add": {
+      "digest": "d5b8fc0985feb4b558c641d8b1062508c6a48e35704037348db17d1fa9a2e4b8",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-178"
+      }
+    },
+    "3d-a07-079-dot2-add": {
+      "digest": "bfe211317802ac1b3ebe8a73aed5c6b73de48405eabb0f84ca4eaf4933b8107a",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-181"
+      }
+    },
+    "3d-a07-080-dot2-add": {
+      "digest": "98c777810bf074f8b73a707d125253c2d9fadaa05f9739922726b3d54c00d21f",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-179"
+      }
+    },
+    "3d-a07-081-dot2-add": {
+      "digest": "9457df659ef8c148e52ed5b8433c3635762ecae225f4dafe8301ec85a0396698",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-185"
+      }
+    },
+    "3d-a07-082-dot2-add": {
+      "digest": "bf393a512741ac5cc763602af36f73c4eaf2d1d5cf8a8610c2b5d651580b058d",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-186"
+      }
+    },
+    "3d-a07-083-dot2-add": {
+      "digest": "1649af1dff0e849284f58a53c989f1510e637c561a9a469f0c39881acbca60c8",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-183"
+      }
+    },
+    "3d-a07-084-dot2-add": {
+      "digest": "bbc619174f455e7d36aac9115044a04aeb2dfef083ce3e26f87875b94c0f8a9b",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-182"
+      }
+    },
+    "3d-a07-085-dot2-add": {
+      "digest": "99129a6a5d194994f19c8fd940ed2cc2968e477e800a48beb8c2196c487ff6b9",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-184"
+      }
+    },
+    "3d-a07-086-dot2-add": {
+      "digest": "e433ef8f90e9e52519e70826147acc092c19c247d9f6692dc95734d7587e155b",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-189"
+      }
+    },
+    "3d-a07-087-dot2-add": {
+      "digest": "c2bb27ad3a54b00744b57d247b12947845fbe6e290ccefb0694425be0c1ee486",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-191"
+      }
+    },
+    "3d-a07-088-dot2-add": {
+      "digest": "62b83e7d5bcb1141372777249f30853afa80c3cf7aec240f815d006d6dcb09d8",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-187"
+      }
+    },
+    "3d-a07-089-dot2-add": {
+      "digest": "d0aadbd3b15b0bb2d21b5a89a513edb1fbd4070ed4c52d661bac0f8cbdf2385a",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-188"
+      }
+    },
+    "3d-a07-090-dot2-add": {
+      "digest": "93032254b860dc67b467ee27b9ebdce01495abfa43dd913f78173c41b3258887",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-190"
+      }
+    },
+    "3d-a07-091-dot2-add": {
+      "digest": "504f2669ffe0da1c3e9d1ccb5154d7a14ed7b2541ee57b46dfa57c48fbe6ea27",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-192"
+      }
+    },
+    "3d-a07-092-dot2-add": {
+      "digest": "6b20902017e4a40c000eded6d9d91ba0a5de6e24dc8cb915b7d9fec0faa3eccb",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-196"
+      }
+    },
+    "3d-a07-093-dot2-add": {
+      "digest": "8505398cc22792ca8ce629260b1f10b5f2df48ade025f98df07e71226f43fae4",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-194"
+      }
+    },
+    "3d-a07-094-dot2-add": {
+      "digest": "b0e145bf4a17ee4de06c23c90dea5d708e620ee82285e0414a3c160da047d06b",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-195"
+      }
+    },
+    "3d-a07-095-dot2-add": {
+      "digest": "d0ff05aed1573ccf380590c6011f6b6c48a8a0fe26a6c64608ab3dd5a58ca7e7",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-193"
+      }
+    },
+    "3d-a07-096-dot2-add": {
+      "digest": "0431dace6a5a6cee6c48939b5b5d3948acf43765a791bf91762e89bd7db4e311",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-197"
+      }
+    },
+    "3d-a07-097-dot2-add": {
+      "digest": "0ee57786d22d1317dc008b8e0e8cd5ca4ab3332e108a72b641a1314a781a138e",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-199"
+      }
+    },
+    "3d-a07-098-dot2-add": {
+      "digest": "a267a88d7c71ac31f0310d711f26b1edaf9194aa2835df1d3bd9f6d315cbbd73",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-201"
+      }
+    },
+    "3d-a07-099-dot2-add": {
+      "digest": "e34b19d03a45119d7a130d25d96d5da34e8e8ace5b91291bea3015416c7bf5e9",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-200"
+      }
+    },
+    "3d-a07-100-dot2-add": {
+      "digest": "afbe838ef02efe1e91f2221db43115b1b5098195f4138368171e10fbd9b23ad3",
+      "result": {
+        "status": "ready",
+        "task_id": "issue-198"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -3611,6 +4311,78 @@
       "status": "closed",
       "title": "[工作單][待領][P1][BC-B01] 十字對衝｜購兵區停止旋轉的繪製 A/B v001"
     },
+    "issue-102": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/102",
+      "resource_key": "3d_assets/beast_fighter/characters/panda-muzzle",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-003] 萌獸鬥技場｜貓熊口鼻墊 v001"
+    },
+    "issue-103": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/103",
+      "resource_key": "3d_assets/beast_fighter/characters/panda-ear",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-001] 萌獸鬥技場｜貓熊圓耳 v001"
+    },
+    "issue-104": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/104",
+      "resource_key": "3d_assets/beast_fighter/characters/panda-hindpaw",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-005] 萌獸鬥技場｜貓熊後掌 v001"
+    },
+    "issue-105": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/105",
+      "resource_key": "3d_assets/beast_fighter/characters/panda-forepaw",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-004] 萌獸鬥技場｜貓熊前掌 v001"
+    },
+    "issue-106": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/106",
+      "resource_key": "3d_assets/beast_fighter/characters/panda-eye-mark",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-002] 萌獸鬥技場｜貓熊眼圈貼片 v001"
+    },
+    "issue-107": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/107",
+      "resource_key": "3d_assets/beast_fighter/characters/bear-flame-bib",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-006] 萌獸鬥技場｜波洛火焰胸兜 v001"
+    },
+    "issue-108": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/108",
+      "resource_key": "3d_assets/beast_fighter/characters/elephant-bib",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-010] 萌獸鬥技場｜小象弧形胸片 v001"
+    },
+    "issue-109": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/109",
+      "resource_key": "3d_assets/beast_fighter/characters/bear-round-ear",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-007] 萌獸鬥技場｜波洛圓耳 v001"
+    },
     "issue-11": {
       "checkpoints": [],
       "created_at": "2026-12-03T13:11:58.906Z",
@@ -3619,6 +4391,96 @@
       "resource_key": "battle_craft/research/benchmarks/bc-guardian-attack-trace",
       "status": "closed",
       "title": "[工作單][待領][P2][BC-B01] 十字對衝｜守護者飛螳發射與命中逐幀校對 v001"
+    },
+    "issue-110": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/110",
+      "resource_key": "3d_assets/beast_fighter/characters/elephant-fan-ear",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-008] 萌獸鬥技場｜小象扇形耳 v001"
+    },
+    "issue-111": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/111",
+      "resource_key": "3d_assets/beast_fighter/characters/elephant-trunk",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-009] 萌獸鬥技場｜小象彎鼻 v001"
+    },
+    "issue-112": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/112",
+      "resource_key": "3d_assets/beast_fighter/arenas/snow-arena-ice-arch-keystone",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-011] 萌獸鬥技場｜雪山冰拱頂石 v001"
+    },
+    "issue-113": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/113",
+      "resource_key": "3d_assets/beast_fighter/arenas/harbor-roof-ridge-cap",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-013] 萌獸鬥技場｜玻璃港屋脊封帽 v001"
+    },
+    "issue-114": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/114",
+      "resource_key": "3d_assets/beast_fighter/arenas/harbor-mooring-cleat",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-014] 萌獸鬥技場｜玻璃港繫纜羊角樁 v001"
+    },
+    "issue-115": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/115",
+      "resource_key": "3d_assets/beast_fighter/arenas/snow-arena-deck-edge",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-012] 萌獸鬥技場｜雪山冰擂台斷面模組 v001"
+    },
+    "issue-116": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/116",
+      "resource_key": "3d_assets/beast_fighter/arenas/harbor-rope-coil",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-015] 萌獸鬥技場｜玻璃港盤纜 v001"
+    },
+    "issue-117": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/117",
+      "resource_key": "3d_assets/beast_fighter/arenas/thunder-drum-cradle",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-020] 萌獸鬥技場｜雷鼓承托座 v001"
+    },
+    "issue-118": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/118",
+      "resource_key": "3d_assets/beast_fighter/arenas/bamboo-paver-corner",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-018] 萌獸鬥技場｜竹影戲臺石板轉角 v001"
+    },
+    "issue-119": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/119",
+      "resource_key": "3d_assets/beast_fighter/arenas/bamboo-crane-wing",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-017] 萌獸鬥技場｜竹影戲臺鶴翼雕件 v001"
     },
     "issue-12": {
       "checkpoints": [],
@@ -3629,6 +4491,96 @@
       "status": "closed",
       "title": "[工作單][待領][P2][BC-B02] 十字對衝｜真正 0.5× 的獨立候選 v001"
     },
+    "issue-120": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/120",
+      "resource_key": "3d_assets/beast_fighter/arenas/bamboo-roof-eave-cap",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-016] 萌獸鬥技場｜竹影戲臺瓦檐端件 v001"
+    },
+    "issue-121": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/121",
+      "resource_key": "3d_assets/beast_fighter/arenas/thunder-pavilion-corner-bracket",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-019] 萌獸鬥技場｜雷鼓台亭角托架 v001"
+    },
+    "issue-122": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/122",
+      "resource_key": "3d_assets/plush_rescue/characters/pup-droop-ear",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-022] 布偶救援隊｜救援小狗垂耳 v001"
+    },
+    "issue-123": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/123",
+      "resource_key": "3d_assets/plush_rescue/characters/pup-beret",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-021] 布偶救援隊｜救援小狗貝雷帽 v001"
+    },
+    "issue-124": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/124",
+      "resource_key": "3d_assets/plush_rescue/characters/pup-wrist-wrap",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-025] 布偶救援隊｜救援小狗護腕 v001"
+    },
+    "issue-125": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/125",
+      "resource_key": "3d_assets/plush_rescue/characters/pup-tail-loop",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-024] 布偶救援隊｜救援小狗短尾 v001"
+    },
+    "issue-126": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/126",
+      "resource_key": "3d_assets/plush_rescue/characters/pup-rounded-muzzle",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-023] 布偶救援隊｜救援小狗口鼻墊 v001"
+    },
+    "issue-127": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/127",
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-paw-pad",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-026] 布偶救援隊｜救援北極熊掌墊 v001"
+    },
+    "issue-128": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/128",
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-companion-crown",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-030] 布偶救援隊｜救援夥伴小皇冠 v001"
+    },
+    "issue-129": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/129",
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-neck-scarf",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-028] 布偶救援隊｜救援北極熊短圍巾 v001"
+    },
     "issue-13": {
       "checkpoints": [],
       "created_at": "2026-12-03T13:27:22.447Z",
@@ -3637,6 +4589,96 @@
       "resource_key": "battle_craft/research/workbench/ground-replan-fixture",
       "status": "closed",
       "title": "[工作單][待領][P1][BC-B02] 十字對衝｜地面部隊卡住後找路的可重跑測例 v001"
+    },
+    "issue-130": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/130",
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-scarf-clasp",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-027] 布偶救援隊｜救援北極熊圍巾扣 v001"
+    },
+    "issue-131": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/131",
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-snout",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-029] 布偶救援隊｜救援北極熊鼻吻 v001"
+    },
+    "issue-132": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/132",
+      "resource_key": "3d_assets/plush_rescue/characters/plush-dash-kneepad",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-031] 布偶救援隊｜衝刺布偶護膝 v001"
+    },
+    "issue-133": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/133",
+      "resource_key": "3d_assets/plush_rescue/characters/plush-windup-key",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-032] 布偶救援隊｜衝刺布偶背部發條鑰匙 v001"
+    },
+    "issue-134": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/134",
+      "resource_key": "3d_assets/plush_rescue/props/garden-potting-tray",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-035] 布偶救援隊｜荒廢溫室分格育苗盤 v001"
+    },
+    "issue-135": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/135",
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-patch-kit",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-034] 布偶救援隊｜救援絨布補片 v001"
+    },
+    "issue-136": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/136",
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-sling-buckle",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-033] 布偶救援隊｜救援裝備快拆扣 v001"
+    },
+    "issue-137": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/137",
+      "resource_key": "3d_assets/plush_rescue/props/garden-window-crank",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-036] 布偶救援隊｜荒廢溫室天窗手搖柄 v001"
+    },
+    "issue-138": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/138",
+      "resource_key": "3d_assets/plush_rescue/props/town-shutter-hinge",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-040] 布偶救援隊｜救援小鎮窗板鉸鏈 v001"
+    },
+    "issue-139": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/139",
+      "resource_key": "3d_assets/plush_rescue/props/garden-hose-coupler",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-037] 布偶救援隊｜荒廢溫室水管接頭 v001"
     },
     "issue-14": {
       "checkpoints": [],
@@ -3647,6 +4689,96 @@
       "status": "closed",
       "title": "[工作單][待領][P2][BC-B02] 十字對衝｜NPC 買兵與全場技能決策對照 v001"
     },
+    "issue-140": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/140",
+      "resource_key": "3d_assets/plush_rescue/props/carnival-queue-rope-post",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-039] 布偶救援隊｜月光遊樂場排隊柱 v001"
+    },
+    "issue-141": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/141",
+      "resource_key": "3d_assets/plush_rescue/props/carnival-ticket-punch",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-038] 布偶救援隊｜月光遊樂場驗票鉗 v001"
+    },
+    "issue-142": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/142",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-beak",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-042] 雪地敲敲樂｜企鵝短喙 v001"
+    },
+    "issue-143": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/143",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-flipper",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-041] 雪地敲敲樂｜企鵝鰭翅 v001"
+    },
+    "issue-144": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/144",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-ear",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-044] 雪地敲敲樂｜北極狐三角冬耳 v001"
+    },
+    "issue-145": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/145",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-webbed-foot",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-043] 雪地敲敲樂｜企鵝蹼足 v001"
+    },
+    "issue-146": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/146",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-brush-tail",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-045] 雪地敲敲樂｜北極狐冬毛尾 v001"
+    },
+    "issue-147": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/147",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-bear-chin",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-047] 雪地敲敲樂｜北極熊下巴組件 v001"
+    },
+    "issue-148": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/148",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-bear-nose",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-048] 雪地敲敲樂｜北極熊鼻頭 v001"
+    },
+    "issue-149": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/149",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-paw",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-046] 雪地敲敲樂｜北極狐冬掌 v001"
+    },
     "issue-15": {
       "checkpoints": [],
       "created_at": "2026-12-03T13:27:22.447Z",
@@ -3655,6 +4787,96 @@
       "resource_key": "battle_craft/research/workbench/unit-bars-dense-draw",
       "status": "closed",
       "title": "[工作單][待領][P2][BC-B02] 十字對衝｜密集戰局的部隊血條繪製量測 v001"
+    },
+    "issue-150": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/150",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-bear-front-paw",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-049] 雪地敲敲樂｜北極熊厚前掌 v001"
+    },
+    "issue-151": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/151",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/lake-seal-flipper",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-050] 雪地敲敲樂｜冰湖海豹前鰭 v001"
+    },
+    "issue-152": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/152",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/lake-lemming-forepaw",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-055] 雪地敲敲樂｜雪岸旅鼠挖雪前掌 v001"
+    },
+    "issue-153": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/153",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/lake-fish-tail-fin",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-052] 雪地敲敲樂｜冰湖魚尾鰭 v001"
+    },
+    "issue-154": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/154",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/lake-fish-dorsal-fin",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-053] 雪地敲敲樂｜冰湖魚背鰭 v001"
+    },
+    "issue-155": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/155",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/lake-stoat-black-tail-tip",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-054] 雪地敲敲樂｜雪岸白鼬黑尾尖 v001"
+    },
+    "issue-156": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/156",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/lake-seal-whisker-roots",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-051] 雪地敲敲樂｜冰湖海豹鬍鬚墊 v001"
+    },
+    "issue-157": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/157",
+      "resource_key": "3d_assets/whackamole_polarbear/props/sled-tow-yoke",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-057] 雪地敲敲樂｜雪地小雪橇牽引環 v001"
+    },
+    "issue-158": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/158",
+      "resource_key": "3d_assets/whackamole_polarbear/props/lakeside-snow-marker",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-059] 雪地敲敲樂｜冰湖雪線標尺 v001"
+    },
+    "issue-159": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/159",
+      "resource_key": "3d_assets/whackamole_polarbear/props/ice-fishing-line-guide",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-060] 雪地敲敲樂｜冰洞線導環 v001"
     },
     "issue-16": {
       "checkpoints": [],
@@ -3665,6 +4887,96 @@
       "status": "closed",
       "title": "[工作單][待領][P1][BC-B02] 十字對衝｜購兵按同一格取消的操作驗證 v001"
     },
+    "issue-160": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/160",
+      "resource_key": "3d_assets/whackamole_polarbear/props/ice-survey-probe-cap",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-058] 雪地敲敲樂｜冰湖測量探針護帽 v001"
+    },
+    "issue-161": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/161",
+      "resource_key": "3d_assets/whackamole_polarbear/props/sled-runner",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-056] 雪地敲敲樂｜雪地小雪橇滑板 v001"
+    },
+    "issue-162": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/162",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-hat-shell",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-061] 星辰城｜阿澄彎尖帽帽身 v001"
+    },
+    "issue-163": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/163",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-hatband",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-062] 星辰城｜阿澄可換帽帶 v001"
+    },
+    "issue-164": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/164",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-scarf-ribbon",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-065] 星辰城｜阿澄圍巾飄帶 v001"
+    },
+    "issue-165": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/165",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-cape-clasp",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-064] 星辰城｜阿澄星形披肩扣 v001"
+    },
+    "issue-166": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/166",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-cape",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-063] 星辰城｜阿澄薄紗披肩 v001"
+    },
+    "issue-167": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/167",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-scarf-collar",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-066] 星辰城｜阿澄圍巾頸環 v001"
+    },
+    "issue-168": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/168",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-wrist-charm",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-070] 星辰城｜阿澄手環墜飾 v001"
+    },
+    "issue-169": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/169",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-hem",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-067] 星辰城｜阿澄袍子衣襬飾條 v001"
+    },
     "issue-17": {
       "checkpoints": [],
       "created_at": "2026-12-03T13:27:22.447Z",
@@ -3673,6 +4985,96 @@
       "resource_key": "battle_craft/research/workbench/air-spread-snapshot",
       "status": "closed",
       "title": "[工作單][待領][P2][BC-B02] 十字對衝｜空軍交戰扇形散開的測量 v001"
+    },
+    "issue-170": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/170",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-sleeve",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-068] 星辰城｜阿澄法袍長袖 v001"
+    },
+    "issue-171": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/171",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-cuff",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-069] 星辰城｜阿澄袖口飾環 v001"
+    },
+    "issue-172": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/172",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-eyebrow-pair",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-071] 星辰城｜阿澄表情眉組 v001"
+    },
+    "issue-173": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/173",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-open-hand",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-075] 星辰城｜阿澄承托手掌 v001"
+    },
+    "issue-174": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/174",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-eye-insert",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-072] 星辰城｜阿澄視線眼組 v001"
+    },
+    "issue-175": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/175",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-blush-mask",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-074] 星辰城｜阿澄臉頰暈色薄片 v001"
+    },
+    "issue-176": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/176",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-wonder-mouth",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-073] 星辰城｜阿澄驚嘆口形片 v001"
+    },
+    "issue-177": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/177",
+      "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-cleaning-cloth",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-076] 星辰城｜浮島擦晶布 v001"
+    },
+    "issue-178": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/178",
+      "resource_key": "3d_assets/unity_video_generation/props/star-story-wayfinding-token",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-078] 星辰城｜星辰城導星牌 v001"
+    },
+    "issue-179": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/179",
+      "resource_key": "3d_assets/unity_video_generation/props/star-observatory-orbit-axle",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-080] 星辰城｜星儀金環短軸 v001"
     },
     "issue-18": {
       "checkpoints": [],
@@ -3683,6 +5085,96 @@
       "status": "closed",
       "title": "[工作單][待領][P2][BC-B02] 十字對衝｜個人視角迷霧中的對手購兵可見性 v001"
     },
+    "issue-180": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/180",
+      "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-pedestal-clip",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-077] 星辰城｜浮島晶柱安裝扣 v001"
+    },
+    "issue-181": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/181",
+      "resource_key": "3d_assets/unity_video_generation/props/star-gate-threshold-inlay",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-079] 星辰城｜星門門檻鑲條 v001"
+    },
+    "issue-182": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/182",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-service-tether-ring",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-084] 十字對衝｜太空站維修繫索環 v001"
+    },
+    "issue-183": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/183",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-service-rail-endcap",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-083] 十字對衝｜太空站護欄收頭 v001"
+    },
+    "issue-184": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/184",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-service-locker-pan",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-085] 十字對衝｜太空站維修櫃抽屜 v001"
+    },
+    "issue-185": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/185",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-deck-utility-hatch",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-081] 十字對衝｜太空站地板檢修蓋 v001"
+    },
+    "issue-186": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/186",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-deck-edge-coupler",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-082] 十字對衝｜太空站邊板接合座 v001"
+    },
+    "issue-187": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/187",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-fog-maintenance-grille",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-088] 十字對衝｜購兵霧區通風格柵 v001"
+    },
+    "issue-188": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/188",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-terminal-bezel",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-089] 十字對衝｜購兵站顯示邊框 v001"
+    },
+    "issue-189": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/189",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-floor-expansion-joint",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-086] 十字對衝｜十字走道伸縮縫板 v001"
+    },
     "issue-19": {
       "checkpoints": [],
       "created_at": "2026-12-03T13:27:22.447Z",
@@ -3691,6 +5183,96 @@
       "resource_key": "battle_craft/research/workbench/old-replay-compat-matrix",
       "status": "closed",
       "title": "[工作單][待領][P1][BC-B02] 十字對衝｜舊對局重播版本相容性清單 v001"
+    },
+    "issue-190": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/190",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-spawn-edge-marker",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-090] 十字對衝｜出兵口低矮燈線段 v001"
+    },
+    "issue-191": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/191",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-floor-direction-inlay",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-087] 十字對衝｜十字走道方向嵌條 v001"
+    },
+    "issue-192": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/192",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-transport-platform-trim",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-091] 十字對衝｜輸送塔平台平切包邊 v001"
+    },
+    "issue-193": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/193",
+      "resource_key": "3d_assets/battle_craft/props/orbit-commander-visor",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-095] 十字對衝｜指揮官面罩外片 v001"
+    },
+    "issue-194": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/194",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-model-dossier-base",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-093] 十字對衝｜單位展示台轉盤底座 v001"
+    },
+    "issue-195": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/195",
+      "resource_key": "3d_assets/battle_craft/props/orbit-commander-wrist-display",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-094] 十字對衝｜指揮官腕上面板外殼 v001"
+    },
+    "issue-196": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/196",
+      "resource_key": "3d_assets/battle_craft/environment/orbit-transport-shield-rim",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-092] 十字對衝｜輸送塔基座護盾飾環 v001"
+    },
+    "issue-197": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/197",
+      "resource_key": "3d_assets/battle_craft/props/orbit-commander-bootshell",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-096] 十字對衝｜指揮官靴外殼 v001"
+    },
+    "issue-198": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/198",
+      "resource_key": "3d_assets/battle_craft/props/orbit-flight-canopy-frame",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-100] 十字對衝｜空軍座艙窗框 v001"
+    },
+    "issue-199": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/199",
+      "resource_key": "3d_assets/battle_craft/props/orbit-ground-chassis-step",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-097] 十字對衝｜地面機械維修踏板 v001"
     },
     "issue-20": {
       "checkpoints": [],
@@ -3740,6 +5322,24 @@
       "resource_key": "3d_assets/battle_craft/effects/dragoon-plasma-orb",
       "status": "complete",
       "title": "[工作單][待製][P1][3D-A02] battle_craft｜重騎兵投射光球 v001"
+    },
+    "issue-200": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/200",
+      "resource_key": "3d_assets/battle_craft/props/orbit-flight-antenna-socket",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-099] 十字對衝｜空軍感測天線座 v001"
+    },
+    "issue-201": {
+      "checkpoints": [],
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/201",
+      "resource_key": "3d_assets/battle_craft/props/orbit-flight-intake-cover",
+      "status": "open",
+      "title": "[工作單][待製][P2][3D-A07-098] 十字對衝｜空軍機體進氣罩 v001"
     },
     "issue-21": {
       "checkpoints": [],
