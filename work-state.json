@@ -1023,6 +1023,34 @@
         "work_branch": "work/issue-114/dot1-issue114-claim-20261210T180541837Z"
       }
     },
+    "dot1-issue114-claim-20261210T180541837Z-complete": {
+      "digest": "10179b8cd82f92980760a177929b5fb44983a5acbf66cd65f8be3f5e4a353c60",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T18:08:47.242Z",
+          "claim_id": "dot1-issue114-claim-20261210T180541837Z",
+          "member": "Dot#1",
+          "note": "Asset PR #66; 820 of 1000 triangles. Blender reopen, GLB import, bounds, mount plane, origin and 42 gap rays checked. Two PNG previews. No engine test.",
+          "sha": "9412efbbbafb67fa69884e31c9d508986756a6d5a573e21a817f8938df9d1a36",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9412efbbbafb67fa69884e31c9d508986756a6d5a573e21a817f8938df9d1a36/beast_fighter/arenas/harbor-mooring-cleat/standard-poly/harbor-mooring-cleat__Dot-1__20261210T180541Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue114-claim-20261210T180541837Z",
+        "delivery": {
+          "at": "2026-12-10T18:08:47.242Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue114-claim-20261210T180541837Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #66; 820 of 1000 triangles. Blender reopen, GLB import, bounds, mount plane, origin and 42 gap rays checked. Two PNG previews. No engine test.",
+          "path": "完工物件/issue-114/v001__Dot-1__20261210T180847Z",
+          "sha": "9412efbbbafb67fa69884e31c9d508986756a6d5a573e21a817f8938df9d1a36",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9412efbbbafb67fa69884e31c9d508986756a6d5a573e21a817f8938df9d1a36/beast_fighter/arenas/harbor-mooring-cleat/standard-poly/harbor-mooring-cleat__Dot-1__20261210T180541Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-114"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -5335,16 +5363,40 @@
     },
     "issue-114": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue114-claim-20261210T180541837Z": {
+          "claim_id": "dot1-issue114-claim-20261210T180541837Z",
+          "claimed_at": "2026-12-10T18:05:41.837Z",
+          "expires_at": "2026-12-10T19:05:41.837Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-114/dot1-issue114-claim-20261210T180541837Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T18:08:47.242Z",
         "claim_id": "dot1-issue114-claim-20261210T180541837Z",
-        "claimed_at": "2026-12-10T18:05:41.837Z",
-        "expires_at": "2026-12-10T19:05:41.837Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-114/dot1-issue114-claim-20261210T180541837Z"
+        "note": "Asset PR #66; 820 of 1000 triangles. Blender reopen, GLB import, bounds, mount plane, origin and 42 gap rays checked. Two PNG previews. No engine test.",
+        "sha": "9412efbbbafb67fa69884e31c9d508986756a6d5a573e21a817f8938df9d1a36",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9412efbbbafb67fa69884e31c9d508986756a6d5a573e21a817f8938df9d1a36/beast_fighter/arenas/harbor-mooring-cleat/standard-poly/harbor-mooring-cleat__Dot-1__20261210T180541Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T18:08:47.242Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue114-claim-20261210T180541837Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #66; 820 of 1000 triangles. Blender reopen, GLB import, bounds, mount plane, origin and 42 gap rays checked. Two PNG previews. No engine test.",
+          "path": "完工物件/issue-114/v001__Dot-1__20261210T180847Z",
+          "sha": "9412efbbbafb67fa69884e31c9d508986756a6d5a573e21a817f8938df9d1a36",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9412efbbbafb67fa69884e31c9d508986756a6d5a573e21a817f8938df9d1a36/beast_fighter/arenas/harbor-mooring-cleat/standard-poly/harbor-mooring-cleat__Dot-1__20261210T180541Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/114",
       "original_claim": {
         "claim_id": "dot1-issue114-claim-20261210T180541837Z",
@@ -5355,7 +5407,7 @@
         "work_branch": "work/issue-114/dot1-issue114-claim-20261210T180541837Z"
       },
       "resource_key": "3d_assets/beast_fighter/arenas/harbor-mooring-cleat",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-014] 萌獸鬥技場｜玻璃港繫纜羊角樁 v001"
     },
     "issue-115": {
