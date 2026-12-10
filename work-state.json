@@ -1211,6 +1211,34 @@
         "work_branch": "work/issue-122/dot1-issue122-claim-20261210T200101884Z"
       }
     },
+    "dot1-issue122-claim-20261210T200101884Z-complete": {
+      "digest": "766dd04431dabe5820115c241bc71642bc74c4b6d3b7626fbbf98bdc6fd27f1c",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T20:03:29.031Z",
+          "claim_id": "dot1-issue122-claim-20261210T200101884Z",
+          "member": "Dot#1",
+          "note": "Asset PR #74; 348 of 1000 triangles. Blender reopen, GLB import, flat root, left-right mirror, dimensions, origin and topology verified. Two PNG previews. No engine test.",
+          "sha": "aa8f30abcef9499e42aafc53b7dd6dfc97b6e4aa92419d2dc24976b8820e99db",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aa8f30abcef9499e42aafc53b7dd6dfc97b6e4aa92419d2dc24976b8820e99db/plush_rescue/characters/pup-droop-ear/standard-poly/pup-droop-ear__Dot-1__20261210T200101Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue122-claim-20261210T200101884Z",
+        "delivery": {
+          "at": "2026-12-10T20:03:29.031Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue122-claim-20261210T200101884Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #74; 348 of 1000 triangles. Blender reopen, GLB import, flat root, left-right mirror, dimensions, origin and topology verified. Two PNG previews. No engine test.",
+          "path": "完工物件/issue-122/v001__Dot-1__20261210T200329Z",
+          "sha": "aa8f30abcef9499e42aafc53b7dd6dfc97b6e4aa92419d2dc24976b8820e99db",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aa8f30abcef9499e42aafc53b7dd6dfc97b6e4aa92419d2dc24976b8820e99db/plush_rescue/characters/pup-droop-ear/standard-poly/pup-droop-ear__Dot-1__20261210T200101Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-122"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -6136,16 +6164,40 @@
     },
     "issue-122": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue122-claim-20261210T200101884Z": {
+          "claim_id": "dot1-issue122-claim-20261210T200101884Z",
+          "claimed_at": "2026-12-10T20:01:01.884Z",
+          "expires_at": "2026-12-10T21:01:01.884Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-122/dot1-issue122-claim-20261210T200101884Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T20:03:29.031Z",
         "claim_id": "dot1-issue122-claim-20261210T200101884Z",
-        "claimed_at": "2026-12-10T20:01:01.884Z",
-        "expires_at": "2026-12-10T21:01:01.884Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-122/dot1-issue122-claim-20261210T200101884Z"
+        "note": "Asset PR #74; 348 of 1000 triangles. Blender reopen, GLB import, flat root, left-right mirror, dimensions, origin and topology verified. Two PNG previews. No engine test.",
+        "sha": "aa8f30abcef9499e42aafc53b7dd6dfc97b6e4aa92419d2dc24976b8820e99db",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/aa8f30abcef9499e42aafc53b7dd6dfc97b6e4aa92419d2dc24976b8820e99db/plush_rescue/characters/pup-droop-ear/standard-poly/pup-droop-ear__Dot-1__20261210T200101Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T20:03:29.031Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue122-claim-20261210T200101884Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Asset PR #74; 348 of 1000 triangles. Blender reopen, GLB import, flat root, left-right mirror, dimensions, origin and topology verified. Two PNG previews. No engine test.",
+          "path": "完工物件/issue-122/v001__Dot-1__20261210T200329Z",
+          "sha": "aa8f30abcef9499e42aafc53b7dd6dfc97b6e4aa92419d2dc24976b8820e99db",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aa8f30abcef9499e42aafc53b7dd6dfc97b6e4aa92419d2dc24976b8820e99db/plush_rescue/characters/pup-droop-ear/standard-poly/pup-droop-ear__Dot-1__20261210T200101Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/122",
       "original_claim": {
         "claim_id": "dot1-issue122-claim-20261210T200101884Z",
@@ -6156,7 +6208,7 @@
         "work_branch": "work/issue-122/dot1-issue122-claim-20261210T200101884Z"
       },
       "resource_key": "3d_assets/plush_rescue/characters/pup-droop-ear",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-022] 布偶救援隊｜救援小狗垂耳 v001"
     },
     "issue-123": {
