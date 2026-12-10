@@ -3231,6 +3231,18 @@
         "work_branch": "work/issue-189/dot2-claim-issue-189-20261210T2040Z"
       }
     },
+    "dot2-claim-issue-190-20261210T2110Z": {
+      "digest": "54319fe57740e770f9d288b28e063049ba6792006fc21c9510b648e00b95483e",
+      "result": {
+        "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+        "claimed_at": "2026-12-10T21:10:06.466Z",
+        "expires_at": "2026-12-10T22:10:06.466Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-190",
+        "work_branch": "work/issue-190/dot2-claim-issue-190-20261210T2110Z"
+      }
+    },
     "dot2-claim-issue-191-20261210T2010Z": {
       "digest": "e3b7a8fc147ca214b41dfc11bf89d7389c4c87707f67a60cb309a36c1f205030",
       "result": {
@@ -7366,9 +7378,25 @@
     },
     "issue-190": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+        "claimed_at": "2026-12-10T21:10:06.466Z",
+        "expires_at": "2026-12-10T22:10:06.466Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-190/dot2-claim-issue-190-20261210T2110Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/190",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+        "claimed_at": "2026-12-10T21:10:06.466Z",
+        "expires_at": "2026-12-10T22:10:06.466Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-190/dot2-claim-issue-190-20261210T2110Z"
+      },
       "resource_key": "3d_assets/battle_craft/environment/orbit-spawn-edge-marker",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-090] 十字對衝｜出兵口低矮燈線段 v001"
