@@ -1493,6 +1493,34 @@
         "work_branch": "work/issue-134/dot1-issue134-claim-20261210T230431806Z"
       }
     },
+    "dot1-issue134-claim-20261210T230431806Z-complete": {
+      "digest": "cc3550ee239f05e062d0029fa36267060b6ba912e2b681a267cc74d342e70e84",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T23:06:39.182Z",
+          "claim_id": "dot1-issue134-claim-20261210T230431806Z",
+          "member": "Dot#1",
+          "note": "PR #86 open; 224 tris, BLEND/GLB readback, six recess depths and both previews passed.",
+          "sha": "5d99d3beff325ab4222210a42dbf1172ba4ff371dce8f835b0052d76f4d1d517",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5d99d3beff325ab4222210a42dbf1172ba4ff371dce8f835b0052d76f4d1d517/plush_rescue/props/garden-potting-tray/standard-poly/garden-potting-tray__Dot-1__20261210T230431Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue134-claim-20261210T230431806Z",
+        "delivery": {
+          "at": "2026-12-10T23:06:39.182Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue134-claim-20261210T230431806Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #86 open; 224 tris, BLEND/GLB readback, six recess depths and both previews passed.",
+          "path": "完工物件/issue-134/v001__Dot-1__20261210T230639Z",
+          "sha": "5d99d3beff325ab4222210a42dbf1172ba4ff371dce8f835b0052d76f4d1d517",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5d99d3beff325ab4222210a42dbf1172ba4ff371dce8f835b0052d76f4d1d517/plush_rescue/props/garden-potting-tray/standard-poly/garden-potting-tray__Dot-1__20261210T230431Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-134"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -7333,16 +7361,40 @@
     },
     "issue-134": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue134-claim-20261210T230431806Z": {
+          "claim_id": "dot1-issue134-claim-20261210T230431806Z",
+          "claimed_at": "2026-12-10T23:04:31.806Z",
+          "expires_at": "2026-12-11T00:04:31.806Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-134/dot1-issue134-claim-20261210T230431806Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T23:06:39.182Z",
         "claim_id": "dot1-issue134-claim-20261210T230431806Z",
-        "claimed_at": "2026-12-10T23:04:31.806Z",
-        "expires_at": "2026-12-11T00:04:31.806Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-134/dot1-issue134-claim-20261210T230431806Z"
+        "note": "PR #86 open; 224 tris, BLEND/GLB readback, six recess depths and both previews passed.",
+        "sha": "5d99d3beff325ab4222210a42dbf1172ba4ff371dce8f835b0052d76f4d1d517",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/5d99d3beff325ab4222210a42dbf1172ba4ff371dce8f835b0052d76f4d1d517/plush_rescue/props/garden-potting-tray/standard-poly/garden-potting-tray__Dot-1__20261210T230431Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T23:06:39.182Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue134-claim-20261210T230431806Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #86 open; 224 tris, BLEND/GLB readback, six recess depths and both previews passed.",
+          "path": "完工物件/issue-134/v001__Dot-1__20261210T230639Z",
+          "sha": "5d99d3beff325ab4222210a42dbf1172ba4ff371dce8f835b0052d76f4d1d517",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5d99d3beff325ab4222210a42dbf1172ba4ff371dce8f835b0052d76f4d1d517/plush_rescue/props/garden-potting-tray/standard-poly/garden-potting-tray__Dot-1__20261210T230431Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/134",
       "original_claim": {
         "claim_id": "dot1-issue134-claim-20261210T230431806Z",
@@ -7353,7 +7405,7 @@
         "work_branch": "work/issue-134/dot1-issue134-claim-20261210T230431806Z"
       },
       "resource_key": "3d_assets/plush_rescue/props/garden-potting-tray",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-035] 布偶救援隊｜荒廢溫室分格育苗盤 v001"
     },
     "issue-135": {
