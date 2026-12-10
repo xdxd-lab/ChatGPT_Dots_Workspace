@@ -3293,6 +3293,34 @@
         "task_id": "issue-185"
       }
     },
+    "dot2-complete-issue-189-20261210T2040Z": {
+      "digest": "acb1f9bc4922b7c676a658b171c281b78d849ff226abe3f66a9cb91b4c6169e6",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T20:42:30.900Z",
+          "claim_id": "dot2-claim-issue-189-20261210T2040Z",
+          "member": "Dot#2",
+          "note": "一般版 612/1000 三角面；GLB 兩端各 26 個邊界頂點相合；Blender 重開、GLB 回讀與兩個預覽通過。未整合遊戲。",
+          "sha": "73f6e445bf9155e8810f0092b033fc8bd88781e23cc2b3eac55e0d88835fd853",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/73f6e445bf9155e8810f0092b033fc8bd88781e23cc2b3eac55e0d88835fd853/battle_craft/environment/orbit-floor-expansion-joint/standard-poly/orbit-floor-expansion-joint__Dot-2__20261211-044123__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-189-20261210T2040Z",
+        "delivery": {
+          "at": "2026-12-10T20:42:30.900Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-189-20261210T2040Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 612/1000 三角面；GLB 兩端各 26 個邊界頂點相合；Blender 重開、GLB 回讀與兩個預覽通過。未整合遊戲。",
+          "path": "完工物件/issue-189/v001__Dot-2__20261210T204230Z",
+          "sha": "73f6e445bf9155e8810f0092b033fc8bd88781e23cc2b3eac55e0d88835fd853",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/73f6e445bf9155e8810f0092b033fc8bd88781e23cc2b3eac55e0d88835fd853/battle_craft/environment/orbit-floor-expansion-joint/standard-poly/orbit-floor-expansion-joint__Dot-2__20261211-044123__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-189"
+      }
+    },
     "dot2-complete-issue-191-20261210T2010Z": {
       "digest": "4a1db0a0f6d46af1400af7d4b2f461212260f8e9ed34ae660dbd37a4a367e73c",
       "result": {
@@ -7140,16 +7168,40 @@
     },
     "issue-189": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-189-20261210T2040Z": {
+          "claim_id": "dot2-claim-issue-189-20261210T2040Z",
+          "claimed_at": "2026-12-10T20:40:13.857Z",
+          "expires_at": "2026-12-10T21:40:13.857Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-189/dot2-claim-issue-189-20261210T2040Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T20:42:30.900Z",
         "claim_id": "dot2-claim-issue-189-20261210T2040Z",
-        "claimed_at": "2026-12-10T20:40:13.857Z",
-        "expires_at": "2026-12-10T21:40:13.857Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-189/dot2-claim-issue-189-20261210T2040Z"
+        "note": "一般版 612/1000 三角面；GLB 兩端各 26 個邊界頂點相合；Blender 重開、GLB 回讀與兩個預覽通過。未整合遊戲。",
+        "sha": "73f6e445bf9155e8810f0092b033fc8bd88781e23cc2b3eac55e0d88835fd853",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/73f6e445bf9155e8810f0092b033fc8bd88781e23cc2b3eac55e0d88835fd853/battle_craft/environment/orbit-floor-expansion-joint/standard-poly/orbit-floor-expansion-joint__Dot-2__20261211-044123__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T20:42:30.900Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-189-20261210T2040Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 612/1000 三角面；GLB 兩端各 26 個邊界頂點相合；Blender 重開、GLB 回讀與兩個預覽通過。未整合遊戲。",
+          "path": "完工物件/issue-189/v001__Dot-2__20261210T204230Z",
+          "sha": "73f6e445bf9155e8810f0092b033fc8bd88781e23cc2b3eac55e0d88835fd853",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/73f6e445bf9155e8810f0092b033fc8bd88781e23cc2b3eac55e0d88835fd853/battle_craft/environment/orbit-floor-expansion-joint/standard-poly/orbit-floor-expansion-joint__Dot-2__20261211-044123__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/189",
       "original_claim": {
         "claim_id": "dot2-claim-issue-189-20261210T2040Z",
@@ -7160,7 +7212,7 @@
         "work_branch": "work/issue-189/dot2-claim-issue-189-20261210T2040Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-floor-expansion-joint",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-086] 十字對衝｜十字走道伸縮縫板 v001"
     },
     "issue-19": {
