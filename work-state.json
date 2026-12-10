@@ -5045,7 +5045,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/110",
       "resource_key": "3d_assets/beast_fighter/characters/elephant-fan-ear",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-008] 萌獸鬥技場｜小象扇形耳 v001",
       "original_claim": {
         "claim_id": "dot3-issue110-claim-20261210T165113173Z",
@@ -5064,6 +5064,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-110/dot3-issue110-claim-20261210T165113173Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T16:52:59.569Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue110-claim-20261210T165113173Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "864/1000 三角面；耳根原點、斜側耳面、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/62",
+          "path": "完工物件/issue-110/v001__Dot-3__20261210T165259Z",
+          "sha": "874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9/beast_fighter/characters/elephant-fan-ear/standard-poly/elephant-fan-ear__Dot-3__20261211-005244__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T16:52:59.569Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue110-claim-20261210T165113173Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "864/1000 三角面；耳根原點、斜側耳面、BLEND 重開、GLB 回讀與兩張 PNG 查驗通過。PR 待審、未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/62",
+        "path": "完工物件/issue-110/v001__Dot-3__20261210T165259Z",
+        "sha": "874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/874d74a4e69341ac946067611a4474fb325a459a82b36cf25cc0c04675bd9bc9/beast_fighter/characters/elephant-fan-ear/standard-poly/elephant-fan-ear__Dot-3__20261211-005244__v01/metadata.md"
       }
     },
     "issue-111": {
