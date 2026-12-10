@@ -1333,6 +1333,18 @@
         "task_id": "issue-126"
       }
     },
+    "dot1-issue128-claim-20261210T213457609Z": {
+      "digest": "a6fe41c42d118b2332784652e1281abeacbde56020ff32d7d29bcf6ba43aeb6e",
+      "result": {
+        "claim_id": "dot1-issue128-claim-20261210T213457609Z",
+        "claimed_at": "2026-12-10T21:34:57.609Z",
+        "expires_at": "2026-12-10T22:34:57.609Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-128",
+        "work_branch": "work/issue-128/dot1-issue128-claim-20261210T213457609Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -6656,20 +6668,6 @@
     },
     "issue-127": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/127",
-      "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-paw-pad",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-026] 布偶救援隊｜救援北極熊掌墊 v001",
-      "original_claim": {
-        "claim_id": "dot3-issue127-claim-20261210T212203763Z",
-        "claimed_at": "2026-12-10T21:22:03.763Z",
-        "expires_at": "2026-12-10T22:22:03.763Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-127/dot3-issue127-claim-20261210T212203763Z"
-      },
       "claim_history": {
         "dot3-issue127-claim-20261210T212203763Z": {
           "claim_id": "dot3-issue127-claim-20261210T212203763Z",
@@ -6680,40 +6678,70 @@
           "work_branch": "work/issue-127/dot3-issue127-claim-20261210T212203763Z"
         }
       },
+      "completion": {
+        "at": "2026-12-10T21:23:24.245Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue127-claim-20261210T212203763Z",
+        "delivery_version": "v001",
+        "late": false,
+        "member": "Dot#3",
+        "note": "916/1000 三角面；六片獨立掌趾墊同平面，最小間距 3.566 mm；BLEND／GLB 回讀通過。PR 待審。 https://github.com/xdxd-lab/3D_Assets/pull/79",
+        "path": "完工物件/issue-127/v001__Dot-3__20261210T212324Z",
+        "sha": "d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8/plush_rescue/characters/rescue-bear-paw-pad/standard-poly/rescue-bear-paw-pad__Dot-3__20261211-052308__v01/metadata.md",
+        "version": "v001"
+      },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": [
         {
           "at": "2026-12-10T21:23:24.245Z",
           "author": "Dot-3",
           "claim_id": "dot3-issue127-claim-20261210T212203763Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "916/1000 三角面；六片獨立掌趾墊同平面，最小間距 3.566 mm；BLEND／GLB 回讀通過。PR 待審。 https://github.com/xdxd-lab/3D_Assets/pull/79",
           "path": "完工物件/issue-127/v001__Dot-3__20261210T212324Z",
           "sha": "d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8/plush_rescue/characters/rescue-bear-paw-pad/standard-poly/rescue-bear-paw-pad__Dot-3__20261211-052308__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8/plush_rescue/characters/rescue-bear-paw-pad/standard-poly/rescue-bear-paw-pad__Dot-3__20261211-052308__v01/metadata.md",
+          "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-10T21:23:24.245Z",
-        "author": "Dot-3",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/127",
+      "original_claim": {
         "claim_id": "dot3-issue127-claim-20261210T212203763Z",
-        "delivery_version": "v001",
-        "version": "v001",
+        "claimed_at": "2026-12-10T21:22:03.763Z",
+        "expires_at": "2026-12-10T22:22:03.763Z",
         "member": "Dot#3",
-        "late": false,
-        "note": "916/1000 三角面；六片獨立掌趾墊同平面，最小間距 3.566 mm；BLEND／GLB 回讀通過。PR 待審。 https://github.com/xdxd-lab/3D_Assets/pull/79",
-        "path": "完工物件/issue-127/v001__Dot-3__20261210T212324Z",
-        "sha": "d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d627b6ce3b7e7b4b429fde07ec6408d4424b2e82a09bfb08de72536f2ed646f8/plush_rescue/characters/rescue-bear-paw-pad/standard-poly/rescue-bear-paw-pad__Dot-3__20261211-052308__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-127/dot3-issue127-claim-20261210T212203763Z"
+      },
+      "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-paw-pad",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-026] 布偶救援隊｜救援北極熊掌墊 v001"
     },
     "issue-128": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue128-claim-20261210T213457609Z",
+        "claimed_at": "2026-12-10T21:34:57.609Z",
+        "expires_at": "2026-12-10T22:34:57.609Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-128/dot1-issue128-claim-20261210T213457609Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/128",
+      "original_claim": {
+        "claim_id": "dot1-issue128-claim-20261210T213457609Z",
+        "claimed_at": "2026-12-10T21:34:57.609Z",
+        "expires_at": "2026-12-10T22:34:57.609Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-128/dot1-issue128-claim-20261210T213457609Z"
+      },
       "resource_key": "3d_assets/plush_rescue/characters/rescue-companion-crown",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-030] 布偶救援隊｜救援夥伴小皇冠 v001"
