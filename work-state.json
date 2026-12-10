@@ -4720,8 +4720,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/106",
       "resource_key": "3d_assets/beast_fighter/characters/panda-eye-mark",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-002] 萌獸鬥技場｜貓熊眼圈貼片 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-002] 萌獸鬥技場｜貓熊眼圈貼片 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue106-claim-20261210T155011638Z",
+        "claimed_at": "2026-12-10T15:50:11.638Z",
+        "expires_at": "2026-12-10T16:50:11.638Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-106/dot3-issue106-claim-20261210T155011638Z"
+      },
+      "claim_history": {
+        "dot3-issue106-claim-20261210T155011638Z": {
+          "claim_id": "dot3-issue106-claim-20261210T155011638Z",
+          "claimed_at": "2026-12-10T15:50:11.638Z",
+          "expires_at": "2026-12-10T16:50:11.638Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-106/dot3-issue106-claim-20261210T155011638Z"
+        }
+      }
     },
     "issue-107": {
       "checkpoints": [],
