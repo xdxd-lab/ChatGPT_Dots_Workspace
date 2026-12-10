@@ -3227,6 +3227,34 @@
         "task_id": "issue-185"
       }
     },
+    "dot2-complete-issue-191-20261210T2010Z": {
+      "digest": "4a1db0a0f6d46af1400af7d4b2f461212260f8e9ed34ae660dbd37a4a367e73c",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T20:15:35.929Z",
+          "claim_id": "dot2-claim-issue-191-20261210T2010Z",
+          "member": "Dot#2",
+          "note": "一般版 204/600 三角面；三枚箭紋可獨立換材質；Blender 重開、GLB 回讀與雙角度預覽通過；不含通行或碰撞邏輯。",
+          "sha": "21109bd26679c0681cbc4ae65626c704b64d168b57954a2a93365c7ff1d83c3e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/21109bd26679c0681cbc4ae65626c704b64d168b57954a2a93365c7ff1d83c3e/battle_craft/environment/orbit-floor-direction-inlay/standard-poly/orbit-floor-direction-inlay__Dot-2__20261211-041424__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-191-20261210T2010Z",
+        "delivery": {
+          "at": "2026-12-10T20:15:35.929Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-191-20261210T2010Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 204/600 三角面；三枚箭紋可獨立換材質；Blender 重開、GLB 回讀與雙角度預覽通過；不含通行或碰撞邏輯。",
+          "path": "完工物件/issue-191/v001__Dot-2__20261210T201535Z",
+          "sha": "21109bd26679c0681cbc4ae65626c704b64d168b57954a2a93365c7ff1d83c3e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/21109bd26679c0681cbc4ae65626c704b64d168b57954a2a93365c7ff1d83c3e/battle_craft/environment/orbit-floor-direction-inlay/standard-poly/orbit-floor-direction-inlay__Dot-2__20261211-041424__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-191"
+      }
+    },
     "dot2-complete-issue-198-20261210T1940Z": {
       "digest": "e2abf0999c216329c3daca282ae603cd2c23208c5c80ef402f17e622fd642e82",
       "result": {
@@ -6987,16 +7015,40 @@
     },
     "issue-191": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-191-20261210T2010Z": {
+          "claim_id": "dot2-claim-issue-191-20261210T2010Z",
+          "claimed_at": "2026-12-10T20:13:21.750Z",
+          "expires_at": "2026-12-10T21:13:21.750Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-191/dot2-claim-issue-191-20261210T2010Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T20:15:35.929Z",
         "claim_id": "dot2-claim-issue-191-20261210T2010Z",
-        "claimed_at": "2026-12-10T20:13:21.750Z",
-        "expires_at": "2026-12-10T21:13:21.750Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-191/dot2-claim-issue-191-20261210T2010Z"
+        "note": "一般版 204/600 三角面；三枚箭紋可獨立換材質；Blender 重開、GLB 回讀與雙角度預覽通過；不含通行或碰撞邏輯。",
+        "sha": "21109bd26679c0681cbc4ae65626c704b64d168b57954a2a93365c7ff1d83c3e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/21109bd26679c0681cbc4ae65626c704b64d168b57954a2a93365c7ff1d83c3e/battle_craft/environment/orbit-floor-direction-inlay/standard-poly/orbit-floor-direction-inlay__Dot-2__20261211-041424__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T20:15:35.929Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-191-20261210T2010Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 204/600 三角面；三枚箭紋可獨立換材質；Blender 重開、GLB 回讀與雙角度預覽通過；不含通行或碰撞邏輯。",
+          "path": "完工物件/issue-191/v001__Dot-2__20261210T201535Z",
+          "sha": "21109bd26679c0681cbc4ae65626c704b64d168b57954a2a93365c7ff1d83c3e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/21109bd26679c0681cbc4ae65626c704b64d168b57954a2a93365c7ff1d83c3e/battle_craft/environment/orbit-floor-direction-inlay/standard-poly/orbit-floor-direction-inlay__Dot-2__20261211-041424__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/191",
       "original_claim": {
         "claim_id": "dot2-claim-issue-191-20261210T2010Z",
@@ -7007,7 +7059,7 @@
         "work_branch": "work/issue-191/dot2-claim-issue-191-20261210T2010Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-floor-direction-inlay",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-087] 十字對衝｜十字走道方向嵌條 v001"
     },
     "issue-192": {
