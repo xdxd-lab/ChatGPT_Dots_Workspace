@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-10T21:12:48.001Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "出兵口低矮燈線段標準版，292／1,000 三角面；Blender 4.3.2 重開、GLB 回讀確認同尺寸、Z=0 安裝面、19 個零件與 4 枚獨立發光燈片。無外部素材，未接入遊戲。高精度方向見 metadata。",
+  "path": "完工物件/issue-190/v001__Dot-2__20261210T211248Z",
+  "sha": "3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae/battle_craft/environment/orbit-spawn-edge-marker/standard-poly/orbit-spawn-edge-marker__Dot-2__20261211-051139__v01/metadata.md",
+  "version": "v001"
+}

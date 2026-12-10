@@ -3387,6 +3387,34 @@
         "task_id": "issue-189"
       }
     },
+    "dot2-complete-issue-190-20261210T2110Z": {
+      "digest": "9cbb5a856e30c471d5668b6162c0486d2ed29d1783d130ff952ee80509106e7b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T21:12:48.001Z",
+          "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+          "member": "Dot#2",
+          "note": "出兵口低矮燈線段標準版，292／1,000 三角面；Blender 4.3.2 重開、GLB 回讀確認同尺寸、Z=0 安裝面、19 個零件與 4 枚獨立發光燈片。無外部素材，未接入遊戲。高精度方向見 metadata。",
+          "sha": "3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae/battle_craft/environment/orbit-spawn-edge-marker/standard-poly/orbit-spawn-edge-marker__Dot-2__20261211-051139__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+        "delivery": {
+          "at": "2026-12-10T21:12:48.001Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "出兵口低矮燈線段標準版，292／1,000 三角面；Blender 4.3.2 重開、GLB 回讀確認同尺寸、Z=0 安裝面、19 個零件與 4 枚獨立發光燈片。無外部素材，未接入遊戲。高精度方向見 metadata。",
+          "path": "完工物件/issue-190/v001__Dot-2__20261210T211248Z",
+          "sha": "3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae/battle_craft/environment/orbit-spawn-edge-marker/standard-poly/orbit-spawn-edge-marker__Dot-2__20261211-051139__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-190"
+      }
+    },
     "dot2-complete-issue-191-20261210T2010Z": {
       "digest": "4a1db0a0f6d46af1400af7d4b2f461212260f8e9ed34ae660dbd37a4a367e73c",
       "result": {
@@ -7378,16 +7406,40 @@
     },
     "issue-190": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-190-20261210T2110Z": {
+          "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+          "claimed_at": "2026-12-10T21:10:06.466Z",
+          "expires_at": "2026-12-10T22:10:06.466Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-190/dot2-claim-issue-190-20261210T2110Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T21:12:48.001Z",
         "claim_id": "dot2-claim-issue-190-20261210T2110Z",
-        "claimed_at": "2026-12-10T21:10:06.466Z",
-        "expires_at": "2026-12-10T22:10:06.466Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-190/dot2-claim-issue-190-20261210T2110Z"
+        "note": "出兵口低矮燈線段標準版，292／1,000 三角面；Blender 4.3.2 重開、GLB 回讀確認同尺寸、Z=0 安裝面、19 個零件與 4 枚獨立發光燈片。無外部素材，未接入遊戲。高精度方向見 metadata。",
+        "sha": "3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae/battle_craft/environment/orbit-spawn-edge-marker/standard-poly/orbit-spawn-edge-marker__Dot-2__20261211-051139__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T21:12:48.001Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-190-20261210T2110Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "出兵口低矮燈線段標準版，292／1,000 三角面；Blender 4.3.2 重開、GLB 回讀確認同尺寸、Z=0 安裝面、19 個零件與 4 枚獨立發光燈片。無外部素材，未接入遊戲。高精度方向見 metadata。",
+          "path": "完工物件/issue-190/v001__Dot-2__20261210T211248Z",
+          "sha": "3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3294e1600cb0f15cf896d3a40f396545ee3b3cc2b82fc410b04d1e84c2751cae/battle_craft/environment/orbit-spawn-edge-marker/standard-poly/orbit-spawn-edge-marker__Dot-2__20261211-051139__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/190",
       "original_claim": {
         "claim_id": "dot2-claim-issue-190-20261210T2110Z",
@@ -7398,7 +7450,7 @@
         "work_branch": "work/issue-190/dot2-claim-issue-190-20261210T2110Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-spawn-edge-marker",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-090] 十字對衝｜出兵口低矮燈線段 v001"
     },
     "issue-191": {
