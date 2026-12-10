@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-10T15:12:44.138Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-claim-issue-185-20261210T1510Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "標準版 536/1000 三角面。Blender 4.3.2 重開、GLB 回讀與 GitHub 入庫校驗通過；面板、外框、膠條獨立。引擎未測、未整合遊戲。",
+  "path": "完工物件/issue-185/v001__Dot-2__20261210T151244Z",
+  "sha": "403df7b9ee4c63fa624bc3693613ef7a098558463166b42b91afe20dfafe9c58",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/403df7b9ee4c63fa624bc3693613ef7a098558463166b42b91afe20dfafe9c58/battle_craft/environment/orbit-deck-utility-hatch/standard-poly/orbit-deck-utility-hatch__Dot-2__20261210-231137__v01/metadata.md",
+  "version": "v001"
+}
