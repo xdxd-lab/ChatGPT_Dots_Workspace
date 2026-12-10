@@ -4373,8 +4373,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/103",
       "resource_key": "3d_assets/beast_fighter/characters/panda-ear",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-001] 萌獸鬥技場｜貓熊圓耳 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-001] 萌獸鬥技場｜貓熊圓耳 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue103-claim-20261210T145128712Z",
+        "claimed_at": "2026-12-10T14:51:28.712Z",
+        "expires_at": "2026-12-10T15:51:28.712Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-103/dot3-issue103-claim-20261210T145128712Z"
+      },
+      "claim_history": {
+        "dot3-issue103-claim-20261210T145128712Z": {
+          "claim_id": "dot3-issue103-claim-20261210T145128712Z",
+          "claimed_at": "2026-12-10T14:51:28.712Z",
+          "expires_at": "2026-12-10T15:51:28.712Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-103/dot3-issue103-claim-20261210T145128712Z"
+        }
+      }
     },
     "issue-104": {
       "checkpoints": [],
