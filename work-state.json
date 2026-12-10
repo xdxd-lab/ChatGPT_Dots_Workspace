@@ -3029,6 +3029,34 @@
         "task_id": "issue-185"
       }
     },
+    "dot2-complete-issue-199-20261210T1840Z": {
+      "digest": "d354b4929726a22c38a9b7deecf0fbc8b76f1a71219ff6e94bb0da676824d052",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T18:42:16.675Z",
+          "claim_id": "dot2-claim-issue-199-20261210T1840Z",
+          "member": "Dot#2",
+          "note": "一般版 716/1000 三角面，32 個交錯止滑片；Blender 重開與 GLB 回讀、雙角度預覽通過。未接遊戲，高面數留後續。",
+          "sha": "23f2c5891273c10bc33813164bd36687d66bea8eb7e430ea90617fbe5486cc18",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/23f2c5891273c10bc33813164bd36687d66bea8eb7e430ea90617fbe5486cc18/battle_craft/props/orbit-ground-chassis-step/standard-poly/orbit-ground-chassis-step__Dot-2__20261211-024119__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-199-20261210T1840Z",
+        "delivery": {
+          "at": "2026-12-10T18:42:16.675Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-199-20261210T1840Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 716/1000 三角面，32 個交錯止滑片；Blender 重開與 GLB 回讀、雙角度預覽通過。未接遊戲，高面數留後續。",
+          "path": "完工物件/issue-199/v001__Dot-2__20261210T184216Z",
+          "sha": "23f2c5891273c10bc33813164bd36687d66bea8eb7e430ea90617fbe5486cc18",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/23f2c5891273c10bc33813164bd36687d66bea8eb7e430ea90617fbe5486cc18/battle_craft/props/orbit-ground-chassis-step/standard-poly/orbit-ground-chassis-step__Dot-2__20261211-024119__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-199"
+      }
+    },
     "dot2-complete-issue-200-20261210T1810Z": {
       "digest": "6a2724142651825c493bd990fae37589191914aaadbf500ecf3f66bb63eb46c9",
       "result": {
@@ -6519,16 +6547,40 @@
     },
     "issue-199": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-199-20261210T1840Z": {
+          "claim_id": "dot2-claim-issue-199-20261210T1840Z",
+          "claimed_at": "2026-12-10T18:40:28.102Z",
+          "expires_at": "2026-12-10T19:40:28.102Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-199/dot2-claim-issue-199-20261210T1840Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T18:42:16.675Z",
         "claim_id": "dot2-claim-issue-199-20261210T1840Z",
-        "claimed_at": "2026-12-10T18:40:28.102Z",
-        "expires_at": "2026-12-10T19:40:28.102Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-199/dot2-claim-issue-199-20261210T1840Z"
+        "note": "一般版 716/1000 三角面，32 個交錯止滑片；Blender 重開與 GLB 回讀、雙角度預覽通過。未接遊戲，高面數留後續。",
+        "sha": "23f2c5891273c10bc33813164bd36687d66bea8eb7e430ea90617fbe5486cc18",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/23f2c5891273c10bc33813164bd36687d66bea8eb7e430ea90617fbe5486cc18/battle_craft/props/orbit-ground-chassis-step/standard-poly/orbit-ground-chassis-step__Dot-2__20261211-024119__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T18:42:16.675Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-199-20261210T1840Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 716/1000 三角面，32 個交錯止滑片；Blender 重開與 GLB 回讀、雙角度預覽通過。未接遊戲，高面數留後續。",
+          "path": "完工物件/issue-199/v001__Dot-2__20261210T184216Z",
+          "sha": "23f2c5891273c10bc33813164bd36687d66bea8eb7e430ea90617fbe5486cc18",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/23f2c5891273c10bc33813164bd36687d66bea8eb7e430ea90617fbe5486cc18/battle_craft/props/orbit-ground-chassis-step/standard-poly/orbit-ground-chassis-step__Dot-2__20261211-024119__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/199",
       "original_claim": {
         "claim_id": "dot2-claim-issue-199-20261210T1840Z",
@@ -6539,7 +6591,7 @@
         "work_branch": "work/issue-199/dot2-claim-issue-199-20261210T1840Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-ground-chassis-step",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-097] 十字對衝｜地面機械維修踏板 v001"
     },
     "issue-20": {
