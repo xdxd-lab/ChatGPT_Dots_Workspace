@@ -5045,8 +5045,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/110",
       "resource_key": "3d_assets/beast_fighter/characters/elephant-fan-ear",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-008] 萌獸鬥技場｜小象扇形耳 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-008] 萌獸鬥技場｜小象扇形耳 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue110-claim-20261210T165113173Z",
+        "claimed_at": "2026-12-10T16:51:13.173Z",
+        "expires_at": "2026-12-10T17:51:13.173Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-110/dot3-issue110-claim-20261210T165113173Z"
+      },
+      "claim_history": {
+        "dot3-issue110-claim-20261210T165113173Z": {
+          "claim_id": "dot3-issue110-claim-20261210T165113173Z",
+          "claimed_at": "2026-12-10T16:51:13.173Z",
+          "expires_at": "2026-12-10T17:51:13.173Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-110/dot3-issue110-claim-20261210T165113173Z"
+        }
+      }
     },
     "issue-111": {
       "checkpoints": [],
