@@ -3027,6 +3027,18 @@
         "work_branch": "work/issue-200/dot2-claim-issue-200-20261210T1810Z"
       }
     },
+    "dot2-claim-issue-201-20261210T1910Z": {
+      "digest": "098d5c6652f62b71002666e7b54a49d3a04a682e5dd98fe2eccaa9045cca4b2a",
+      "result": {
+        "claim_id": "dot2-claim-issue-201-20261210T1910Z",
+        "claimed_at": "2026-12-10T19:10:38.980Z",
+        "expires_at": "2026-12-10T20:10:38.980Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-201",
+        "work_branch": "work/issue-201/dot2-claim-issue-201-20261210T1910Z"
+      }
+    },
     "dot2-complete-issue-182-20261210": {
       "digest": "5572333380006169ca0f51f1aabcf7cd6eaa08b4ce18d39874080e38590b8cb1",
       "result": {
@@ -6834,9 +6846,25 @@
     },
     "issue-201": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-201-20261210T1910Z",
+        "claimed_at": "2026-12-10T19:10:38.980Z",
+        "expires_at": "2026-12-10T20:10:38.980Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-201/dot2-claim-issue-201-20261210T1910Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/201",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-201-20261210T1910Z",
+        "claimed_at": "2026-12-10T19:10:38.980Z",
+        "expires_at": "2026-12-10T20:10:38.980Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-201/dot2-claim-issue-201-20261210T1910Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-flight-intake-cover",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-098] 十字對衝｜空軍機體進氣罩 v001"
