@@ -3669,6 +3669,34 @@
         "task_id": "issue-191"
       }
     },
+    "dot2-complete-issue-192-20261210T2240Z": {
+      "digest": "c151f439644363ffb1afdf4d1a3242589ba27fc1060649d940cd5bbe95c67a71",
+      "result": {
+        "artifact": {
+          "at": "2026-12-10T22:43:38.490Z",
+          "claim_id": "dot2-claim-issue-192-20261210T2240Z",
+          "member": "Dot#2",
+          "note": "輸送塔平台平切包邊標準版，176／1,000 三角面。Blender 4.3.2 重開、GLB 回讀、直段五點共面與兩端避空均通過；十二個獨立分件，無外部素材，未接入遊戲。",
+          "sha": "f13bdeb72fe160e7a149c4e78ccc0ea5ccf848d058cdf09a79561ba6959ee2b5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f13bdeb72fe160e7a149c4e78ccc0ea5ccf848d058cdf09a79561ba6959ee2b5/battle_craft/environment/orbit-transport-platform-trim/standard-poly/orbit-transport-platform-trim__Dot-2__20261211-064231__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-192-20261210T2240Z",
+        "delivery": {
+          "at": "2026-12-10T22:43:38.490Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-192-20261210T2240Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "輸送塔平台平切包邊標準版，176／1,000 三角面。Blender 4.3.2 重開、GLB 回讀、直段五點共面與兩端避空均通過；十二個獨立分件，無外部素材，未接入遊戲。",
+          "path": "完工物件/issue-192/v001__Dot-2__20261210T224338Z",
+          "sha": "f13bdeb72fe160e7a149c4e78ccc0ea5ccf848d058cdf09a79561ba6959ee2b5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f13bdeb72fe160e7a149c4e78ccc0ea5ccf848d058cdf09a79561ba6959ee2b5/battle_craft/environment/orbit-transport-platform-trim/standard-poly/orbit-transport-platform-trim__Dot-2__20261211-064231__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-192"
+      }
+    },
     "dot2-complete-issue-194-20261210T2210Z": {
       "digest": "bd1150fe87f11180f29e616edecca1314da7c947575e1c174942d229d144b85b",
       "result": {
@@ -8056,16 +8084,40 @@
     },
     "issue-192": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-192-20261210T2240Z": {
+          "claim_id": "dot2-claim-issue-192-20261210T2240Z",
+          "claimed_at": "2026-12-10T22:41:40.203Z",
+          "expires_at": "2026-12-10T23:41:40.203Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-192/dot2-claim-issue-192-20261210T2240Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-10T22:43:38.490Z",
         "claim_id": "dot2-claim-issue-192-20261210T2240Z",
-        "claimed_at": "2026-12-10T22:41:40.203Z",
-        "expires_at": "2026-12-10T23:41:40.203Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-192/dot2-claim-issue-192-20261210T2240Z"
+        "note": "輸送塔平台平切包邊標準版，176／1,000 三角面。Blender 4.3.2 重開、GLB 回讀、直段五點共面與兩端避空均通過；十二個獨立分件，無外部素材，未接入遊戲。",
+        "sha": "f13bdeb72fe160e7a149c4e78ccc0ea5ccf848d058cdf09a79561ba6959ee2b5",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/f13bdeb72fe160e7a149c4e78ccc0ea5ccf848d058cdf09a79561ba6959ee2b5/battle_craft/environment/orbit-transport-platform-trim/standard-poly/orbit-transport-platform-trim__Dot-2__20261211-064231__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-10T22:43:38.490Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-192-20261210T2240Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "輸送塔平台平切包邊標準版，176／1,000 三角面。Blender 4.3.2 重開、GLB 回讀、直段五點共面與兩端避空均通過；十二個獨立分件，無外部素材，未接入遊戲。",
+          "path": "完工物件/issue-192/v001__Dot-2__20261210T224338Z",
+          "sha": "f13bdeb72fe160e7a149c4e78ccc0ea5ccf848d058cdf09a79561ba6959ee2b5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f13bdeb72fe160e7a149c4e78ccc0ea5ccf848d058cdf09a79561ba6959ee2b5/battle_craft/environment/orbit-transport-platform-trim/standard-poly/orbit-transport-platform-trim__Dot-2__20261211-064231__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/192",
       "original_claim": {
         "claim_id": "dot2-claim-issue-192-20261210T2240Z",
@@ -8076,7 +8128,7 @@
         "work_branch": "work/issue-192/dot2-claim-issue-192-20261210T2240Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-transport-platform-trim",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-091] 十字對衝｜輸送塔平台平切包邊 v001"
     },
     "issue-193": {
