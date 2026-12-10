@@ -5463,7 +5463,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/115",
       "resource_key": "3d_assets/beast_fighter/arenas/snow-arena-deck-edge",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-012] 萌獸鬥技場｜雪山冰擂台斷面模組 v001",
       "original_claim": {
         "claim_id": "dot3-issue115-claim-20261210T182001697Z",
@@ -5482,6 +5482,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-115/dot3-issue115-claim-20261210T182001697Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T18:21:22.673Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue115-claim-20261210T182001697Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "124/1000 三角面；2 m 拼接截面、15 點平踏面、BLEND 重開與 GLB 回讀通過。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/67",
+          "path": "完工物件/issue-115/v001__Dot-3__20261210T182122Z",
+          "sha": "184e0ba35bde23828051bfbfca381ce92f3cc9e3b36bd568b21ebac2ce2f9b9e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/184e0ba35bde23828051bfbfca381ce92f3cc9e3b36bd568b21ebac2ce2f9b9e/beast_fighter/arenas/snow-arena-deck-edge/standard-poly/snow-arena-deck-edge__Dot-3__20261211-022110__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T18:21:22.673Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue115-claim-20261210T182001697Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "124/1000 三角面；2 m 拼接截面、15 點平踏面、BLEND 重開與 GLB 回讀通過。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/67",
+        "path": "完工物件/issue-115/v001__Dot-3__20261210T182122Z",
+        "sha": "184e0ba35bde23828051bfbfca381ce92f3cc9e3b36bd568b21ebac2ce2f9b9e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/184e0ba35bde23828051bfbfca381ce92f3cc9e3b36bd568b21ebac2ce2f9b9e/beast_fighter/arenas/snow-arena-deck-edge/standard-poly/snow-arena-deck-edge__Dot-3__20261211-022110__v01/metadata.md"
       }
     },
     "issue-116": {
