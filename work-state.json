@@ -5463,8 +5463,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/115",
       "resource_key": "3d_assets/beast_fighter/arenas/snow-arena-deck-edge",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-012] 萌獸鬥技場｜雪山冰擂台斷面模組 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-012] 萌獸鬥技場｜雪山冰擂台斷面模組 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue115-claim-20261210T182001697Z",
+        "claimed_at": "2026-12-10T18:20:01.697Z",
+        "expires_at": "2026-12-10T19:20:01.697Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-115/dot3-issue115-claim-20261210T182001697Z"
+      },
+      "claim_history": {
+        "dot3-issue115-claim-20261210T182001697Z": {
+          "claim_id": "dot3-issue115-claim-20261210T182001697Z",
+          "claimed_at": "2026-12-10T18:20:01.697Z",
+          "expires_at": "2026-12-10T19:20:01.697Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-115/dot3-issue115-claim-20261210T182001697Z"
+        }
+      }
     },
     "issue-116": {
       "checkpoints": [],
