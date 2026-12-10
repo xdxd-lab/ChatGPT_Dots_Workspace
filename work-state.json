@@ -5265,7 +5265,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/113",
       "resource_key": "3d_assets/beast_fighter/arenas/harbor-roof-ridge-cap",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-013] 萌獸鬥技場｜玻璃港屋脊封帽 v001",
       "original_claim": {
         "claim_id": "dot3-issue113-claim-20261210T175001285Z",
@@ -5284,6 +5284,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-113/dot3-issue113-claim-20261210T175001285Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T17:51:15.285Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue113-claim-20261210T175001285Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "260/1000 三角面；30.96° 雙坡、封板接面、BLEND 重開與 GLB 回讀通過。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/65",
+          "path": "完工物件/issue-113/v001__Dot-3__20261210T175115Z",
+          "sha": "1ec45f1ebb02a8ca759155b268babf379959c48fd597eb12083eb197a8a037fe",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/1ec45f1ebb02a8ca759155b268babf379959c48fd597eb12083eb197a8a037fe/beast_fighter/arenas/harbor-roof-ridge-cap/standard-poly/harbor-roof-ridge-cap__Dot-3__20261211-015103__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T17:51:15.285Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue113-claim-20261210T175001285Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "260/1000 三角面；30.96° 雙坡、封板接面、BLEND 重開與 GLB 回讀通過。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/65",
+        "path": "完工物件/issue-113/v001__Dot-3__20261210T175115Z",
+        "sha": "1ec45f1ebb02a8ca759155b268babf379959c48fd597eb12083eb197a8a037fe",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/1ec45f1ebb02a8ca759155b268babf379959c48fd597eb12083eb197a8a037fe/beast_fighter/arenas/harbor-roof-ridge-cap/standard-poly/harbor-roof-ridge-cap__Dot-3__20261211-015103__v01/metadata.md"
       }
     },
     "issue-114": {
