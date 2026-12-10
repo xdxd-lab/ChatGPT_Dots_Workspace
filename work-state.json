@@ -7659,7 +7659,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/137",
       "resource_key": "3d_assets/plush_rescue/props/garden-window-crank",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-036] 布偶救援隊｜荒廢溫室天窗手搖柄 v001",
       "original_claim": {
         "claim_id": "dot3-issue137-claim-20261210T235000785Z",
@@ -7678,6 +7678,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-137/dot3-issue137-claim-20261210T235000785Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T23:51:15.121Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue137-claim-20261210T235000785Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "730/1000 三角面；48 安裝射線、24 曲柄角度與 BLEND／GLB 回讀通過。PR 待審，未和原天窗或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/89",
+          "path": "完工物件/issue-137/v001__Dot-3__20261210T235115Z",
+          "sha": "e48d99fd74f1b6f214f1cd18ae42f2c696a099b5dc31d251b14abcb2c0dd4776",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e48d99fd74f1b6f214f1cd18ae42f2c696a099b5dc31d251b14abcb2c0dd4776/plush_rescue/props/garden-window-crank/standard-poly/garden-window-crank__Dot-3__20261211-075100__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T23:51:15.121Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue137-claim-20261210T235000785Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "730/1000 三角面；48 安裝射線、24 曲柄角度與 BLEND／GLB 回讀通過。PR 待審，未和原天窗或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/89",
+        "path": "完工物件/issue-137/v001__Dot-3__20261210T235115Z",
+        "sha": "e48d99fd74f1b6f214f1cd18ae42f2c696a099b5dc31d251b14abcb2c0dd4776",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e48d99fd74f1b6f214f1cd18ae42f2c696a099b5dc31d251b14abcb2c0dd4776/plush_rescue/props/garden-window-crank/standard-poly/garden-window-crank__Dot-3__20261211-075100__v01/metadata.md"
       }
     },
     "issue-138": {
