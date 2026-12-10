@@ -7065,7 +7065,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/131",
       "resource_key": "3d_assets/plush_rescue/characters/rescue-bear-snout",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-029] 布偶救援隊｜救援北極熊鼻吻 v001",
       "original_claim": {
         "claim_id": "dot3-issue131-claim-20261210T222000941Z",
@@ -7084,6 +7084,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-131/dot3-issue131-claim-20261210T222000941Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-10T22:21:11.583Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue131-claim-20261210T222000941Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "768/1000 三角面；54 點無孔背面、獨立鼻頭與 BLEND／GLB 回讀通過。PR 待審，未和原角色或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/83",
+          "path": "完工物件/issue-131/v001__Dot-3__20261210T222111Z",
+          "sha": "40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61/plush_rescue/characters/rescue-bear-snout/standard-poly/rescue-bear-snout__Dot-3__20261211-062057__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-10T22:21:11.583Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue131-claim-20261210T222000941Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "768/1000 三角面；54 點無孔背面、獨立鼻頭與 BLEND／GLB 回讀通過。PR 待審，未和原角色或引擎試裝。 https://github.com/xdxd-lab/3D_Assets/pull/83",
+        "path": "完工物件/issue-131/v001__Dot-3__20261210T222111Z",
+        "sha": "40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/40836af1d7fb8fb547317e82efd78237bdd273c65e9c023804e508cb811e4d61/plush_rescue/characters/rescue-bear-snout/standard-poly/rescue-bear-snout__Dot-3__20261211-062057__v01/metadata.md"
       }
     },
     "issue-132": {
