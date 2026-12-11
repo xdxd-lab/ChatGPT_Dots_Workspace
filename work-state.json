@@ -3867,6 +3867,18 @@
         "work_branch": "work/issue-161/dot2-claim-issue-161-20261211T0240Z"
       }
     },
+    "dot2-claim-issue-165-20261211T0310Z": {
+      "digest": "9757ae421ecb14e1c28d87872461d9df39f7b9132855e050c8032de29aff6cca",
+      "result": {
+        "claim_id": "dot2-claim-issue-165-20261211T0310Z",
+        "claimed_at": "2026-12-11T03:12:05.903Z",
+        "expires_at": "2026-12-11T04:12:05.903Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-165",
+        "work_branch": "work/issue-165/dot2-claim-issue-165-20261211T0310Z"
+      }
+    },
     "dot2-claim-issue-179-20261210T2310Z": {
       "digest": "a0933aebcdc00a8f2f85debaee6cafbda196db4a76db863ee4d94a5787e655e2",
       "result": {
@@ -9194,9 +9206,25 @@
     },
     "issue-165": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-165-20261211T0310Z",
+        "claimed_at": "2026-12-11T03:12:05.903Z",
+        "expires_at": "2026-12-11T04:12:05.903Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-165/dot2-claim-issue-165-20261211T0310Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/165",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-165-20261211T0310Z",
+        "claimed_at": "2026-12-11T03:12:05.903Z",
+        "expires_at": "2026-12-11T04:12:05.903Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-165/dot2-claim-issue-165-20261211T0310Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-cape-clasp",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-064] 星辰城｜阿澄星形披肩扣 v001"
