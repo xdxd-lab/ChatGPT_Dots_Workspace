@@ -3801,6 +3801,18 @@
         "work_branch": "work/issue-158/dot2-claim-issue-158-20261211T0210Z"
       }
     },
+    "dot2-claim-issue-161-20261211T0240Z": {
+      "digest": "85a64e52816f2a917579d2215087ab812c20ce9a7e8c05b11e75517f04b26589",
+      "result": {
+        "claim_id": "dot2-claim-issue-161-20261211T0240Z",
+        "claimed_at": "2026-12-11T02:40:02.105Z",
+        "expires_at": "2026-12-11T03:40:02.105Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-161",
+        "work_branch": "work/issue-161/dot2-claim-issue-161-20261211T0240Z"
+      }
+    },
     "dot2-claim-issue-179-20261210T2310Z": {
       "digest": "a0933aebcdc00a8f2f85debaee6cafbda196db4a76db863ee4d94a5787e655e2",
       "result": {
@@ -8939,9 +8951,25 @@
     },
     "issue-161": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-161-20261211T0240Z",
+        "claimed_at": "2026-12-11T02:40:02.105Z",
+        "expires_at": "2026-12-11T03:40:02.105Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-161/dot2-claim-issue-161-20261211T0240Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/161",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-161-20261211T0240Z",
+        "claimed_at": "2026-12-11T02:40:02.105Z",
+        "expires_at": "2026-12-11T03:40:02.105Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-161/dot2-claim-issue-161-20261211T0240Z"
+      },
       "resource_key": "3d_assets/whackamole_polarbear/props/sled-runner",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-056] 雪地敲敲樂｜雪地小雪橇滑板 v001"
