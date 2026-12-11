@@ -4683,6 +4683,18 @@
         "work_branch": "work/issue-196/dot2-claim-issue-196-20261211T0140Z"
       }
     },
+    "dot2-claim-issue-197-20261211T0810Z": {
+      "digest": "fd011c7fbd853263cfa3fe2fd2e6b21f0def9b0033d3717454b4dd0cca7509b3",
+      "result": {
+        "claim_id": "dot2-claim-issue-197-20261211T0810Z",
+        "claimed_at": "2026-12-11T08:12:03.317Z",
+        "expires_at": "2026-12-11T09:12:03.317Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-197",
+        "work_branch": "work/issue-197/dot2-claim-issue-197-20261211T0810Z"
+      }
+    },
     "dot2-claim-issue-198-20261210T1940Z": {
       "digest": "27f7f946e2a282ca8538c8bbe5881d6133441d0aa627685a8d7d69baffe60593",
       "result": {
@@ -12080,9 +12092,25 @@
     },
     "issue-197": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-197-20261211T0810Z",
+        "claimed_at": "2026-12-11T08:12:03.317Z",
+        "expires_at": "2026-12-11T09:12:03.317Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-197/dot2-claim-issue-197-20261211T0810Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/197",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-197-20261211T0810Z",
+        "claimed_at": "2026-12-11T08:12:03.317Z",
+        "expires_at": "2026-12-11T09:12:03.317Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-197/dot2-claim-issue-197-20261211T0810Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-commander-bootshell",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-096] 十字對衝｜指揮官靴外殼 v001"
