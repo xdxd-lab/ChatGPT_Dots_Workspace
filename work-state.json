@@ -3543,6 +3543,18 @@
         "work_branch": "work/issue-182/dot2-claim-issue-182-20261210T1440Z"
       }
     },
+    "dot2-claim-issue-183-20261211T0010Z": {
+      "digest": "14e25cc8a881d4b717cc6bce961063aeada02aa0938806865fc5d6e8a0ed23d0",
+      "result": {
+        "claim_id": "dot2-claim-issue-183-20261211T0010Z",
+        "claimed_at": "2026-12-11T00:12:42.643Z",
+        "expires_at": "2026-12-11T01:12:42.643Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-183",
+        "work_branch": "work/issue-183/dot2-claim-issue-183-20261211T0010Z"
+      }
+    },
     "dot2-claim-issue-184-20261210T2340Z": {
       "digest": "222e04cd33024c4cbce6d6566bdf767ff41d367ff85af0572c39a4936f42bdc1",
       "result": {
@@ -8334,9 +8346,25 @@
     },
     "issue-183": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-183-20261211T0010Z",
+        "claimed_at": "2026-12-11T00:12:42.643Z",
+        "expires_at": "2026-12-11T01:12:42.643Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-183/dot2-claim-issue-183-20261211T0010Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/183",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-183-20261211T0010Z",
+        "claimed_at": "2026-12-11T00:12:42.643Z",
+        "expires_at": "2026-12-11T01:12:42.643Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-183/dot2-claim-issue-183-20261211T0010Z"
+      },
       "resource_key": "3d_assets/battle_craft/environment/orbit-service-rail-endcap",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-083] 十字對衝｜太空站護欄收頭 v001"
