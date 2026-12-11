@@ -2292,6 +2292,34 @@
         "work_branch": "work/issue-173/dot1-issue173-claim-20261211T073008149Z"
       }
     },
+    "dot1-issue173-claim-20261211T073008149Z-complete": {
+      "digest": "c8c8b63fa3d5d656116a1bd6430e3faf60a143dd90bcfaabc36c9980da7f08c9",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T07:33:13.801Z",
+          "claim_id": "dot1-issue173-claim-20261211T073008149Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 764 tris, wrist origin, thumb direction and curved fingers checked; independent BLEND/GLB and both previews passed; Unity not tested.",
+          "sha": "7924cc7f6eba8f1ff7ce468809ce13b8ba27d61bbd3d7b5f9d94f8a8d5e4b3be",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7924cc7f6eba8f1ff7ce468809ce13b8ba27d61bbd3d7b5f9d94f8a8d5e4b3be/unity_video_generation/characters/apprentice-open-hand/standard-poly/apprentice-open-hand__Dot-1__20261211-153008__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue173-claim-20261211T073008149Z",
+        "delivery": {
+          "at": "2026-12-11T07:33:13.801Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue173-claim-20261211T073008149Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 764 tris, wrist origin, thumb direction and curved fingers checked; independent BLEND/GLB and both previews passed; Unity not tested.",
+          "path": "完工物件/issue-173/v001__Dot-1__20261211T073313Z",
+          "sha": "7924cc7f6eba8f1ff7ce468809ce13b8ba27d61bbd3d7b5f9d94f8a8d5e4b3be",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7924cc7f6eba8f1ff7ce468809ce13b8ba27d61bbd3d7b5f9d94f8a8d5e4b3be/unity_video_generation/characters/apprentice-open-hand/standard-poly/apprentice-open-hand__Dot-1__20261211-153008__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-173"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -10838,16 +10866,40 @@
     },
     "issue-173": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue173-claim-20261211T073008149Z": {
+          "claim_id": "dot1-issue173-claim-20261211T073008149Z",
+          "claimed_at": "2026-12-11T07:30:08.149Z",
+          "expires_at": "2026-12-11T08:30:08.149Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-173/dot1-issue173-claim-20261211T073008149Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T07:33:13.801Z",
         "claim_id": "dot1-issue173-claim-20261211T073008149Z",
-        "claimed_at": "2026-12-11T07:30:08.149Z",
-        "expires_at": "2026-12-11T08:30:08.149Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-173/dot1-issue173-claim-20261211T073008149Z"
+        "note": "Direct main landing verified; 764 tris, wrist origin, thumb direction and curved fingers checked; independent BLEND/GLB and both previews passed; Unity not tested.",
+        "sha": "7924cc7f6eba8f1ff7ce468809ce13b8ba27d61bbd3d7b5f9d94f8a8d5e4b3be",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/7924cc7f6eba8f1ff7ce468809ce13b8ba27d61bbd3d7b5f9d94f8a8d5e4b3be/unity_video_generation/characters/apprentice-open-hand/standard-poly/apprentice-open-hand__Dot-1__20261211-153008__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T07:33:13.801Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue173-claim-20261211T073008149Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 764 tris, wrist origin, thumb direction and curved fingers checked; independent BLEND/GLB and both previews passed; Unity not tested.",
+          "path": "完工物件/issue-173/v001__Dot-1__20261211T073313Z",
+          "sha": "7924cc7f6eba8f1ff7ce468809ce13b8ba27d61bbd3d7b5f9d94f8a8d5e4b3be",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7924cc7f6eba8f1ff7ce468809ce13b8ba27d61bbd3d7b5f9d94f8a8d5e4b3be/unity_video_generation/characters/apprentice-open-hand/standard-poly/apprentice-open-hand__Dot-1__20261211-153008__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/173",
       "original_claim": {
         "claim_id": "dot1-issue173-claim-20261211T073008149Z",
@@ -10858,7 +10910,7 @@
         "work_branch": "work/issue-173/dot1-issue173-claim-20261211T073008149Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-open-hand",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-075] 星辰城｜阿澄承托手掌 v001"
     },
     "issue-174": {
