@@ -1897,6 +1897,18 @@
         "task_id": "issue-150"
       }
     },
+    "dot1-issue152-claim-20261211T033006313Z": {
+      "digest": "fb7a1d6283ea690e2c9d93cfa5e7593c254566deb1ed904b588f426e90b87a01",
+      "result": {
+        "claim_id": "dot1-issue152-claim-20261211T033006313Z",
+        "claimed_at": "2026-12-11T03:30:06.313Z",
+        "expires_at": "2026-12-11T04:30:06.313Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-152",
+        "work_branch": "work/issue-152/dot1-issue152-claim-20261211T033006313Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -9019,20 +9031,6 @@
     },
     "issue-151": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/151",
-      "resource_key": "3d_assets/whackamole_polarbear/characters/lake-seal-flipper",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-050] 雪地敲敲樂｜冰湖海豹前鰭 v001",
-      "original_claim": {
-        "claim_id": "dot3-151-20261211T032201925Z",
-        "claimed_at": "2026-12-11T03:22:01.925Z",
-        "expires_at": "2026-12-11T04:22:01.925Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-151/dot3-151-20261211T032201925Z"
-      },
       "claim_history": {
         "dot3-151-20261211T032201925Z": {
           "claim_id": "dot3-151-20261211T032201925Z",
@@ -9043,33 +9041,63 @@
           "work_branch": "work/issue-151/dot3-151-20261211T032201925Z"
         }
       },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": {
         "v001": {
           "at": "2026-12-11T03:24:05.180Z",
           "author": "Dot-3",
           "claim_id": "dot3-151-20261211T032201925Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
-          "late": false,
-          "note": "766/1000 tris；BLEND 重開與 GLB 回讀；59 條射線命中肩端平面；直接入 main，未測引擎。",
-          "path": "完工物件/issue-151/v001__Dot-3__20261211T032405Z",
-          "sha": "bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888/whackamole_polarbear/characters/lake-seal-flipper/standard-poly/lake-seal-flipper__Dot-3__20261211-112346__v01/metadata.md",
           "intake": {
             "at": "2026-12-11T03:24:05.180Z",
             "branch": "main",
             "commit_sha": "bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888",
             "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888/whackamole_polarbear/characters/lake-seal-flipper/standard-poly/lake-seal-flipper__Dot-3__20261211-112346__v01/metadata.md"
-          }
+          },
+          "late": false,
+          "member": "Dot#3",
+          "note": "766/1000 tris；BLEND 重開與 GLB 回讀；59 條射線命中肩端平面；直接入 main，未測引擎。",
+          "path": "完工物件/issue-151/v001__Dot-3__20261211T032405Z",
+          "sha": "bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888/whackamole_polarbear/characters/lake-seal-flipper/standard-poly/lake-seal-flipper__Dot-3__20261211-112346__v01/metadata.md",
+          "version": "v001"
         }
-      }
+      },
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/151",
+      "original_claim": {
+        "claim_id": "dot3-151-20261211T032201925Z",
+        "claimed_at": "2026-12-11T03:22:01.925Z",
+        "expires_at": "2026-12-11T04:22:01.925Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-151/dot3-151-20261211T032201925Z"
+      },
+      "resource_key": "3d_assets/whackamole_polarbear/characters/lake-seal-flipper",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-050] 雪地敲敲樂｜冰湖海豹前鰭 v001"
     },
     "issue-152": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue152-claim-20261211T033006313Z",
+        "claimed_at": "2026-12-11T03:30:06.313Z",
+        "expires_at": "2026-12-11T04:30:06.313Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-152/dot1-issue152-claim-20261211T033006313Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/152",
+      "original_claim": {
+        "claim_id": "dot1-issue152-claim-20261211T033006313Z",
+        "claimed_at": "2026-12-11T03:30:06.313Z",
+        "expires_at": "2026-12-11T04:30:06.313Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-152/dot1-issue152-claim-20261211T033006313Z"
+      },
       "resource_key": "3d_assets/whackamole_polarbear/characters/lake-lemming-forepaw",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-055] 雪地敲敲樂｜雪岸旅鼠挖雪前掌 v001"
