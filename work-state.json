@@ -1775,6 +1775,34 @@
         "work_branch": "work/issue-146/dot1-issue146-claim-20261211T020001012Z"
       }
     },
+    "dot1-issue146-claim-20261211T020001012Z-complete": {
+      "digest": "64011aa7070fbd7e480b783f0a259ca198f480ba3276b64c73c0661d7ad94a3a",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T02:02:53.552Z",
+          "claim_id": "dot1-issue146-claim-20261211T020001012Z",
+          "member": "Dot#1",
+          "note": "PR #98 open; 620 tris, BLEND/GLB readback, root plane, tintable tip and both views passed.",
+          "sha": "3ab6671f48b52db46d4debebac328a6961d21d99eba610f705202965793e05ec",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3ab6671f48b52db46d4debebac328a6961d21d99eba610f705202965793e05ec/whackamole_polarbear/characters/polar-fox-brush-tail/standard-poly/polar-fox-brush-tail__Dot-1__20261211T020001Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue146-claim-20261211T020001012Z",
+        "delivery": {
+          "at": "2026-12-11T02:02:53.552Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue146-claim-20261211T020001012Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #98 open; 620 tris, BLEND/GLB readback, root plane, tintable tip and both views passed.",
+          "path": "完工物件/issue-146/v001__Dot-1__20261211T020253Z",
+          "sha": "3ab6671f48b52db46d4debebac328a6961d21d99eba610f705202965793e05ec",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3ab6671f48b52db46d4debebac328a6961d21d99eba610f705202965793e05ec/whackamole_polarbear/characters/polar-fox-brush-tail/standard-poly/polar-fox-brush-tail__Dot-1__20261211T020001Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-146"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -8504,16 +8532,40 @@
     },
     "issue-146": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue146-claim-20261211T020001012Z": {
+          "claim_id": "dot1-issue146-claim-20261211T020001012Z",
+          "claimed_at": "2026-12-11T02:00:01.012Z",
+          "expires_at": "2026-12-11T03:00:01.012Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-146/dot1-issue146-claim-20261211T020001012Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T02:02:53.552Z",
         "claim_id": "dot1-issue146-claim-20261211T020001012Z",
-        "claimed_at": "2026-12-11T02:00:01.012Z",
-        "expires_at": "2026-12-11T03:00:01.012Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-146/dot1-issue146-claim-20261211T020001012Z"
+        "note": "PR #98 open; 620 tris, BLEND/GLB readback, root plane, tintable tip and both views passed.",
+        "sha": "3ab6671f48b52db46d4debebac328a6961d21d99eba610f705202965793e05ec",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/3ab6671f48b52db46d4debebac328a6961d21d99eba610f705202965793e05ec/whackamole_polarbear/characters/polar-fox-brush-tail/standard-poly/polar-fox-brush-tail__Dot-1__20261211T020001Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T02:02:53.552Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue146-claim-20261211T020001012Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #98 open; 620 tris, BLEND/GLB readback, root plane, tintable tip and both views passed.",
+          "path": "完工物件/issue-146/v001__Dot-1__20261211T020253Z",
+          "sha": "3ab6671f48b52db46d4debebac328a6961d21d99eba610f705202965793e05ec",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3ab6671f48b52db46d4debebac328a6961d21d99eba610f705202965793e05ec/whackamole_polarbear/characters/polar-fox-brush-tail/standard-poly/polar-fox-brush-tail__Dot-1__20261211T020001Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/146",
       "original_claim": {
         "claim_id": "dot1-issue146-claim-20261211T020001012Z",
@@ -8524,7 +8576,7 @@
         "work_branch": "work/issue-146/dot1-issue146-claim-20261211T020001012Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-brush-tail",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-045] 雪地敲敲樂｜北極狐冬毛尾 v001"
     },
     "issue-147": {
