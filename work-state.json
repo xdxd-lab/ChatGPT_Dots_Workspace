@@ -8064,7 +8064,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/141",
       "resource_key": "3d_assets/plush_rescue/props/carnival-ticket-punch",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-038] 布偶救援隊｜月光遊樂場驗票鉗 v001",
       "original_claim": {
         "claim_id": "dot3-issue141-claim-20261211T005012547Z",
@@ -8083,6 +8083,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-141/dot3-issue141-claim-20261211T005012547Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-11T00:51:27.571Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue141-claim-20261211T005012547Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "684/1000 三角面；25 入券射線、12° 獨立樞紐及 BLEND／GLB 回讀通過。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/93",
+          "path": "完工物件/issue-141/v001__Dot-3__20261211T005127Z",
+          "sha": "9421ab962cc684767349b844109a1e2bfa4ea302e82228c593b700558f9c29b8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9421ab962cc684767349b844109a1e2bfa4ea302e82228c593b700558f9c29b8/plush_rescue/props/carnival-ticket-punch/standard-poly/carnival-ticket-punch__Dot-3__20261211-085112__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-11T00:51:27.571Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue141-claim-20261211T005012547Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "684/1000 三角面；25 入券射線、12° 獨立樞紐及 BLEND／GLB 回讀通過。PR 待審，未測引擎。 https://github.com/xdxd-lab/3D_Assets/pull/93",
+        "path": "完工物件/issue-141/v001__Dot-3__20261211T005127Z",
+        "sha": "9421ab962cc684767349b844109a1e2bfa4ea302e82228c593b700558f9c29b8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9421ab962cc684767349b844109a1e2bfa4ea302e82228c593b700558f9c29b8/plush_rescue/props/carnival-ticket-punch/standard-poly/carnival-ticket-punch__Dot-3__20261211-085112__v01/metadata.md"
       }
     },
     "issue-142": {
