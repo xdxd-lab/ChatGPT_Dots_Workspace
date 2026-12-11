@@ -1728,6 +1728,34 @@
         "work_branch": "work/issue-144/dot1-issue144-claim-20261211T013001120Z"
       }
     },
+    "dot1-issue144-claim-20261211T013001120Z-complete": {
+      "digest": "afbfb581603a45741dfe424c314dc237b01051f331ae67319fa6b4e72784984a",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T01:32:32.256Z",
+          "claim_id": "dot1-issue144-claim-20261211T013001120Z",
+          "member": "Dot#1",
+          "note": "PR #96 open; 152 tris, BLEND/GLB readback, recessed ear and both views passed.",
+          "sha": "9d759575a0b9dee585575c0d33835a225f1436b4cbf8b71d0d2b88b14cc5ab65",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d759575a0b9dee585575c0d33835a225f1436b4cbf8b71d0d2b88b14cc5ab65/whackamole_polarbear/characters/polar-fox-ear/standard-poly/polar-fox-ear__Dot-1__20261211T013001Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue144-claim-20261211T013001120Z",
+        "delivery": {
+          "at": "2026-12-11T01:32:32.256Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue144-claim-20261211T013001120Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #96 open; 152 tris, BLEND/GLB readback, recessed ear and both views passed.",
+          "path": "完工物件/issue-144/v001__Dot-1__20261211T013232Z",
+          "sha": "9d759575a0b9dee585575c0d33835a225f1436b4cbf8b71d0d2b88b14cc5ab65",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d759575a0b9dee585575c0d33835a225f1436b4cbf8b71d0d2b88b14cc5ab65/whackamole_polarbear/characters/polar-fox-ear/standard-poly/polar-fox-ear__Dot-1__20261211T013001Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-144"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -8319,16 +8347,40 @@
     },
     "issue-144": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue144-claim-20261211T013001120Z": {
+          "claim_id": "dot1-issue144-claim-20261211T013001120Z",
+          "claimed_at": "2026-12-11T01:30:01.120Z",
+          "expires_at": "2026-12-11T02:30:01.120Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-144/dot1-issue144-claim-20261211T013001120Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T01:32:32.256Z",
         "claim_id": "dot1-issue144-claim-20261211T013001120Z",
-        "claimed_at": "2026-12-11T01:30:01.120Z",
-        "expires_at": "2026-12-11T02:30:01.120Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-144/dot1-issue144-claim-20261211T013001120Z"
+        "note": "PR #96 open; 152 tris, BLEND/GLB readback, recessed ear and both views passed.",
+        "sha": "9d759575a0b9dee585575c0d33835a225f1436b4cbf8b71d0d2b88b14cc5ab65",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d759575a0b9dee585575c0d33835a225f1436b4cbf8b71d0d2b88b14cc5ab65/whackamole_polarbear/characters/polar-fox-ear/standard-poly/polar-fox-ear__Dot-1__20261211T013001Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T01:32:32.256Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue144-claim-20261211T013001120Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #96 open; 152 tris, BLEND/GLB readback, recessed ear and both views passed.",
+          "path": "完工物件/issue-144/v001__Dot-1__20261211T013232Z",
+          "sha": "9d759575a0b9dee585575c0d33835a225f1436b4cbf8b71d0d2b88b14cc5ab65",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/9d759575a0b9dee585575c0d33835a225f1436b4cbf8b71d0d2b88b14cc5ab65/whackamole_polarbear/characters/polar-fox-ear/standard-poly/polar-fox-ear__Dot-1__20261211T013001Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/144",
       "original_claim": {
         "claim_id": "dot1-issue144-claim-20261211T013001120Z",
@@ -8339,7 +8391,7 @@
         "work_branch": "work/issue-144/dot1-issue144-claim-20261211T013001120Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-ear",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-044] 雪地敲敲樂｜北極狐三角冬耳 v001"
     },
     "issue-145": {
