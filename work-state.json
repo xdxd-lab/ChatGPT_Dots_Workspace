@@ -10966,7 +10966,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/174",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-eye-insert",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-072] 星辰城｜阿澄視線眼組 v001",
       "original_claim": {
         "claim_id": "dot3-174-20261211T075015564Z",
@@ -10984,6 +10984,27 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-174/dot3-174-20261211T075015564Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T07:52:15.334Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-174-20261211T075015564Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "932/1000 tris；眼白、虹膜、瞳孔共六件可獨立調整，GLB 回讀通過；直接入 main，未測 Unity。",
+          "path": "完工物件/issue-174/v001__Dot-3__20261211T075215Z",
+          "sha": "94038faf1313a39ee1f960d867e4a952a1542b142d42e5e368e31d1209c07eac",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/94038faf1313a39ee1f960d867e4a952a1542b142d42e5e368e31d1209c07eac/unity_video_generation/characters/apprentice-eye-insert/standard-poly/apprentice-eye-insert__Dot-3__20261211-155209__v01/metadata.md",
+          "intake": {
+            "at": "2026-12-11T07:52:15.334Z",
+            "branch": "main",
+            "commit_sha": "94038faf1313a39ee1f960d867e4a952a1542b142d42e5e368e31d1209c07eac",
+            "url": "https://github.com/xdxd-lab/3D_Assets/blob/94038faf1313a39ee1f960d867e4a952a1542b142d42e5e368e31d1209c07eac/unity_video_generation/characters/apprentice-eye-insert/standard-poly/apprentice-eye-insert__Dot-3__20261211-155209__v01/metadata.md"
+          }
         }
       }
     },
