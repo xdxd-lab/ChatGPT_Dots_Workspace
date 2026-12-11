@@ -10095,7 +10095,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/164",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-scarf-ribbon",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-065] 星辰城｜阿澄圍巾飄帶 v001",
       "original_claim": {
         "claim_id": "dot3-164-20261211T055007092Z",
@@ -10113,6 +10113,27 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-164/dot3-164-20261211T055007092Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T05:51:36.234Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-164-20261211T055007092Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "912/1000 tris；兩條帶體互不相交，彎端可見，GLB 回讀保留接點；直接入 main，未測 Unity。",
+          "path": "完工物件/issue-164/v001__Dot-3__20261211T055136Z",
+          "sha": "4ffaa3aef7852f496436142810a5e1b7ad842b44ab081699ae1e7627683a8960",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4ffaa3aef7852f496436142810a5e1b7ad842b44ab081699ae1e7627683a8960/unity_video_generation/characters/apprentice-scarf-ribbon/standard-poly/apprentice-scarf-ribbon__Dot-3__20261211-135130__v01/metadata.md",
+          "intake": {
+            "at": "2026-12-11T05:51:36.234Z",
+            "branch": "main",
+            "commit_sha": "4ffaa3aef7852f496436142810a5e1b7ad842b44ab081699ae1e7627683a8960",
+            "url": "https://github.com/xdxd-lab/3D_Assets/blob/4ffaa3aef7852f496436142810a5e1b7ad842b44ab081699ae1e7627683a8960/unity_video_generation/characters/apprentice-scarf-ribbon/standard-poly/apprentice-scarf-ribbon__Dot-3__20261211-135130__v01/metadata.md"
+          }
         }
       }
     },
