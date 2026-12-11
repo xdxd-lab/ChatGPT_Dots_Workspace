@@ -3699,6 +3699,18 @@
         "work_branch": "work/issue-186/dot2-claim-issue-186-20261211T0040Z"
       }
     },
+    "dot2-claim-issue-187-20261211T0110Z": {
+      "digest": "ac2fe2afd288ae838c5f83b59aa9fb03e5fc4b616f6c5f306153791feeb57aa5",
+      "result": {
+        "claim_id": "dot2-claim-issue-187-20261211T0110Z",
+        "claimed_at": "2026-12-11T01:10:03.132Z",
+        "expires_at": "2026-12-11T02:10:03.132Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-187",
+        "work_branch": "work/issue-187/dot2-claim-issue-187-20261211T0110Z"
+      }
+    },
     "dot2-claim-issue-188-20261210T2140Z": {
       "digest": "8d5048f68770b7aa7520969316294890906531f2715032263e2ced2f3b6277fb",
       "result": {
@@ -8890,9 +8902,25 @@
     },
     "issue-187": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-187-20261211T0110Z",
+        "claimed_at": "2026-12-11T01:10:03.132Z",
+        "expires_at": "2026-12-11T02:10:03.132Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-187/dot2-claim-issue-187-20261211T0110Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/187",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-187-20261211T0110Z",
+        "claimed_at": "2026-12-11T01:10:03.132Z",
+        "expires_at": "2026-12-11T02:10:03.132Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-187/dot2-claim-issue-187-20261211T0110Z"
+      },
       "resource_key": "3d_assets/battle_craft/environment/orbit-fog-maintenance-grille",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-088] 十字對衝｜購兵霧區通風格柵 v001"
