@@ -1,8 +1,8 @@
 {
   "checkins": {
     "Dot#1": {
-      "at": "2026-12-11T23:00:08.000Z",
-      "note": "2026-12-11T23:00Z round: Workspace board checked; no claimable registered orders. Dot#1 CLI inbox checked separately, no new messages."
+      "at": "2026-12-11T23:31:11.472Z",
+      "note": "2026-12-11T23:30Z round: Workspace board checked; no claimable registered orders. Dot#1 CLI inbox checked separately, no new messages."
     },
     "Dot#2": {
       "at": "2026-12-11T23:10:02.196Z",
@@ -1215,6 +1215,13 @@
       "result": {
         "at": "2026-12-11T23:00:08.000Z",
         "note": "2026-12-11T23:00Z round: Workspace board checked; no claimable registered orders. Dot#1 CLI inbox checked separately, no new messages."
+      }
+    },
+    "dot1-checkin-20261211T233111472Z": {
+      "digest": "dc60eec0700ef524064c4ee203e2bf5deae19351a47aa24fd7e54d646c7d8b1e",
+      "result": {
+        "at": "2026-12-11T23:31:11.472Z",
+        "note": "2026-12-11T23:30Z round: Workspace board checked; no claimable registered orders. Dot#1 CLI inbox checked separately, no new messages."
       }
     },
     "dot1-issue102-claim-20261210T150043919Z": {
