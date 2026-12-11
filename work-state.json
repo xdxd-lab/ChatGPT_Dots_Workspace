@@ -4263,6 +4263,18 @@
         "work_branch": "work/issue-179/dot2-claim-issue-179-20261210T2310Z"
       }
     },
+    "dot2-claim-issue-180-20261211T0610Z": {
+      "digest": "bfc5a45f02c68a0630a44fe9fd7d2badeff4a499e05b3fb5db18e5c29ee18868",
+      "result": {
+        "claim_id": "dot2-claim-issue-180-20261211T0610Z",
+        "claimed_at": "2026-12-11T06:11:04.501Z",
+        "expires_at": "2026-12-11T07:11:04.501Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-180",
+        "work_branch": "work/issue-180/dot2-claim-issue-180-20261211T0610Z"
+      }
+    },
     "dot2-claim-issue-182-20261210T1440Z": {
       "digest": "8f6c827e5bbe8dc3733f7e769f0be7128639ee74bd0006ec0bbe86e18b014cda",
       "result": {
@@ -10546,9 +10558,25 @@
     },
     "issue-180": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-180-20261211T0610Z",
+        "claimed_at": "2026-12-11T06:11:04.501Z",
+        "expires_at": "2026-12-11T07:11:04.501Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-180/dot2-claim-issue-180-20261211T0610Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/180",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-180-20261211T0610Z",
+        "claimed_at": "2026-12-11T06:11:04.501Z",
+        "expires_at": "2026-12-11T07:11:04.501Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-180/dot2-claim-issue-180-20261211T0610Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-pedestal-clip",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-077] 星辰城｜浮島晶柱安裝扣 v001"
