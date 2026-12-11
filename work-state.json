@@ -5321,6 +5321,34 @@
         "task_id": "issue-194"
       }
     },
+    "dot2-complete-issue-195-20261211T0740Z": {
+      "digest": "852952c3402b88e1eb9ceb6114f7132fef3ad9ada590cae85128c95a42714de6",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T07:42:30.072Z",
+          "claim_id": "dot2-claim-issue-195-20261211T0740Z",
+          "member": "Dot#2",
+          "note": "一般版 620 面；腕帶、外殼、保護框與靜態面板分件，Blender 與 GLB 回讀通過。未接入遊戲。",
+          "sha": "0e84d30d54891de47143f4abf06634f0b13924db09aba219ec913d30becae9a3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0e84d30d54891de47143f4abf06634f0b13924db09aba219ec913d30becae9a3/battle_craft/props/orbit-commander-wrist-display/standard-poly/orbit-commander-wrist-display__Dot-2__20261211-154115__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-195-20261211T0740Z",
+        "delivery": {
+          "at": "2026-12-11T07:42:30.072Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-195-20261211T0740Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 620 面；腕帶、外殼、保護框與靜態面板分件，Blender 與 GLB 回讀通過。未接入遊戲。",
+          "path": "完工物件/issue-195/v001__Dot-2__20261211T074230Z",
+          "sha": "0e84d30d54891de47143f4abf06634f0b13924db09aba219ec913d30becae9a3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0e84d30d54891de47143f4abf06634f0b13924db09aba219ec913d30becae9a3/battle_craft/props/orbit-commander-wrist-display/standard-poly/orbit-commander-wrist-display__Dot-2__20261211-154115__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-195"
+      }
+    },
     "dot2-complete-issue-196-20261211T0140Z": {
       "digest": "b630dbac3d243fdbd896f16d7cba8f25cd73e553cb3a2a24828f4f0923da699f",
       "result": {
@@ -11821,16 +11849,40 @@
     },
     "issue-195": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-195-20261211T0740Z": {
+          "claim_id": "dot2-claim-issue-195-20261211T0740Z",
+          "claimed_at": "2026-12-11T07:40:02.098Z",
+          "expires_at": "2026-12-11T08:40:02.098Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-195/dot2-claim-issue-195-20261211T0740Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T07:42:30.072Z",
         "claim_id": "dot2-claim-issue-195-20261211T0740Z",
-        "claimed_at": "2026-12-11T07:40:02.098Z",
-        "expires_at": "2026-12-11T08:40:02.098Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-195/dot2-claim-issue-195-20261211T0740Z"
+        "note": "一般版 620 面；腕帶、外殼、保護框與靜態面板分件，Blender 與 GLB 回讀通過。未接入遊戲。",
+        "sha": "0e84d30d54891de47143f4abf06634f0b13924db09aba219ec913d30becae9a3",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0e84d30d54891de47143f4abf06634f0b13924db09aba219ec913d30becae9a3/battle_craft/props/orbit-commander-wrist-display/standard-poly/orbit-commander-wrist-display__Dot-2__20261211-154115__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T07:42:30.072Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-195-20261211T0740Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 620 面；腕帶、外殼、保護框與靜態面板分件，Blender 與 GLB 回讀通過。未接入遊戲。",
+          "path": "完工物件/issue-195/v001__Dot-2__20261211T074230Z",
+          "sha": "0e84d30d54891de47143f4abf06634f0b13924db09aba219ec913d30becae9a3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0e84d30d54891de47143f4abf06634f0b13924db09aba219ec913d30becae9a3/battle_craft/props/orbit-commander-wrist-display/standard-poly/orbit-commander-wrist-display__Dot-2__20261211-154115__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/195",
       "original_claim": {
         "claim_id": "dot2-claim-issue-195-20261211T0740Z",
@@ -11841,7 +11893,7 @@
         "work_branch": "work/issue-195/dot2-claim-issue-195-20261211T0740Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-commander-wrist-display",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-094] 十字對衝｜指揮官腕上面板外殼 v001"
     },
     "issue-196": {
