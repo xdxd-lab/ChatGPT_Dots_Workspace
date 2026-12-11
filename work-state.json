@@ -4553,6 +4553,34 @@
         "task_id": "issue-165"
       }
     },
+    "dot2-complete-issue-177-20261211T0540Z": {
+      "digest": "4bd95d42fb76354d66b0c29ae93e5b88a7909a257acc88d836fa84ddce335022",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T05:42:26.190Z",
+          "claim_id": "dot2-claim-issue-177-20261211T0540Z",
+          "member": "Dot#2",
+          "note": "一般版 840 面；翹角補強可拆、中央無硬飾；Blender 重開、GLB 回讀及雙預覽通過。未接入影片。",
+          "sha": "a86cf2eeb9dad97dd0e81bfdb80cd7fc00d749df8c63f0cca706db79eb623c0b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a86cf2eeb9dad97dd0e81bfdb80cd7fc00d749df8c63f0cca706db79eb623c0b/unity_video_generation/props/star-island-crystal-cleaning-cloth/standard-poly/star-island-crystal-cleaning-cloth__Dot-2__20261211-134125__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-177-20261211T0540Z",
+        "delivery": {
+          "at": "2026-12-11T05:42:26.190Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-177-20261211T0540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 840 面；翹角補強可拆、中央無硬飾；Blender 重開、GLB 回讀及雙預覽通過。未接入影片。",
+          "path": "完工物件/issue-177/v001__Dot-2__20261211T054226Z",
+          "sha": "a86cf2eeb9dad97dd0e81bfdb80cd7fc00d749df8c63f0cca706db79eb623c0b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a86cf2eeb9dad97dd0e81bfdb80cd7fc00d749df8c63f0cca706db79eb623c0b/unity_video_generation/props/star-island-crystal-cleaning-cloth/standard-poly/star-island-crystal-cleaning-cloth__Dot-2__20261211-134125__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-177"
+      }
+    },
     "dot2-complete-issue-178-20261211T0510Z": {
       "digest": "e1160f384ac44e29bcde0451b4193fd7dcb627b478691fb9169ec3a28aaed8b0",
       "result": {
@@ -10229,16 +10257,40 @@
     },
     "issue-177": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-177-20261211T0540Z": {
+          "claim_id": "dot2-claim-issue-177-20261211T0540Z",
+          "claimed_at": "2026-12-11T05:40:02.217Z",
+          "expires_at": "2026-12-11T06:40:02.217Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-177/dot2-claim-issue-177-20261211T0540Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T05:42:26.190Z",
         "claim_id": "dot2-claim-issue-177-20261211T0540Z",
-        "claimed_at": "2026-12-11T05:40:02.217Z",
-        "expires_at": "2026-12-11T06:40:02.217Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-177/dot2-claim-issue-177-20261211T0540Z"
+        "note": "一般版 840 面；翹角補強可拆、中央無硬飾；Blender 重開、GLB 回讀及雙預覽通過。未接入影片。",
+        "sha": "a86cf2eeb9dad97dd0e81bfdb80cd7fc00d749df8c63f0cca706db79eb623c0b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a86cf2eeb9dad97dd0e81bfdb80cd7fc00d749df8c63f0cca706db79eb623c0b/unity_video_generation/props/star-island-crystal-cleaning-cloth/standard-poly/star-island-crystal-cleaning-cloth__Dot-2__20261211-134125__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T05:42:26.190Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-177-20261211T0540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 840 面；翹角補強可拆、中央無硬飾；Blender 重開、GLB 回讀及雙預覽通過。未接入影片。",
+          "path": "完工物件/issue-177/v001__Dot-2__20261211T054226Z",
+          "sha": "a86cf2eeb9dad97dd0e81bfdb80cd7fc00d749df8c63f0cca706db79eb623c0b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a86cf2eeb9dad97dd0e81bfdb80cd7fc00d749df8c63f0cca706db79eb623c0b/unity_video_generation/props/star-island-crystal-cleaning-cloth/standard-poly/star-island-crystal-cleaning-cloth__Dot-2__20261211-134125__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/177",
       "original_claim": {
         "claim_id": "dot2-claim-issue-177-20261211T0540Z",
@@ -10249,7 +10301,7 @@
         "work_branch": "work/issue-177/dot2-claim-issue-177-20261211T0540Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-cleaning-cloth",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-076] 星辰城｜浮島擦晶布 v001"
     },
     "issue-178": {
