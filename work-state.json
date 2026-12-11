@@ -2151,6 +2151,34 @@
         "work_branch": "work/issue-166/dot1-issue166-claim-20261211T060138584Z"
       }
     },
+    "dot1-issue166-claim-20261211T060138584Z-complete": {
+      "digest": "2d57e0b9f46868afd4aabd86a36438cf03b2dde619a3fc871ef2b1bdf6eeb7ea",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T06:04:03.706Z",
+          "claim_id": "dot1-issue166-claim-20261211T060138584Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 896 tris, front opening and separate lining material, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "sha": "11f2fcc74677fc613563e009334581bf181ff97792f1e25dc936091d4cfbe7ed",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/11f2fcc74677fc613563e009334581bf181ff97792f1e25dc936091d4cfbe7ed/unity_video_generation/characters/apprentice-cape/standard-poly/apprentice-cape__Dot-1__20261211-140138__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue166-claim-20261211T060138584Z",
+        "delivery": {
+          "at": "2026-12-11T06:04:03.706Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue166-claim-20261211T060138584Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 896 tris, front opening and separate lining material, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "path": "完工物件/issue-166/v001__Dot-1__20261211T060403Z",
+          "sha": "11f2fcc74677fc613563e009334581bf181ff97792f1e25dc936091d4cfbe7ed",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/11f2fcc74677fc613563e009334581bf181ff97792f1e25dc936091d4cfbe7ed/unity_video_generation/characters/apprentice-cape/standard-poly/apprentice-cape__Dot-1__20261211-140138__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-166"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -10207,16 +10235,40 @@
     },
     "issue-166": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue166-claim-20261211T060138584Z": {
+          "claim_id": "dot1-issue166-claim-20261211T060138584Z",
+          "claimed_at": "2026-12-11T06:01:38.584Z",
+          "expires_at": "2026-12-11T07:01:38.584Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-166/dot1-issue166-claim-20261211T060138584Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T06:04:03.706Z",
         "claim_id": "dot1-issue166-claim-20261211T060138584Z",
-        "claimed_at": "2026-12-11T06:01:38.584Z",
-        "expires_at": "2026-12-11T07:01:38.584Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-166/dot1-issue166-claim-20261211T060138584Z"
+        "note": "Direct main landing verified; 896 tris, front opening and separate lining material, independent BLEND/GLB and both previews checked; Unity not tested.",
+        "sha": "11f2fcc74677fc613563e009334581bf181ff97792f1e25dc936091d4cfbe7ed",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/11f2fcc74677fc613563e009334581bf181ff97792f1e25dc936091d4cfbe7ed/unity_video_generation/characters/apprentice-cape/standard-poly/apprentice-cape__Dot-1__20261211-140138__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T06:04:03.706Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue166-claim-20261211T060138584Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 896 tris, front opening and separate lining material, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "path": "完工物件/issue-166/v001__Dot-1__20261211T060403Z",
+          "sha": "11f2fcc74677fc613563e009334581bf181ff97792f1e25dc936091d4cfbe7ed",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/11f2fcc74677fc613563e009334581bf181ff97792f1e25dc936091d4cfbe7ed/unity_video_generation/characters/apprentice-cape/standard-poly/apprentice-cape__Dot-1__20261211-140138__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/166",
       "original_claim": {
         "claim_id": "dot1-issue166-claim-20261211T060138584Z",
@@ -10227,7 +10279,7 @@
         "work_branch": "work/issue-166/dot1-issue166-claim-20261211T060138584Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-cape",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-063] 星辰城｜阿澄薄紗披肩 v001"
     },
     "issue-167": {
