@@ -9508,8 +9508,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/156",
       "resource_key": "3d_assets/whackamole_polarbear/characters/lake-seal-whisker-roots",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-051] 雪地敲敲樂｜冰湖海豹鬍鬚墊 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-051] 雪地敲敲樂｜冰湖海豹鬍鬚墊 v001",
+      "original_claim": {
+        "claim_id": "dot3-156-20261211T045127214Z",
+        "claimed_at": "2026-12-11T04:51:27.214Z",
+        "expires_at": "2026-12-11T05:51:27.214Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-156/dot3-156-20261211T045127214Z"
+      },
+      "claim_history": {
+        "dot3-156-20261211T045127214Z": {
+          "claim_id": "dot3-156-20261211T045127214Z",
+          "claimed_at": "2026-12-11T04:51:27.214Z",
+          "expires_at": "2026-12-11T05:51:27.214Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-156/dot3-156-20261211T045127214Z"
+        }
+      }
     },
     "issue-157": {
       "checkpoints": [],
