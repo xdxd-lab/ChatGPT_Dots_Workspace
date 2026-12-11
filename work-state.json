@@ -8447,8 +8447,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/145",
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-webbed-foot",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-043] 雪地敲敲樂｜企鵝蹼足 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-043] 雪地敲敲樂｜企鵝蹼足 v001",
+      "original_claim": {
+        "claim_id": "dot3-145-20261211T015043175Z",
+        "claimed_at": "2026-12-11T01:50:43.175Z",
+        "expires_at": "2026-12-11T02:50:43.175Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-145/dot3-145-20261211T015043175Z"
+      },
+      "claim_history": {
+        "dot3-145-20261211T015043175Z": {
+          "claim_id": "dot3-145-20261211T015043175Z",
+          "claimed_at": "2026-12-11T01:50:43.175Z",
+          "expires_at": "2026-12-11T02:50:43.175Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-145/dot3-145-20261211T015043175Z"
+        }
+      }
     },
     "issue-146": {
       "checkpoints": [],
