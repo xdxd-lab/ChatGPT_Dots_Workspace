@@ -8632,7 +8632,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/147",
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-bear-chin",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-047] 雪地敲敲樂｜北極熊下巴組件 v001",
       "original_claim": {
         "claim_id": "dot3-147-20261211T022119207Z",
@@ -8650,6 +8650,21 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-147/dot3-147-20261211T022119207Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T02:22:57.062Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-147-20261211T022119207Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "800/1000 tris；BLEND 重開與 GLB 回讀；R180 mm 背弧誤差≤0.4395 mm；PR #99 待審，未測引擎。",
+          "path": "完工物件/issue-147/v001__Dot-3__20261211T022257Z",
+          "sha": "919a5bdacaac37b2749d0220c9310b5370ab44611a4536571851f3c4ae37575a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/919a5bdacaac37b2749d0220c9310b5370ab44611a4536571851f3c4ae37575a/whackamole_polarbear/characters/polar-bear-chin/standard-poly/polar-bear-chin__Dot-3__20261211-102242__v01/metadata.md"
         }
       }
     },
