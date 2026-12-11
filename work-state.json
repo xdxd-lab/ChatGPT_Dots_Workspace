@@ -9023,8 +9023,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/151",
       "resource_key": "3d_assets/whackamole_polarbear/characters/lake-seal-flipper",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-050] 雪地敲敲樂｜冰湖海豹前鰭 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-050] 雪地敲敲樂｜冰湖海豹前鰭 v001",
+      "original_claim": {
+        "claim_id": "dot3-151-20261211T032201925Z",
+        "claimed_at": "2026-12-11T03:22:01.925Z",
+        "expires_at": "2026-12-11T04:22:01.925Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-151/dot3-151-20261211T032201925Z"
+      },
+      "claim_history": {
+        "dot3-151-20261211T032201925Z": {
+          "claim_id": "dot3-151-20261211T032201925Z",
+          "claimed_at": "2026-12-11T03:22:01.925Z",
+          "expires_at": "2026-12-11T04:22:01.925Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-151/dot3-151-20261211T032201925Z"
+        }
+      }
     },
     "issue-152": {
       "checkpoints": [],
