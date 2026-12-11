@@ -4057,6 +4057,34 @@
         "task_id": "issue-158"
       }
     },
+    "dot2-complete-issue-161-20261211T0240Z": {
+      "digest": "37a074060aa31b059a9d65ca31af041b37f8ba81cf9f72c2155e9f27d2caeb7e",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T02:42:10.842Z",
+          "claim_id": "dot2-claim-issue-161-20261211T0240Z",
+          "member": "Dot#2",
+          "note": "標準版 872/1000 面，平底與上翹板頭均測線核對，固定座中心相距 470 mm、各 20 mm 通暢；Blender 與 GLB 回讀通過，未接遊戲。",
+          "sha": "6dca75d31b1f0acf4534293d2a0b9549dbfd4d36bee2187775de6bd73d9e58b7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6dca75d31b1f0acf4534293d2a0b9549dbfd4d36bee2187775de6bd73d9e58b7/whackamole_polarbear/props/sled-runner/standard-poly/sled-runner__Dot-2__20261211-104101__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-161-20261211T0240Z",
+        "delivery": {
+          "at": "2026-12-11T02:42:10.842Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-161-20261211T0240Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 872/1000 面，平底與上翹板頭均測線核對，固定座中心相距 470 mm、各 20 mm 通暢；Blender 與 GLB 回讀通過，未接遊戲。",
+          "path": "完工物件/issue-161/v001__Dot-2__20261211T024210Z",
+          "sha": "6dca75d31b1f0acf4534293d2a0b9549dbfd4d36bee2187775de6bd73d9e58b7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6dca75d31b1f0acf4534293d2a0b9549dbfd4d36bee2187775de6bd73d9e58b7/whackamole_polarbear/props/sled-runner/standard-poly/sled-runner__Dot-2__20261211-104101__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-161"
+      }
+    },
     "dot2-complete-issue-179-20261210T2310Z": {
       "digest": "3b8cc31d00ce28c8121f3873d363d5f449c95f5830f99a03385b00c08e5539d6",
       "result": {
@@ -8951,16 +8979,40 @@
     },
     "issue-161": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-161-20261211T0240Z": {
+          "claim_id": "dot2-claim-issue-161-20261211T0240Z",
+          "claimed_at": "2026-12-11T02:40:02.105Z",
+          "expires_at": "2026-12-11T03:40:02.105Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-161/dot2-claim-issue-161-20261211T0240Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T02:42:10.842Z",
         "claim_id": "dot2-claim-issue-161-20261211T0240Z",
-        "claimed_at": "2026-12-11T02:40:02.105Z",
-        "expires_at": "2026-12-11T03:40:02.105Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-161/dot2-claim-issue-161-20261211T0240Z"
+        "note": "標準版 872/1000 面，平底與上翹板頭均測線核對，固定座中心相距 470 mm、各 20 mm 通暢；Blender 與 GLB 回讀通過，未接遊戲。",
+        "sha": "6dca75d31b1f0acf4534293d2a0b9549dbfd4d36bee2187775de6bd73d9e58b7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/6dca75d31b1f0acf4534293d2a0b9549dbfd4d36bee2187775de6bd73d9e58b7/whackamole_polarbear/props/sled-runner/standard-poly/sled-runner__Dot-2__20261211-104101__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T02:42:10.842Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-161-20261211T0240Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 872/1000 面，平底與上翹板頭均測線核對，固定座中心相距 470 mm、各 20 mm 通暢；Blender 與 GLB 回讀通過，未接遊戲。",
+          "path": "完工物件/issue-161/v001__Dot-2__20261211T024210Z",
+          "sha": "6dca75d31b1f0acf4534293d2a0b9549dbfd4d36bee2187775de6bd73d9e58b7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6dca75d31b1f0acf4534293d2a0b9549dbfd4d36bee2187775de6bd73d9e58b7/whackamole_polarbear/props/sled-runner/standard-poly/sled-runner__Dot-2__20261211-104101__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/161",
       "original_claim": {
         "claim_id": "dot2-claim-issue-161-20261211T0240Z",
@@ -8971,7 +9023,7 @@
         "work_branch": "work/issue-161/dot2-claim-issue-161-20261211T0240Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/props/sled-runner",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-056] 雪地敲敲樂｜雪地小雪橇滑板 v001"
     },
     "issue-162": {
