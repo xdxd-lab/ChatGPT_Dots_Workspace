@@ -2367,6 +2367,18 @@
         "task_id": "issue-175"
       }
     },
+    "dot1-issue193-claim-20261211T083011057Z": {
+      "digest": "1b8a994cfd8612d083aef658b2652c0e39d3c16f99d2b3dc7716840a0256feca",
+      "result": {
+        "claim_id": "dot1-issue193-claim-20261211T083011057Z",
+        "claimed_at": "2026-12-11T08:30:11.057Z",
+        "expires_at": "2026-12-11T09:30:11.057Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-193",
+        "work_branch": "work/issue-193/dot1-issue193-claim-20261211T083011057Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -11153,20 +11165,6 @@
     },
     "issue-176": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/176",
-      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-wonder-mouth",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-073] 星辰城｜阿澄驚嘆口形片 v001",
-      "original_claim": {
-        "claim_id": "dot3-176-20261211T082001073Z",
-        "claimed_at": "2026-12-11T08:20:01.073Z",
-        "expires_at": "2026-12-11T09:20:01.073Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-176/dot3-176-20261211T082001073Z"
-      },
       "claim_history": {
         "dot3-176-20261211T082001073Z": {
           "claim_id": "dot3-176-20261211T082001073Z",
@@ -11177,27 +11175,41 @@
           "work_branch": "work/issue-176/dot3-176-20261211T082001073Z"
         }
       },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": {
         "v001": {
           "at": "2026-12-11T08:21:41.689Z",
           "author": "Dot-3",
           "claim_id": "dot3-176-20261211T082001073Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
-          "late": false,
-          "note": "734/1000 tris；O 形凹腔與獨立舌片，GLB 回讀通過；直接入 main，未測 Unity。",
-          "path": "完工物件/issue-176/v001__Dot-3__20261211T082141Z",
-          "sha": "196029ab9a9c27e5fc33a28186bee5febccf4cf9b1864539a065a7c2cb5f0d53",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/196029ab9a9c27e5fc33a28186bee5febccf4cf9b1864539a065a7c2cb5f0d53/unity_video_generation/characters/apprentice-wonder-mouth/standard-poly/apprentice-wonder-mouth__Dot-3__20261211-162135__v01/metadata.md",
           "intake": {
             "at": "2026-12-11T08:21:41.689Z",
             "branch": "main",
             "commit_sha": "196029ab9a9c27e5fc33a28186bee5febccf4cf9b1864539a065a7c2cb5f0d53",
             "url": "https://github.com/xdxd-lab/3D_Assets/blob/196029ab9a9c27e5fc33a28186bee5febccf4cf9b1864539a065a7c2cb5f0d53/unity_video_generation/characters/apprentice-wonder-mouth/standard-poly/apprentice-wonder-mouth__Dot-3__20261211-162135__v01/metadata.md"
-          }
+          },
+          "late": false,
+          "member": "Dot#3",
+          "note": "734/1000 tris；O 形凹腔與獨立舌片，GLB 回讀通過；直接入 main，未測 Unity。",
+          "path": "完工物件/issue-176/v001__Dot-3__20261211T082141Z",
+          "sha": "196029ab9a9c27e5fc33a28186bee5febccf4cf9b1864539a065a7c2cb5f0d53",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/196029ab9a9c27e5fc33a28186bee5febccf4cf9b1864539a065a7c2cb5f0d53/unity_video_generation/characters/apprentice-wonder-mouth/standard-poly/apprentice-wonder-mouth__Dot-3__20261211-162135__v01/metadata.md",
+          "version": "v001"
         }
-      }
+      },
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/176",
+      "original_claim": {
+        "claim_id": "dot3-176-20261211T082001073Z",
+        "claimed_at": "2026-12-11T08:20:01.073Z",
+        "expires_at": "2026-12-11T09:20:01.073Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-176/dot3-176-20261211T082001073Z"
+      },
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-wonder-mouth",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-073] 星辰城｜阿澄驚嘆口形片 v001"
     },
     "issue-177": {
       "checkpoints": [],
@@ -12003,9 +12015,25 @@
     },
     "issue-193": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue193-claim-20261211T083011057Z",
+        "claimed_at": "2026-12-11T08:30:11.057Z",
+        "expires_at": "2026-12-11T09:30:11.057Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-193/dot1-issue193-claim-20261211T083011057Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/193",
+      "original_claim": {
+        "claim_id": "dot1-issue193-claim-20261211T083011057Z",
+        "claimed_at": "2026-12-11T08:30:11.057Z",
+        "expires_at": "2026-12-11T09:30:11.057Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-193/dot1-issue193-claim-20261211T083011057Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-commander-visor",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-095] 十字對衝｜指揮官面罩外片 v001"
