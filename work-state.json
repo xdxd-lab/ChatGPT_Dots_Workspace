@@ -8817,7 +8817,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/149",
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-paw",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-046] 雪地敲敲樂｜北極狐冬掌 v001",
       "original_claim": {
         "claim_id": "dot3-149-20261211T025001093Z",
@@ -8835,6 +8835,21 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-149/dot3-149-20261211T025001093Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T02:51:27.044Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-149-20261211T025001093Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "848/1000 tris；BLEND 重開與 GLB 回讀；四趾、三毛撮獨立；PR #101 待審，未測引擎。",
+          "path": "完工物件/issue-149/v001__Dot-3__20261211T025127Z",
+          "sha": "eb21aaf41111883d3527c60f4f20521a713073d632cc71cf5425af888fac668a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/eb21aaf41111883d3527c60f4f20521a713073d632cc71cf5425af888fac668a/whackamole_polarbear/characters/polar-fox-paw/standard-poly/polar-fox-paw__Dot-3__20261211-105110__v01/metadata.md"
         }
       }
     },
