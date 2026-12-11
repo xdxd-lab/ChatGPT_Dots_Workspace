@@ -3905,6 +3905,34 @@
         "task_id": "issue-185"
       }
     },
+    "dot2-complete-issue-186-20261211T0040Z": {
+      "digest": "2e0142fbd199c3edf5e105dfb9d6874ee5d22fdf89c5abc2bebc6148e12aaf2d",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T00:45:51.996Z",
+          "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+          "member": "Dot#2",
+          "note": "太空站邊板接合座標準版，160／600 三角面。Blender 4.3.2 重開、GLB 回讀及 18 點核對兩個 90° 接合面均通過。未接入遊戲。",
+          "sha": "5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526/battle_craft/environment/orbit-deck-edge-coupler/standard-poly/orbit-deck-edge-coupler__Dot-2__20261211-084415__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+        "delivery": {
+          "at": "2026-12-11T00:45:51.996Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "太空站邊板接合座標準版，160／600 三角面。Blender 4.3.2 重開、GLB 回讀及 18 點核對兩個 90° 接合面均通過。未接入遊戲。",
+          "path": "完工物件/issue-186/v001__Dot-2__20261211T004551Z",
+          "sha": "5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526/battle_craft/environment/orbit-deck-edge-coupler/standard-poly/orbit-deck-edge-coupler__Dot-2__20261211-084415__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-186"
+      }
+    },
     "dot2-complete-issue-188-20261210T2140Z": {
       "digest": "07779068339a045417437ad6377697919a0500c3a0d8a544e432ed6c3f5fb11c",
       "result": {
@@ -8673,16 +8701,40 @@
     },
     "issue-186": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-186-20261211T0040Z": {
+          "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+          "claimed_at": "2026-12-11T00:42:54.855Z",
+          "expires_at": "2026-12-11T01:42:54.855Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-186/dot2-claim-issue-186-20261211T0040Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T00:45:51.996Z",
         "claim_id": "dot2-claim-issue-186-20261211T0040Z",
-        "claimed_at": "2026-12-11T00:42:54.855Z",
-        "expires_at": "2026-12-11T01:42:54.855Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-186/dot2-claim-issue-186-20261211T0040Z"
+        "note": "太空站邊板接合座標準版，160／600 三角面。Blender 4.3.2 重開、GLB 回讀及 18 點核對兩個 90° 接合面均通過。未接入遊戲。",
+        "sha": "5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526/battle_craft/environment/orbit-deck-edge-coupler/standard-poly/orbit-deck-edge-coupler__Dot-2__20261211-084415__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T00:45:51.996Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "太空站邊板接合座標準版，160／600 三角面。Blender 4.3.2 重開、GLB 回讀及 18 點核對兩個 90° 接合面均通過。未接入遊戲。",
+          "path": "完工物件/issue-186/v001__Dot-2__20261211T004551Z",
+          "sha": "5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526/battle_craft/environment/orbit-deck-edge-coupler/standard-poly/orbit-deck-edge-coupler__Dot-2__20261211-084415__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/186",
       "original_claim": {
         "claim_id": "dot2-claim-issue-186-20261211T0040Z",
@@ -8693,7 +8745,7 @@
         "work_branch": "work/issue-186/dot2-claim-issue-186-20261211T0040Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-deck-edge-coupler",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-082] 十字對衝｜太空站邊板接合座 v001"
     },
     "issue-187": {

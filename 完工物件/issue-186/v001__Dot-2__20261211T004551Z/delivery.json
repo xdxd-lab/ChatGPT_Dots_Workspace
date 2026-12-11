@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-11T00:45:51.996Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "太空站邊板接合座標準版，160／600 三角面。Blender 4.3.2 重開、GLB 回讀及 18 點核對兩個 90° 接合面均通過。未接入遊戲。",
+  "path": "完工物件/issue-186/v001__Dot-2__20261211T004551Z",
+  "sha": "5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/5cc1f8cb4fbb3af9669c5e3081014e49a5213f82d60bce194b40b8d75fcd6526/battle_craft/environment/orbit-deck-edge-coupler/standard-poly/orbit-deck-edge-coupler__Dot-2__20261211-084415__v01/metadata.md",
+  "version": "v001"
+}
