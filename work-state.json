@@ -4337,6 +4337,34 @@
         "task_id": "issue-158"
       }
     },
+    "dot2-complete-issue-159-20261211T0440Z": {
+      "digest": "328c124d28eda1381f16894d365f64d04cc6130063bf7f80326a3c0c8c711c31",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T04:42:15.039Z",
+          "claim_id": "dot2-claim-issue-159-20261211T0440Z",
+          "member": "Dot#2",
+          "note": "標準版 576/600 面；直徑 32 mm 垂直通孔用 32 方向測線驗證，內襯與底墊可拆；Blender／GLB 回讀通過，未接進遊戲。",
+          "sha": "4a6bb5b665de34c12b0f7996703f63edbc5f005a1871ca68bf7fcd9816df19a9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a6bb5b665de34c12b0f7996703f63edbc5f005a1871ca68bf7fcd9816df19a9/whackamole_polarbear/props/ice-fishing-line-guide/standard-poly/ice-fishing-line-guide__Dot-2__20261211-124108__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-159-20261211T0440Z",
+        "delivery": {
+          "at": "2026-12-11T04:42:15.039Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-159-20261211T0440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 576/600 面；直徑 32 mm 垂直通孔用 32 方向測線驗證，內襯與底墊可拆；Blender／GLB 回讀通過，未接進遊戲。",
+          "path": "完工物件/issue-159/v001__Dot-2__20261211T044215Z",
+          "sha": "4a6bb5b665de34c12b0f7996703f63edbc5f005a1871ca68bf7fcd9816df19a9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a6bb5b665de34c12b0f7996703f63edbc5f005a1871ca68bf7fcd9816df19a9/whackamole_polarbear/props/ice-fishing-line-guide/standard-poly/ice-fishing-line-guide__Dot-2__20261211-124108__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-159"
+      }
+    },
     "dot2-complete-issue-161-20261211T0240Z": {
       "digest": "37a074060aa31b059a9d65ca31af041b37f8ba81cf9f72c2155e9f27d2caeb7e",
       "result": {
@@ -9583,16 +9611,40 @@
     },
     "issue-159": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-159-20261211T0440Z": {
+          "claim_id": "dot2-claim-issue-159-20261211T0440Z",
+          "claimed_at": "2026-12-11T04:40:17.637Z",
+          "expires_at": "2026-12-11T05:40:17.637Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-159/dot2-claim-issue-159-20261211T0440Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T04:42:15.039Z",
         "claim_id": "dot2-claim-issue-159-20261211T0440Z",
-        "claimed_at": "2026-12-11T04:40:17.637Z",
-        "expires_at": "2026-12-11T05:40:17.637Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-159/dot2-claim-issue-159-20261211T0440Z"
+        "note": "標準版 576/600 面；直徑 32 mm 垂直通孔用 32 方向測線驗證，內襯與底墊可拆；Blender／GLB 回讀通過，未接進遊戲。",
+        "sha": "4a6bb5b665de34c12b0f7996703f63edbc5f005a1871ca68bf7fcd9816df19a9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a6bb5b665de34c12b0f7996703f63edbc5f005a1871ca68bf7fcd9816df19a9/whackamole_polarbear/props/ice-fishing-line-guide/standard-poly/ice-fishing-line-guide__Dot-2__20261211-124108__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T04:42:15.039Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-159-20261211T0440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 576/600 面；直徑 32 mm 垂直通孔用 32 方向測線驗證，內襯與底墊可拆；Blender／GLB 回讀通過，未接進遊戲。",
+          "path": "完工物件/issue-159/v001__Dot-2__20261211T044215Z",
+          "sha": "4a6bb5b665de34c12b0f7996703f63edbc5f005a1871ca68bf7fcd9816df19a9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4a6bb5b665de34c12b0f7996703f63edbc5f005a1871ca68bf7fcd9816df19a9/whackamole_polarbear/props/ice-fishing-line-guide/standard-poly/ice-fishing-line-guide__Dot-2__20261211-124108__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/159",
       "original_claim": {
         "claim_id": "dot2-claim-issue-159-20261211T0440Z",
@@ -9603,7 +9655,7 @@
         "work_branch": "work/issue-159/dot2-claim-issue-159-20261211T0440Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/props/ice-fishing-line-guide",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-060] 雪地敲敲樂｜冰洞線導環 v001"
     },
     "issue-16": {
