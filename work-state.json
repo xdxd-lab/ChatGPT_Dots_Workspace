@@ -8632,8 +8632,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/147",
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-bear-chin",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-047] 雪地敲敲樂｜北極熊下巴組件 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-047] 雪地敲敲樂｜北極熊下巴組件 v001",
+      "original_claim": {
+        "claim_id": "dot3-147-20261211T022119207Z",
+        "claimed_at": "2026-12-11T02:21:19.207Z",
+        "expires_at": "2026-12-11T03:21:19.207Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-147/dot3-147-20261211T022119207Z"
+      },
+      "claim_history": {
+        "dot3-147-20261211T022119207Z": {
+          "claim_id": "dot3-147-20261211T022119207Z",
+          "claimed_at": "2026-12-11T02:21:19.207Z",
+          "expires_at": "2026-12-11T03:21:19.207Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-147/dot3-147-20261211T022119207Z"
+        }
+      }
     },
     "issue-148": {
       "checkpoints": [],
