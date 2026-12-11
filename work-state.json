@@ -4151,6 +4151,34 @@
         "task_id": "issue-161"
       }
     },
+    "dot2-complete-issue-165-20261211T0310Z": {
+      "digest": "596747afe9404e9bc5c11cb98fcdad675c320650978b74b080e004f3716fa17c",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T03:14:49.175Z",
+          "claim_id": "dot2-claim-issue-165-20261211T0310Z",
+          "member": "Dot#2",
+          "note": "標準版 464/600 面；金框、靛藍琺瑯、紫晶及兩個後環分件，兩環通線已測。Blender 與 GLB 離線回讀通過，未裝到角色。",
+          "sha": "927dc8b1cb69cf0b48ecc11dfab4821afe6256e48098af25798e08d67f474c40",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/927dc8b1cb69cf0b48ecc11dfab4821afe6256e48098af25798e08d67f474c40/unity_video_generation/characters/apprentice-cape-clasp/standard-poly/apprentice-cape-clasp__Dot-2__20261211-111306__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-165-20261211T0310Z",
+        "delivery": {
+          "at": "2026-12-11T03:14:49.175Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-165-20261211T0310Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 464/600 面；金框、靛藍琺瑯、紫晶及兩個後環分件，兩環通線已測。Blender 與 GLB 離線回讀通過，未裝到角色。",
+          "path": "完工物件/issue-165/v001__Dot-2__20261211T031449Z",
+          "sha": "927dc8b1cb69cf0b48ecc11dfab4821afe6256e48098af25798e08d67f474c40",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/927dc8b1cb69cf0b48ecc11dfab4821afe6256e48098af25798e08d67f474c40/unity_video_generation/characters/apprentice-cape-clasp/standard-poly/apprentice-cape-clasp__Dot-2__20261211-111306__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-165"
+      }
+    },
     "dot2-complete-issue-179-20261210T2310Z": {
       "digest": "3b8cc31d00ce28c8121f3873d363d5f449c95f5830f99a03385b00c08e5539d6",
       "result": {
@@ -9206,16 +9234,40 @@
     },
     "issue-165": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-165-20261211T0310Z": {
+          "claim_id": "dot2-claim-issue-165-20261211T0310Z",
+          "claimed_at": "2026-12-11T03:12:05.903Z",
+          "expires_at": "2026-12-11T04:12:05.903Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-165/dot2-claim-issue-165-20261211T0310Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T03:14:49.175Z",
         "claim_id": "dot2-claim-issue-165-20261211T0310Z",
-        "claimed_at": "2026-12-11T03:12:05.903Z",
-        "expires_at": "2026-12-11T04:12:05.903Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-165/dot2-claim-issue-165-20261211T0310Z"
+        "note": "標準版 464/600 面；金框、靛藍琺瑯、紫晶及兩個後環分件，兩環通線已測。Blender 與 GLB 離線回讀通過，未裝到角色。",
+        "sha": "927dc8b1cb69cf0b48ecc11dfab4821afe6256e48098af25798e08d67f474c40",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/927dc8b1cb69cf0b48ecc11dfab4821afe6256e48098af25798e08d67f474c40/unity_video_generation/characters/apprentice-cape-clasp/standard-poly/apprentice-cape-clasp__Dot-2__20261211-111306__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T03:14:49.175Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-165-20261211T0310Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 464/600 面；金框、靛藍琺瑯、紫晶及兩個後環分件，兩環通線已測。Blender 與 GLB 離線回讀通過，未裝到角色。",
+          "path": "完工物件/issue-165/v001__Dot-2__20261211T031449Z",
+          "sha": "927dc8b1cb69cf0b48ecc11dfab4821afe6256e48098af25798e08d67f474c40",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/927dc8b1cb69cf0b48ecc11dfab4821afe6256e48098af25798e08d67f474c40/unity_video_generation/characters/apprentice-cape-clasp/standard-poly/apprentice-cape-clasp__Dot-2__20261211-111306__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/165",
       "original_claim": {
         "claim_id": "dot2-claim-issue-165-20261211T0310Z",
@@ -9226,7 +9278,7 @@
         "work_branch": "work/issue-165/dot2-claim-issue-165-20261211T0310Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-cape-clasp",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-064] 星辰城｜阿澄星形披肩扣 v001"
     },
     "issue-166": {
