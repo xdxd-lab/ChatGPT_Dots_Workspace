@@ -10526,7 +10526,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/169",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-hem",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-067] 星辰城｜阿澄袍子衣襬飾條 v001",
       "original_claim": {
         "claim_id": "dot3-169-20261211T065045006Z",
@@ -10544,6 +10544,27 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-169/dot3-169-20261211T065045006Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T06:52:13.931Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-169-20261211T065045006Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "808/1000 tris；弧面 R220 mm，41 點最大偏差 0.118 mm，七星繡，GLB 回讀通過；直接入 main，未測 Unity。",
+          "path": "完工物件/issue-169/v001__Dot-3__20261211T065213Z",
+          "sha": "b90eaf5c1b3a324f5a82bc1e4462d1dcb27c9376a6f901df97253bb60cba65fc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b90eaf5c1b3a324f5a82bc1e4462d1dcb27c9376a6f901df97253bb60cba65fc/unity_video_generation/characters/apprentice-robe-hem/standard-poly/apprentice-robe-hem__Dot-3__20261211-145204__v01/metadata.md",
+          "intake": {
+            "at": "2026-12-11T06:52:13.931Z",
+            "branch": "main",
+            "commit_sha": "b90eaf5c1b3a324f5a82bc1e4462d1dcb27c9376a6f901df97253bb60cba65fc",
+            "url": "https://github.com/xdxd-lab/3D_Assets/blob/b90eaf5c1b3a324f5a82bc1e4462d1dcb27c9376a6f901df97253bb60cba65fc/unity_video_generation/characters/apprentice-robe-hem/standard-poly/apprentice-robe-hem__Dot-3__20261211-145204__v01/metadata.md"
+          }
         }
       }
     },
