@@ -10335,7 +10335,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/167",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-scarf-collar",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-066] 星辰城｜阿澄圍巾頸環 v001",
       "original_claim": {
         "claim_id": "dot3-167-20261211T062057047Z",
@@ -10353,6 +10353,27 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-167/dot3-167-20261211T062057047Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T06:22:19.323Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-167-20261211T062057047Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "512/600 tris；前摺深 60 mm／後方 24 mm，開口與 GLB 回讀通過；直接入 main，未測 Unity。",
+          "path": "完工物件/issue-167/v001__Dot-3__20261211T062219Z",
+          "sha": "b782cdcfb3a4c8b4da5f6641ff5d36d9aef52773cae0a28465906daa8c1400f5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b782cdcfb3a4c8b4da5f6641ff5d36d9aef52773cae0a28465906daa8c1400f5/unity_video_generation/characters/apprentice-scarf-collar/standard-poly/apprentice-scarf-collar__Dot-3__20261211-142213__v01/metadata.md",
+          "intake": {
+            "at": "2026-12-11T06:22:19.323Z",
+            "branch": "main",
+            "commit_sha": "b782cdcfb3a4c8b4da5f6641ff5d36d9aef52773cae0a28465906daa8c1400f5",
+            "url": "https://github.com/xdxd-lab/3D_Assets/blob/b782cdcfb3a4c8b4da5f6641ff5d36d9aef52773cae0a28465906daa8c1400f5/unity_video_generation/characters/apprentice-scarf-collar/standard-poly/apprentice-scarf-collar__Dot-3__20261211-142213__v01/metadata.md"
+          }
         }
       }
     },
