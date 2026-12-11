@@ -1587,6 +1587,34 @@
         "work_branch": "work/issue-138/dot1-issue138-claim-20261211T000154888Z"
       }
     },
+    "dot1-issue138-claim-20261211T000154888Z-complete": {
+      "digest": "dc1627ffdf2f2d557e2ddd028c7741cbd97c9daee53b8b2b9da46325380fdcdc",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T00:04:27.217Z",
+          "claim_id": "dot1-issue138-claim-20261211T000154888Z",
+          "member": "Dot#1",
+          "note": "PR #90 open; 732 tris, BLEND/GLB readback, three parts and both views passed.",
+          "sha": "be5f70b5d94823b24ad7647b700dfa2b444cfeba9af5fc0a53363e58ff81173a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/be5f70b5d94823b24ad7647b700dfa2b444cfeba9af5fc0a53363e58ff81173a/plush_rescue/props/town-shutter-hinge/standard-poly/town-shutter-hinge__Dot-1__20261211T000154Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue138-claim-20261211T000154888Z",
+        "delivery": {
+          "at": "2026-12-11T00:04:27.217Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue138-claim-20261211T000154888Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #90 open; 732 tris, BLEND/GLB readback, three parts and both views passed.",
+          "path": "完工物件/issue-138/v001__Dot-1__20261211T000427Z",
+          "sha": "be5f70b5d94823b24ad7647b700dfa2b444cfeba9af5fc0a53363e58ff81173a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/be5f70b5d94823b24ad7647b700dfa2b444cfeba9af5fc0a53363e58ff81173a/plush_rescue/props/town-shutter-hinge/standard-poly/town-shutter-hinge__Dot-1__20261211T000154Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-138"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -7729,16 +7757,40 @@
     },
     "issue-138": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue138-claim-20261211T000154888Z": {
+          "claim_id": "dot1-issue138-claim-20261211T000154888Z",
+          "claimed_at": "2026-12-11T00:01:54.888Z",
+          "expires_at": "2026-12-11T01:01:54.888Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-138/dot1-issue138-claim-20261211T000154888Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T00:04:27.217Z",
         "claim_id": "dot1-issue138-claim-20261211T000154888Z",
-        "claimed_at": "2026-12-11T00:01:54.888Z",
-        "expires_at": "2026-12-11T01:01:54.888Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-138/dot1-issue138-claim-20261211T000154888Z"
+        "note": "PR #90 open; 732 tris, BLEND/GLB readback, three parts and both views passed.",
+        "sha": "be5f70b5d94823b24ad7647b700dfa2b444cfeba9af5fc0a53363e58ff81173a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/be5f70b5d94823b24ad7647b700dfa2b444cfeba9af5fc0a53363e58ff81173a/plush_rescue/props/town-shutter-hinge/standard-poly/town-shutter-hinge__Dot-1__20261211T000154Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T00:04:27.217Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue138-claim-20261211T000154888Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #90 open; 732 tris, BLEND/GLB readback, three parts and both views passed.",
+          "path": "完工物件/issue-138/v001__Dot-1__20261211T000427Z",
+          "sha": "be5f70b5d94823b24ad7647b700dfa2b444cfeba9af5fc0a53363e58ff81173a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/be5f70b5d94823b24ad7647b700dfa2b444cfeba9af5fc0a53363e58ff81173a/plush_rescue/props/town-shutter-hinge/standard-poly/town-shutter-hinge__Dot-1__20261211T000154Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/138",
       "original_claim": {
         "claim_id": "dot1-issue138-claim-20261211T000154888Z",
@@ -7749,7 +7801,7 @@
         "work_branch": "work/issue-138/dot1-issue138-claim-20261211T000154888Z"
       },
       "resource_key": "3d_assets/plush_rescue/props/town-shutter-hinge",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-040] 布偶救援隊｜救援小鎮窗板鉸鏈 v001"
     },
     "issue-139": {
