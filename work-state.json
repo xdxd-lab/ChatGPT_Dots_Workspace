@@ -9023,7 +9023,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/151",
       "resource_key": "3d_assets/whackamole_polarbear/characters/lake-seal-flipper",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-050] 雪地敲敲樂｜冰湖海豹前鰭 v001",
       "original_claim": {
         "claim_id": "dot3-151-20261211T032201925Z",
@@ -9041,6 +9041,27 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-151/dot3-151-20261211T032201925Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T03:24:05.180Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-151-20261211T032201925Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "766/1000 tris；BLEND 重開與 GLB 回讀；59 條射線命中肩端平面；直接入 main，未測引擎。",
+          "path": "完工物件/issue-151/v001__Dot-3__20261211T032405Z",
+          "sha": "bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888/whackamole_polarbear/characters/lake-seal-flipper/standard-poly/lake-seal-flipper__Dot-3__20261211-112346__v01/metadata.md",
+          "intake": {
+            "at": "2026-12-11T03:24:05.180Z",
+            "branch": "main",
+            "commit_sha": "bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888",
+            "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc1ba4d12df2f041156eb299763f61e69686a5aaf2eda694900b176dee6ec888/whackamole_polarbear/characters/lake-seal-flipper/standard-poly/lake-seal-flipper__Dot-3__20261211-112346__v01/metadata.md"
+          }
         }
       }
     },
