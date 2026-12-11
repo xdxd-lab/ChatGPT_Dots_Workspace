@@ -3963,6 +3963,34 @@
         "work_branch": "work/issue-201/dot2-claim-issue-201-20261210T1910Z"
       }
     },
+    "dot2-complete-issue-158-20261211T0210Z": {
+      "digest": "d0c2ecd882c29f47e262d8150f50fa6231b3b82773767fc1b70624ab8cd50c88",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T02:14:54.391Z",
+          "claim_id": "dot2-claim-issue-158-20261211T0210Z",
+          "member": "Dot#2",
+          "note": "標準版 438/600 三角面；0–60 cm 每 5 cm 刻度，Blender 原檔重開與 GLB 回讀保留尺寸、間距及分件；正斜預覽字形可讀，未接入遊戲。",
+          "sha": "d80153ae817e47ac9bf3f3d6ef12f9574a3f04d3d35c03a7176f5db5c0132fee",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d80153ae817e47ac9bf3f3d6ef12f9574a3f04d3d35c03a7176f5db5c0132fee/whackamole_polarbear/props/lakeside-snow-marker/standard-poly/lakeside-snow-marker__Dot-2__20261211-101354__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-158-20261211T0210Z",
+        "delivery": {
+          "at": "2026-12-11T02:14:54.391Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-158-20261211T0210Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 438/600 三角面；0–60 cm 每 5 cm 刻度，Blender 原檔重開與 GLB 回讀保留尺寸、間距及分件；正斜預覽字形可讀，未接入遊戲。",
+          "path": "完工物件/issue-158/v001__Dot-2__20261211T021454Z",
+          "sha": "d80153ae817e47ac9bf3f3d6ef12f9574a3f04d3d35c03a7176f5db5c0132fee",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d80153ae817e47ac9bf3f3d6ef12f9574a3f04d3d35c03a7176f5db5c0132fee/whackamole_polarbear/props/lakeside-snow-marker/standard-poly/lakeside-snow-marker__Dot-2__20261211-101354__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-158"
+      }
+    },
     "dot2-complete-issue-179-20261210T2310Z": {
       "digest": "3b8cc31d00ce28c8121f3873d363d5f449c95f5830f99a03385b00c08e5539d6",
       "result": {
@@ -8708,16 +8736,40 @@
     },
     "issue-158": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-158-20261211T0210Z": {
+          "claim_id": "dot2-claim-issue-158-20261211T0210Z",
+          "claimed_at": "2026-12-11T02:12:44.704Z",
+          "expires_at": "2026-12-11T03:12:44.704Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-158/dot2-claim-issue-158-20261211T0210Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T02:14:54.391Z",
         "claim_id": "dot2-claim-issue-158-20261211T0210Z",
-        "claimed_at": "2026-12-11T02:12:44.704Z",
-        "expires_at": "2026-12-11T03:12:44.704Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-158/dot2-claim-issue-158-20261211T0210Z"
+        "note": "標準版 438/600 三角面；0–60 cm 每 5 cm 刻度，Blender 原檔重開與 GLB 回讀保留尺寸、間距及分件；正斜預覽字形可讀，未接入遊戲。",
+        "sha": "d80153ae817e47ac9bf3f3d6ef12f9574a3f04d3d35c03a7176f5db5c0132fee",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d80153ae817e47ac9bf3f3d6ef12f9574a3f04d3d35c03a7176f5db5c0132fee/whackamole_polarbear/props/lakeside-snow-marker/standard-poly/lakeside-snow-marker__Dot-2__20261211-101354__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T02:14:54.391Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-158-20261211T0210Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 438/600 三角面；0–60 cm 每 5 cm 刻度，Blender 原檔重開與 GLB 回讀保留尺寸、間距及分件；正斜預覽字形可讀，未接入遊戲。",
+          "path": "完工物件/issue-158/v001__Dot-2__20261211T021454Z",
+          "sha": "d80153ae817e47ac9bf3f3d6ef12f9574a3f04d3d35c03a7176f5db5c0132fee",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d80153ae817e47ac9bf3f3d6ef12f9574a3f04d3d35c03a7176f5db5c0132fee/whackamole_polarbear/props/lakeside-snow-marker/standard-poly/lakeside-snow-marker__Dot-2__20261211-101354__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/158",
       "original_claim": {
         "claim_id": "dot2-claim-issue-158-20261211T0210Z",
@@ -8728,7 +8780,7 @@
         "work_branch": "work/issue-158/dot2-claim-issue-158-20261211T0210Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/props/lakeside-snow-marker",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-059] 雪地敲敲樂｜冰湖雪線標尺 v001"
     },
     "issue-159": {
