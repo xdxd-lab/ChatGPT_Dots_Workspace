@@ -3633,6 +3633,18 @@
         "work_branch": "work/issue-185/dot2-claim-issue-185-20261210T1510Z"
       }
     },
+    "dot2-claim-issue-186-20261211T0040Z": {
+      "digest": "b089966482d8385513776acd69dc86d198004247d588187185dbdce0dd49e152",
+      "result": {
+        "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+        "claimed_at": "2026-12-11T00:42:54.855Z",
+        "expires_at": "2026-12-11T01:42:54.855Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-186",
+        "work_branch": "work/issue-186/dot2-claim-issue-186-20261211T0040Z"
+      }
+    },
     "dot2-claim-issue-188-20261210T2140Z": {
       "digest": "8d5048f68770b7aa7520969316294890906531f2715032263e2ced2f3b6277fb",
       "result": {
@@ -8661,9 +8673,25 @@
     },
     "issue-186": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+        "claimed_at": "2026-12-11T00:42:54.855Z",
+        "expires_at": "2026-12-11T01:42:54.855Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-186/dot2-claim-issue-186-20261211T0040Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/186",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-186-20261211T0040Z",
+        "claimed_at": "2026-12-11T00:42:54.855Z",
+        "expires_at": "2026-12-11T01:42:54.855Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-186/dot2-claim-issue-186-20261211T0040Z"
+      },
       "resource_key": "3d_assets/battle_craft/environment/orbit-deck-edge-coupler",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-082] 十字對衝｜太空站邊板接合座 v001"
