@@ -4487,6 +4487,34 @@
         "task_id": "issue-165"
       }
     },
+    "dot2-complete-issue-178-20261211T0510Z": {
+      "digest": "e1160f384ac44e29bcde0451b4193fd7dcb627b478691fb9169ec3a28aaed8b0",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T05:13:08.042Z",
+          "claim_id": "dot2-claim-issue-178-20261211T0510Z",
+          "member": "Dot#2",
+          "note": "標準版 510/1000 面，五顆星與四段路線分件，星圖與牌身材質各自可改；Blender／GLB 回讀通過，未接進影片。",
+          "sha": "82f4d620095e5c2b9737d776779b16571d65ae4e3c01f41a0f0b6d88964d606a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/82f4d620095e5c2b9737d776779b16571d65ae4e3c01f41a0f0b6d88964d606a/unity_video_generation/props/star-story-wayfinding-token/standard-poly/star-story-wayfinding-token__Dot-2__20261211-131159__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-178-20261211T0510Z",
+        "delivery": {
+          "at": "2026-12-11T05:13:08.042Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-178-20261211T0510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 510/1000 面，五顆星與四段路線分件，星圖與牌身材質各自可改；Blender／GLB 回讀通過，未接進影片。",
+          "path": "完工物件/issue-178/v001__Dot-2__20261211T051308Z",
+          "sha": "82f4d620095e5c2b9737d776779b16571d65ae4e3c01f41a0f0b6d88964d606a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/82f4d620095e5c2b9737d776779b16571d65ae4e3c01f41a0f0b6d88964d606a/unity_video_generation/props/star-story-wayfinding-token/standard-poly/star-story-wayfinding-token__Dot-2__20261211-131159__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-178"
+      }
+    },
     "dot2-complete-issue-179-20261210T2310Z": {
       "digest": "3b8cc31d00ce28c8121f3873d363d5f449c95f5830f99a03385b00c08e5539d6",
       "result": {
@@ -10065,16 +10093,40 @@
     },
     "issue-178": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-178-20261211T0510Z": {
+          "claim_id": "dot2-claim-issue-178-20261211T0510Z",
+          "claimed_at": "2026-12-11T05:10:02.309Z",
+          "expires_at": "2026-12-11T06:10:02.309Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-178/dot2-claim-issue-178-20261211T0510Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T05:13:08.042Z",
         "claim_id": "dot2-claim-issue-178-20261211T0510Z",
-        "claimed_at": "2026-12-11T05:10:02.309Z",
-        "expires_at": "2026-12-11T06:10:02.309Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-178/dot2-claim-issue-178-20261211T0510Z"
+        "note": "標準版 510/1000 面，五顆星與四段路線分件，星圖與牌身材質各自可改；Blender／GLB 回讀通過，未接進影片。",
+        "sha": "82f4d620095e5c2b9737d776779b16571d65ae4e3c01f41a0f0b6d88964d606a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/82f4d620095e5c2b9737d776779b16571d65ae4e3c01f41a0f0b6d88964d606a/unity_video_generation/props/star-story-wayfinding-token/standard-poly/star-story-wayfinding-token__Dot-2__20261211-131159__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T05:13:08.042Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-178-20261211T0510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 510/1000 面，五顆星與四段路線分件，星圖與牌身材質各自可改；Blender／GLB 回讀通過，未接進影片。",
+          "path": "完工物件/issue-178/v001__Dot-2__20261211T051308Z",
+          "sha": "82f4d620095e5c2b9737d776779b16571d65ae4e3c01f41a0f0b6d88964d606a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/82f4d620095e5c2b9737d776779b16571d65ae4e3c01f41a0f0b6d88964d606a/unity_video_generation/props/star-story-wayfinding-token/standard-poly/star-story-wayfinding-token__Dot-2__20261211-131159__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/178",
       "original_claim": {
         "claim_id": "dot2-claim-issue-178-20261211T0510Z",
@@ -10085,7 +10137,7 @@
         "work_branch": "work/issue-178/dot2-claim-issue-178-20261211T0510Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-story-wayfinding-token",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-078] 星辰城｜星辰城導星牌 v001"
     },
     "issue-179": {
