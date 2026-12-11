@@ -1634,6 +1634,34 @@
         "work_branch": "work/issue-140/dot1-issue140-claim-20261211T003240581Z"
       }
     },
+    "dot1-issue140-claim-20261211T003240581Z-complete": {
+      "digest": "1adb947fd214001cb4dbc698d5bc242543a2c2204368ff3fa6284d9440a23494",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T00:34:53.877Z",
+          "claim_id": "dot1-issue140-claim-20261211T003240581Z",
+          "member": "Dot#1",
+          "note": "PR #92 open; 876 tris, BLEND/GLB readback, through eye and both views passed.",
+          "sha": "a049e7c6cdc1fd10db95937b1ef58414d8c707e28a4f4fa573edcc2eae819816",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a049e7c6cdc1fd10db95937b1ef58414d8c707e28a4f4fa573edcc2eae819816/plush_rescue/props/carnival-queue-rope-post/standard-poly/carnival-queue-rope-post__Dot-1__20261211T003240Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue140-claim-20261211T003240581Z",
+        "delivery": {
+          "at": "2026-12-11T00:34:53.877Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue140-claim-20261211T003240581Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #92 open; 876 tris, BLEND/GLB readback, through eye and both views passed.",
+          "path": "完工物件/issue-140/v001__Dot-1__20261211T003453Z",
+          "sha": "a049e7c6cdc1fd10db95937b1ef58414d8c707e28a4f4fa573edcc2eae819816",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a049e7c6cdc1fd10db95937b1ef58414d8c707e28a4f4fa573edcc2eae819816/plush_rescue/props/carnival-queue-rope-post/standard-poly/carnival-queue-rope-post__Dot-1__20261211T003240Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-140"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -7936,16 +7964,40 @@
     },
     "issue-140": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue140-claim-20261211T003240581Z": {
+          "claim_id": "dot1-issue140-claim-20261211T003240581Z",
+          "claimed_at": "2026-12-11T00:32:40.581Z",
+          "expires_at": "2026-12-11T01:32:40.581Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-140/dot1-issue140-claim-20261211T003240581Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T00:34:53.877Z",
         "claim_id": "dot1-issue140-claim-20261211T003240581Z",
-        "claimed_at": "2026-12-11T00:32:40.581Z",
-        "expires_at": "2026-12-11T01:32:40.581Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-140/dot1-issue140-claim-20261211T003240581Z"
+        "note": "PR #92 open; 876 tris, BLEND/GLB readback, through eye and both views passed.",
+        "sha": "a049e7c6cdc1fd10db95937b1ef58414d8c707e28a4f4fa573edcc2eae819816",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a049e7c6cdc1fd10db95937b1ef58414d8c707e28a4f4fa573edcc2eae819816/plush_rescue/props/carnival-queue-rope-post/standard-poly/carnival-queue-rope-post__Dot-1__20261211T003240Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T00:34:53.877Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue140-claim-20261211T003240581Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #92 open; 876 tris, BLEND/GLB readback, through eye and both views passed.",
+          "path": "完工物件/issue-140/v001__Dot-1__20261211T003453Z",
+          "sha": "a049e7c6cdc1fd10db95937b1ef58414d8c707e28a4f4fa573edcc2eae819816",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a049e7c6cdc1fd10db95937b1ef58414d8c707e28a4f4fa573edcc2eae819816/plush_rescue/props/carnival-queue-rope-post/standard-poly/carnival-queue-rope-post__Dot-1__20261211T003240Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/140",
       "original_claim": {
         "claim_id": "dot1-issue140-claim-20261211T003240581Z",
@@ -7956,7 +8008,7 @@
         "work_branch": "work/issue-140/dot1-issue140-claim-20261211T003240581Z"
       },
       "resource_key": "3d_assets/plush_rescue/props/carnival-queue-rope-post",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-039] 布偶救援隊｜月光遊樂場排隊柱 v001"
     },
     "issue-141": {
