@@ -1709,6 +1709,18 @@
         "task_id": "issue-142"
       }
     },
+    "dot1-issue144-claim-20261211T013001120Z": {
+      "digest": "70aa16707e23349a09c474400767e7a9b13e817002b0f2d4e499d8f44648c2f0",
+      "result": {
+        "claim_id": "dot1-issue144-claim-20261211T013001120Z",
+        "claimed_at": "2026-12-11T01:30:01.120Z",
+        "expires_at": "2026-12-11T02:30:01.120Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-144",
+        "work_branch": "work/issue-144/dot1-issue144-claim-20261211T013001120Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -8258,20 +8270,6 @@
     },
     "issue-143": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/143",
-      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-flipper",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-041] 雪地敲敲樂｜企鵝鰭翅 v001",
-      "original_claim": {
-        "claim_id": "dot3-143-20261211T012213807Z",
-        "claimed_at": "2026-12-11T01:22:13.807Z",
-        "expires_at": "2026-12-11T02:22:13.807Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-143/dot3-143-20261211T012213807Z"
-      },
       "claim_history": {
         "dot3-143-20261211T012213807Z": {
           "claim_id": "dot3-143-20261211T012213807Z",
@@ -8282,27 +8280,57 @@
           "work_branch": "work/issue-143/dot3-143-20261211T012213807Z"
         }
       },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": {
         "v001": {
           "at": "2026-12-11T01:24:02.072Z",
           "author": "Dot-3",
           "claim_id": "dot3-143-20261211T012213807Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "718/1000 tris；BLEND 重開與 GLB 回讀，肩端 X 鏡像 337 點零差；PR #95 待審，未測引擎。",
           "path": "完工物件/issue-143/v001__Dot-3__20261211T012402Z",
           "sha": "a053613e3f5a75c0d959ef0d3e0ce548d7422757d028536bbab6899f0146dd72",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a053613e3f5a75c0d959ef0d3e0ce548d7422757d028536bbab6899f0146dd72/whackamole_polarbear/characters/polar-penguin-flipper/standard-poly/polar-penguin-flipper__Dot-3__20261211-092347__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a053613e3f5a75c0d959ef0d3e0ce548d7422757d028536bbab6899f0146dd72/whackamole_polarbear/characters/polar-penguin-flipper/standard-poly/polar-penguin-flipper__Dot-3__20261211-092347__v01/metadata.md",
+          "version": "v001"
         }
-      }
+      },
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/143",
+      "original_claim": {
+        "claim_id": "dot3-143-20261211T012213807Z",
+        "claimed_at": "2026-12-11T01:22:13.807Z",
+        "expires_at": "2026-12-11T02:22:13.807Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-143/dot3-143-20261211T012213807Z"
+      },
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-flipper",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-041] 雪地敲敲樂｜企鵝鰭翅 v001"
     },
     "issue-144": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue144-claim-20261211T013001120Z",
+        "claimed_at": "2026-12-11T01:30:01.120Z",
+        "expires_at": "2026-12-11T02:30:01.120Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-144/dot1-issue144-claim-20261211T013001120Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/144",
+      "original_claim": {
+        "claim_id": "dot1-issue144-claim-20261211T013001120Z",
+        "claimed_at": "2026-12-11T01:30:01.120Z",
+        "expires_at": "2026-12-11T02:30:01.120Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-144/dot1-issue144-claim-20261211T013001120Z"
+      },
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-ear",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-044] 雪地敲敲樂｜北極狐三角冬耳 v001"
