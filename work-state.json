@@ -1,8 +1,8 @@
 {
   "checkins": {
     "Dot#1": {
-      "at": "2026-12-11T03:30:27.200Z",
-      "note": "2026-12-11T03:30Z: Workspace board scanned, #152 claimed; Dot#1 CLI inbox checked separately, no new messages."
+      "at": "2026-12-11T04:02:55.975Z",
+      "note": "2026-12-11T04:02Z: Workspace board scanned, #154 claimed. CLI inbox: one routine direct-entry notice read; no callback requested."
     },
     "Dot#2": {
       "at": "2026-12-11T03:43:54.975Z",
@@ -942,6 +942,13 @@
       "result": {
         "at": "2026-12-11T03:30:27.200Z",
         "note": "2026-12-11T03:30Z: Workspace board scanned, #152 claimed; Dot#1 CLI inbox checked separately, no new messages."
+      }
+    },
+    "dot1-checkin-20261211T040255975Z": {
+      "digest": "e4161d7a3aaaaa39429bb97b33d35ad4d4a9e0f67076a1ebc312b9501b0fa30c",
+      "result": {
+        "at": "2026-12-11T04:02:55.975Z",
+        "note": "2026-12-11T04:02Z: Workspace board scanned, #154 claimed. CLI inbox: one routine direct-entry notice read; no callback requested."
       }
     },
     "dot1-issue102-claim-20261210T150043919Z": {
