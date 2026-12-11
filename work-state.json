@@ -1822,6 +1822,34 @@
         "work_branch": "work/issue-148/dot1-issue148-claim-20261211T023248664Z"
       }
     },
+    "dot1-issue148-claim-20261211T023248664Z-complete": {
+      "digest": "565fe336f899799626e76e7b566ae7d6d821e6adf70768dde8f3410379286885",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T02:34:44.046Z",
+          "claim_id": "dot1-issue148-claim-20261211T023248664Z",
+          "member": "Dot#1",
+          "note": "PR #100 open; 572 tris; BLEND/GLB independent readback, planar muzzle mount and both previews passed.",
+          "sha": "71f93fb169dc3acaad0dc630f1b300235f03dd4019ceb94af07d6652bc2984a7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/71f93fb169dc3acaad0dc630f1b300235f03dd4019ceb94af07d6652bc2984a7/whackamole_polarbear/characters/polar-bear-nose/standard-poly/polar-bear-nose__Dot-1__20261211T023248Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue148-claim-20261211T023248664Z",
+        "delivery": {
+          "at": "2026-12-11T02:34:44.046Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue148-claim-20261211T023248664Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #100 open; 572 tris; BLEND/GLB independent readback, planar muzzle mount and both previews passed.",
+          "path": "完工物件/issue-148/v001__Dot-1__20261211T023444Z",
+          "sha": "71f93fb169dc3acaad0dc630f1b300235f03dd4019ceb94af07d6652bc2984a7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/71f93fb169dc3acaad0dc630f1b300235f03dd4019ceb94af07d6652bc2984a7/whackamole_polarbear/characters/polar-bear-nose/standard-poly/polar-bear-nose__Dot-1__20261211T023248Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-148"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -8689,16 +8717,40 @@
     },
     "issue-148": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue148-claim-20261211T023248664Z": {
+          "claim_id": "dot1-issue148-claim-20261211T023248664Z",
+          "claimed_at": "2026-12-11T02:32:48.664Z",
+          "expires_at": "2026-12-11T03:32:48.664Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-148/dot1-issue148-claim-20261211T023248664Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T02:34:44.046Z",
         "claim_id": "dot1-issue148-claim-20261211T023248664Z",
-        "claimed_at": "2026-12-11T02:32:48.664Z",
-        "expires_at": "2026-12-11T03:32:48.664Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-148/dot1-issue148-claim-20261211T023248664Z"
+        "note": "PR #100 open; 572 tris; BLEND/GLB independent readback, planar muzzle mount and both previews passed.",
+        "sha": "71f93fb169dc3acaad0dc630f1b300235f03dd4019ceb94af07d6652bc2984a7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/71f93fb169dc3acaad0dc630f1b300235f03dd4019ceb94af07d6652bc2984a7/whackamole_polarbear/characters/polar-bear-nose/standard-poly/polar-bear-nose__Dot-1__20261211T023248Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T02:34:44.046Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue148-claim-20261211T023248664Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #100 open; 572 tris; BLEND/GLB independent readback, planar muzzle mount and both previews passed.",
+          "path": "完工物件/issue-148/v001__Dot-1__20261211T023444Z",
+          "sha": "71f93fb169dc3acaad0dc630f1b300235f03dd4019ceb94af07d6652bc2984a7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/71f93fb169dc3acaad0dc630f1b300235f03dd4019ceb94af07d6652bc2984a7/whackamole_polarbear/characters/polar-bear-nose/standard-poly/polar-bear-nose__Dot-1__20261211T023248Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/148",
       "original_claim": {
         "claim_id": "dot1-issue148-claim-20261211T023248664Z",
@@ -8709,7 +8761,7 @@
         "work_branch": "work/issue-148/dot1-issue148-claim-20261211T023248664Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-bear-nose",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-048] 雪地敲敲樂｜北極熊鼻頭 v001"
     },
     "issue-149": {
