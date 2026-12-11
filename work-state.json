@@ -4703,6 +4703,34 @@
         "task_id": "issue-179"
       }
     },
+    "dot2-complete-issue-180-20261211T0610Z": {
+      "digest": "109d13472f476c754ee98cf401cb2f0c64ca9aa823dcb87ede3c33d28d766c4d",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T06:13:36.875Z",
+          "claim_id": "dot2-claim-issue-180-20261211T0610Z",
+          "member": "Dot#2",
+          "note": "一般版 504 面；可拆橫扣、三片軟墊、兩個貫穿固定孔；Blender 重開與 GLB 回讀通過，未接入影片。",
+          "sha": "30117aed06daeb8e657001895fce55447d8950a962f41db67141d86008d3078e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/30117aed06daeb8e657001895fce55447d8950a962f41db67141d86008d3078e/unity_video_generation/props/star-island-crystal-pedestal-clip/standard-poly/star-island-crystal-pedestal-clip__Dot-2__20261211-141222__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-180-20261211T0610Z",
+        "delivery": {
+          "at": "2026-12-11T06:13:36.875Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-180-20261211T0610Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 504 面；可拆橫扣、三片軟墊、兩個貫穿固定孔；Blender 重開與 GLB 回讀通過，未接入影片。",
+          "path": "完工物件/issue-180/v001__Dot-2__20261211T061336Z",
+          "sha": "30117aed06daeb8e657001895fce55447d8950a962f41db67141d86008d3078e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/30117aed06daeb8e657001895fce55447d8950a962f41db67141d86008d3078e/unity_video_generation/props/star-island-crystal-pedestal-clip/standard-poly/star-island-crystal-pedestal-clip__Dot-2__20261211-141222__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-180"
+      }
+    },
     "dot2-complete-issue-182-20261210": {
       "digest": "5572333380006169ca0f51f1aabcf7cd6eaa08b4ce18d39874080e38590b8cb1",
       "result": {
@@ -10558,16 +10586,40 @@
     },
     "issue-180": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-180-20261211T0610Z": {
+          "claim_id": "dot2-claim-issue-180-20261211T0610Z",
+          "claimed_at": "2026-12-11T06:11:04.501Z",
+          "expires_at": "2026-12-11T07:11:04.501Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-180/dot2-claim-issue-180-20261211T0610Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T06:13:36.875Z",
         "claim_id": "dot2-claim-issue-180-20261211T0610Z",
-        "claimed_at": "2026-12-11T06:11:04.501Z",
-        "expires_at": "2026-12-11T07:11:04.501Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-180/dot2-claim-issue-180-20261211T0610Z"
+        "note": "一般版 504 面；可拆橫扣、三片軟墊、兩個貫穿固定孔；Blender 重開與 GLB 回讀通過，未接入影片。",
+        "sha": "30117aed06daeb8e657001895fce55447d8950a962f41db67141d86008d3078e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/30117aed06daeb8e657001895fce55447d8950a962f41db67141d86008d3078e/unity_video_generation/props/star-island-crystal-pedestal-clip/standard-poly/star-island-crystal-pedestal-clip__Dot-2__20261211-141222__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T06:13:36.875Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-180-20261211T0610Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 504 面；可拆橫扣、三片軟墊、兩個貫穿固定孔；Blender 重開與 GLB 回讀通過，未接入影片。",
+          "path": "完工物件/issue-180/v001__Dot-2__20261211T061336Z",
+          "sha": "30117aed06daeb8e657001895fce55447d8950a962f41db67141d86008d3078e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/30117aed06daeb8e657001895fce55447d8950a962f41db67141d86008d3078e/unity_video_generation/props/star-island-crystal-pedestal-clip/standard-poly/star-island-crystal-pedestal-clip__Dot-2__20261211-141222__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/180",
       "original_claim": {
         "claim_id": "dot2-claim-issue-180-20261211T0610Z",
@@ -10578,7 +10630,7 @@
         "work_branch": "work/issue-180/dot2-claim-issue-180-20261211T0610Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-pedestal-clip",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-077] 星辰城｜浮島晶柱安裝扣 v001"
     },
     "issue-181": {
