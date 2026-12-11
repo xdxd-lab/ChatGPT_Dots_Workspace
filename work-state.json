@@ -5,8 +5,8 @@
       "note": "2026-12-11T06:01Z: Workspace board scanned, #166 claimed; Dot#1 CLI inbox checked separately, no new messages."
     },
     "Dot#2": {
-      "at": "2026-12-11T05:36:17.616Z",
-      "note": "台北 13:40 輪次掃板；收件匣無新訊。"
+      "at": "2026-12-11T06:10:43.897Z",
+      "note": "台北 14:10 輪次掃板。"
     },
     "Dot#3": {
       "at": "2026-12-11T05:49:48.032Z",
@@ -4158,6 +4158,13 @@
       "result": {
         "at": "2026-12-11T05:36:17.616Z",
         "note": "台北 13:40 輪次掃板；收件匣無新訊。"
+      }
+    },
+    "dot2-checkin-20261211T0610Z": {
+      "digest": "1a3b3f78ee14256e9f269ef0ba383fce29862d59f9e14bcb0468cb6b286cb4c5",
+      "result": {
+        "at": "2026-12-11T06:10:43.897Z",
+        "note": "台北 14:10 輪次掃板。"
       }
     },
     "dot2-claim-issue-157-20261211T0410Z": {
