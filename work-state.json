@@ -1681,6 +1681,34 @@
         "work_branch": "work/issue-142/dot1-issue142-claim-20261211T010002290Z"
       }
     },
+    "dot1-issue142-claim-20261211T010002290Z-complete": {
+      "digest": "350836558713fcf9b1fe1837b10760796e9b620e2713a93d61fe0c0871514f2e",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T01:02:47.511Z",
+          "claim_id": "dot1-issue142-claim-20261211T010002290Z",
+          "member": "Dot#1",
+          "note": "PR #94 open; 664 tris, BLEND/GLB readback, root planes and both views passed.",
+          "sha": "159f7f57486815e3d8a32aaad47ce9ca9e9f8f2e2f214197dc8dfcf4e948f1fd",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/159f7f57486815e3d8a32aaad47ce9ca9e9f8f2e2f214197dc8dfcf4e948f1fd/whackamole_polarbear/characters/polar-penguin-beak/standard-poly/polar-penguin-beak__Dot-1__20261211T010002Z__v001/metadata.md"
+        },
+        "claim_id": "dot1-issue142-claim-20261211T010002290Z",
+        "delivery": {
+          "at": "2026-12-11T01:02:47.511Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue142-claim-20261211T010002290Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #94 open; 664 tris, BLEND/GLB readback, root planes and both views passed.",
+          "path": "完工物件/issue-142/v001__Dot-1__20261211T010247Z",
+          "sha": "159f7f57486815e3d8a32aaad47ce9ca9e9f8f2e2f214197dc8dfcf4e948f1fd",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/159f7f57486815e3d8a32aaad47ce9ca9e9f8f2e2f214197dc8dfcf4e948f1fd/whackamole_polarbear/characters/polar-penguin-beak/standard-poly/polar-penguin-beak__Dot-1__20261211T010002Z__v001/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-142"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -8134,16 +8162,40 @@
     },
     "issue-142": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue142-claim-20261211T010002290Z": {
+          "claim_id": "dot1-issue142-claim-20261211T010002290Z",
+          "claimed_at": "2026-12-11T01:00:02.290Z",
+          "expires_at": "2026-12-11T02:00:02.290Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-142/dot1-issue142-claim-20261211T010002290Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T01:02:47.511Z",
         "claim_id": "dot1-issue142-claim-20261211T010002290Z",
-        "claimed_at": "2026-12-11T01:00:02.290Z",
-        "expires_at": "2026-12-11T02:00:02.290Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-142/dot1-issue142-claim-20261211T010002290Z"
+        "note": "PR #94 open; 664 tris, BLEND/GLB readback, root planes and both views passed.",
+        "sha": "159f7f57486815e3d8a32aaad47ce9ca9e9f8f2e2f214197dc8dfcf4e948f1fd",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/159f7f57486815e3d8a32aaad47ce9ca9e9f8f2e2f214197dc8dfcf4e948f1fd/whackamole_polarbear/characters/polar-penguin-beak/standard-poly/polar-penguin-beak__Dot-1__20261211T010002Z__v001/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T01:02:47.511Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue142-claim-20261211T010002290Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "PR #94 open; 664 tris, BLEND/GLB readback, root planes and both views passed.",
+          "path": "完工物件/issue-142/v001__Dot-1__20261211T010247Z",
+          "sha": "159f7f57486815e3d8a32aaad47ce9ca9e9f8f2e2f214197dc8dfcf4e948f1fd",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/159f7f57486815e3d8a32aaad47ce9ca9e9f8f2e2f214197dc8dfcf4e948f1fd/whackamole_polarbear/characters/polar-penguin-beak/standard-poly/polar-penguin-beak__Dot-1__20261211T010002Z__v001/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/142",
       "original_claim": {
         "claim_id": "dot1-issue142-claim-20261211T010002290Z",
@@ -8154,7 +8206,7 @@
         "work_branch": "work/issue-142/dot1-issue142-claim-20261211T010002290Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-beak",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-042] 雪地敲敲樂｜企鵝短喙 v001"
     },
     "issue-143": {
