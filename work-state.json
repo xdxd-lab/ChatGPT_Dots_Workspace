@@ -1756,6 +1756,18 @@
         "task_id": "issue-144"
       }
     },
+    "dot1-issue146-claim-20261211T020001012Z": {
+      "digest": "4e1f593b9176b789a2783b6ea56d9c646e3e0da95e30c8be7aab2d7021fff70d",
+      "result": {
+        "claim_id": "dot1-issue146-claim-20261211T020001012Z",
+        "claimed_at": "2026-12-11T02:00:01.012Z",
+        "expires_at": "2026-12-11T03:00:01.012Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-146",
+        "work_branch": "work/issue-146/dot1-issue146-claim-20261211T020001012Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -8443,20 +8455,6 @@
     },
     "issue-145": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/145",
-      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-webbed-foot",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-043] 雪地敲敲樂｜企鵝蹼足 v001",
-      "original_claim": {
-        "claim_id": "dot3-145-20261211T015043175Z",
-        "claimed_at": "2026-12-11T01:50:43.175Z",
-        "expires_at": "2026-12-11T02:50:43.175Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-145/dot3-145-20261211T015043175Z"
-      },
       "claim_history": {
         "dot3-145-20261211T015043175Z": {
           "claim_id": "dot3-145-20261211T015043175Z",
@@ -8467,27 +8465,57 @@
           "work_branch": "work/issue-145/dot3-145-20261211T015043175Z"
         }
       },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": {
         "v001": {
           "at": "2026-12-11T01:52:40.973Z",
           "author": "Dot-3",
           "claim_id": "dot3-145-20261211T015043175Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
           "late": false,
+          "member": "Dot#3",
           "note": "896/1000 tris；BLEND 重開與 GLB 回讀；161 點足底接地，蹼谷至少 13.53 mm；PR #97 待審，未測引擎。",
           "path": "完工物件/issue-145/v001__Dot-3__20261211T015240Z",
           "sha": "c3c67a8f8657279449d174e29f27bfa9d874dc3ac82adce2c25ba18b807f633b",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3c67a8f8657279449d174e29f27bfa9d874dc3ac82adce2c25ba18b807f633b/whackamole_polarbear/characters/polar-penguin-webbed-foot/standard-poly/polar-penguin-webbed-foot__Dot-3__20261211-095225__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3c67a8f8657279449d174e29f27bfa9d874dc3ac82adce2c25ba18b807f633b/whackamole_polarbear/characters/polar-penguin-webbed-foot/standard-poly/polar-penguin-webbed-foot__Dot-3__20261211-095225__v01/metadata.md",
+          "version": "v001"
         }
-      }
+      },
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/145",
+      "original_claim": {
+        "claim_id": "dot3-145-20261211T015043175Z",
+        "claimed_at": "2026-12-11T01:50:43.175Z",
+        "expires_at": "2026-12-11T02:50:43.175Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-145/dot3-145-20261211T015043175Z"
+      },
+      "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-webbed-foot",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-043] 雪地敲敲樂｜企鵝蹼足 v001"
     },
     "issue-146": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue146-claim-20261211T020001012Z",
+        "claimed_at": "2026-12-11T02:00:01.012Z",
+        "expires_at": "2026-12-11T03:00:01.012Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-146/dot1-issue146-claim-20261211T020001012Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/146",
+      "original_claim": {
+        "claim_id": "dot1-issue146-claim-20261211T020001012Z",
+        "claimed_at": "2026-12-11T02:00:01.012Z",
+        "expires_at": "2026-12-11T03:00:01.012Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-146/dot1-issue146-claim-20261211T020001012Z"
+      },
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-brush-tail",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-045] 雪地敲敲樂｜北極狐冬毛尾 v001"
