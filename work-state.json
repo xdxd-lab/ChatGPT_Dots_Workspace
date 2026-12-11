@@ -10966,8 +10966,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/174",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-eye-insert",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-072] 星辰城｜阿澄視線眼組 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-072] 星辰城｜阿澄視線眼組 v001",
+      "original_claim": {
+        "claim_id": "dot3-174-20261211T075015564Z",
+        "claimed_at": "2026-12-11T07:50:15.564Z",
+        "expires_at": "2026-12-11T08:50:15.564Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-174/dot3-174-20261211T075015564Z"
+      },
+      "claim_history": {
+        "dot3-174-20261211T075015564Z": {
+          "claim_id": "dot3-174-20261211T075015564Z",
+          "claimed_at": "2026-12-11T07:50:15.564Z",
+          "expires_at": "2026-12-11T08:50:15.564Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-174/dot3-174-20261211T075015564Z"
+        }
+      }
     },
     "issue-175": {
       "checkpoints": [],
