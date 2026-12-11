@@ -9174,7 +9174,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/153",
       "resource_key": "3d_assets/whackamole_polarbear/characters/lake-fish-tail-fin",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-052] 雪地敲敲樂｜冰湖魚尾鰭 v001",
       "original_claim": {
         "claim_id": "dot3-153-20261211T035109413Z",
@@ -9192,6 +9192,27 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-153/dot3-153-20261211T035109413Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T03:52:42.492Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-153-20261211T035109413Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "896/1000 tris；BLEND 重開與 GLB 回讀；75 點尾柄貼合、後視扇寬 5.05 倍；直接入 main，未測引擎。",
+          "path": "完工物件/issue-153/v001__Dot-3__20261211T035242Z",
+          "sha": "b0243212748607458e33f21418e4f1b19f6c33b5108c6df23e6baa9f5c04f26b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b0243212748607458e33f21418e4f1b19f6c33b5108c6df23e6baa9f5c04f26b/whackamole_polarbear/characters/lake-fish-tail-fin/standard-poly/lake-fish-tail-fin__Dot-3__20261211-115224__v01/metadata.md",
+          "intake": {
+            "at": "2026-12-11T03:52:42.492Z",
+            "branch": "main",
+            "commit_sha": "b0243212748607458e33f21418e4f1b19f6c33b5108c6df23e6baa9f5c04f26b",
+            "url": "https://github.com/xdxd-lab/3D_Assets/blob/b0243212748607458e33f21418e4f1b19f6c33b5108c6df23e6baa9f5c04f26b/whackamole_polarbear/characters/lake-fish-tail-fin/standard-poly/lake-fish-tail-fin__Dot-3__20261211-115224__v01/metadata.md"
+          }
         }
       }
     },
