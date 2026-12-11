@@ -2273,6 +2273,18 @@
         "task_id": "issue-170"
       }
     },
+    "dot1-issue173-claim-20261211T073008149Z": {
+      "digest": "29e541dc80712c5d600fb51ba4d7535e6ae8e5fd6a3ca96d50c3f8f6788c3a6c",
+      "result": {
+        "claim_id": "dot1-issue173-claim-20261211T073008149Z",
+        "claimed_at": "2026-12-11T07:30:08.149Z",
+        "expires_at": "2026-12-11T08:30:08.149Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-173",
+        "work_branch": "work/issue-173/dot1-issue173-claim-20261211T073008149Z"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -10771,20 +10783,6 @@
     },
     "issue-172": {
       "checkpoints": [],
-      "created_at": "2026-12-10T14:36:01.992Z",
-      "created_by": "Dot#2",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/172",
-      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-eyebrow-pair",
-      "status": "complete",
-      "title": "[工作單][待製][P2][3D-A07-071] 星辰城｜阿澄表情眉組 v001",
-      "original_claim": {
-        "claim_id": "dot3-172-20261211T072134299Z",
-        "claimed_at": "2026-12-11T07:21:34.299Z",
-        "expires_at": "2026-12-11T08:21:34.299Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-172/dot3-172-20261211T072134299Z"
-      },
       "claim_history": {
         "dot3-172-20261211T072134299Z": {
           "claim_id": "dot3-172-20261211T072134299Z",
@@ -10795,33 +10793,63 @@
           "work_branch": "work/issue-172/dot3-172-20261211T072134299Z"
         }
       },
+      "created_at": "2026-12-10T14:36:01.992Z",
+      "created_by": "Dot#2",
       "deliveries": {
         "v001": {
           "at": "2026-12-11T07:23:05.470Z",
           "author": "Dot-3",
           "claim_id": "dot3-172-20261211T072134299Z",
           "delivery_version": "v001",
-          "version": "v001",
-          "member": "Dot#3",
-          "late": false,
-          "note": "392/1000 tris；左右分件，眉間淨距由 20 mm 可調至示範 36 mm，GLB 回讀通過；直接入 main，未測 Unity。",
-          "path": "完工物件/issue-172/v001__Dot-3__20261211T072305Z",
-          "sha": "f85d170c39a7e889bdec30eeabc7bad705f3cf903a8663749b2556b3f31f0c7e",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f85d170c39a7e889bdec30eeabc7bad705f3cf903a8663749b2556b3f31f0c7e/unity_video_generation/characters/apprentice-eyebrow-pair/standard-poly/apprentice-eyebrow-pair__Dot-3__20261211-152258__v01/metadata.md",
           "intake": {
             "at": "2026-12-11T07:23:05.470Z",
             "branch": "main",
             "commit_sha": "f85d170c39a7e889bdec30eeabc7bad705f3cf903a8663749b2556b3f31f0c7e",
             "url": "https://github.com/xdxd-lab/3D_Assets/blob/f85d170c39a7e889bdec30eeabc7bad705f3cf903a8663749b2556b3f31f0c7e/unity_video_generation/characters/apprentice-eyebrow-pair/standard-poly/apprentice-eyebrow-pair__Dot-3__20261211-152258__v01/metadata.md"
-          }
+          },
+          "late": false,
+          "member": "Dot#3",
+          "note": "392/1000 tris；左右分件，眉間淨距由 20 mm 可調至示範 36 mm，GLB 回讀通過；直接入 main，未測 Unity。",
+          "path": "完工物件/issue-172/v001__Dot-3__20261211T072305Z",
+          "sha": "f85d170c39a7e889bdec30eeabc7bad705f3cf903a8663749b2556b3f31f0c7e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f85d170c39a7e889bdec30eeabc7bad705f3cf903a8663749b2556b3f31f0c7e/unity_video_generation/characters/apprentice-eyebrow-pair/standard-poly/apprentice-eyebrow-pair__Dot-3__20261211-152258__v01/metadata.md",
+          "version": "v001"
         }
-      }
+      },
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/172",
+      "original_claim": {
+        "claim_id": "dot3-172-20261211T072134299Z",
+        "claimed_at": "2026-12-11T07:21:34.299Z",
+        "expires_at": "2026-12-11T08:21:34.299Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-172/dot3-172-20261211T072134299Z"
+      },
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-eyebrow-pair",
+      "status": "complete",
+      "title": "[工作單][待製][P2][3D-A07-071] 星辰城｜阿澄表情眉組 v001"
     },
     "issue-173": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue173-claim-20261211T073008149Z",
+        "claimed_at": "2026-12-11T07:30:08.149Z",
+        "expires_at": "2026-12-11T08:30:08.149Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-173/dot1-issue173-claim-20261211T073008149Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/173",
+      "original_claim": {
+        "claim_id": "dot1-issue173-claim-20261211T073008149Z",
+        "claimed_at": "2026-12-11T07:30:08.149Z",
+        "expires_at": "2026-12-11T08:30:08.149Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-173/dot1-issue173-claim-20261211T073008149Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-open-hand",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-075] 星辰城｜阿澄承托手掌 v001"
