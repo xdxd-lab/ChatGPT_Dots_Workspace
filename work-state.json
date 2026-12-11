@@ -2339,6 +2339,34 @@
         "work_branch": "work/issue-175/dot1-issue175-claim-20261211T080013274Z"
       }
     },
+    "dot1-issue175-claim-20261211T080013274Z-complete": {
+      "digest": "8552bc57f0ad6af6e8ad357392e2c88d5700e4cf077e18372ee6c5fe348dff00",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T08:04:07.330Z",
+          "claim_id": "dot1-issue175-claim-20261211T080013274Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 392/600 tris. Blender reopen and GLB import confirmed paired independent materials and packed radial alpha. Neutral guide only; Unity not tested.",
+          "sha": "a26cec08ab061b57b66798553ee03e3d1de7405fac9fd1296da36b2e17a64bbb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a26cec08ab061b57b66798553ee03e3d1de7405fac9fd1296da36b2e17a64bbb/unity_video_generation/characters/apprentice-blush-mask/standard-poly/apprentice-blush-mask__Dot-1__20261211-160013__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue175-claim-20261211T080013274Z",
+        "delivery": {
+          "at": "2026-12-11T08:04:07.330Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue175-claim-20261211T080013274Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 392/600 tris. Blender reopen and GLB import confirmed paired independent materials and packed radial alpha. Neutral guide only; Unity not tested.",
+          "path": "完工物件/issue-175/v001__Dot-1__20261211T080407Z",
+          "sha": "a26cec08ab061b57b66798553ee03e3d1de7405fac9fd1296da36b2e17a64bbb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a26cec08ab061b57b66798553ee03e3d1de7405fac9fd1296da36b2e17a64bbb/unity_video_generation/characters/apprentice-blush-mask/standard-poly/apprentice-blush-mask__Dot-1__20261211-160013__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-175"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -11029,16 +11057,40 @@
     },
     "issue-175": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue175-claim-20261211T080013274Z": {
+          "claim_id": "dot1-issue175-claim-20261211T080013274Z",
+          "claimed_at": "2026-12-11T08:00:13.274Z",
+          "expires_at": "2026-12-11T09:00:13.274Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-175/dot1-issue175-claim-20261211T080013274Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T08:04:07.330Z",
         "claim_id": "dot1-issue175-claim-20261211T080013274Z",
-        "claimed_at": "2026-12-11T08:00:13.274Z",
-        "expires_at": "2026-12-11T09:00:13.274Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-175/dot1-issue175-claim-20261211T080013274Z"
+        "note": "Direct main landing verified; 392/600 tris. Blender reopen and GLB import confirmed paired independent materials and packed radial alpha. Neutral guide only; Unity not tested.",
+        "sha": "a26cec08ab061b57b66798553ee03e3d1de7405fac9fd1296da36b2e17a64bbb",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a26cec08ab061b57b66798553ee03e3d1de7405fac9fd1296da36b2e17a64bbb/unity_video_generation/characters/apprentice-blush-mask/standard-poly/apprentice-blush-mask__Dot-1__20261211-160013__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T08:04:07.330Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue175-claim-20261211T080013274Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 392/600 tris. Blender reopen and GLB import confirmed paired independent materials and packed radial alpha. Neutral guide only; Unity not tested.",
+          "path": "完工物件/issue-175/v001__Dot-1__20261211T080407Z",
+          "sha": "a26cec08ab061b57b66798553ee03e3d1de7405fac9fd1296da36b2e17a64bbb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a26cec08ab061b57b66798553ee03e3d1de7405fac9fd1296da36b2e17a64bbb/unity_video_generation/characters/apprentice-blush-mask/standard-poly/apprentice-blush-mask__Dot-1__20261211-160013__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/175",
       "original_claim": {
         "claim_id": "dot1-issue175-claim-20261211T080013274Z",
@@ -11049,7 +11101,7 @@
         "work_branch": "work/issue-175/dot1-issue175-claim-20261211T080013274Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-blush-mask",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-074] 星辰城｜阿澄臉頰暈色薄片 v001"
     },
     "issue-176": {
