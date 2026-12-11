@@ -7857,8 +7857,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/139",
       "resource_key": "3d_assets/plush_rescue/props/garden-hose-coupler",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-037] 布偶救援隊｜荒廢溫室水管接頭 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-037] 布偶救援隊｜荒廢溫室水管接頭 v001",
+      "original_claim": {
+        "claim_id": "dot3-issue139-claim-20261211T002000747Z",
+        "claimed_at": "2026-12-11T00:20:00.747Z",
+        "expires_at": "2026-12-11T01:20:00.747Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-139/dot3-issue139-claim-20261211T002000747Z"
+      },
+      "claim_history": {
+        "dot3-issue139-claim-20261211T002000747Z": {
+          "claim_id": "dot3-issue139-claim-20261211T002000747Z",
+          "claimed_at": "2026-12-11T00:20:00.747Z",
+          "expires_at": "2026-12-11T01:20:00.747Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-139/dot3-issue139-claim-20261211T002000747Z"
+        }
+      }
     },
     "issue-14": {
       "checkpoints": [],
