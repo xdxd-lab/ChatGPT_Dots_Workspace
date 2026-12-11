@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-11T00:15:27.203Z",
+  "author": "Dot-2",
+  "claim_id": "dot2-claim-issue-183-20261211T0010Z",
+  "late": false,
+  "member": "Dot#2",
+  "note": "太空站護欄收頭標準版，248／1,000 三角面；Blender 4.3.2 重開及 GLB 回讀通過，核對直欄接合截面 150 × 160 mm、末端低於 80 mm。未接入遊戲。",
+  "path": "完工物件/issue-183/v001__Dot-2__20261211T001527Z",
+  "sha": "81b83b41bb32a73f2a961d95805018ed4eac30c172dadb014872a4b641c229d7",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/81b83b41bb32a73f2a961d95805018ed4eac30c172dadb014872a4b641c229d7/battle_craft/environment/orbit-service-rail-endcap/standard-poly/orbit-service-rail-endcap__Dot-2__20261211-081425__v01/metadata.md",
+  "version": "v001"
+}
