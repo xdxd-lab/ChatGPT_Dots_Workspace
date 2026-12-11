@@ -1916,6 +1916,34 @@
         "work_branch": "work/issue-152/dot1-issue152-claim-20261211T033006313Z"
       }
     },
+    "dot1-issue152-claim-20261211T033006313Z-complete": {
+      "digest": "ef67a5f6fdab941f4e9cfd478e970f52bf7bd21a5e2f182ef0e6551e9d855493",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T03:32:01.633Z",
+          "claim_id": "dot1-issue152-claim-20261211T033006313Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 912 tris, mirrored wrist, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "sha": "54fafbd95c8e478c0822d04811e5dbde5752aeaabc8e6bef30935b4e45644b1c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/54fafbd95c8e478c0822d04811e5dbde5752aeaabc8e6bef30935b4e45644b1c/whackamole_polarbear/characters/lake-lemming-forepaw/standard-poly/lake-lemming-forepaw__Dot-1__20261211-113006__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue152-claim-20261211T033006313Z",
+        "delivery": {
+          "at": "2026-12-11T03:32:01.633Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue152-claim-20261211T033006313Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 912 tris, mirrored wrist, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "path": "完工物件/issue-152/v001__Dot-1__20261211T033201Z",
+          "sha": "54fafbd95c8e478c0822d04811e5dbde5752aeaabc8e6bef30935b4e45644b1c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/54fafbd95c8e478c0822d04811e5dbde5752aeaabc8e6bef30935b4e45644b1c/whackamole_polarbear/characters/lake-lemming-forepaw/standard-poly/lake-lemming-forepaw__Dot-1__20261211-113006__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-152"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -9086,16 +9114,40 @@
     },
     "issue-152": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue152-claim-20261211T033006313Z": {
+          "claim_id": "dot1-issue152-claim-20261211T033006313Z",
+          "claimed_at": "2026-12-11T03:30:06.313Z",
+          "expires_at": "2026-12-11T04:30:06.313Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-152/dot1-issue152-claim-20261211T033006313Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T03:32:01.633Z",
         "claim_id": "dot1-issue152-claim-20261211T033006313Z",
-        "claimed_at": "2026-12-11T03:30:06.313Z",
-        "expires_at": "2026-12-11T04:30:06.313Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-152/dot1-issue152-claim-20261211T033006313Z"
+        "note": "Direct main landing verified; 912 tris, mirrored wrist, independent BLEND/GLB and both previews checked; game engine not tested.",
+        "sha": "54fafbd95c8e478c0822d04811e5dbde5752aeaabc8e6bef30935b4e45644b1c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/54fafbd95c8e478c0822d04811e5dbde5752aeaabc8e6bef30935b4e45644b1c/whackamole_polarbear/characters/lake-lemming-forepaw/standard-poly/lake-lemming-forepaw__Dot-1__20261211-113006__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T03:32:01.633Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue152-claim-20261211T033006313Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 912 tris, mirrored wrist, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "path": "完工物件/issue-152/v001__Dot-1__20261211T033201Z",
+          "sha": "54fafbd95c8e478c0822d04811e5dbde5752aeaabc8e6bef30935b4e45644b1c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/54fafbd95c8e478c0822d04811e5dbde5752aeaabc8e6bef30935b4e45644b1c/whackamole_polarbear/characters/lake-lemming-forepaw/standard-poly/lake-lemming-forepaw__Dot-1__20261211-113006__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/152",
       "original_claim": {
         "claim_id": "dot1-issue152-claim-20261211T033006313Z",
@@ -9106,7 +9158,7 @@
         "work_branch": "work/issue-152/dot1-issue152-claim-20261211T033006313Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/characters/lake-lemming-forepaw",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-055] 雪地敲敲樂｜雪岸旅鼠挖雪前掌 v001"
     },
     "issue-153": {
