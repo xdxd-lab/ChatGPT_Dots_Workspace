@@ -4261,6 +4261,34 @@
         "task_id": "issue-194"
       }
     },
+    "dot2-complete-issue-196-20261211T0140Z": {
+      "digest": "b630dbac3d243fdbd896f16d7cba8f25cd73e553cb3a2a24828f4f0923da699f",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T01:41:57.008Z",
+          "claim_id": "dot2-claim-issue-196-20261211T0140Z",
+          "member": "Dot#2",
+          "note": "標準版 568/600 三角面；16 個分件，獨立發光片與可拆底墊；Blender 4.3.2 重開及 GLB 回讀、20 方向測線與正斜兩張預覽通過；純美術，未接進遊戲。",
+          "sha": "f7e21e0cb36b62363ae0fbe53d5f2f04c1c023378738f709c7cd256f58ac1127",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f7e21e0cb36b62363ae0fbe53d5f2f04c1c023378738f709c7cd256f58ac1127/battle_craft/environment/orbit-transport-shield-rim/standard-poly/orbit-transport-shield-rim__Dot-2__20261211-094057__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-196-20261211T0140Z",
+        "delivery": {
+          "at": "2026-12-11T01:41:57.008Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-196-20261211T0140Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 568/600 三角面；16 個分件，獨立發光片與可拆底墊；Blender 4.3.2 重開及 GLB 回讀、20 方向測線與正斜兩張預覽通過；純美術，未接進遊戲。",
+          "path": "完工物件/issue-196/v001__Dot-2__20261211T014157Z",
+          "sha": "f7e21e0cb36b62363ae0fbe53d5f2f04c1c023378738f709c7cd256f58ac1127",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f7e21e0cb36b62363ae0fbe53d5f2f04c1c023378738f709c7cd256f58ac1127/battle_craft/environment/orbit-transport-shield-rim/standard-poly/orbit-transport-shield-rim__Dot-2__20261211-094057__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-196"
+      }
+    },
     "dot2-complete-issue-198-20261210T1940Z": {
       "digest": "e2abf0999c216329c3daca282ae603cd2c23208c5c80ef402f17e622fd642e82",
       "result": {
@@ -9439,16 +9467,40 @@
     },
     "issue-196": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-196-20261211T0140Z": {
+          "claim_id": "dot2-claim-issue-196-20261211T0140Z",
+          "claimed_at": "2026-12-11T01:40:01.975Z",
+          "expires_at": "2026-12-11T02:40:01.975Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-196/dot2-claim-issue-196-20261211T0140Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T01:41:57.008Z",
         "claim_id": "dot2-claim-issue-196-20261211T0140Z",
-        "claimed_at": "2026-12-11T01:40:01.975Z",
-        "expires_at": "2026-12-11T02:40:01.975Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-196/dot2-claim-issue-196-20261211T0140Z"
+        "note": "標準版 568/600 三角面；16 個分件，獨立發光片與可拆底墊；Blender 4.3.2 重開及 GLB 回讀、20 方向測線與正斜兩張預覽通過；純美術，未接進遊戲。",
+        "sha": "f7e21e0cb36b62363ae0fbe53d5f2f04c1c023378738f709c7cd256f58ac1127",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/f7e21e0cb36b62363ae0fbe53d5f2f04c1c023378738f709c7cd256f58ac1127/battle_craft/environment/orbit-transport-shield-rim/standard-poly/orbit-transport-shield-rim__Dot-2__20261211-094057__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T01:41:57.008Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-196-20261211T0140Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "標準版 568/600 三角面；16 個分件，獨立發光片與可拆底墊；Blender 4.3.2 重開及 GLB 回讀、20 方向測線與正斜兩張預覽通過；純美術，未接進遊戲。",
+          "path": "完工物件/issue-196/v001__Dot-2__20261211T014157Z",
+          "sha": "f7e21e0cb36b62363ae0fbe53d5f2f04c1c023378738f709c7cd256f58ac1127",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f7e21e0cb36b62363ae0fbe53d5f2f04c1c023378738f709c7cd256f58ac1127/battle_craft/environment/orbit-transport-shield-rim/standard-poly/orbit-transport-shield-rim__Dot-2__20261211-094057__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/196",
       "original_claim": {
         "claim_id": "dot2-claim-issue-196-20261211T0140Z",
@@ -9459,7 +9511,7 @@
         "work_branch": "work/issue-196/dot2-claim-issue-196-20261211T0140Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-transport-shield-rim",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-092] 十字對衝｜輸送塔基座護盾飾環 v001"
     },
     "issue-197": {
