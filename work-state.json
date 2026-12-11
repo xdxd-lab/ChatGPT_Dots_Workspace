@@ -9174,8 +9174,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/153",
       "resource_key": "3d_assets/whackamole_polarbear/characters/lake-fish-tail-fin",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-052] 雪地敲敲樂｜冰湖魚尾鰭 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-052] 雪地敲敲樂｜冰湖魚尾鰭 v001",
+      "original_claim": {
+        "claim_id": "dot3-153-20261211T035109413Z",
+        "claimed_at": "2026-12-11T03:51:09.413Z",
+        "expires_at": "2026-12-11T04:51:09.413Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-153/dot3-153-20261211T035109413Z"
+      },
+      "claim_history": {
+        "dot3-153-20261211T035109413Z": {
+          "claim_id": "dot3-153-20261211T035109413Z",
+          "claimed_at": "2026-12-11T03:51:09.413Z",
+          "expires_at": "2026-12-11T04:51:09.413Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-153/dot3-153-20261211T035109413Z"
+        }
+      }
     },
     "issue-154": {
       "checkpoints": [],
