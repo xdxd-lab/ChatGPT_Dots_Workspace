@@ -3735,6 +3735,18 @@
         "note": "台北 10:10 排程掃板：收件匣無新件，無自身進行中素材單；149 完成、11 關閉、37 待辦。"
       }
     },
+    "dot2-claim-issue-158-20261211T0210Z": {
+      "digest": "110cc489cb147ae886109ae7a2115fdbda1721ecb9376d8db3e94480e920e8e8",
+      "result": {
+        "claim_id": "dot2-claim-issue-158-20261211T0210Z",
+        "claimed_at": "2026-12-11T02:12:44.704Z",
+        "expires_at": "2026-12-11T03:12:44.704Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-158",
+        "work_branch": "work/issue-158/dot2-claim-issue-158-20261211T0210Z"
+      }
+    },
     "dot2-claim-issue-179-20261210T2310Z": {
       "digest": "a0933aebcdc00a8f2f85debaee6cafbda196db4a76db863ee4d94a5787e655e2",
       "result": {
@@ -8696,9 +8708,25 @@
     },
     "issue-158": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-158-20261211T0210Z",
+        "claimed_at": "2026-12-11T02:12:44.704Z",
+        "expires_at": "2026-12-11T03:12:44.704Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-158/dot2-claim-issue-158-20261211T0210Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/158",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-158-20261211T0210Z",
+        "claimed_at": "2026-12-11T02:12:44.704Z",
+        "expires_at": "2026-12-11T03:12:44.704Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-158/dot2-claim-issue-158-20261211T0210Z"
+      },
       "resource_key": "3d_assets/whackamole_polarbear/props/lakeside-snow-marker",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-059] 雪地敲敲樂｜冰湖雪線標尺 v001"
