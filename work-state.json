@@ -5443,6 +5443,34 @@
         "task_id": "issue-196"
       }
     },
+    "dot2-complete-issue-197-20261211T0810Z": {
+      "digest": "d040873c5f35260583348da100f2b02acf240ecdf61164f70d15d1a3c13af8b6",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T08:14:55.616Z",
+          "claim_id": "dot2-claim-issue-197-20261211T0810Z",
+          "member": "Dot#2",
+          "note": "一般版 848 面；可拆鞋底與護趾，踝部 X 軸轉 15° 的分件驗證通過；Blender 與 GLB 已回讀，未接入遊戲。",
+          "sha": "2ffc52826b3fa8646c42abed26cf0f654db3e1507220a06e2d73a5d559fd68c8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2ffc52826b3fa8646c42abed26cf0f654db3e1507220a06e2d73a5d559fd68c8/battle_craft/props/orbit-commander-bootshell/standard-poly/orbit-commander-bootshell__Dot-2__20261211-161339__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-197-20261211T0810Z",
+        "delivery": {
+          "at": "2026-12-11T08:14:55.616Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-197-20261211T0810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 848 面；可拆鞋底與護趾，踝部 X 軸轉 15° 的分件驗證通過；Blender 與 GLB 已回讀，未接入遊戲。",
+          "path": "完工物件/issue-197/v001__Dot-2__20261211T081455Z",
+          "sha": "2ffc52826b3fa8646c42abed26cf0f654db3e1507220a06e2d73a5d559fd68c8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2ffc52826b3fa8646c42abed26cf0f654db3e1507220a06e2d73a5d559fd68c8/battle_craft/props/orbit-commander-bootshell/standard-poly/orbit-commander-bootshell__Dot-2__20261211-161339__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-197"
+      }
+    },
     "dot2-complete-issue-198-20261210T1940Z": {
       "digest": "e2abf0999c216329c3daca282ae603cd2c23208c5c80ef402f17e622fd642e82",
       "result": {
@@ -12092,16 +12120,40 @@
     },
     "issue-197": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-197-20261211T0810Z": {
+          "claim_id": "dot2-claim-issue-197-20261211T0810Z",
+          "claimed_at": "2026-12-11T08:12:03.317Z",
+          "expires_at": "2026-12-11T09:12:03.317Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-197/dot2-claim-issue-197-20261211T0810Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T08:14:55.616Z",
         "claim_id": "dot2-claim-issue-197-20261211T0810Z",
-        "claimed_at": "2026-12-11T08:12:03.317Z",
-        "expires_at": "2026-12-11T09:12:03.317Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-197/dot2-claim-issue-197-20261211T0810Z"
+        "note": "一般版 848 面；可拆鞋底與護趾，踝部 X 軸轉 15° 的分件驗證通過；Blender 與 GLB 已回讀，未接入遊戲。",
+        "sha": "2ffc52826b3fa8646c42abed26cf0f654db3e1507220a06e2d73a5d559fd68c8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2ffc52826b3fa8646c42abed26cf0f654db3e1507220a06e2d73a5d559fd68c8/battle_craft/props/orbit-commander-bootshell/standard-poly/orbit-commander-bootshell__Dot-2__20261211-161339__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T08:14:55.616Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-197-20261211T0810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "一般版 848 面；可拆鞋底與護趾，踝部 X 軸轉 15° 的分件驗證通過；Blender 與 GLB 已回讀，未接入遊戲。",
+          "path": "完工物件/issue-197/v001__Dot-2__20261211T081455Z",
+          "sha": "2ffc52826b3fa8646c42abed26cf0f654db3e1507220a06e2d73a5d559fd68c8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2ffc52826b3fa8646c42abed26cf0f654db3e1507220a06e2d73a5d559fd68c8/battle_craft/props/orbit-commander-bootshell/standard-poly/orbit-commander-bootshell__Dot-2__20261211-161339__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/197",
       "original_claim": {
         "claim_id": "dot2-claim-issue-197-20261211T0810Z",
@@ -12112,7 +12164,7 @@
         "work_branch": "work/issue-197/dot2-claim-issue-197-20261211T0810Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-commander-bootshell",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-096] 十字對衝｜指揮官靴外殼 v001"
     },
     "issue-198": {
