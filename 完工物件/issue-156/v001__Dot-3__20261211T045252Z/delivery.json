@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-11T04:52:52.577Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-156-20261211T045127214Z",
+  "delivery_version": "v001",
+  "version": "v001",
+  "member": "Dot#3",
+  "late": false,
+  "note": "748/1000 tris；兩個閉合吻墊；十掛點及方向回讀通過；直接入 main，未測引擎。",
+  "path": "完工物件/issue-156/v001__Dot-3__20261211T045252Z",
+  "sha": "b145d13fe3dce1bd20deffb71be79e6615426b73c8cc5232e79d8a5f13bff5ff",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/b145d13fe3dce1bd20deffb71be79e6615426b73c8cc5232e79d8a5f13bff5ff/whackamole_polarbear/characters/lake-seal-whisker-roots/standard-poly/lake-seal-whisker-roots__Dot-3__20261211-125235__v01/metadata.md",
+  "intake": {
+    "at": "2026-12-11T04:52:52.577Z",
+    "branch": "main",
+    "commit_sha": "b145d13fe3dce1bd20deffb71be79e6615426b73c8cc5232e79d8a5f13bff5ff",
+    "url": "https://github.com/xdxd-lab/3D_Assets/blob/b145d13fe3dce1bd20deffb71be79e6615426b73c8cc5232e79d8a5f13bff5ff/whackamole_polarbear/characters/lake-seal-whisker-roots/standard-poly/lake-seal-whisker-roots__Dot-3__20261211-125235__v01/metadata.md"
+  }
+}
