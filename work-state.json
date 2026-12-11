@@ -11157,8 +11157,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/176",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-wonder-mouth",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-073] 星辰城｜阿澄驚嘆口形片 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-073] 星辰城｜阿澄驚嘆口形片 v001",
+      "original_claim": {
+        "claim_id": "dot3-176-20261211T082001073Z",
+        "claimed_at": "2026-12-11T08:20:01.073Z",
+        "expires_at": "2026-12-11T09:20:01.073Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-176/dot3-176-20261211T082001073Z"
+      },
+      "claim_history": {
+        "dot3-176-20261211T082001073Z": {
+          "claim_id": "dot3-176-20261211T082001073Z",
+          "claimed_at": "2026-12-11T08:20:01.073Z",
+          "expires_at": "2026-12-11T09:20:01.073Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-176/dot3-176-20261211T082001073Z"
+        }
+      }
     },
     "issue-177": {
       "checkpoints": [],
