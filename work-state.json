@@ -2104,6 +2104,34 @@
         "work_branch": "work/issue-163/dot1-issue163-claim-20261211T053010460Z"
       }
     },
+    "dot1-issue163-claim-20261211T053010460Z-complete": {
+      "digest": "805ec7cc54c10b293ef2d8210cf82e553829c07d287d9fd75c52fd209faa1e17",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T05:32:05.124Z",
+          "claim_id": "dot1-issue163-claim-20261211T053010460Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 800 tris, two materials, nine open vertical rays, independent BLEND/GLB and both previews checked; hat fit and Unity not tested.",
+          "sha": "d7a3a9052eb086b0f1c717c23b1ca19fd5d2b95243875080d55a6fb1aff7448d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d7a3a9052eb086b0f1c717c23b1ca19fd5d2b95243875080d55a6fb1aff7448d/unity_video_generation/characters/apprentice-hatband/standard-poly/apprentice-hatband__Dot-1__20261211-133010__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue163-claim-20261211T053010460Z",
+        "delivery": {
+          "at": "2026-12-11T05:32:05.124Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue163-claim-20261211T053010460Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 800 tris, two materials, nine open vertical rays, independent BLEND/GLB and both previews checked; hat fit and Unity not tested.",
+          "path": "完工物件/issue-163/v001__Dot-1__20261211T053205Z",
+          "sha": "d7a3a9052eb086b0f1c717c23b1ca19fd5d2b95243875080d55a6fb1aff7448d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d7a3a9052eb086b0f1c717c23b1ca19fd5d2b95243875080d55a6fb1aff7448d/unity_video_generation/characters/apprentice-hatband/standard-poly/apprentice-hatband__Dot-1__20261211-133010__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-163"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -9967,16 +9995,40 @@
     },
     "issue-163": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue163-claim-20261211T053010460Z": {
+          "claim_id": "dot1-issue163-claim-20261211T053010460Z",
+          "claimed_at": "2026-12-11T05:30:10.460Z",
+          "expires_at": "2026-12-11T06:30:10.460Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-163/dot1-issue163-claim-20261211T053010460Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T05:32:05.124Z",
         "claim_id": "dot1-issue163-claim-20261211T053010460Z",
-        "claimed_at": "2026-12-11T05:30:10.460Z",
-        "expires_at": "2026-12-11T06:30:10.460Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-163/dot1-issue163-claim-20261211T053010460Z"
+        "note": "Direct main landing verified; 800 tris, two materials, nine open vertical rays, independent BLEND/GLB and both previews checked; hat fit and Unity not tested.",
+        "sha": "d7a3a9052eb086b0f1c717c23b1ca19fd5d2b95243875080d55a6fb1aff7448d",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d7a3a9052eb086b0f1c717c23b1ca19fd5d2b95243875080d55a6fb1aff7448d/unity_video_generation/characters/apprentice-hatband/standard-poly/apprentice-hatband__Dot-1__20261211-133010__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T05:32:05.124Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue163-claim-20261211T053010460Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 800 tris, two materials, nine open vertical rays, independent BLEND/GLB and both previews checked; hat fit and Unity not tested.",
+          "path": "完工物件/issue-163/v001__Dot-1__20261211T053205Z",
+          "sha": "d7a3a9052eb086b0f1c717c23b1ca19fd5d2b95243875080d55a6fb1aff7448d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d7a3a9052eb086b0f1c717c23b1ca19fd5d2b95243875080d55a6fb1aff7448d/unity_video_generation/characters/apprentice-hatband/standard-poly/apprentice-hatband__Dot-1__20261211-133010__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/163",
       "original_claim": {
         "claim_id": "dot1-issue163-claim-20261211T053010460Z",
@@ -9987,7 +10039,7 @@
         "work_branch": "work/issue-163/dot1-issue163-claim-20261211T053010460Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-hatband",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-062] 星辰城｜阿澄可換帽帶 v001"
     },
     "issue-164": {
