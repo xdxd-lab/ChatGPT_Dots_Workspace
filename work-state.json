@@ -2057,6 +2057,34 @@
         "work_branch": "work/issue-160/dot1-issue160-claim-20261211T050216073Z"
       }
     },
+    "dot1-issue160-claim-20261211T050216073Z-complete": {
+      "digest": "e9e8b671a8dddbd6623c331bfc7c55bb8cecde4a61785a64621bd09882afd08f",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T05:08:01.877Z",
+          "claim_id": "dot1-issue160-claim-20261211T050216073Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 956 tris, blind cavity and removable through-ring, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "sha": "063e04cc4ea9326bb620fb45dcfd3983232532a5179be2d05009a9f3b50f7cf9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/063e04cc4ea9326bb620fb45dcfd3983232532a5179be2d05009a9f3b50f7cf9/whackamole_polarbear/props/ice-survey-probe-cap/standard-poly/ice-survey-probe-cap__Dot-1__20261211-130216__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue160-claim-20261211T050216073Z",
+        "delivery": {
+          "at": "2026-12-11T05:08:01.877Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue160-claim-20261211T050216073Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 956 tris, blind cavity and removable through-ring, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "path": "完工物件/issue-160/v001__Dot-1__20261211T050801Z",
+          "sha": "063e04cc4ea9326bb620fb45dcfd3983232532a5179be2d05009a9f3b50f7cf9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/063e04cc4ea9326bb620fb45dcfd3983232532a5179be2d05009a9f3b50f7cf9/whackamole_polarbear/props/ice-survey-probe-cap/standard-poly/ice-survey-probe-cap__Dot-1__20261211-130216__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-160"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -9727,16 +9755,40 @@
     },
     "issue-160": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue160-claim-20261211T050216073Z": {
+          "claim_id": "dot1-issue160-claim-20261211T050216073Z",
+          "claimed_at": "2026-12-11T05:02:16.073Z",
+          "expires_at": "2026-12-11T06:02:16.073Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-160/dot1-issue160-claim-20261211T050216073Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T05:08:01.877Z",
         "claim_id": "dot1-issue160-claim-20261211T050216073Z",
-        "claimed_at": "2026-12-11T05:02:16.073Z",
-        "expires_at": "2026-12-11T06:02:16.073Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-160/dot1-issue160-claim-20261211T050216073Z"
+        "note": "Direct main landing verified; 956 tris, blind cavity and removable through-ring, independent BLEND/GLB and both previews checked; game engine not tested.",
+        "sha": "063e04cc4ea9326bb620fb45dcfd3983232532a5179be2d05009a9f3b50f7cf9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/063e04cc4ea9326bb620fb45dcfd3983232532a5179be2d05009a9f3b50f7cf9/whackamole_polarbear/props/ice-survey-probe-cap/standard-poly/ice-survey-probe-cap__Dot-1__20261211-130216__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T05:08:01.877Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue160-claim-20261211T050216073Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 956 tris, blind cavity and removable through-ring, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "path": "完工物件/issue-160/v001__Dot-1__20261211T050801Z",
+          "sha": "063e04cc4ea9326bb620fb45dcfd3983232532a5179be2d05009a9f3b50f7cf9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/063e04cc4ea9326bb620fb45dcfd3983232532a5179be2d05009a9f3b50f7cf9/whackamole_polarbear/props/ice-survey-probe-cap/standard-poly/ice-survey-probe-cap__Dot-1__20261211-130216__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/160",
       "original_claim": {
         "claim_id": "dot1-issue160-claim-20261211T050216073Z",
@@ -9747,7 +9799,7 @@
         "work_branch": "work/issue-160/dot1-issue160-claim-20261211T050216073Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/props/ice-survey-probe-cap",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-058] 雪地敲敲樂｜冰湖測量探針護帽 v001"
     },
     "issue-161": {
