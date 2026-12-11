@@ -1869,6 +1869,34 @@
         "work_branch": "work/issue-150/dot1-issue150-claim-20261211T030533387Z"
       }
     },
+    "dot1-issue150-claim-20261211T030533387Z-complete": {
+      "digest": "b5dfcbac1adae86ed7d74734cd68e2a7c8429d57a951bbe0eed5220e8b045bc9",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T03:07:39.068Z",
+          "claim_id": "dot1-issue150-claim-20261211T030533387Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 976 tris; BLEND/GLB independent readback and both views passed; game engine not tested.",
+          "sha": "46aafba0e2a790ab97c83c8c39d7a22e3f443265256f6e25e7e38eb90658f95e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/46aafba0e2a790ab97c83c8c39d7a22e3f443265256f6e25e7e38eb90658f95e/whackamole_polarbear/characters/polar-bear-front-paw/standard-poly/polar-bear-front-paw__Dot-1__20261211-110533__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue150-claim-20261211T030533387Z",
+        "delivery": {
+          "at": "2026-12-11T03:07:39.068Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue150-claim-20261211T030533387Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 976 tris; BLEND/GLB independent readback and both views passed; game engine not tested.",
+          "path": "完工物件/issue-150/v001__Dot-1__20261211T030739Z",
+          "sha": "46aafba0e2a790ab97c83c8c39d7a22e3f443265256f6e25e7e38eb90658f95e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/46aafba0e2a790ab97c83c8c39d7a22e3f443265256f6e25e7e38eb90658f95e/whackamole_polarbear/characters/polar-bear-front-paw/standard-poly/polar-bear-front-paw__Dot-1__20261211-110533__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-150"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -8895,16 +8923,40 @@
     },
     "issue-150": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue150-claim-20261211T030533387Z": {
+          "claim_id": "dot1-issue150-claim-20261211T030533387Z",
+          "claimed_at": "2026-12-11T03:05:33.387Z",
+          "expires_at": "2026-12-11T04:05:33.387Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-150/dot1-issue150-claim-20261211T030533387Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T03:07:39.068Z",
         "claim_id": "dot1-issue150-claim-20261211T030533387Z",
-        "claimed_at": "2026-12-11T03:05:33.387Z",
-        "expires_at": "2026-12-11T04:05:33.387Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-150/dot1-issue150-claim-20261211T030533387Z"
+        "note": "Direct main landing verified; 976 tris; BLEND/GLB independent readback and both views passed; game engine not tested.",
+        "sha": "46aafba0e2a790ab97c83c8c39d7a22e3f443265256f6e25e7e38eb90658f95e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/46aafba0e2a790ab97c83c8c39d7a22e3f443265256f6e25e7e38eb90658f95e/whackamole_polarbear/characters/polar-bear-front-paw/standard-poly/polar-bear-front-paw__Dot-1__20261211-110533__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T03:07:39.068Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue150-claim-20261211T030533387Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 976 tris; BLEND/GLB independent readback and both views passed; game engine not tested.",
+          "path": "完工物件/issue-150/v001__Dot-1__20261211T030739Z",
+          "sha": "46aafba0e2a790ab97c83c8c39d7a22e3f443265256f6e25e7e38eb90658f95e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/46aafba0e2a790ab97c83c8c39d7a22e3f443265256f6e25e7e38eb90658f95e/whackamole_polarbear/characters/polar-bear-front-paw/standard-poly/polar-bear-front-paw__Dot-1__20261211-110533__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/150",
       "original_claim": {
         "claim_id": "dot1-issue150-claim-20261211T030533387Z",
@@ -8915,7 +8967,7 @@
         "work_branch": "work/issue-150/dot1-issue150-claim-20261211T030533387Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-bear-front-paw",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-049] 雪地敲敲樂｜北極熊厚前掌 v001"
     },
     "issue-151": {
