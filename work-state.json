@@ -2245,6 +2245,34 @@
         "work_branch": "work/issue-170/dot1-issue170-claim-20261211T070557040Z"
       }
     },
+    "dot1-issue170-claim-20261211T070557040Z-complete": {
+      "digest": "1be094fffce29aac78b195239c0bdb301d4323046e05471b12fe8754f9943b71",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T07:08:05.362Z",
+          "claim_id": "dot1-issue170-claim-20261211T070557040Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 448 tris, nine through-body rays, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "sha": "20e15d128ec143c945b231953b676c64ed4aac37eb489fa0c6b0c1c7f6a89067",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/20e15d128ec143c945b231953b676c64ed4aac37eb489fa0c6b0c1c7f6a89067/unity_video_generation/characters/apprentice-robe-sleeve/standard-poly/apprentice-robe-sleeve__Dot-1__20261211-150557__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue170-claim-20261211T070557040Z",
+        "delivery": {
+          "at": "2026-12-11T07:08:05.362Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue170-claim-20261211T070557040Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 448 tris, nine through-body rays, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "path": "完工物件/issue-170/v001__Dot-1__20261211T070805Z",
+          "sha": "20e15d128ec143c945b231953b676c64ed4aac37eb489fa0c6b0c1c7f6a89067",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/20e15d128ec143c945b231953b676c64ed4aac37eb489fa0c6b0c1c7f6a89067/unity_video_generation/characters/apprentice-robe-sleeve/standard-poly/apprentice-robe-sleeve__Dot-1__20261211-150557__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-170"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -10598,16 +10626,40 @@
     },
     "issue-170": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue170-claim-20261211T070557040Z": {
+          "claim_id": "dot1-issue170-claim-20261211T070557040Z",
+          "claimed_at": "2026-12-11T07:05:57.040Z",
+          "expires_at": "2026-12-11T08:05:57.040Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-170/dot1-issue170-claim-20261211T070557040Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T07:08:05.362Z",
         "claim_id": "dot1-issue170-claim-20261211T070557040Z",
-        "claimed_at": "2026-12-11T07:05:57.040Z",
-        "expires_at": "2026-12-11T08:05:57.040Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-170/dot1-issue170-claim-20261211T070557040Z"
+        "note": "Direct main landing verified; 448 tris, nine through-body rays, independent BLEND/GLB and both previews checked; Unity not tested.",
+        "sha": "20e15d128ec143c945b231953b676c64ed4aac37eb489fa0c6b0c1c7f6a89067",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/20e15d128ec143c945b231953b676c64ed4aac37eb489fa0c6b0c1c7f6a89067/unity_video_generation/characters/apprentice-robe-sleeve/standard-poly/apprentice-robe-sleeve__Dot-1__20261211-150557__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T07:08:05.362Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue170-claim-20261211T070557040Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 448 tris, nine through-body rays, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "path": "完工物件/issue-170/v001__Dot-1__20261211T070805Z",
+          "sha": "20e15d128ec143c945b231953b676c64ed4aac37eb489fa0c6b0c1c7f6a89067",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/20e15d128ec143c945b231953b676c64ed4aac37eb489fa0c6b0c1c7f6a89067/unity_video_generation/characters/apprentice-robe-sleeve/standard-poly/apprentice-robe-sleeve__Dot-1__20261211-150557__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/170",
       "original_claim": {
         "claim_id": "dot1-issue170-claim-20261211T070557040Z",
@@ -10618,7 +10670,7 @@
         "work_branch": "work/issue-170/dot1-issue170-claim-20261211T070557040Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-sleeve",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-068] 星辰城｜阿澄法袍長袖 v001"
     },
     "issue-171": {
