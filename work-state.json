@@ -2198,6 +2198,34 @@
         "work_branch": "work/issue-168/dot1-issue168-claim-20261211T063006715Z"
       }
     },
+    "dot1-issue168-claim-20261211T063006715Z-complete": {
+      "digest": "9d3ba1d2a710bc3535b0df208b100d4ccfcd6f3bc1bbaa348319724c1d0a24b7",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T06:33:19.757Z",
+          "claim_id": "dot1-issue168-claim-20261211T063006715Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 560 tris, three separable meshes, pass-through ring tests, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "sha": "2821163ad454dba229e7dad3eca7930c0d5c926fe553dee9d510570d5b7e62bb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2821163ad454dba229e7dad3eca7930c0d5c926fe553dee9d510570d5b7e62bb/unity_video_generation/characters/apprentice-wrist-charm/standard-poly/apprentice-wrist-charm__Dot-1__20261211-143006__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue168-claim-20261211T063006715Z",
+        "delivery": {
+          "at": "2026-12-11T06:33:19.757Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue168-claim-20261211T063006715Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 560 tris, three separable meshes, pass-through ring tests, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "path": "完工物件/issue-168/v001__Dot-1__20261211T063319Z",
+          "sha": "2821163ad454dba229e7dad3eca7930c0d5c926fe553dee9d510570d5b7e62bb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2821163ad454dba229e7dad3eca7930c0d5c926fe553dee9d510570d5b7e62bb/unity_video_generation/characters/apprentice-wrist-charm/standard-poly/apprentice-wrist-charm__Dot-1__20261211-143006__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-168"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -10398,16 +10426,40 @@
     },
     "issue-168": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue168-claim-20261211T063006715Z": {
+          "claim_id": "dot1-issue168-claim-20261211T063006715Z",
+          "claimed_at": "2026-12-11T06:30:06.715Z",
+          "expires_at": "2026-12-11T07:30:06.715Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-168/dot1-issue168-claim-20261211T063006715Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T06:33:19.757Z",
         "claim_id": "dot1-issue168-claim-20261211T063006715Z",
-        "claimed_at": "2026-12-11T06:30:06.715Z",
-        "expires_at": "2026-12-11T07:30:06.715Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-168/dot1-issue168-claim-20261211T063006715Z"
+        "note": "Direct main landing verified; 560 tris, three separable meshes, pass-through ring tests, independent BLEND/GLB and both previews checked; Unity not tested.",
+        "sha": "2821163ad454dba229e7dad3eca7930c0d5c926fe553dee9d510570d5b7e62bb",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2821163ad454dba229e7dad3eca7930c0d5c926fe553dee9d510570d5b7e62bb/unity_video_generation/characters/apprentice-wrist-charm/standard-poly/apprentice-wrist-charm__Dot-1__20261211-143006__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T06:33:19.757Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue168-claim-20261211T063006715Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 560 tris, three separable meshes, pass-through ring tests, independent BLEND/GLB and both previews checked; Unity not tested.",
+          "path": "完工物件/issue-168/v001__Dot-1__20261211T063319Z",
+          "sha": "2821163ad454dba229e7dad3eca7930c0d5c926fe553dee9d510570d5b7e62bb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2821163ad454dba229e7dad3eca7930c0d5c926fe553dee9d510570d5b7e62bb/unity_video_generation/characters/apprentice-wrist-charm/standard-poly/apprentice-wrist-charm__Dot-1__20261211-143006__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/168",
       "original_claim": {
         "claim_id": "dot1-issue168-claim-20261211T063006715Z",
@@ -10418,7 +10470,7 @@
         "work_branch": "work/issue-168/dot1-issue168-claim-20261211T063006715Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-wrist-charm",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-070] 星辰城｜阿澄手環墜飾 v001"
     },
     "issue-169": {
