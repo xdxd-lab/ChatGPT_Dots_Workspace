@@ -3999,6 +3999,34 @@
         "task_id": "issue-186"
       }
     },
+    "dot2-complete-issue-187-20261211T0110Z": {
+      "digest": "5819a472ff8d9e7efa352fd14eff32573797d2f70f957f2e6606c0fb8c2f50ef",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T01:13:24.630Z",
+          "claim_id": "dot2-claim-issue-187-20261211T0110Z",
+          "member": "Dot#2",
+          "note": "購兵霧區通風格柵標準版，472／1,000 三角面。Blender 4.3.2 重開、GLB 回讀、18 片葉板與 16 孔逐一檢查通過。齊地嵌裝，未接入遊戲。",
+          "sha": "33acf648982cf180a70f338bb6d0e57b3dad52eda807bf20e2ca570000cdc3a4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/33acf648982cf180a70f338bb6d0e57b3dad52eda807bf20e2ca570000cdc3a4/battle_craft/environment/orbit-fog-maintenance-grille/standard-poly/orbit-fog-maintenance-grille__Dot-2__20261211-091155__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-187-20261211T0110Z",
+        "delivery": {
+          "at": "2026-12-11T01:13:24.630Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-187-20261211T0110Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "購兵霧區通風格柵標準版，472／1,000 三角面。Blender 4.3.2 重開、GLB 回讀、18 片葉板與 16 孔逐一檢查通過。齊地嵌裝，未接入遊戲。",
+          "path": "完工物件/issue-187/v001__Dot-2__20261211T011324Z",
+          "sha": "33acf648982cf180a70f338bb6d0e57b3dad52eda807bf20e2ca570000cdc3a4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/33acf648982cf180a70f338bb6d0e57b3dad52eda807bf20e2ca570000cdc3a4/battle_craft/environment/orbit-fog-maintenance-grille/standard-poly/orbit-fog-maintenance-grille__Dot-2__20261211-091155__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-187"
+      }
+    },
     "dot2-complete-issue-188-20261210T2140Z": {
       "digest": "07779068339a045417437ad6377697919a0500c3a0d8a544e432ed6c3f5fb11c",
       "result": {
@@ -8902,16 +8930,40 @@
     },
     "issue-187": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-187-20261211T0110Z": {
+          "claim_id": "dot2-claim-issue-187-20261211T0110Z",
+          "claimed_at": "2026-12-11T01:10:03.132Z",
+          "expires_at": "2026-12-11T02:10:03.132Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-187/dot2-claim-issue-187-20261211T0110Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T01:13:24.630Z",
         "claim_id": "dot2-claim-issue-187-20261211T0110Z",
-        "claimed_at": "2026-12-11T01:10:03.132Z",
-        "expires_at": "2026-12-11T02:10:03.132Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-187/dot2-claim-issue-187-20261211T0110Z"
+        "note": "購兵霧區通風格柵標準版，472／1,000 三角面。Blender 4.3.2 重開、GLB 回讀、18 片葉板與 16 孔逐一檢查通過。齊地嵌裝，未接入遊戲。",
+        "sha": "33acf648982cf180a70f338bb6d0e57b3dad52eda807bf20e2ca570000cdc3a4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/33acf648982cf180a70f338bb6d0e57b3dad52eda807bf20e2ca570000cdc3a4/battle_craft/environment/orbit-fog-maintenance-grille/standard-poly/orbit-fog-maintenance-grille__Dot-2__20261211-091155__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T01:13:24.630Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-187-20261211T0110Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "購兵霧區通風格柵標準版，472／1,000 三角面。Blender 4.3.2 重開、GLB 回讀、18 片葉板與 16 孔逐一檢查通過。齊地嵌裝，未接入遊戲。",
+          "path": "完工物件/issue-187/v001__Dot-2__20261211T011324Z",
+          "sha": "33acf648982cf180a70f338bb6d0e57b3dad52eda807bf20e2ca570000cdc3a4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/33acf648982cf180a70f338bb6d0e57b3dad52eda807bf20e2ca570000cdc3a4/battle_craft/environment/orbit-fog-maintenance-grille/standard-poly/orbit-fog-maintenance-grille__Dot-2__20261211-091155__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/187",
       "original_claim": {
         "claim_id": "dot2-claim-issue-187-20261211T0110Z",
@@ -8922,7 +8974,7 @@
         "work_branch": "work/issue-187/dot2-claim-issue-187-20261211T0110Z"
       },
       "resource_key": "3d_assets/battle_craft/environment/orbit-fog-maintenance-grille",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-088] 十字對衝｜購兵霧區通風格柵 v001"
     },
     "issue-188": {
