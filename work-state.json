@@ -1963,6 +1963,34 @@
         "work_branch": "work/issue-154/dot1-issue154-claim-20261211T040226846Z"
       }
     },
+    "dot1-issue154-claim-20261211T040226846Z-complete": {
+      "digest": "948d2b0703f025508bf5adc17b73178ac0819093f9014613e3a1f82b95a081d8",
+      "result": {
+        "artifact": {
+          "at": "2026-12-11T04:04:31.255Z",
+          "claim_id": "dot1-issue154-claim-20261211T040226846Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 476 tris, planar root, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "sha": "7c8ff8e544a950c36af3d212a69e51dc9c5ff0e75da1fa03e1de22d91be7e024",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7c8ff8e544a950c36af3d212a69e51dc9c5ff0e75da1fa03e1de22d91be7e024/whackamole_polarbear/characters/lake-fish-dorsal-fin/standard-poly/lake-fish-dorsal-fin__Dot-1__20261211-120226__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue154-claim-20261211T040226846Z",
+        "delivery": {
+          "at": "2026-12-11T04:04:31.255Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue154-claim-20261211T040226846Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 476 tris, planar root, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "path": "完工物件/issue-154/v001__Dot-1__20261211T040431Z",
+          "sha": "7c8ff8e544a950c36af3d212a69e51dc9c5ff0e75da1fa03e1de22d91be7e024",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7c8ff8e544a950c36af3d212a69e51dc9c5ff0e75da1fa03e1de22d91be7e024/whackamole_polarbear/characters/lake-fish-dorsal-fin/standard-poly/lake-fish-dorsal-fin__Dot-1__20261211-120226__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-154"
+      }
+    },
     "dot1-issue20-complete-20261204150247605": {
       "digest": "deb148956f2f55030386f2b199b6f45f8e5298d5a302136c52c3e4d745c22f7f",
       "result": {
@@ -9237,16 +9265,40 @@
     },
     "issue-154": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue154-claim-20261211T040226846Z": {
+          "claim_id": "dot1-issue154-claim-20261211T040226846Z",
+          "claimed_at": "2026-12-11T04:02:26.846Z",
+          "expires_at": "2026-12-11T05:02:26.846Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-154/dot1-issue154-claim-20261211T040226846Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-11T04:04:31.255Z",
         "claim_id": "dot1-issue154-claim-20261211T040226846Z",
-        "claimed_at": "2026-12-11T04:02:26.846Z",
-        "expires_at": "2026-12-11T05:02:26.846Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-154/dot1-issue154-claim-20261211T040226846Z"
+        "note": "Direct main landing verified; 476 tris, planar root, independent BLEND/GLB and both previews checked; game engine not tested.",
+        "sha": "7c8ff8e544a950c36af3d212a69e51dc9c5ff0e75da1fa03e1de22d91be7e024",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/7c8ff8e544a950c36af3d212a69e51dc9c5ff0e75da1fa03e1de22d91be7e024/whackamole_polarbear/characters/lake-fish-dorsal-fin/standard-poly/lake-fish-dorsal-fin__Dot-1__20261211-120226__v01/metadata.md"
       },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
+      "deliveries": [
+        {
+          "at": "2026-12-11T04:04:31.255Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue154-claim-20261211T040226846Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified; 476 tris, planar root, independent BLEND/GLB and both previews checked; game engine not tested.",
+          "path": "完工物件/issue-154/v001__Dot-1__20261211T040431Z",
+          "sha": "7c8ff8e544a950c36af3d212a69e51dc9c5ff0e75da1fa03e1de22d91be7e024",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7c8ff8e544a950c36af3d212a69e51dc9c5ff0e75da1fa03e1de22d91be7e024/whackamole_polarbear/characters/lake-fish-dorsal-fin/standard-poly/lake-fish-dorsal-fin__Dot-1__20261211-120226__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/154",
       "original_claim": {
         "claim_id": "dot1-issue154-claim-20261211T040226846Z",
@@ -9257,7 +9309,7 @@
         "work_branch": "work/issue-154/dot1-issue154-claim-20261211T040226846Z"
       },
       "resource_key": "3d_assets/whackamole_polarbear/characters/lake-fish-dorsal-fin",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-053] 雪地敲敲樂｜冰湖魚背鰭 v001"
     },
     "issue-155": {
