@@ -8262,7 +8262,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/143",
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-penguin-flipper",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-041] 雪地敲敲樂｜企鵝鰭翅 v001",
       "original_claim": {
         "claim_id": "dot3-143-20261211T012213807Z",
@@ -8280,6 +8280,21 @@
           "member": "Dot#3",
           "mode": "exclusive",
           "work_branch": "work/issue-143/dot3-143-20261211T012213807Z"
+        }
+      },
+      "deliveries": {
+        "v001": {
+          "at": "2026-12-11T01:24:02.072Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-143-20261211T012213807Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "718/1000 tris；BLEND 重開與 GLB 回讀，肩端 X 鏡像 337 點零差；PR #95 待審，未測引擎。",
+          "path": "完工物件/issue-143/v001__Dot-3__20261211T012402Z",
+          "sha": "a053613e3f5a75c0d959ef0d3e0ce548d7422757d028536bbab6899f0146dd72",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a053613e3f5a75c0d959ef0d3e0ce548d7422757d028536bbab6899f0146dd72/whackamole_polarbear/characters/polar-penguin-flipper/standard-poly/polar-penguin-flipper__Dot-3__20261211-092347__v01/metadata.md"
         }
       }
     },
