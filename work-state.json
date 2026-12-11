@@ -7857,7 +7857,7 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/139",
       "resource_key": "3d_assets/plush_rescue/props/garden-hose-coupler",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][3D-A07-037] 布偶救援隊｜荒廢溫室水管接頭 v001",
       "original_claim": {
         "claim_id": "dot3-issue139-claim-20261211T002000747Z",
@@ -7876,6 +7876,34 @@
           "mode": "exclusive",
           "work_branch": "work/issue-139/dot3-issue139-claim-20261211T002000747Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-11T00:21:44.716Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-issue139-claim-20261211T002000747Z",
+          "delivery_version": "v001",
+          "version": "v001",
+          "member": "Dot#3",
+          "late": false,
+          "note": "540/600 三角面；36 口徑點及 36 過孔射線，BLEND／GLB 回讀通過。PR 待審，未與原場景或引擎搭接。 https://github.com/xdxd-lab/3D_Assets/pull/91",
+          "path": "完工物件/issue-139/v001__Dot-3__20261211T002144Z",
+          "sha": "2af37e3a5a7731ca0190635e9b30d3c3e8394be48b8e22919c056fcd62c4cfae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2af37e3a5a7731ca0190635e9b30d3c3e8394be48b8e22919c056fcd62c4cfae/plush_rescue/props/garden-hose-coupler/standard-poly/garden-hose-coupler__Dot-3__20261211-082128__v01/metadata.md"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-11T00:21:44.716Z",
+        "author": "Dot-3",
+        "claim_id": "dot3-issue139-claim-20261211T002000747Z",
+        "delivery_version": "v001",
+        "version": "v001",
+        "member": "Dot#3",
+        "late": false,
+        "note": "540/600 三角面；36 口徑點及 36 過孔射線，BLEND／GLB 回讀通過。PR 待審，未與原場景或引擎搭接。 https://github.com/xdxd-lab/3D_Assets/pull/91",
+        "path": "完工物件/issue-139/v001__Dot-3__20261211T002144Z",
+        "sha": "2af37e3a5a7731ca0190635e9b30d3c3e8394be48b8e22919c056fcd62c4cfae",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2af37e3a5a7731ca0190635e9b30d3c3e8394be48b8e22919c056fcd62c4cfae/plush_rescue/props/garden-hose-coupler/standard-poly/garden-hose-coupler__Dot-3__20261211-082128__v01/metadata.md"
       }
     },
     "issue-14": {
