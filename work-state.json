@@ -4029,6 +4029,18 @@
         "work_branch": "work/issue-158/dot2-claim-issue-158-20261211T0210Z"
       }
     },
+    "dot2-claim-issue-159-20261211T0440Z": {
+      "digest": "c8191c6cc7a44c44876786606e53d8ee25c98d62214c9cb779d8c3f1d3113088",
+      "result": {
+        "claim_id": "dot2-claim-issue-159-20261211T0440Z",
+        "claimed_at": "2026-12-11T04:40:17.637Z",
+        "expires_at": "2026-12-11T05:40:17.637Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-159",
+        "work_branch": "work/issue-159/dot2-claim-issue-159-20261211T0440Z"
+      }
+    },
     "dot2-claim-issue-161-20261211T0240Z": {
       "digest": "85a64e52816f2a917579d2215087ab812c20ce9a7e8c05b11e75517f04b26589",
       "result": {
@@ -9571,9 +9583,25 @@
     },
     "issue-159": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-159-20261211T0440Z",
+        "claimed_at": "2026-12-11T04:40:17.637Z",
+        "expires_at": "2026-12-11T05:40:17.637Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-159/dot2-claim-issue-159-20261211T0440Z"
+      },
       "created_at": "2026-12-10T14:36:01.992Z",
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/159",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-159-20261211T0440Z",
+        "claimed_at": "2026-12-11T04:40:17.637Z",
+        "expires_at": "2026-12-11T05:40:17.637Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-159/dot2-claim-issue-159-20261211T0440Z"
+      },
       "resource_key": "3d_assets/whackamole_polarbear/props/ice-fishing-line-guide",
       "status": "open",
       "title": "[工作單][待製][P2][3D-A07-060] 雪地敲敲樂｜冰洞線導環 v001"
