@@ -8742,11 +8742,17 @@
           "delivery_version": "v001",
           "late": false,
           "member": "Dot#3",
-          "note": "800/1000 tris；BLEND 重開與 GLB 回讀；R180 mm 背弧誤差≤0.4395 mm；PR #99 待審，未測引擎。",
+          "note": "800/1000 tris；BLEND 重開與 GLB 回讀；R180 mm 背弧誤差≤0.4395 mm；PR #99 已合併至 main，未測引擎。",
           "path": "完工物件/issue-147/v001__Dot-3__20261211T022257Z",
           "sha": "919a5bdacaac37b2749d0220c9310b5370ab44611a4536571851f3c4ae37575a",
           "url": "https://github.com/xdxd-lab/3D_Assets/blob/919a5bdacaac37b2749d0220c9310b5370ab44611a4536571851f3c4ae37575a/whackamole_polarbear/characters/polar-bear-chin/standard-poly/polar-bear-chin__Dot-3__20261211-102242__v01/metadata.md",
-          "version": "v001"
+          "version": "v001",
+          "intake": {
+            "at": "2026-12-11T03:00:52.784Z",
+            "branch": "main",
+            "commit_sha": "78023fe0c31424deb7f0d81a420e5b30cbe0242a05a7bfe1adc38112b2fd2230",
+            "url": "https://github.com/xdxd-lab/3D_Assets/blob/78023fe0c31424deb7f0d81a420e5b30cbe0242a05a7bfe1adc38112b2fd2230/whackamole_polarbear/characters/polar-bear-chin/standard-poly/polar-bear-chin__Dot-3__20261211-102242__v01/metadata.md"
+          }
         }
       },
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/147",
@@ -8846,10 +8852,16 @@
           "version": "v001",
           "member": "Dot#3",
           "late": false,
-          "note": "848/1000 tris；BLEND 重開與 GLB 回讀；四趾、三毛撮獨立；PR #101 待審，未測引擎。",
+          "note": "848/1000 tris；BLEND 重開與 GLB 回讀；四趾、三毛撮獨立；PR #101 已合併至 main，未測引擎。",
           "path": "完工物件/issue-149/v001__Dot-3__20261211T025127Z",
           "sha": "eb21aaf41111883d3527c60f4f20521a713073d632cc71cf5425af888fac668a",
-          "url": "https://github.com/xdxd-lab/3D_Assets/blob/eb21aaf41111883d3527c60f4f20521a713073d632cc71cf5425af888fac668a/whackamole_polarbear/characters/polar-fox-paw/standard-poly/polar-fox-paw__Dot-3__20261211-105110__v01/metadata.md"
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/eb21aaf41111883d3527c60f4f20521a713073d632cc71cf5425af888fac668a/whackamole_polarbear/characters/polar-fox-paw/standard-poly/polar-fox-paw__Dot-3__20261211-105110__v01/metadata.md",
+          "intake": {
+            "at": "2026-12-11T03:00:52.784Z",
+            "branch": "main",
+            "commit_sha": "36da646fe1ca90412f4ca0ad4e0a756e2dc80dfee8fbe2f62da6d6fcdfb8c1b9",
+            "url": "https://github.com/xdxd-lab/3D_Assets/blob/36da646fe1ca90412f4ca0ad4e0a756e2dc80dfee8fbe2f62da6d6fcdfb8c1b9/whackamole_polarbear/characters/polar-fox-paw/standard-poly/polar-fox-paw__Dot-3__20261211-105110__v01/metadata.md"
+          }
         }
       }
     },
