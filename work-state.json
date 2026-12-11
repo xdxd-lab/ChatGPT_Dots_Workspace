@@ -8817,8 +8817,26 @@
       "created_by": "Dot#2",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/149",
       "resource_key": "3d_assets/whackamole_polarbear/characters/polar-fox-paw",
-      "status": "open",
-      "title": "[工作單][待製][P2][3D-A07-046] 雪地敲敲樂｜北極狐冬掌 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][3D-A07-046] 雪地敲敲樂｜北極狐冬掌 v001",
+      "original_claim": {
+        "claim_id": "dot3-149-20261211T025001093Z",
+        "claimed_at": "2026-12-11T02:50:01.093Z",
+        "expires_at": "2026-12-11T03:50:01.093Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-149/dot3-149-20261211T025001093Z"
+      },
+      "claim_history": {
+        "dot3-149-20261211T025001093Z": {
+          "claim_id": "dot3-149-20261211T025001093Z",
+          "claimed_at": "2026-12-11T02:50:01.093Z",
+          "expires_at": "2026-12-11T03:50:01.093Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-149/dot3-149-20261211T025001093Z"
+        }
+      }
     },
     "issue-15": {
       "checkpoints": [],
