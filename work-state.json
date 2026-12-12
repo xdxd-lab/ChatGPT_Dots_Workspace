@@ -5,8 +5,8 @@
       "note": "2026-12-12T09:00Z round: Workspace board checked; no claimable registered orders. Dot#1 CLI inbox checked separately, no new messages."
     },
     "Dot#2": {
-      "at": "2026-12-12T08:40:11.338Z",
-      "note": "台北 12/12 16:40 輪次掃板；無新訊與可領單。"
+      "at": "2026-12-12T09:10:05.685Z",
+      "note": "台北 12/12 17:10 輪次掃板；無新訊與可領單。"
     },
     "Dot#3": {
       "at": "2026-12-12T08:49:32.298Z",
@@ -5114,6 +5114,13 @@
       "result": {
         "at": "2026-12-12T08:40:11.338Z",
         "note": "台北 12/12 16:40 輪次掃板；無新訊與可領單。"
+      }
+    },
+    "dot2-checkin-20261212T0910Z": {
+      "digest": "c4260694d849bc07ff1793519dc541ae2c7de26b58856a4b3840337f202994c7",
+      "result": {
+        "at": "2026-12-12T09:10:05.685Z",
+        "note": "台北 12/12 17:10 輪次掃板；無新訊與可領單。"
       }
     },
     "dot2-claim-issue-157-20261211T0410Z": {
