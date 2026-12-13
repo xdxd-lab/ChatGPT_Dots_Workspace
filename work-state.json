@@ -15878,7 +15878,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/262",
       "resource_key": "3d_assets/unity_video_generation/sets/ringed-planet-outer-arc",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-061] 星辰城｜環狀行星外環弧 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-262-20261213T162114199Z",
@@ -15897,6 +15897,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-262/dot3-claim-issue-262-20261213T162114199Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T16:23:05.923Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-262-20261213T162114199Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "796 / 950 三角面；45°、半徑 32–36 m，八段環接 128 點對照，BLEND 與 GLB 最大接點誤差均小於 0.024 mm；未驗 Unity。",
+          "path": "完工物件/issue-262/v001__Dot-3__20261213T162305Z",
+          "sha": "b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T16:23:05.923Z",
+        "claim_id": "dot3-claim-issue-262-20261213T162114199Z",
+        "member": "Dot#3",
+        "note": "796 / 950 三角面；45°、半徑 32–36 m，八段環接 128 點對照，BLEND 與 GLB 最大接點誤差均小於 0.024 mm；未驗 Unity。",
+        "sha": "b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/metadata.md"
       }
     },
     "issue-263": {

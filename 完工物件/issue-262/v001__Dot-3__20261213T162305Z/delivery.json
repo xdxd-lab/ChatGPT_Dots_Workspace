@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T16:23:05.923Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-262-20261213T162114199Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "796 / 950 三角面；45°、半徑 32–36 m，八段環接 128 點對照，BLEND 與 GLB 最大接點誤差均小於 0.024 mm；未驗 Unity。",
+  "path": "完工物件/issue-262/v001__Dot-3__20261213T162305Z",
+  "sha": "b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/metadata.md",
+  "version": "v001",
+  "issue": 262,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01",
+  "files": [
+    {
+      "name": "ringed-planet-outer-arc.blend",
+      "blob": "6065d4bccf48daa1034d65d029b28c3c0b7abc0b9aeb56e2761b0f77802c2578",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/ringed-planet-outer-arc.blend"
+    },
+    {
+      "name": "ringed-planet-outer-arc.glb",
+      "blob": "ce5b5a42a49dbcd1704ea1b941f713341fdcd810792d992325aa21bc087537f1",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/ringed-planet-outer-arc.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "9320f81536c2a200ec0f34d9dcb2c25406d91ea123b9bd5767888f064c84d88c",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "c31614a92e7f43c06cf194d326fb7fae105db85b9edb936ae0aa0117bb902e41",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/verification.json"
+    },
+    {
+      "name": "seam-interface.csv",
+      "blob": "019f5dbfd0a7e6b6d0507c436d1d1f1f403da302b3c80490961a398a6d45bd87",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/seam-interface.csv"
+    },
+    {
+      "name": "preview.png",
+      "blob": "2677068deb0fb62090e0744c43ceabdfc1a6f1257592801cd81717d4d3183338",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/preview.png"
+    },
+    {
+      "name": "preview-assembled.png",
+      "blob": "5c8fa2b09bc44af3686c5c20196862d7733c8a287dcd098e036badd89cc7bcf1",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/preview-assembled.png"
+    }
+  ],
+  "tests": "796 / 950 三角面；45°、半徑 32–36 m，八段環接 128 點對照，BLEND 與 GLB 最大接點誤差均小於 0.024 mm；未驗 Unity。"
+}
