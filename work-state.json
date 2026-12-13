@@ -15272,8 +15272,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/218",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-shoulder-seam-cap",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-017] 星辰城・阿澄｜阿澄肩根縫片 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-017] 星辰城・阿澄｜阿澄肩根縫片 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-218-20261213T202143644Z",
+        "claimed_at": "2026-12-13T20:21:43.644Z",
+        "expires_at": "2026-12-13T21:21:43.644Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-218/dot3-claim-issue-218-20261213T202143644Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-218-20261213T202143644Z": {
+          "claim_id": "dot3-claim-issue-218-20261213T202143644Z",
+          "claimed_at": "2026-12-13T20:21:43.644Z",
+          "expires_at": "2026-12-13T21:21:43.644Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-218/dot3-claim-issue-218-20261213T202143644Z"
+        }
+      }
     },
     "issue-219": {
       "checkpoints": [],
