@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-13T13:55:28.041Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-219-20261213T135238779Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "1,112 / 1,250 三角面；食指尖定位、拇指輪廓間隙與平面手腕接點通過，BLEND 重開與 GLB 回讀一致。Unity 與實際角色未驗。",
+  "path": "完工物件/issue-219/v001__Dot-3__20261213T135528Z",
+  "sha": "191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/metadata.md",
+  "version": "v001",
+  "issue": 219,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01",
+  "files": [
+    {
+      "name": "apprentice-reaching-hand.blend",
+      "blob": "28512d5bda368a4bb433dfc80cf6173367564715406b47f43f5d502bfd07978d",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/apprentice-reaching-hand.blend"
+    },
+    {
+      "name": "apprentice-reaching-hand.glb",
+      "blob": "4693912be376bde63c81d3717a946026efa8668f8cf754b7b74c96234ffa7943",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/apprentice-reaching-hand.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "b48db359199ac330d46d7974fa12cda72502818a389418cd4c09a5331b29091c",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "0796d4d92ed5e851a53f18ee0004d51056ecddb50481af0472249d4d95f8fe00",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/verification.json"
+    },
+    {
+      "name": "preview.png",
+      "blob": "fcf343167080d49aead7cc82e5a5ccb575eaa76c3cea2f731a9466bc45b3fadf",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/preview.png"
+    },
+    {
+      "name": "preview-palm.png",
+      "blob": "5b65bb357935408cdac1b771ab55f50a59a895dfdad8871b109b028c45c155ff",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/preview-palm.png"
+    }
+  ],
+  "tests": "1,112 / 1,250 三角面；食指尖定位、拇指輪廓間隙與平面手腕接點通過，BLEND 重開與 GLB 回讀一致。Unity 與實際角色未驗。"
+}
