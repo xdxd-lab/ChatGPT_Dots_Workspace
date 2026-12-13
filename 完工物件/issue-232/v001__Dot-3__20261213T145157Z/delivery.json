@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T14:51:57.898Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-232-20261213T145023826Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "1,008 / 1,100 三角面；240 × 230 × 270 mm 頭模、937 條射線與分離前框治具通過；BLEND 重開與 GLB 回讀一致。正式前框及遊戲未驗。",
+  "path": "完工物件/issue-232/v001__Dot-3__20261213T145157Z",
+  "sha": "a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/metadata.md",
+  "version": "v001",
+  "issue": 232,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01",
+  "files": [
+    {
+      "name": "orbit-tech-helmet-shell.blend",
+      "blob": "39b1881cd7746daed839cd121f660457f1d829b8f414effe6e56c20c3bd8ffb0",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/orbit-tech-helmet-shell.blend"
+    },
+    {
+      "name": "orbit-tech-helmet-shell.glb",
+      "blob": "042ebd8717702a3602852a108eca82956609cef08df273a87f22d155a031f90d",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/orbit-tech-helmet-shell.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "a4e307125915e3483d7df3f8b6cca2eafc73d8f24c056244b42287943b3378c7",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "3ed8e23d1ab1b763971a13d4ceef444ff08050a1d8a00aa9f5c988ddd9a4f356",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/verification.json"
+    },
+    {
+      "name": "rear-rim-interface.csv",
+      "blob": "4ad175c2673cb3e071d43052a50b2dde656101c51997ec71b052cd00f3667ac9",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/rear-rim-interface.csv"
+    },
+    {
+      "name": "preview.png",
+      "blob": "ebfe0825f066680f5b1ebb90bd7c86af4e60f281c5d1119f13ffca4b5e9f1a25",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/preview.png"
+    },
+    {
+      "name": "preview-fit.png",
+      "blob": "16db6bb9bb4be63b5582a33fc3ea19592d074ecedbcbc3e75bf86d3c017a21df",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/preview-fit.png"
+    }
+  ],
+  "tests": "1,008 / 1,100 三角面；240 × 230 × 270 mm 頭模、937 條射線與分離前框治具通過；BLEND 重開與 GLB 回讀一致。正式前框及遊戲未驗。"
+}
