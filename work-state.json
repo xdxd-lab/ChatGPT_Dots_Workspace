@@ -15027,8 +15027,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/213",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-waist-sash",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-012] 星辰城・阿澄｜阿澄法袍束腰帶 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-012] 星辰城・阿澄｜阿澄法袍束腰帶 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-213-20261213T175208027Z",
+        "claimed_at": "2026-12-13T17:52:08.027Z",
+        "expires_at": "2026-12-13T18:52:08.027Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-213/dot3-claim-issue-213-20261213T175208027Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-213-20261213T175208027Z": {
+          "claim_id": "dot3-claim-issue-213-20261213T175208027Z",
+          "claimed_at": "2026-12-13T17:52:08.027Z",
+          "expires_at": "2026-12-13T18:52:08.027Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-213/dot3-claim-issue-213-20261213T175208027Z"
+        }
+      }
     },
     "issue-214": {
       "checkpoints": [],
