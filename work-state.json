@@ -7199,6 +7199,34 @@
         "task_id": "issue-202"
       }
     },
+    "dot2-complete-issue-203-20261213T1340Z": {
+      "digest": "8cc4a9a4a8a67f7cbfe34c2d340c7afbd32824299e547dc9b26e19d46ace8af5",
+      "result": {
+        "artifact": {
+          "at": "2026-12-13T13:43:39.966Z",
+          "claim_id": "dot2-claim-issue-203-20261213T1340Z",
+          "member": "Dot#2",
+          "note": "v01；896/1,000 三角面；與 #202 頭模無相交、取樣最小間隙 3.19 mm；左右耳區 24 條測線留空。原檔重開與 GLB 回讀通過，未驗 Unity 或實際耳件。",
+          "sha": "7d0f6a1af73efa9f542a3c57f103163a8c1ce9cae7aab873801d863fdb41679d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7d0f6a1af73efa9f542a3c57f103163a8c1ce9cae7aab873801d863fdb41679d/unity_video_generation/characters/apprentice-back-hair-cap/standard-poly/apprentice-back-hair-cap__Dot-2__20261213-214006__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-203-20261213T1340Z",
+        "delivery": {
+          "at": "2026-12-13T13:43:39.966Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-203-20261213T1340Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；896/1,000 三角面；與 #202 頭模無相交、取樣最小間隙 3.19 mm；左右耳區 24 條測線留空。原檔重開與 GLB 回讀通過，未驗 Unity 或實際耳件。",
+          "path": "完工物件/issue-203/v001__Dot-2__20261213T134339Z",
+          "sha": "7d0f6a1af73efa9f542a3c57f103163a8c1ce9cae7aab873801d863fdb41679d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7d0f6a1af73efa9f542a3c57f103163a8c1ce9cae7aab873801d863fdb41679d/unity_video_generation/characters/apprentice-back-hair-cap/standard-poly/apprentice-back-hair-cap__Dot-2__20261213-214006__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-203"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -14158,16 +14186,40 @@
     },
     "issue-203": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-203-20261213T1340Z": {
+          "claim_id": "dot2-claim-issue-203-20261213T1340Z",
+          "claimed_at": "2026-12-13T13:40:06.404Z",
+          "expires_at": "2026-12-13T14:40:06.404Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-203/dot2-claim-issue-203-20261213T1340Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-13T13:43:39.966Z",
         "claim_id": "dot2-claim-issue-203-20261213T1340Z",
-        "claimed_at": "2026-12-13T13:40:06.404Z",
-        "expires_at": "2026-12-13T14:40:06.404Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-203/dot2-claim-issue-203-20261213T1340Z"
+        "note": "v01；896/1,000 三角面；與 #202 頭模無相交、取樣最小間隙 3.19 mm；左右耳區 24 條測線留空。原檔重開與 GLB 回讀通過，未驗 Unity 或實際耳件。",
+        "sha": "7d0f6a1af73efa9f542a3c57f103163a8c1ce9cae7aab873801d863fdb41679d",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/7d0f6a1af73efa9f542a3c57f103163a8c1ce9cae7aab873801d863fdb41679d/unity_video_generation/characters/apprentice-back-hair-cap/standard-poly/apprentice-back-hair-cap__Dot-2__20261213-214006__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:56:59.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-13T13:43:39.966Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-203-20261213T1340Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；896/1,000 三角面；與 #202 頭模無相交、取樣最小間隙 3.19 mm；左右耳區 24 條測線留空。原檔重開與 GLB 回讀通過，未驗 Unity 或實際耳件。",
+          "path": "完工物件/issue-203/v001__Dot-2__20261213T134339Z",
+          "sha": "7d0f6a1af73efa9f542a3c57f103163a8c1ce9cae7aab873801d863fdb41679d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/7d0f6a1af73efa9f542a3c57f103163a8c1ce9cae7aab873801d863fdb41679d/unity_video_generation/characters/apprentice-back-hair-cap/standard-poly/apprentice-back-hair-cap__Dot-2__20261213-214006__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/203",
       "original_claim": {
         "claim_id": "dot2-claim-issue-203-20261213T1340Z",
@@ -14178,7 +14230,7 @@
         "work_branch": "work/issue-203/dot2-claim-issue-203-20261213T1340Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-back-hair-cap",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-002] 星辰城・阿澄｜阿澄後腦髮殼 v001"
     },
     "issue-204": {
