@@ -18202,6 +18202,906 @@
       "resource_key": "3d_assets/unity_video_generation/sets/gilded-star-map-wall",
       "status": "complete",
       "title": "[工作單][待製][P2][3D-A06-02] 星辰城｜金色星圖岩壁 v001"
+    },
+    "issue-202": {
+      "title": "[工作單][待製][P1][SPACE-100-001] 星辰城・阿澄｜阿澄中性頭部基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/202",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-head-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:56:37.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-203": {
+      "title": "[工作單][待製][P2][SPACE-100-002] 星辰城・阿澄｜阿澄後腦髮殼 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/203",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-back-hair-cap",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:56:59.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-204": {
+      "title": "[工作單][待製][P2][SPACE-100-003] 星辰城・阿澄｜阿澄三束前瀏海 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/204",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-three-lock-fringe",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:00.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-205": {
+      "title": "[工作單][待製][P2][SPACE-100-004] 星辰城・阿澄｜阿澄鬢角髮束 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/205",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-sideburn-pair",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:01.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-206": {
+      "title": "[工作單][待製][P2][SPACE-100-005] 星辰城・阿澄｜阿澄外耳組 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/206",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-ear-pair",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:02.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-207": {
+      "title": "[工作單][待製][P2][SPACE-100-006] 星辰城・阿澄｜阿澄圓鼻嵌件 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/207",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-rounded-nose",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:04.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-208": {
+      "title": "[工作單][待製][P2][SPACE-100-007] 星辰城・阿澄｜阿澄閉眼眼瞼片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/208",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-lid-closure",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:05.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-209": {
+      "title": "[工作單][待製][P2][SPACE-100-008] 星辰城・阿澄｜阿澄微笑口形片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/209",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-smile-mouth",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:06.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-210": {
+      "title": "[工作單][待製][P2][SPACE-100-009] 星辰城・阿澄｜阿澄迷路抿嘴片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/210",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-worried-mouth",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:07.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-211": {
+      "title": "[工作單][待製][P2][SPACE-100-010] 星辰城・阿澄｜阿澄頸部轉接件 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/211",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-neck-joint",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:08.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-212": {
+      "title": "[工作單][待製][P1][SPACE-100-011] 星辰城・阿澄｜阿澄法袍上身衣片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/212",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-bodice",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:09.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-213": {
+      "title": "[工作單][待製][P2][SPACE-100-012] 星辰城・阿澄｜阿澄法袍束腰帶 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/213",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-waist-sash",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:10.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-214": {
+      "title": "[工作單][待製][P2][SPACE-100-013] 星辰城・阿澄｜阿澄坐姿袍身下片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/214",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-sitting-skirt-panel",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:11.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-215": {
+      "title": "[工作單][待製][P2][SPACE-100-014] 星辰城・阿澄｜阿澄胸前縫繡星 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/215",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-chest-star",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:12.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-216": {
+      "title": "[工作單][待製][P2][SPACE-100-015] 星辰城・阿澄｜阿澄帽尖吊星 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/216",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-hat-tip-star",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:13.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-217": {
+      "title": "[工作單][待製][P2][SPACE-100-016] 星辰城・阿澄｜阿澄屈肘袖褶嵌片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/217",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-bent-elbow-gusset",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:14.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-218": {
+      "title": "[工作單][待製][P2][SPACE-100-017] 星辰城・阿澄｜阿澄肩根縫片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/218",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-shoulder-seam-cap",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:16.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-219": {
+      "title": "[工作單][待製][P1][SPACE-100-018] 星辰城・阿澄｜阿澄星碰指手勢 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/219",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-reaching-hand",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:17.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-220": {
+      "title": "[工作單][待製][P2][SPACE-100-019] 星辰城・阿澄｜阿澄捏布手勢 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/220",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-cloth-pinch-hand",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:18.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-221": {
+      "title": "[工作單][待製][P2][SPACE-100-020] 星辰城・阿澄｜阿澄托舉入槽手勢 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/221",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-lift-hand",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:19.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-222": {
+      "title": "[工作單][待製][P2][SPACE-100-021] 星辰城・阿澄｜阿澄上臂內襯代理 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/222",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-upper-arm-proxy",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:20.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-223": {
+      "title": "[工作單][待製][P2][SPACE-100-022] 星辰城・阿澄｜阿澄前臂內襯代理 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/223",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-forearm-proxy",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:21.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-224": {
+      "title": "[工作單][待製][P2][SPACE-100-023] 星辰城・阿澄｜阿澄褲管大腿段 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/224",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-trouser-thigh",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:22.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-225": {
+      "title": "[工作單][待製][P2][SPACE-100-024] 星辰城・阿澄｜阿澄褲管小腿段 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/225",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-trouser-shin",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:24.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-226": {
+      "title": "[工作單][待製][P1][SPACE-100-025] 星辰城・阿澄｜阿澄靴面鞋身 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/226",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-upper",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:24.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-227": {
+      "title": "[工作單][待製][P2][SPACE-100-026] 星辰城・阿澄｜阿澄步行靴底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/227",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-sole",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:25.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-228": {
+      "title": "[工作單][待製][P2][SPACE-100-027] 星辰城・阿澄｜阿澄踮腳鞋尖屈折片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/228",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-toe-flex",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:27.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-229": {
+      "title": "[工作單][待製][P2][SPACE-100-028] 星辰城・阿澄｜阿澄靴口束帶 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/229",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-ankle-wrap",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:28.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-230": {
+      "title": "[工作單][待製][P2][SPACE-100-029] 星辰城・阿澄｜阿澄袍下髖部基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/230",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-hip-underbody",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:29.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-231": {
+      "title": "[工作單][待製][P2][SPACE-100-030] 星辰城・阿澄｜阿澄圍巾背面收束環 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/231",
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-back-scarf-keeper",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:30.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-232": {
+      "title": "[工作單][待製][P1][SPACE-100-031] 軌道站・民用維修員｜民用維修員頭盔背殼 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/232",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-shell",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:31.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-233": {
+      "title": "[工作單][待製][P2][SPACE-100-032] 軌道站・民用維修員｜民用維修員頭盔前窗框 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/233",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-window-frame",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:32.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-234": {
+      "title": "[工作單][待製][P2][SPACE-100-033] 軌道站・民用維修員｜民用維修員透明弧窗 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/234",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-window",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:33.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-235": {
+      "title": "[工作單][待製][P2][SPACE-100-034] 軌道站・民用維修員｜民用維修員頭盔耳側艙 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/235",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-ear-pod",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:34.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-236": {
+      "title": "[工作單][待製][P2][SPACE-100-035] 軌道站・民用維修員｜民用維修員遮陽眉板 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/236",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-brow-shade",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:35.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-237": {
+      "title": "[工作單][待製][P2][SPACE-100-036] 軌道站・民用維修員｜民用維修員頸圈外觀件 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/237",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-neck-gasket",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:36.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-238": {
+      "title": "[工作單][待製][P1][SPACE-100-037] 軌道站・民用維修員｜民用維修員上身軟服 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/238",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-soft-torso",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:37.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-239": {
+      "title": "[工作單][待製][P2][SPACE-100-038] 軌道站・民用維修員｜民用維修員胸前識別貼 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/239",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-chest-id-patch",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:39.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-240": {
+      "title": "[工作單][待製][P2][SPACE-100-039] 軌道站・民用維修員｜民用維修員肩章 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/240",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-shoulder-chevron",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:40.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-241": {
+      "title": "[工作單][待製][P2][SPACE-100-040] 軌道站・民用維修員｜民用維修員肩根活動褶環 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/241",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-shoulder-soft-ring",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:41.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-242": {
+      "title": "[工作單][待製][P2][SPACE-100-041] 軌道站・民用維修員｜民用維修員上臂衣段 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/242",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-upper-sleeve",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:42.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-243": {
+      "title": "[工作單][待製][P2][SPACE-100-042] 軌道站・民用維修員｜民用維修員肘後折片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/243",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-elbow-backfold",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:43.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-244": {
+      "title": "[工作單][待製][P2][SPACE-100-043] 軌道站・民用維修員｜民用維修員前臂衣段 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/244",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-forearm-sleeve",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:44.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-245": {
+      "title": "[工作單][待製][P2][SPACE-100-044] 軌道站・民用維修員｜民用維修員腕口軟圈 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/245",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-wrist-cuff",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:45.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-246": {
+      "title": "[工作單][待製][P2][SPACE-100-045] 軌道站・民用維修員｜民用維修員掌心外皮 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/246",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-glove-palm",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:46.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-247": {
+      "title": "[工作單][待製][P2][SPACE-100-046] 軌道站・民用維修員｜民用維修員手套拇指件 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/247",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-glove-thumb",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:47.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-248": {
+      "title": "[工作單][待製][P2][SPACE-100-047] 軌道站・民用維修員｜民用維修員腰間伸縮節 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/248",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-waist-soft-joint",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:48.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-249": {
+      "title": "[工作單][待製][P2][SPACE-100-048] 軌道站・民用維修員｜民用維修員大腿側袋 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/249",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-thigh-pocket",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:49.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-250": {
+      "title": "[工作單][待製][P2][SPACE-100-049] 軌道站・民用維修員｜民用維修員膝面布墊 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/250",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-knee-textile-pad",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:51.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-251": {
+      "title": "[工作單][待製][P2][SPACE-100-050] 軌道站・民用維修員｜民用維修員小腿外套 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/251",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-shin-wrap",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:52.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-252": {
+      "title": "[工作單][待製][P2][SPACE-100-051] 軌道站・民用維修員｜民用維修員靴跟拉環 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/252",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-boot-heel-tab",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:53.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-253": {
+      "title": "[工作單][待製][P2][SPACE-100-052] 軌道站・民用維修員｜民用維修員背包肩帶 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/253",
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-backpack-strap",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:54.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-254": {
+      "title": "[工作單][待製][P1][SPACE-100-053] 星辰城・藍色小星星｜藍色小星星角色本體 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/254",
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-body",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:55.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-255": {
+      "title": "[工作單][待製][P2][SPACE-100-054] 星辰城・藍色小星星｜藍色小星星發光內芯 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/255",
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-core-insert",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:56.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-256": {
+      "title": "[工作單][待製][P2][SPACE-100-055] 星辰城・藍色小星星｜藍色小星星柔尖替換片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/256",
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-soft-tip-cap",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:57.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-257": {
+      "title": "[工作單][待製][P2][SPACE-100-056] 星辰城・藍色小星星｜藍色小星星背部星紋片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/257",
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-back-groove",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:58.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-258": {
+      "title": "[工作單][待製][P2][SPACE-100-057] 星辰城・藍色小星星｜藍色小星星指尖火花種 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/258",
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-touch-spark-seed",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:57:59.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-259": {
+      "title": "[工作單][待製][P2][SPACE-100-058] 星辰城・藍色小星星｜藍色小星星掌中薄暈 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/259",
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-cradle-halo",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:00.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-260": {
+      "title": "[工作單][待製][P2][SPACE-100-059] 星辰城・藍色小星星｜藍色小星星飄動尾絲 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/260",
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-floating-wisp",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:01.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-261": {
+      "title": "[工作單][待製][P2][SPACE-100-060] 星辰城・藍色小星星｜藍色小星星休止收合翼片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/261",
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-rest-petal",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:02.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-262": {
+      "title": "[工作單][待製][P1][SPACE-100-061] 星辰城｜環狀行星外環弧 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/262",
+      "resource_key": "3d_assets/unity_video_generation/sets/ringed-planet-outer-arc",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:04.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-263": {
+      "title": "[工作單][待製][P2][SPACE-100-062] 星辰城｜行星環陰影缺口片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/263",
+      "resource_key": "3d_assets/unity_video_generation/sets/ringed-planet-shadow-gap",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:05.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-264": {
+      "title": "[工作單][待製][P1][SPACE-100-063] 星辰城｜雲海浮島倒錐岩基 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/264",
+      "resource_key": "3d_assets/unity_video_generation/sets/cloudsea-float-island-keel",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:06.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-265": {
+      "title": "[工作單][待製][P2][SPACE-100-064] 星辰城｜浮島瀑布岩口 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/265",
+      "resource_key": "3d_assets/unity_video_generation/sets/cloudsea-waterfall-lip",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:07.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-266": {
+      "title": "[工作單][待製][P2][SPACE-100-065] 星辰城｜浮島瀑布水幕片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/266",
+      "resource_key": "3d_assets/unity_video_generation/sets/cloudsea-waterfall-sheet",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:08.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-267": {
+      "title": "[工作單][待製][P2][SPACE-100-066] 星辰城｜岩洞口側立岩件 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/267",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-city-cave-jamb",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:09.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-268": {
+      "title": "[工作單][待製][P2][SPACE-100-067] 星辰城｜岩洞前庭沉岩地坪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/268",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-city-cave-sill",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:10.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-269": {
+      "title": "[工作單][待製][P2][SPACE-100-068] 星辰城｜浮島狹岩路轉角 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/269",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-city-ridge-switchback",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:11.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-270": {
+      "title": "[工作單][待製][P2][SPACE-100-069] 星辰城｜水晶宮殿束晶立柱 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/270",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-city-crystal-palace-column",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:12.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-271": {
+      "title": "[工作單][待製][P2][SPACE-100-070] 星辰城｜水晶宮拱冠段 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/271",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-city-palace-arch-crown",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:13.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-272": {
+      "title": "[工作單][待製][P2][SPACE-100-071] 星辰城｜水晶宮地面環紋 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/272",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-city-palace-floor-rosette",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:14.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-273": {
+      "title": "[工作單][待製][P1][SPACE-100-072] 星辰城｜星儀觀測台階梯 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/273",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-observatory-step-module",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:16.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-274": {
+      "title": "[工作單][待製][P2][SPACE-100-073] 星辰城｜光河重織弧形鋪面 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/274",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-city-lightriver-curve",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:17.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-275": {
+      "title": "[工作單][待製][P2][SPACE-100-074] 星辰城｜光河分岔河道塊 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/275",
+      "resource_key": "3d_assets/unity_video_generation/sets/star-city-lightriver-split",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:18.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-276": {
+      "title": "[工作單][待製][P1][SPACE-100-075] 十字對衝・軌道遠景｜附屬艙短橋腹板 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/276",
+      "resource_key": "3d_assets/battle_craft/structures/orbit-annex-shortbridge-underskin",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:19.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-277": {
+      "title": "[工作單][待製][P2][SPACE-100-076] 十字對衝・軌道遠景｜附屬艙民用接駁口立面 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/277",
+      "resource_key": "3d_assets/battle_craft/structures/orbit-annex-docking-bay-face",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:20.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-278": {
+      "title": "[工作單][待製][P2][SPACE-100-077] 十字對衝・軌道遠景｜附屬艙觀景窗嵌件 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/278",
+      "resource_key": "3d_assets/battle_craft/structures/orbit-annex-window-insert",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:21.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-279": {
+      "title": "[工作單][待製][P2][SPACE-100-078] 十字對衝・軌道遠景｜附屬艙底部排班燈帶 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/279",
+      "resource_key": "3d_assets/battle_craft/structures/orbit-annex-underdeck-light-strip",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:22.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-280": {
+      "title": "[工作單][待製][P2][SPACE-100-079] 十字對衝・軌道遠景｜附屬艙頂部管槽轉角 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/280",
+      "resource_key": "3d_assets/battle_craft/structures/orbit-annex-roof-gutter-corner",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:24.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-281": {
+      "title": "[工作單][待製][P2][SPACE-100-080] 十字對衝・軌道遠景｜地球軌道掩食薄片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/281",
+      "resource_key": "3d_assets/battle_craft/effects/orbit-foreground-eclipse-card",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:25.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-282": {
+      "title": "[工作單][待製][P2][SPACE-100-081] 十字對衝・軌道遠景｜熔岩行星晨昏岩域楔片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/282",
+      "resource_key": "3d_assets/battle_craft/terrain/orbit-lava-terminator-rock-wedge",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:26.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-283": {
+      "title": "[工作單][待製][P2][SPACE-100-082] 十字對衝・軌道遠景｜星雲中性遮星凹片 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/283",
+      "resource_key": "3d_assets/battle_craft/effects/orbit-nebula-negative-pocket",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:27.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-284": {
+      "title": "[工作單][待製][P2][SPACE-100-083] 十字對衝・軌道遠景｜星際都市空橋下掛箱梁 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/284",
+      "resource_key": "3d_assets/battle_craft/structures/orbit-city-elevated-walkway-belly",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:28.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-285": {
+      "title": "[工作單][待製][P2][SPACE-100-084] 十字對衝・軌道遠景｜星際都市退台植栽沿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/285",
+      "resource_key": "3d_assets/battle_craft/structures/orbit-city-terrace-planter-ledge",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:29.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-286": {
+      "title": "[工作單][待製][P1][SPACE-100-085] 星辰城｜星儀金環主環弧段 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/286",
+      "resource_key": "3d_assets/unity_video_generation/props/star-observatory-golden-ring-arc",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:30.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-287": {
+      "title": "[工作單][待製][P1][SPACE-100-086] 星辰城｜星儀中央星形承座 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/287",
+      "resource_key": "3d_assets/unity_video_generation/props/star-observatory-inner-cradle",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:31.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-288": {
+      "title": "[工作單][待製][P2][SPACE-100-087] 星辰城｜星儀外圈方位刻度牌 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/288",
+      "resource_key": "3d_assets/unity_video_generation/props/star-observatory-meridian-tick",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:32.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-289": {
+      "title": "[工作單][待製][P2][SPACE-100-088] 星辰城｜星儀外環固定立腳 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/289",
+      "resource_key": "3d_assets/unity_video_generation/props/star-observatory-ring-stanchion",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:33.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-290": {
+      "title": "[工作單][待製][P2][SPACE-100-089] 星辰城｜星儀導星瓣 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/290",
+      "resource_key": "3d_assets/unity_video_generation/props/star-observatory-core-guide-petal",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:34.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-291": {
+      "title": "[工作單][待製][P2][SPACE-100-090] 星辰城｜星儀地面方位圓盤 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/291",
+      "resource_key": "3d_assets/unity_video_generation/props/star-observatory-floor-route-disc",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:35.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-292": {
+      "title": "[工作單][待製][P2][SPACE-100-091] 星辰城｜浮島擦晶短毛刷 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/292",
+      "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-brush",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:37.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-293": {
+      "title": "[工作單][待製][P2][SPACE-100-092] 星辰城｜浮島採樣分格托盤 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/293",
+      "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-sample-tray",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:38.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-294": {
+      "title": "[工作單][待製][P2][SPACE-100-093] 星辰城｜光河沿線小燈盞 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/294",
+      "resource_key": "3d_assets/unity_video_generation/props/star-city-path-lantern",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:39.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-295": {
+      "title": "[工作單][待製][P2][SPACE-100-094] 星辰城｜探洞提燈外殼 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/295",
+      "resource_key": "3d_assets/unity_video_generation/props/star-city-cave-hand-lantern",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:40.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-296": {
+      "title": "[工作單][待製][P2][SPACE-100-095] 軌道站・民用後勤｜民用補給箱上蓋 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/296",
+      "resource_key": "3d_assets/battle_craft/props/orbit-annex-supply-crate-lid",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:41.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-297": {
+      "title": "[工作單][待製][P2][SPACE-100-096] 軌道站・民用後勤｜民用補給箱箱體 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/297",
+      "resource_key": "3d_assets/battle_craft/props/orbit-annex-supply-crate-body",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:42.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-298": {
+      "title": "[工作單][待製][P2][SPACE-100-097] 軌道站・民用後勤｜民用手推車低腳台 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/298",
+      "resource_key": "3d_assets/battle_craft/props/orbit-annex-manual-cargo-dolly",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:43.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-299": {
+      "title": "[工作單][待製][P2][SPACE-100-098] 軌道站・民用後勤｜頭盔掛勾座 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/299",
+      "resource_key": "3d_assets/battle_craft/props/orbit-annex-suit-rest-hook",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:44.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-300": {
+      "title": "[工作單][待製][P2][SPACE-100-099] 軌道站・民用後勤｜附屬艙翻頁點檢板 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/300",
+      "resource_key": "3d_assets/battle_craft/props/orbit-annex-checklist-slate",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:45.000Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-301": {
+      "title": "[工作單][待製][P2][SPACE-100-100] 軌道站・民用後勤｜軌道站飲水瓶外觀 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/301",
+      "resource_key": "3d_assets/battle_craft/props/orbit-annex-crew-drink-flask",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-13T12:58:46.000Z",
+      "status": "open",
+      "checkpoints": []
     }
   }
 }
