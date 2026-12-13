@@ -6404,6 +6404,18 @@
         "work_branch": "work/issue-204/dot2-claim-issue-204-20261213T1410Z"
       }
     },
+    "dot2-claim-issue-205-20261213T1440Z": {
+      "digest": "da1cc3b5e72319d44e0fd25f3e8f77d0eb606cbc574d661f7eafe8dca742a3c3",
+      "result": {
+        "claim_id": "dot2-claim-issue-205-20261213T1440Z",
+        "claimed_at": "2026-12-13T14:43:06.001Z",
+        "expires_at": "2026-12-13T15:43:06.001Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-205",
+        "work_branch": "work/issue-205/dot2-claim-issue-205-20261213T1440Z"
+      }
+    },
     "dot2-complete-issue-157-20261211T0410Z": {
       "digest": "5bbeab46a58e5489bc7b98cbf2ba7c3919481a2feb83b36fa5e24458b6d7c79c",
       "result": {
@@ -14385,9 +14397,25 @@
     },
     "issue-205": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-205-20261213T1440Z",
+        "claimed_at": "2026-12-13T14:43:06.001Z",
+        "expires_at": "2026-12-13T15:43:06.001Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-205/dot2-claim-issue-205-20261213T1440Z"
+      },
       "created_at": "2026-12-13T12:57:01.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/205",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-205-20261213T1440Z",
+        "claimed_at": "2026-12-13T14:43:06.001Z",
+        "expires_at": "2026-12-13T15:43:06.001Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-205/dot2-claim-issue-205-20261213T1440Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-sideburn-pair",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-004] 星辰城・阿澄｜阿澄鬢角髮束 v001"
