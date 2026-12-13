@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T17:54:07.054Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-213-20261213T175208027Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "640 / 750 三角面。後搭接為一體網格；#212 實際 GLB 中性靜態試配，216 點最小抽樣間隙 4.081 mm，無三角面交疊。BLEND／GLB 回讀通過；未驗 Unity、A07 或下袍。",
+  "path": "完工物件/issue-213/v001__Dot-3__20261213T175407Z",
+  "sha": "d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747/unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01/metadata.md",
+  "version": "v001",
+  "issue": 213,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01",
+  "files": [
+    {
+      "name": "apprentice-waist-sash.blend",
+      "blob": "6731b6a2da43d63aab361b72a0f24719d002d90b3fecf95c24a76ccded6bdb97",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747/unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01/apprentice-waist-sash.blend"
+    },
+    {
+      "name": "apprentice-waist-sash.glb",
+      "blob": "7061833a8bf5d411ae7b39bb2486d6997f80c1d2a90bbe7291f9b7a59fa1923a",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747/unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01/apprentice-waist-sash.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "2d7ad934d97752e0a4fcf8a80d42ea0b4201f2f3e80693195aaffbee8ad98370",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747/unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "835122a6b62d33f1dfd045ece42d555a551d314916de2222578b8bbf60a84837",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747/unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01/verification.json"
+    },
+    {
+      "name": "preview.png",
+      "blob": "a985f0297f0cd3759584c759b233e6984ac9e4088ec57596bba549dc345a3e70",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747/unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01/preview.png"
+    },
+    {
+      "name": "preview-back.png",
+      "blob": "95305165a750c68136a506fd4b3716022c175eb71eb72bed8d521b7751a56e2c",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747/unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01/preview-back.png"
+    },
+    {
+      "name": "preview-bodice-fit.png",
+      "blob": "f06c4745528a8d66a53f571290d44a09e96687d06246fc38b8b1e75baee95d0e",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d4baf73d6bbac4acef0d5008eb4ebb0e6687ff41442c817e436c84e422c6c747/unity_video_generation/characters/apprentice-waist-sash/standard-poly/apprentice-waist-sash__Dot-3__20261214-015349__v01/preview-bodice-fit.png"
+    }
+  ],
+  "tests": "640 / 750 三角面。後搭接為一體網格；#212 實際 GLB 中性靜態試配，216 點最小抽樣間隙 4.081 mm，無三角面交疊。BLEND／GLB 回讀通過；未驗 Unity、A07 或下袍。"
+}
