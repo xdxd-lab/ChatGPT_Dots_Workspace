@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T18:53:04.230Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-215-20261213T185033225Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "400 / 500 三角面；96px 五芒辨識及 334 點曲面間隙檢查通過，治具無穿插。BLEND／GLB 回讀一致；未驗正式衣身或 Unity。",
+  "path": "完工物件/issue-215/v001__Dot-3__20261213T185304Z",
+  "sha": "d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/metadata.md",
+  "version": "v001",
+  "issue": 215,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01",
+  "files": [
+    {
+      "name": "apprentice-robe-chest-star.blend",
+      "blob": "54ddb40e122a3bc2517781927b94f1c72c777e0761c3a1bf60955bbfcc843c01",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/apprentice-robe-chest-star.blend"
+    },
+    {
+      "name": "apprentice-robe-chest-star.glb",
+      "blob": "28c89fde536391d4e4b843ff68917d57a83208617940c3bd3f7bdb809b8f2940",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/apprentice-robe-chest-star.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "fab8d34af606b00dcf950ba5deae9d3cc50203971d2f2fc98b4956b8fb12ac11",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "5ddf4d1c74a8d53bd21aecae6b712e882fd03cdaea94d738bf958b47017446a1",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/verification.json"
+    },
+    {
+      "name": "thumbnail-96.png",
+      "blob": "fe7d99bbbdf0c4b1a45f65a2abf1a57a67d9540b84f8f86e5538af5f321bead5",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/thumbnail-96.png"
+    },
+    {
+      "name": "preview.png",
+      "blob": "2f296026d88d9cb4bdb38c51c80d8558890a5f315860dd209076f27e04154314",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/preview.png"
+    },
+    {
+      "name": "preview-chest-fit.png",
+      "blob": "f68e559d84a694a210042b75eea2c690720685955ea2ab9ca5551d6ccf02b743",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/preview-chest-fit.png"
+    }
+  ],
+  "tests": "400 / 500 三角面；96px 五芒辨識及 334 點曲面間隙檢查通過，治具無穿插。BLEND／GLB 回讀一致；未驗正式衣身或 Unity。"
+}

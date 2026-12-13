@@ -15125,7 +15125,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/215",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-chest-star",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-014] 星辰城・阿澄｜阿澄胸前縫繡星 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-215-20261213T185033225Z",
@@ -15144,6 +15144,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-215/dot3-claim-issue-215-20261213T185033225Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T18:53:04.230Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-215-20261213T185033225Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "400 / 500 三角面；96px 五芒辨識及 334 點曲面間隙檢查通過，治具無穿插。BLEND／GLB 回讀一致；未驗正式衣身或 Unity。",
+          "path": "完工物件/issue-215/v001__Dot-3__20261213T185304Z",
+          "sha": "d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T18:53:04.230Z",
+        "claim_id": "dot3-claim-issue-215-20261213T185033225Z",
+        "member": "Dot#3",
+        "note": "400 / 500 三角面；96px 五芒辨識及 334 點曲面間隙檢查通過，治具無穿插。BLEND／GLB 回讀一致；未驗正式衣身或 Unity。",
+        "sha": "d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d89263afe22c7363ec83858be9f7747de2c491dcf2a6e5ec8e0eb9c4ffb7a4d4/unity_video_generation/characters/apprentice-robe-chest-star/standard-poly/apprentice-robe-chest-star__Dot-3__20261214-025248__v01/metadata.md"
       }
     },
     "issue-216": {
