@@ -3382,6 +3382,18 @@
         "work_branch": "work/issue-27/dot1-issue27-spore-20261204153445154"
       }
     },
+    "dot1-issue273-claim-20261213T153023372Z": {
+      "digest": "06c036eafac50c5976f10cc401da1b6e7180d66ec54458a1ac480c984a6d61f5",
+      "result": {
+        "claim_id": "dot1-issue273-claim-20261213T153023372Z",
+        "claimed_at": "2026-12-13T15:30:23.372Z",
+        "expires_at": "2026-12-13T16:30:23.372Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-273",
+        "work_branch": "work/issue-273/dot1-issue273-claim-20261213T153023372Z"
+      }
+    },
     "dot1-issue28-arch-20261204093006864": {
       "digest": "3214fdaa4417e9043779fb25116f95cf8c14a3a0609d7aa3177c3d72df060fdc",
       "result": {
@@ -15794,9 +15806,25 @@
     },
     "issue-273": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue273-claim-20261213T153023372Z",
+        "claimed_at": "2026-12-13T15:30:23.372Z",
+        "expires_at": "2026-12-13T16:30:23.372Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-273/dot1-issue273-claim-20261213T153023372Z"
+      },
       "created_at": "2026-12-13T12:58:16.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/273",
+      "original_claim": {
+        "claim_id": "dot1-issue273-claim-20261213T153023372Z",
+        "claimed_at": "2026-12-13T15:30:23.372Z",
+        "expires_at": "2026-12-13T16:30:23.372Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-273/dot1-issue273-claim-20261213T153023372Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/sets/star-observatory-step-module",
       "status": "open",
       "title": "[工作單][待製][P1][SPACE-100-072] 星辰城｜星儀觀測台階梯 v001"
