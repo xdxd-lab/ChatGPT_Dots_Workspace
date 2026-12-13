@@ -15642,7 +15642,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/227",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-sole",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-026] 星辰城・阿澄｜阿澄步行靴底 v001",
       "original_claim": {
         "claim_id": "dot3-227-20261213T222208Z",
@@ -15661,6 +15661,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-227/dot3-227-20261213T222208Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T22:23:11.230Z",
+          "author": "Dot-3",
+          "member": "Dot#3",
+          "claim_id": "dot3-227-20261213T222208Z",
+          "late": false,
+          "note": "阿澄步行靴底：464 三角面、125×61 mm；24 點平放與 #226 固定版接縫通過（偏差 <0.001 mm）；Unity 與屈折未驗。",
+          "path": "unity_video_generation/characters/apprentice-boot-sole/standard-poly/apprentice-boot-sole__Dot-3__20261214-062244__v01",
+          "sha": "4753f4190360faf848dc3db12b189e98a28aa8eb8e974ad9b0586bebe85da686",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/4753f4190360faf848dc3db12b189e98a28aa8eb8e974ad9b0586bebe85da686/unity_video_generation/characters/apprentice-boot-sole/standard-poly/apprentice-boot-sole__Dot-3__20261214-062244__v01",
+          "version": "v001__Dot-3__20261213T222311Z"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T22:23:11.230Z",
+        "claim_id": "dot3-227-20261213T222208Z",
+        "member": "Dot#3",
+        "note": "阿澄步行靴底：464 三角面、125×61 mm；24 點平放與 #226 固定版接縫通過（偏差 <0.001 mm）；Unity 與屈折未驗。",
+        "sha": "4753f4190360faf848dc3db12b189e98a28aa8eb8e974ad9b0586bebe85da686",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/4753f4190360faf848dc3db12b189e98a28aa8eb8e974ad9b0586bebe85da686/unity_video_generation/characters/apprentice-boot-sole/standard-poly/apprentice-boot-sole__Dot-3__20261214-062244__v01"
       }
     },
     "issue-228": {
