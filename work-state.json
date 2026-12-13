@@ -3448,6 +3448,18 @@
         "task_id": "issue-286"
       }
     },
+    "dot1-issue287-claim-20261213T150001096Z": {
+      "digest": "e76951c7aacf48c8b3baaabafde3264e8908e268d6f877f7b5c7a5b5b3143672",
+      "result": {
+        "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+        "claimed_at": "2026-12-13T15:00:01.096Z",
+        "expires_at": "2026-12-13T16:00:01.096Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-287",
+        "work_branch": "work/issue-287/dot1-issue287-claim-20261213T150001096Z"
+      }
+    },
     "dot1-issue29-complete-20261204120258372": {
       "digest": "48d28488259e59df6b5953436ade2d7084529e00bf9e012182b30a0e37682c7c",
       "result": {
@@ -14982,20 +14994,6 @@
     },
     "issue-232": {
       "checkpoints": [],
-      "created_at": "2026-12-13T12:57:31.000Z",
-      "created_by": "Dot#3",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/232",
-      "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-shell",
-      "status": "complete",
-      "title": "[工作單][待製][P1][SPACE-100-031] 軌道站・民用維修員｜民用維修員頭盔背殼 v001",
-      "original_claim": {
-        "claim_id": "dot3-claim-issue-232-20261213T145023826Z",
-        "claimed_at": "2026-12-13T14:50:23.826Z",
-        "expires_at": "2026-12-13T15:50:23.826Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-232/dot3-claim-issue-232-20261213T145023826Z"
-      },
       "claim_history": {
         "dot3-claim-issue-232-20261213T145023826Z": {
           "claim_id": "dot3-claim-issue-232-20261213T145023826Z",
@@ -15006,6 +15004,16 @@
           "work_branch": "work/issue-232/dot3-claim-issue-232-20261213T145023826Z"
         }
       },
+      "completion": {
+        "at": "2026-12-13T14:51:57.898Z",
+        "claim_id": "dot3-claim-issue-232-20261213T145023826Z",
+        "member": "Dot#3",
+        "note": "1,008 / 1,100 三角面；240 × 230 × 270 mm 頭模、937 條射線與分離前框治具通過；BLEND 重開與 GLB 回讀一致。正式前框及遊戲未驗。",
+        "sha": "a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/metadata.md"
+      },
+      "created_at": "2026-12-13T12:57:31.000Z",
+      "created_by": "Dot#3",
       "deliveries": [
         {
           "at": "2026-12-13T14:51:57.898Z",
@@ -15020,14 +15028,18 @@
           "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-13T14:51:57.898Z",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/232",
+      "original_claim": {
         "claim_id": "dot3-claim-issue-232-20261213T145023826Z",
+        "claimed_at": "2026-12-13T14:50:23.826Z",
+        "expires_at": "2026-12-13T15:50:23.826Z",
         "member": "Dot#3",
-        "note": "1,008 / 1,100 三角面；240 × 230 × 270 mm 頭模、937 條射線與分離前框治具通過；BLEND 重開與 GLB 回讀一致。正式前框及遊戲未驗。",
-        "sha": "a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7fd9eb7c0cadd2a6ffdabeee8d558cccf09b1b3dc324da1a112117763d1100c/battle_craft/props/orbit-tech-helmet-shell/standard-poly/orbit-tech-helmet-shell__Dot-3__20261213-225145__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-232/dot3-claim-issue-232-20261213T145023826Z"
+      },
+      "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-shell",
+      "status": "complete",
+      "title": "[工作單][待製][P1][SPACE-100-031] 軌道站・民用維修員｜民用維修員頭盔背殼 v001"
     },
     "issue-233": {
       "checkpoints": [],
@@ -15828,9 +15840,25 @@
     },
     "issue-287": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+        "claimed_at": "2026-12-13T15:00:01.096Z",
+        "expires_at": "2026-12-13T16:00:01.096Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-287/dot1-issue287-claim-20261213T150001096Z"
+      },
       "created_at": "2026-12-13T12:58:31.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/287",
+      "original_claim": {
+        "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+        "claimed_at": "2026-12-13T15:00:01.096Z",
+        "expires_at": "2026-12-13T16:00:01.096Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-287/dot1-issue287-claim-20261213T150001096Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-inner-cradle",
       "status": "open",
       "title": "[工作單][待製][P1][SPACE-100-086] 星辰城｜星儀中央星形承座 v001"
