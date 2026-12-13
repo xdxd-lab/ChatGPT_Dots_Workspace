@@ -6338,6 +6338,18 @@
         "work_branch": "work/issue-203/dot2-claim-issue-203-20261213T1340Z"
       }
     },
+    "dot2-claim-issue-204-20261213T1410Z": {
+      "digest": "37d0891f3b8cbce5c12a9d2aee97481cade98a17bbfae8dd6235a99a086d4e88",
+      "result": {
+        "claim_id": "dot2-claim-issue-204-20261213T1410Z",
+        "claimed_at": "2026-12-13T14:12:25.716Z",
+        "expires_at": "2026-12-13T15:12:25.716Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-204",
+        "work_branch": "work/issue-204/dot2-claim-issue-204-20261213T1410Z"
+      }
+    },
     "dot2-complete-issue-157-20261211T0410Z": {
       "digest": "5bbeab46a58e5489bc7b98cbf2ba7c3919481a2feb83b36fa5e24458b6d7c79c",
       "result": {
@@ -14242,9 +14254,25 @@
     },
     "issue-204": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-204-20261213T1410Z",
+        "claimed_at": "2026-12-13T14:12:25.716Z",
+        "expires_at": "2026-12-13T15:12:25.716Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-204/dot2-claim-issue-204-20261213T1410Z"
+      },
       "created_at": "2026-12-13T12:57:00.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/204",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-204-20261213T1410Z",
+        "claimed_at": "2026-12-13T14:12:25.716Z",
+        "expires_at": "2026-12-13T15:12:25.716Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-204/dot2-claim-issue-204-20261213T1410Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-three-lock-fringe",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-003] 星辰城・阿澄｜阿澄三束前瀏海 v001"
