@@ -15076,8 +15076,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/214",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-sitting-skirt-panel",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-013] 星辰城・阿澄｜阿澄坐姿袍身下片 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-013] 星辰城・阿澄｜阿澄坐姿袍身下片 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-214-20261213T182110297Z",
+        "claimed_at": "2026-12-13T18:21:10.297Z",
+        "expires_at": "2026-12-13T19:21:10.297Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-214/dot3-claim-issue-214-20261213T182110297Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-214-20261213T182110297Z": {
+          "claim_id": "dot3-claim-issue-214-20261213T182110297Z",
+          "claimed_at": "2026-12-13T18:21:10.297Z",
+          "expires_at": "2026-12-13T19:21:10.297Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-214/dot3-claim-issue-214-20261213T182110297Z"
+        }
+      }
     },
     "issue-215": {
       "checkpoints": [],
