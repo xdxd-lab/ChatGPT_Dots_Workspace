@@ -15630,8 +15630,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/254",
       "resource_key": "3d_assets/unity_video_generation/characters/blue-star-body",
-      "status": "open",
-      "title": "[工作單][待製][P1][SPACE-100-053] 星辰城・藍色小星星｜藍色小星星角色本體 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P1][SPACE-100-053] 星辰城・藍色小星星｜藍色小星星角色本體 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
+        "claimed_at": "2026-12-13T15:50:10.462Z",
+        "expires_at": "2026-12-13T16:50:10.462Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-254/dot3-claim-issue-254-20261213T155010462Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-254-20261213T155010462Z": {
+          "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
+          "claimed_at": "2026-12-13T15:50:10.462Z",
+          "expires_at": "2026-12-13T16:50:10.462Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-254/dot3-claim-issue-254-20261213T155010462Z"
+        }
+      }
     },
     "issue-255": {
       "checkpoints": [],
