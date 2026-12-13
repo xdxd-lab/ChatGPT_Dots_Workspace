@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T17:23:13.450Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-276-20261213T172116668Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "656 / 750 三角面；2 × 0.5 m、十二點端面拼接和 25 點 Z=0 安裝面通過。BLEND／GLB 驗證完成；未改通行面或驗遊戲。",
+  "path": "完工物件/issue-276/v001__Dot-3__20261213T172313Z",
+  "sha": "24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/metadata.md",
+  "version": "v001",
+  "issue": 276,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01",
+  "files": [
+    {
+      "name": "orbit-annex-shortbridge-underskin.blend",
+      "blob": "4887f79dca7d5deb4ff14c0214482de35658a279dec354b5996fab201ca3a9e1",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/orbit-annex-shortbridge-underskin.blend"
+    },
+    {
+      "name": "orbit-annex-shortbridge-underskin.glb",
+      "blob": "c84ac7e4a833b2433b3318660cdf17830b489dd1964a6fcca84f3c9739d82b4b",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/orbit-annex-shortbridge-underskin.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "54ebd5065626e7ee2731bedd94baeb7f313ddf92670f7396299727e7a355d902",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "b81d0356073c876a238d432dde29b6970d0e2d7fe0c9a32790bf53df9fe1608f",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/verification.json"
+    },
+    {
+      "name": "end-interface.csv",
+      "blob": "543483a14db335910f58d70bf28c9499580f30ad6bbaac999e26ffdbd8470c89",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/end-interface.csv"
+    },
+    {
+      "name": "preview.png",
+      "blob": "c500a5d875d905a2322b8f5199774b844be6426ee16044a7b66eeb48a90c430e",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/preview.png"
+    },
+    {
+      "name": "preview-repeat.png",
+      "blob": "9c223a141c0b426f3015cd8e865eb6e55d3f8d7e5f9a564603eb0aa5493da63f",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/preview-repeat.png"
+    }
+  ],
+  "tests": "656 / 750 三角面；2 × 0.5 m、十二點端面拼接和 25 點 Z=0 安裝面通過。BLEND／GLB 驗證完成；未改通行面或驗遊戲。"
+}

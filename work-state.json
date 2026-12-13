@@ -16234,7 +16234,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/276",
       "resource_key": "3d_assets/battle_craft/structures/orbit-annex-shortbridge-underskin",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-075] 十字對衝・軌道遠景｜附屬艙短橋腹板 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-276-20261213T172116668Z",
@@ -16253,6 +16253,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-276/dot3-claim-issue-276-20261213T172116668Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T17:23:13.450Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-276-20261213T172116668Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "656 / 750 三角面；2 × 0.5 m、十二點端面拼接和 25 點 Z=0 安裝面通過。BLEND／GLB 驗證完成；未改通行面或驗遊戲。",
+          "path": "完工物件/issue-276/v001__Dot-3__20261213T172313Z",
+          "sha": "24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T17:23:13.450Z",
+        "claim_id": "dot3-claim-issue-276-20261213T172116668Z",
+        "member": "Dot#3",
+        "note": "656 / 750 三角面；2 × 0.5 m、十二點端面拼接和 25 點 Z=0 安裝面通過。BLEND／GLB 驗證完成；未改通行面或驗遊戲。",
+        "sha": "24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/24c4a8a0e134203aec397c2fb39b101c02675083985df71034cb62ba1cfff3e9/battle_craft/structures/orbit-annex-shortbridge-underskin/standard-poly/orbit-annex-shortbridge-underskin__Dot-3__20261214-012258__v01/metadata.md"
       }
     },
     "issue-277": {
