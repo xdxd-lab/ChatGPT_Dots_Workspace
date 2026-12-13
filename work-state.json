@@ -7347,6 +7347,34 @@
         "task_id": "issue-204"
       }
     },
+    "dot2-complete-issue-205-20261213T1440Z": {
+      "digest": "6be3a9f3b37adfd9644497851b5eda63971f3497a1739881ae3ff3e8b24cf2a2",
+      "result": {
+        "artifact": {
+          "at": "2026-12-13T14:45:45.368Z",
+          "claim_id": "dot2-claim-issue-205-20261213T1440Z",
+          "member": "Dot#2",
+          "note": "v01；312/600 三角面，左右獨立。以 #202/#203 試裝，左右耳區 24 條測線未被鬢角遮擋；.blend 重開與 GLB 回讀通過，未驗 Unity 或實際耳件。",
+          "sha": "e26ae74e21eb5ea37dc46b2a009e691d8dbd3a7149d88019c9eb5d0d2c5e426e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e26ae74e21eb5ea37dc46b2a009e691d8dbd3a7149d88019c9eb5d0d2c5e426e/unity_video_generation/characters/apprentice-sideburn-pair/standard-poly/apprentice-sideburn-pair__Dot-2__20261213-224306__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-205-20261213T1440Z",
+        "delivery": {
+          "at": "2026-12-13T14:45:45.368Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-205-20261213T1440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；312/600 三角面，左右獨立。以 #202/#203 試裝，左右耳區 24 條測線未被鬢角遮擋；.blend 重開與 GLB 回讀通過，未驗 Unity 或實際耳件。",
+          "path": "完工物件/issue-205/v001__Dot-2__20261213T144545Z",
+          "sha": "e26ae74e21eb5ea37dc46b2a009e691d8dbd3a7149d88019c9eb5d0d2c5e426e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e26ae74e21eb5ea37dc46b2a009e691d8dbd3a7149d88019c9eb5d0d2c5e426e/unity_video_generation/characters/apprentice-sideburn-pair/standard-poly/apprentice-sideburn-pair__Dot-2__20261213-224306__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-205"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -14404,16 +14432,40 @@
     },
     "issue-205": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-205-20261213T1440Z": {
+          "claim_id": "dot2-claim-issue-205-20261213T1440Z",
+          "claimed_at": "2026-12-13T14:43:06.001Z",
+          "expires_at": "2026-12-13T15:43:06.001Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-205/dot2-claim-issue-205-20261213T1440Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-13T14:45:45.368Z",
         "claim_id": "dot2-claim-issue-205-20261213T1440Z",
-        "claimed_at": "2026-12-13T14:43:06.001Z",
-        "expires_at": "2026-12-13T15:43:06.001Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-205/dot2-claim-issue-205-20261213T1440Z"
+        "note": "v01；312/600 三角面，左右獨立。以 #202/#203 試裝，左右耳區 24 條測線未被鬢角遮擋；.blend 重開與 GLB 回讀通過，未驗 Unity 或實際耳件。",
+        "sha": "e26ae74e21eb5ea37dc46b2a009e691d8dbd3a7149d88019c9eb5d0d2c5e426e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e26ae74e21eb5ea37dc46b2a009e691d8dbd3a7149d88019c9eb5d0d2c5e426e/unity_video_generation/characters/apprentice-sideburn-pair/standard-poly/apprentice-sideburn-pair__Dot-2__20261213-224306__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:01.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-13T14:45:45.368Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-205-20261213T1440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；312/600 三角面，左右獨立。以 #202/#203 試裝，左右耳區 24 條測線未被鬢角遮擋；.blend 重開與 GLB 回讀通過，未驗 Unity 或實際耳件。",
+          "path": "完工物件/issue-205/v001__Dot-2__20261213T144545Z",
+          "sha": "e26ae74e21eb5ea37dc46b2a009e691d8dbd3a7149d88019c9eb5d0d2c5e426e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e26ae74e21eb5ea37dc46b2a009e691d8dbd3a7149d88019c9eb5d0d2c5e426e/unity_video_generation/characters/apprentice-sideburn-pair/standard-poly/apprentice-sideburn-pair__Dot-2__20261213-224306__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/205",
       "original_claim": {
         "claim_id": "dot2-claim-issue-205-20261213T1440Z",
@@ -14424,7 +14476,7 @@
         "work_branch": "work/issue-205/dot2-claim-issue-205-20261213T1440Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-sideburn-pair",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-004] 星辰城・阿澄｜阿澄鬢角髮束 v001"
     },
     "issue-206": {
