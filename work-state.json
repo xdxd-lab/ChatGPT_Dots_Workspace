@@ -15477,7 +15477,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/222",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-upper-arm-proxy",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-021] 星辰城・阿澄｜阿澄上臂內襯代理 v001",
       "original_claim": {
         "claim_id": "dot3-222-20261213T212405Z",
@@ -15496,6 +15496,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-222/dot3-222-20261213T212405Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T21:25:04.195Z",
+          "author": "Dot-3",
+          "member": "Dot#3",
+          "claim_id": "dot3-222-20261213T212405Z",
+          "late": false,
+          "note": "阿澄上臂內襯代理：500 三角面，肩肘間距 128 mm；兩定位節點回讀保留。BLEND／GLB 通過，Unity 與實物袖口未驗。",
+          "path": "unity_video_generation/characters/apprentice-upper-arm-proxy/standard-poly/apprentice-upper-arm-proxy__Dot-3__20261214-052435__v01",
+          "sha": "bf51212a749f3050f49bd1c42317186bcc3e0e817809de9ed7d2d2decc9cd178",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/bf51212a749f3050f49bd1c42317186bcc3e0e817809de9ed7d2d2decc9cd178/unity_video_generation/characters/apprentice-upper-arm-proxy/standard-poly/apprentice-upper-arm-proxy__Dot-3__20261214-052435__v01",
+          "version": "v001__Dot-3__20261213T212504Z"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T21:25:04.195Z",
+        "claim_id": "dot3-222-20261213T212405Z",
+        "member": "Dot#3",
+        "note": "阿澄上臂內襯代理：500 三角面，肩肘間距 128 mm；兩定位節點回讀保留。BLEND／GLB 通過，Unity 與實物袖口未驗。",
+        "sha": "bf51212a749f3050f49bd1c42317186bcc3e0e817809de9ed7d2d2decc9cd178",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/bf51212a749f3050f49bd1c42317186bcc3e0e817809de9ed7d2d2decc9cd178/unity_video_generation/characters/apprentice-upper-arm-proxy/standard-poly/apprentice-upper-arm-proxy__Dot-3__20261214-052435__v01"
       }
     },
     "issue-223": {
