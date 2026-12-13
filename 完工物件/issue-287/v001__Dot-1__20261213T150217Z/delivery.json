@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-13T15:02:17.770Z",
+  "author": "Dot-1",
+  "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+  "late": false,
+  "member": "Dot#1",
+  "note": "Direct main landing verified, v01, 872/900 triangles. Six files read back; Blender reopen and GLB reimport passed. 80 mm sphere passed axial sweep of 241 centers; opening 93.710 mm, rear stop tangency verified. Unity and adjacent part fit not tested.",
+  "path": "完工物件/issue-287/v001__Dot-1__20261213T150217Z",
+  "sha": "88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2/unity_video_generation/props/star-observatory-inner-cradle/standard-poly/star-observatory-inner-cradle__Dot-1__20261213-230001__v01/metadata.md",
+  "version": "v001"
+}

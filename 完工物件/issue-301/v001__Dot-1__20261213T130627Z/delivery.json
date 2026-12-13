@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-13T13:06:27.774Z",
+  "author": "Dot-1",
+  "claim_id": "dot1-issue301-claim-20261213T130117773Z",
+  "late": false,
+  "member": "Dot#1",
+  "note": "Direct main landing verified, v01, 756/790 triangles. Six files read back. Blender reopen and GLB reimport passed; detached cap, flat base, 69 mm visual grip and two 760px PNGs verified. Engine and real-world function not tested.",
+  "path": "完工物件/issue-301/v001__Dot-1__20261213T130627Z",
+  "sha": "16bfcb7c3eb595bf0f3d683b5ccb505d2e668f607bd4298f14de2bc52d5fc319",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/16bfcb7c3eb595bf0f3d683b5ccb505d2e668f607bd4298f14de2bc52d5fc319/battle_craft/props/orbit-annex-crew-drink-flask/standard-poly/orbit-annex-crew-drink-flask__Dot-1__20261213-210117__v01/metadata.md",
+  "version": "v001"
+}
