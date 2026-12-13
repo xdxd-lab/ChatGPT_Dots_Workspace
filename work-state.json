@@ -14266,8 +14266,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/212",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-bodice",
-      "status": "open",
-      "title": "[工作單][待製][P1][SPACE-100-011] 星辰城・阿澄｜阿澄法袍上身衣片 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P1][SPACE-100-011] 星辰城・阿澄｜阿澄法袍上身衣片 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
+        "claimed_at": "2026-12-13T13:20:01.370Z",
+        "expires_at": "2026-12-13T14:20:01.370Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-212/dot3-claim-issue-212-20261213T132001370Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-212-20261213T132001370Z": {
+          "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
+          "claimed_at": "2026-12-13T13:20:01.370Z",
+          "expires_at": "2026-12-13T14:20:01.370Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-212/dot3-claim-issue-212-20261213T132001370Z"
+        }
+      }
     },
     "issue-213": {
       "checkpoints": [],
