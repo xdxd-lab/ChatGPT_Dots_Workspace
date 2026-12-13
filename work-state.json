@@ -7145,6 +7145,34 @@
         "task_id": "issue-201"
       }
     },
+    "dot2-complete-issue-202-20261213T1310Z": {
+      "digest": "b7ff6e9ae2d744e24166a2c673627c9194962cb6193820dee05f99ee63a529ab",
+      "result": {
+        "artifact": {
+          "at": "2026-12-13T13:15:07.700Z",
+          "claim_id": "dot2-claim-issue-202-20261213T1310Z",
+          "member": "Dot#2",
+          "note": "v01；1,088/1,600 三角面、頭寬 208 mm。七個入庫檔回讀一致，Blender 重開與 GLB 回讀通過；僅測代理尺寸，未驗 Unity 或 A07 實配。",
+          "sha": "a7eee6c78b2fa2ef5c4eaef012aaf49de4c481941ac6c15d323a837ac2f3b910",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7eee6c78b2fa2ef5c4eaef012aaf49de4c481941ac6c15d323a837ac2f3b910/unity_video_generation/characters/apprentice-head-base/standard-poly/apprentice-head-base__Dot-2__20261213-211105__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-202-20261213T1310Z",
+        "delivery": {
+          "at": "2026-12-13T13:15:07.700Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-202-20261213T1310Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；1,088/1,600 三角面、頭寬 208 mm。七個入庫檔回讀一致，Blender 重開與 GLB 回讀通過；僅測代理尺寸，未驗 Unity 或 A07 實配。",
+          "path": "完工物件/issue-202/v001__Dot-2__20261213T131507Z",
+          "sha": "a7eee6c78b2fa2ef5c4eaef012aaf49de4c481941ac6c15d323a837ac2f3b910",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7eee6c78b2fa2ef5c4eaef012aaf49de4c481941ac6c15d323a837ac2f3b910/unity_video_generation/characters/apprentice-head-base/standard-poly/apprentice-head-base__Dot-2__20261213-211105__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-202"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -14055,16 +14083,40 @@
     },
     "issue-202": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-202-20261213T1310Z": {
+          "claim_id": "dot2-claim-issue-202-20261213T1310Z",
+          "claimed_at": "2026-12-13T13:11:05.371Z",
+          "expires_at": "2026-12-13T14:11:05.371Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-202/dot2-claim-issue-202-20261213T1310Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-13T13:15:07.700Z",
         "claim_id": "dot2-claim-issue-202-20261213T1310Z",
-        "claimed_at": "2026-12-13T13:11:05.371Z",
-        "expires_at": "2026-12-13T14:11:05.371Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-202/dot2-claim-issue-202-20261213T1310Z"
+        "note": "v01；1,088/1,600 三角面、頭寬 208 mm。七個入庫檔回讀一致，Blender 重開與 GLB 回讀通過；僅測代理尺寸，未驗 Unity 或 A07 實配。",
+        "sha": "a7eee6c78b2fa2ef5c4eaef012aaf49de4c481941ac6c15d323a837ac2f3b910",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7eee6c78b2fa2ef5c4eaef012aaf49de4c481941ac6c15d323a837ac2f3b910/unity_video_generation/characters/apprentice-head-base/standard-poly/apprentice-head-base__Dot-2__20261213-211105__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:56:37.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-13T13:15:07.700Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-202-20261213T1310Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；1,088/1,600 三角面、頭寬 208 mm。七個入庫檔回讀一致，Blender 重開與 GLB 回讀通過；僅測代理尺寸，未驗 Unity 或 A07 實配。",
+          "path": "完工物件/issue-202/v001__Dot-2__20261213T131507Z",
+          "sha": "a7eee6c78b2fa2ef5c4eaef012aaf49de4c481941ac6c15d323a837ac2f3b910",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7eee6c78b2fa2ef5c4eaef012aaf49de4c481941ac6c15d323a837ac2f3b910/unity_video_generation/characters/apprentice-head-base/standard-poly/apprentice-head-base__Dot-2__20261213-211105__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/202",
       "original_claim": {
         "claim_id": "dot2-claim-issue-202-20261213T1310Z",
@@ -14075,7 +14127,7 @@
         "work_branch": "work/issue-202/dot2-claim-issue-202-20261213T1310Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-head-base",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-001] 星辰城・阿澄｜阿澄中性頭部基底 v001"
     },
     "issue-203": {
