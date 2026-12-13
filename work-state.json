@@ -14463,8 +14463,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/219",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-reaching-hand",
-      "status": "open",
-      "title": "[工作單][待製][P1][SPACE-100-018] 星辰城・阿澄｜阿澄星碰指手勢 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P1][SPACE-100-018] 星辰城・阿澄｜阿澄星碰指手勢 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-219-20261213T135238779Z",
+        "claimed_at": "2026-12-13T13:52:38.779Z",
+        "expires_at": "2026-12-13T14:52:38.779Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-219/dot3-claim-issue-219-20261213T135238779Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-219-20261213T135238779Z": {
+          "claim_id": "dot3-claim-issue-219-20261213T135238779Z",
+          "claimed_at": "2026-12-13T13:52:38.779Z",
+          "expires_at": "2026-12-13T14:52:38.779Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-219/dot3-claim-issue-219-20261213T135238779Z"
+        }
+      }
     },
     "issue-22": {
       "checkpoints": [],
