@@ -14709,7 +14709,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/226",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-upper",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-025] 星辰城・阿澄｜阿澄靴面鞋身 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-226-20261213T142059953Z",
@@ -14728,6 +14728,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-226/dot3-claim-issue-226-20261213T142059953Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T14:22:41.311Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-226-20261213T142059953Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "864 / 920 三角面；125 × 61 mm、Z=0 接合面與足尖 +Y 通過，附 24 點輪廓；BLEND 重開與 GLB 回讀一致。未驗 Unity 或實際鞋底配合。",
+          "path": "完工物件/issue-226/v001__Dot-3__20261213T142241Z",
+          "sha": "fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T14:22:41.311Z",
+        "claim_id": "dot3-claim-issue-226-20261213T142059953Z",
+        "member": "Dot#3",
+        "note": "864 / 920 三角面；125 × 61 mm、Z=0 接合面與足尖 +Y 通過，附 24 點輪廓；BLEND 重開與 GLB 回讀一致。未驗 Unity 或實際鞋底配合。",
+        "sha": "fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/metadata.md"
       }
     },
     "issue-227": {

@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T14:22:41.311Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-226-20261213T142059953Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "864 / 920 三角面；125 × 61 mm、Z=0 接合面與足尖 +Y 通過，附 24 點輪廓；BLEND 重開與 GLB 回讀一致。未驗 Unity 或實際鞋底配合。",
+  "path": "完工物件/issue-226/v001__Dot-3__20261213T142241Z",
+  "sha": "fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/metadata.md",
+  "version": "v001",
+  "issue": 226,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01",
+  "files": [
+    {
+      "name": "apprentice-boot-upper.blend",
+      "blob": "5f283dbc05b1284b4feb30d85836cf96f74ebbd43c0bd57e8996ffd74f36f547",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/apprentice-boot-upper.blend"
+    },
+    {
+      "name": "apprentice-boot-upper.glb",
+      "blob": "d820a43d138de23f0199915d7f0ccdf08e752b3f398739cc295953e06bb55264",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/apprentice-boot-upper.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "0d2244223155fefea412c1dd3837eb6c2fe396f81587611d7f94de76e116a62c",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "47bf187ba39e4537ee3daee88277e94005433e13df8ecf33793e4de2db9d3426",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/verification.json"
+    },
+    {
+      "name": "sole-interface.csv",
+      "blob": "bf2a44f3861f6aac6d7254ed224597337a82d1f37a5805544594669a3bb83759",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/sole-interface.csv"
+    },
+    {
+      "name": "preview.png",
+      "blob": "be0923d5589e78f9823321d151a62dbded031e259e0f4549d1667ce3a1a04ccb",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/preview.png"
+    },
+    {
+      "name": "preview-interface.png",
+      "blob": "326b0eecf6ae5ae44a3f5109a0b7cef1c2063e6516cbe6c56666e2f78d2f9509",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/preview-interface.png"
+    }
+  ],
+  "tests": "864 / 920 三角面；125 × 61 mm、Z=0 接合面與足尖 +Y 通過，附 24 點輪廓；BLEND 重開與 GLB 回讀一致。未驗 Unity 或實際鞋底配合。"
+}
