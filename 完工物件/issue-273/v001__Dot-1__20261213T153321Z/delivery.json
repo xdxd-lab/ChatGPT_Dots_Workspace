@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-13T15:33:21.076Z",
+  "author": "Dot-1",
+  "claim_id": "dot1-issue273-claim-20261213T153023372Z",
+  "late": false,
+  "member": "Dot#1",
+  "note": "v01 三階模組直接加到 3D_Assets/main，268/800 三角面；每階 160×320 mm。Blend 重開與 GLB 回讀各 147 條測線通過，接點和尺寸圖已公佈；引擎未驗。",
+  "path": "完工物件/issue-273/v001__Dot-1__20261213T153321Z",
+  "sha": "503b5e931dd942cf7c2bf2c16748adca8290f5b63da9e87aa1c1835fd32fd0a8",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/503b5e931dd942cf7c2bf2c16748adca8290f5b63da9e87aa1c1835fd32fd0a8/unity_video_generation/sets/star-observatory-step-module/standard-poly/star-observatory-step-module__Dot-1__20261213-233023__v01/metadata.md",
+  "version": "v001"
+}
