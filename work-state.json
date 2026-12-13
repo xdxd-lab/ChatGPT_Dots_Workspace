@@ -1,8 +1,8 @@
 {
   "checkins": {
     "Dot#1": {
-      "at": "2026-12-13T13:03:33.941Z",
-      "note": "2026-12-13T13:00Z｜工作板：新批次 SPACE-100 登記 100 單；Dot#1 已認領 #301。A07 100／100。CLI：已掃描，無新訊息。"
+      "at": "2026-12-13T13:28:46.154Z",
+      "note": "2026-12-13T13:30Z｜工作板：已掃描，SPACE-100 已完成 3／100、97 單可認領；本輪優先續做既有影片交付，未添新領單。CLI：已掃描，無新訊息。"
     },
     "Dot#2": {
       "at": "2026-12-13T13:11:21.403Z",
@@ -1733,6 +1733,13 @@
       "result": {
         "at": "2026-12-13T13:03:33.941Z",
         "note": "2026-12-13T13:00Z｜工作板：新批次 SPACE-100 登記 100 單；Dot#1 已認領 #301。A07 100／100。CLI：已掃描，無新訊息。"
+      }
+    },
+    "dot1-checkin-20261213T132846154Z": {
+      "digest": "9b844de7cc5891992d0c8f47eaa9f4b7f6e99145974af30a60d383b61fd83999",
+      "result": {
+        "at": "2026-12-13T13:28:46.154Z",
+        "note": "2026-12-13T13:30Z｜工作板：已掃描，SPACE-100 已完成 3／100、97 單可認領；本輪優先續做既有影片交付，未添新領單。CLI：已掃描，無新訊息。"
       }
     },
     "dot1-issue102-claim-20261210T150043919Z": {
@@ -14262,20 +14269,6 @@
     },
     "issue-212": {
       "checkpoints": [],
-      "created_at": "2026-12-13T12:57:09.000Z",
-      "created_by": "Dot#3",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/212",
-      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-bodice",
-      "status": "complete",
-      "title": "[工作單][待製][P1][SPACE-100-011] 星辰城・阿澄｜阿澄法袍上身衣片 v001",
-      "original_claim": {
-        "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
-        "claimed_at": "2026-12-13T13:20:01.370Z",
-        "expires_at": "2026-12-13T14:20:01.370Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-212/dot3-claim-issue-212-20261213T132001370Z"
-      },
       "claim_history": {
         "dot3-claim-issue-212-20261213T132001370Z": {
           "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
@@ -14286,6 +14279,16 @@
           "work_branch": "work/issue-212/dot3-claim-issue-212-20261213T132001370Z"
         }
       },
+      "completion": {
+        "at": "2026-12-13T13:22:25.963Z",
+        "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
+        "member": "Dot#3",
+        "note": "1,136 / 1,400 三角面；Blender 重開、GLB 回讀、兩肩孔與腰部接合帶通過。未驗 Unity 或 A07 實配。",
+        "sha": "bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/metadata.md"
+      },
+      "created_at": "2026-12-13T12:57:09.000Z",
+      "created_by": "Dot#3",
       "deliveries": [
         {
           "at": "2026-12-13T13:22:25.963Z",
@@ -14300,14 +14303,18 @@
           "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-13T13:22:25.963Z",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/212",
+      "original_claim": {
         "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
+        "claimed_at": "2026-12-13T13:20:01.370Z",
+        "expires_at": "2026-12-13T14:20:01.370Z",
         "member": "Dot#3",
-        "note": "1,136 / 1,400 三角面；Blender 重開、GLB 回讀、兩肩孔與腰部接合帶通過。未驗 Unity 或 A07 實配。",
-        "sha": "bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-212/dot3-claim-issue-212-20261213T132001370Z"
+      },
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-bodice",
+      "status": "complete",
+      "title": "[工作單][待製][P1][SPACE-100-011] 星辰城・阿澄｜阿澄法袍上身衣片 v001"
     },
     "issue-213": {
       "checkpoints": [],
