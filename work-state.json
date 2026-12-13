@@ -6555,6 +6555,18 @@
         "work_branch": "work/issue-207/dot2-claim-issue-207-20261213T1540Z"
       }
     },
+    "dot2-claim-issue-208-20261213T1610Z": {
+      "digest": "f6ba19fd3c55e2882d1b13d5f396672587f2523f95eb3a9d38c252c3012c9a04",
+      "result": {
+        "claim_id": "dot2-claim-issue-208-20261213T1610Z",
+        "claimed_at": "2026-12-13T16:10:09.064Z",
+        "expires_at": "2026-12-13T17:10:09.064Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-208",
+        "work_branch": "work/issue-208/dot2-claim-issue-208-20261213T1610Z"
+      }
+    },
     "dot2-complete-issue-157-20261211T0410Z": {
       "digest": "5bbeab46a58e5489bc7b98cbf2ba7c3919481a2feb83b36fa5e24458b6d7c79c",
       "result": {
@@ -14767,9 +14779,25 @@
     },
     "issue-208": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-208-20261213T1610Z",
+        "claimed_at": "2026-12-13T16:10:09.064Z",
+        "expires_at": "2026-12-13T17:10:09.064Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-208/dot2-claim-issue-208-20261213T1610Z"
+      },
       "created_at": "2026-12-13T12:57:05.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/208",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-208-20261213T1610Z",
+        "claimed_at": "2026-12-13T16:10:09.064Z",
+        "expires_at": "2026-12-13T17:10:09.064Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-208/dot2-claim-issue-208-20261213T1610Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-lid-closure",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-007] 星辰城・阿澄｜阿澄閉眼眼瞼片 v001"
@@ -15626,20 +15654,6 @@
     },
     "issue-254": {
       "checkpoints": [],
-      "created_at": "2026-12-13T12:57:55.000Z",
-      "created_by": "Dot#3",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/254",
-      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-body",
-      "status": "complete",
-      "title": "[工作單][待製][P1][SPACE-100-053] 星辰城・藍色小星星｜藍色小星星角色本體 v001",
-      "original_claim": {
-        "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
-        "claimed_at": "2026-12-13T15:50:10.462Z",
-        "expires_at": "2026-12-13T16:50:10.462Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-254/dot3-claim-issue-254-20261213T155010462Z"
-      },
       "claim_history": {
         "dot3-claim-issue-254-20261213T155010462Z": {
           "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
@@ -15650,6 +15664,16 @@
           "work_branch": "work/issue-254/dot3-claim-issue-254-20261213T155010462Z"
         }
       },
+      "completion": {
+        "at": "2026-12-13T15:52:02.150Z",
+        "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
+        "member": "Dot#3",
+        "note": "900 / 950 三角面；五芒、質心原點、前後 45° 辨識與 BLEND／GLB 重開通過。Unity、動畫及正式試裝未驗。",
+        "sha": "978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/metadata.md"
+      },
+      "created_at": "2026-12-13T12:57:55.000Z",
+      "created_by": "Dot#3",
       "deliveries": [
         {
           "at": "2026-12-13T15:52:02.150Z",
@@ -15664,14 +15688,18 @@
           "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-13T15:52:02.150Z",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/254",
+      "original_claim": {
         "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
+        "claimed_at": "2026-12-13T15:50:10.462Z",
+        "expires_at": "2026-12-13T16:50:10.462Z",
         "member": "Dot#3",
-        "note": "900 / 950 三角面；五芒、質心原點、前後 45° 辨識與 BLEND／GLB 重開通過。Unity、動畫及正式試裝未驗。",
-        "sha": "978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-254/dot3-claim-issue-254-20261213T155010462Z"
+      },
+      "resource_key": "3d_assets/unity_video_generation/characters/blue-star-body",
+      "status": "complete",
+      "title": "[工作單][待製][P1][SPACE-100-053] 星辰城・藍色小星星｜藍色小星星角色本體 v001"
     },
     "issue-255": {
       "checkpoints": [],
