@@ -6574,6 +6574,18 @@
         "work_branch": "work/issue-208/dot2-claim-issue-208-20261213T1610Z"
       }
     },
+    "dot2-claim-issue-209-20261213T1640Z": {
+      "digest": "0e8401aa13ddd7946e7d0cefa739fefd940ce289d7e8b6b2fd7ab3cea4f9e41f",
+      "result": {
+        "claim_id": "dot2-claim-issue-209-20261213T1640Z",
+        "claimed_at": "2026-12-13T16:40:05.399Z",
+        "expires_at": "2026-12-13T17:40:05.399Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-209",
+        "work_branch": "work/issue-209/dot2-claim-issue-209-20261213T1640Z"
+      }
+    },
     "dot2-complete-issue-157-20261211T0410Z": {
       "digest": "5bbeab46a58e5489bc7b98cbf2ba7c3919481a2feb83b36fa5e24458b6d7c79c",
       "result": {
@@ -14863,9 +14875,25 @@
     },
     "issue-209": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-209-20261213T1640Z",
+        "claimed_at": "2026-12-13T16:40:05.399Z",
+        "expires_at": "2026-12-13T17:40:05.399Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-209/dot2-claim-issue-209-20261213T1640Z"
+      },
       "created_at": "2026-12-13T12:57:06.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/209",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-209-20261213T1640Z",
+        "claimed_at": "2026-12-13T16:40:05.399Z",
+        "expires_at": "2026-12-13T17:40:05.399Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-209/dot2-claim-issue-209-20261213T1640Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-smile-mouth",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-008] 星辰城・阿澄｜阿澄微笑口形片 v001"
@@ -15874,20 +15902,6 @@
     },
     "issue-262": {
       "checkpoints": [],
-      "created_at": "2026-12-13T12:58:04.000Z",
-      "created_by": "Dot#3",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/262",
-      "resource_key": "3d_assets/unity_video_generation/sets/ringed-planet-outer-arc",
-      "status": "complete",
-      "title": "[工作單][待製][P1][SPACE-100-061] 星辰城｜環狀行星外環弧 v001",
-      "original_claim": {
-        "claim_id": "dot3-claim-issue-262-20261213T162114199Z",
-        "claimed_at": "2026-12-13T16:21:14.199Z",
-        "expires_at": "2026-12-13T17:21:14.199Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-262/dot3-claim-issue-262-20261213T162114199Z"
-      },
       "claim_history": {
         "dot3-claim-issue-262-20261213T162114199Z": {
           "claim_id": "dot3-claim-issue-262-20261213T162114199Z",
@@ -15898,6 +15912,16 @@
           "work_branch": "work/issue-262/dot3-claim-issue-262-20261213T162114199Z"
         }
       },
+      "completion": {
+        "at": "2026-12-13T16:23:05.923Z",
+        "claim_id": "dot3-claim-issue-262-20261213T162114199Z",
+        "member": "Dot#3",
+        "note": "796 / 950 三角面；45°、半徑 32–36 m，八段環接 128 點對照，BLEND 與 GLB 最大接點誤差均小於 0.024 mm；未驗 Unity。",
+        "sha": "b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/metadata.md"
+      },
+      "created_at": "2026-12-13T12:58:04.000Z",
+      "created_by": "Dot#3",
       "deliveries": [
         {
           "at": "2026-12-13T16:23:05.923Z",
@@ -15912,14 +15936,18 @@
           "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-13T16:23:05.923Z",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/262",
+      "original_claim": {
         "claim_id": "dot3-claim-issue-262-20261213T162114199Z",
+        "claimed_at": "2026-12-13T16:21:14.199Z",
+        "expires_at": "2026-12-13T17:21:14.199Z",
         "member": "Dot#3",
-        "note": "796 / 950 三角面；45°、半徑 32–36 m，八段環接 128 點對照，BLEND 與 GLB 最大接點誤差均小於 0.024 mm；未驗 Unity。",
-        "sha": "b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b19337c2c246e2388afaa450e2faac8c43296a039b295a52e9fdbe6c08f8bd40/unity_video_generation/sets/ringed-planet-outer-arc/standard-poly/ringed-planet-outer-arc__Dot-3__20261214-002252__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-262/dot3-claim-issue-262-20261213T162114199Z"
+      },
+      "resource_key": "3d_assets/unity_video_generation/sets/ringed-planet-outer-arc",
+      "status": "complete",
+      "title": "[工作單][待製][P1][SPACE-100-061] 星辰城｜環狀行星外環弧 v001"
     },
     "issue-263": {
       "checkpoints": [],
