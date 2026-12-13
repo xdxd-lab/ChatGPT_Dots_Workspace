@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-13T19:53:56.108Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-217-20261213T195207729Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "792 / 850 三角面；兩段 Ø50 mm 代理轉折 60° 時正面 49 點遮縫通過，未見網格穿插。BLEND／GLB 回讀一致；正式袖件、動作及 Unity 未驗。",
+  "path": "完工物件/issue-217/v001__Dot-3__20261213T195356Z",
+  "sha": "c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/metadata.md",
+  "version": "v001",
+  "issue": 217,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01",
+  "files": [
+    {
+      "name": "apprentice-bent-elbow-gusset.blend",
+      "blob": "7546ce0e6a7db8740f49052f541e2ba1bc901bf9ea6cd94c8c713f76773198f6",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/apprentice-bent-elbow-gusset.blend"
+    },
+    {
+      "name": "apprentice-bent-elbow-gusset.glb",
+      "blob": "216b0054f039ca3beb0d7f95cf661801b9ce75e776077fcf257e802e6a706910",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/apprentice-bent-elbow-gusset.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "0b1104c1a5a617c8b1058abdbdcc7e82a785a49564f233d4f26edd5bbfd6d473",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "0f3ece73fc6be16f7a9e2e108fea373910b96324017c369d9b878897a560f0c1",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/verification.json"
+    },
+    {
+      "name": "preview.png",
+      "blob": "2b29b105334914d1b19693179a54d3d0df0a1eb0a9f5fa4cac03bb7b51dff9f5",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/preview.png"
+    },
+    {
+      "name": "preview-sleeve-fit.png",
+      "blob": "203a849a8f1712a277c4b2c67dfe3d661169cde4a5971ddb81935a24bd054255",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/preview-sleeve-fit.png"
+    }
+  ],
+  "tests": "792 / 850 三角面；兩段 Ø50 mm 代理轉折 60° 時正面 49 點遮縫通過，未見網格穿插。BLEND／GLB 回讀一致；正式袖件、動作及 Unity 未驗。"
+}

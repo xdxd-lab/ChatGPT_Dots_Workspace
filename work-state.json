@@ -15223,7 +15223,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/217",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-bent-elbow-gusset",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-016] 星辰城・阿澄｜阿澄屈肘袖褶嵌片 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-217-20261213T195207729Z",
@@ -15242,6 +15242,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-217/dot3-claim-issue-217-20261213T195207729Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T19:53:56.108Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-217-20261213T195207729Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "792 / 850 三角面；兩段 Ø50 mm 代理轉折 60° 時正面 49 點遮縫通過，未見網格穿插。BLEND／GLB 回讀一致；正式袖件、動作及 Unity 未驗。",
+          "path": "完工物件/issue-217/v001__Dot-3__20261213T195356Z",
+          "sha": "c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T19:53:56.108Z",
+        "claim_id": "dot3-claim-issue-217-20261213T195207729Z",
+        "member": "Dot#3",
+        "note": "792 / 850 三角面；兩段 Ø50 mm 代理轉折 60° 時正面 49 點遮縫通過，未見網格穿插。BLEND／GLB 回讀一致；正式袖件、動作及 Unity 未驗。",
+        "sha": "c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c3429c50209f7e2ac14ceb5a0c4fe9b4cc94401d10fe435f0c0d2eead7295771/unity_video_generation/characters/apprentice-bent-elbow-gusset/standard-poly/apprentice-bent-elbow-gusset__Dot-3__20261214-035341__v01/metadata.md"
       }
     },
     "issue-218": {
