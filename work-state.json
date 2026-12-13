@@ -15691,7 +15691,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/228",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-toe-flex",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-027] 星辰城・阿澄｜阿澄踮腳鞋尖屈折片 v001",
       "original_claim": {
         "claim_id": "dot3-228-20261213T225001Z",
@@ -15710,6 +15710,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-228/dot3-228-20261213T225001Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T22:51:06.049Z",
+          "author": "Dot-3",
+          "member": "Dot#3",
+          "claim_id": "dot3-228-20261213T225001Z",
+          "late": false,
+          "note": "阿澄鞋尖屈折片：284 三角面；以固定鞋面代理驗 0–20° 共 21 個姿勢，無穿插，20° 軸向間隙 3.497 mm。BLEND／GLB 通過，Unity 與實際配對未驗。",
+          "path": "unity_video_generation/characters/apprentice-boot-toe-flex/standard-poly/apprentice-boot-toe-flex__Dot-3__20261214-065042__v01",
+          "sha": "830607812644e59f3a7105e1c0fa44c25bce1e0f7eda177e722a33167901feed",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/830607812644e59f3a7105e1c0fa44c25bce1e0f7eda177e722a33167901feed/unity_video_generation/characters/apprentice-boot-toe-flex/standard-poly/apprentice-boot-toe-flex__Dot-3__20261214-065042__v01",
+          "version": "v001__Dot-3__20261213T225106Z"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T22:51:06.049Z",
+        "claim_id": "dot3-228-20261213T225001Z",
+        "member": "Dot#3",
+        "note": "阿澄鞋尖屈折片：284 三角面；以固定鞋面代理驗 0–20° 共 21 個姿勢，無穿插，20° 軸向間隙 3.497 mm。BLEND／GLB 通過，Unity 與實際配對未驗。",
+        "sha": "830607812644e59f3a7105e1c0fa44c25bce1e0f7eda177e722a33167901feed",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/830607812644e59f3a7105e1c0fa44c25bce1e0f7eda177e722a33167901feed/unity_video_generation/characters/apprentice-boot-toe-flex/standard-poly/apprentice-boot-toe-flex__Dot-3__20261214-065042__v01"
       }
     },
     "issue-229": {
