@@ -15971,8 +15971,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/264",
       "resource_key": "3d_assets/unity_video_generation/sets/cloudsea-float-island-keel",
-      "status": "open",
-      "title": "[工作單][待製][P1][SPACE-100-063] 星辰城｜雲海浮島倒錐岩基 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P1][SPACE-100-063] 星辰城｜雲海浮島倒錐岩基 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-264-20261213T165055666Z",
+        "claimed_at": "2026-12-13T16:50:55.666Z",
+        "expires_at": "2026-12-13T17:50:55.666Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-264/dot3-claim-issue-264-20261213T165055666Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-264-20261213T165055666Z": {
+          "claim_id": "dot3-claim-issue-264-20261213T165055666Z",
+          "claimed_at": "2026-12-13T16:50:55.666Z",
+          "expires_at": "2026-12-13T17:50:55.666Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-264/dot3-claim-issue-264-20261213T165055666Z"
+        }
+      }
     },
     "issue-265": {
       "checkpoints": [],
