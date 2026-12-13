@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T15:21:37.874Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-238-20261213T152000152Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "1,000 / 1,300 三角面；肩腰 470 mm、雙袖孔及腰緣通過，附接口座標。BLEND 重開及 GLB 回讀一致；遊戲與相鄰正式件未驗。",
+  "path": "完工物件/issue-238/v001__Dot-3__20261213T152137Z",
+  "sha": "c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/metadata.md",
+  "version": "v001",
+  "issue": 238,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01",
+  "files": [
+    {
+      "name": "orbit-tech-soft-torso.blend",
+      "blob": "60a3cc19ab9fa2025a610844a1c3807c110b7266c5aa578692892a7b0e710dc3",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/orbit-tech-soft-torso.blend"
+    },
+    {
+      "name": "orbit-tech-soft-torso.glb",
+      "blob": "fb5d3426fe3b672b446c6dae0aa906b6a82520e862dfbd56965b530f6c901427",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/orbit-tech-soft-torso.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "9313945f9d28953f2063722c20127e35d17b5353acfcc6e6c4e9c3db5d535cc2",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "989d2ab77b3173d6af17a37f1657a0d9713aff2c141d4fa06f01ea1960197f33",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/verification.json"
+    },
+    {
+      "name": "fit-interfaces.csv",
+      "blob": "c262727521eed781db2e43e78fcd85b476b052afb2ffdccb846eda1d850108d5",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/fit-interfaces.csv"
+    },
+    {
+      "name": "preview.png",
+      "blob": "eaa186cbecb2095ad22e66dcbfb585216b4b2a6dcc741650f8a2dc1da014b860",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/preview.png"
+    },
+    {
+      "name": "preview-interfaces.png",
+      "blob": "1aa22c1d08040d41dbdf4965f7217d3b1a9bd41f2b57898c1d8e99e68a144066",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/preview-interfaces.png"
+    }
+  ],
+  "tests": "1,000 / 1,300 三角面；肩腰 470 mm、雙袖孔及腰緣通過，附接口座標。BLEND 重開及 GLB 回讀一致；遊戲與相鄰正式件未驗。"
+}

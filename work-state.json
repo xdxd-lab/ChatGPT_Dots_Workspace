@@ -15214,7 +15214,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/238",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-soft-torso",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-037] 軌道站・民用維修員｜民用維修員上身軟服 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-238-20261213T152000152Z",
@@ -15233,6 +15233,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-238/dot3-claim-issue-238-20261213T152000152Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T15:21:37.874Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-238-20261213T152000152Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "1,000 / 1,300 三角面；肩腰 470 mm、雙袖孔及腰緣通過，附接口座標。BLEND 重開及 GLB 回讀一致；遊戲與相鄰正式件未驗。",
+          "path": "完工物件/issue-238/v001__Dot-3__20261213T152137Z",
+          "sha": "c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T15:21:37.874Z",
+        "claim_id": "dot3-claim-issue-238-20261213T152000152Z",
+        "member": "Dot#3",
+        "note": "1,000 / 1,300 三角面；肩腰 470 mm、雙袖孔及腰緣通過，附接口座標。BLEND 重開及 GLB 回讀一致；遊戲與相鄰正式件未驗。",
+        "sha": "c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c640eff7ec5f3d819aeba1881c8cf1b28dfb65000affd6f18a5bafcf0cc42994/battle_craft/props/orbit-tech-soft-torso/standard-poly/orbit-tech-soft-torso__Dot-3__20261213-232124__v01/metadata.md"
       }
     },
     "issue-239": {
