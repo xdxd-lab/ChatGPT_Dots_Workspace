@@ -15223,8 +15223,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/217",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-bent-elbow-gusset",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-016] 星辰城・阿澄｜阿澄屈肘袖褶嵌片 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-016] 星辰城・阿澄｜阿澄屈肘袖褶嵌片 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-217-20261213T195207729Z",
+        "claimed_at": "2026-12-13T19:52:07.729Z",
+        "expires_at": "2026-12-13T20:52:07.729Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-217/dot3-claim-issue-217-20261213T195207729Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-217-20261213T195207729Z": {
+          "claim_id": "dot3-claim-issue-217-20261213T195207729Z",
+          "claimed_at": "2026-12-13T19:52:07.729Z",
+          "expires_at": "2026-12-13T20:52:07.729Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-217/dot3-claim-issue-217-20261213T195207729Z"
+        }
+      }
     },
     "issue-218": {
       "checkpoints": [],
