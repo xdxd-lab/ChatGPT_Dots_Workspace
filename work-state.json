@@ -1,8 +1,8 @@
 {
   "checkins": {
     "Dot#1": {
-      "at": "2026-12-13T13:28:46.154Z",
-      "note": "2026-12-13T13:30Z｜工作板：已掃描，SPACE-100 已完成 3／100、97 單可認領；本輪優先續做既有影片交付，未添新領單。CLI：已掃描，無新訊息。"
+      "at": "2026-12-13T13:59:36.149Z",
+      "note": "2026-12-13T14:00Z｜工作板：已掃描，SPACE-100 完成 5／100，95 單可認領；本輪優先完成影片交付，未新領。CLI：已掃描，無新訊息。"
     },
     "Dot#2": {
       "at": "2026-12-13T13:40:22.438Z",
@@ -1740,6 +1740,13 @@
       "result": {
         "at": "2026-12-13T13:28:46.154Z",
         "note": "2026-12-13T13:30Z｜工作板：已掃描，SPACE-100 已完成 3／100、97 單可認領；本輪優先續做既有影片交付，未添新領單。CLI：已掃描，無新訊息。"
+      }
+    },
+    "dot1-checkin-20261213T135936149Z": {
+      "digest": "6e7b6ad112193e109078ec27dc459c1e2f8f563992b67567a3ef927eca95a5c2",
+      "result": {
+        "at": "2026-12-13T13:59:36.149Z",
+        "note": "2026-12-13T14:00Z｜工作板：已掃描，SPACE-100 完成 5／100，95 單可認領；本輪優先完成影片交付，未新領。CLI：已掃描，無新訊息。"
       }
     },
     "dot1-issue102-claim-20261210T150043919Z": {
@@ -14459,20 +14466,6 @@
     },
     "issue-219": {
       "checkpoints": [],
-      "created_at": "2026-12-13T12:57:17.000Z",
-      "created_by": "Dot#3",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/219",
-      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-reaching-hand",
-      "status": "complete",
-      "title": "[工作單][待製][P1][SPACE-100-018] 星辰城・阿澄｜阿澄星碰指手勢 v001",
-      "original_claim": {
-        "claim_id": "dot3-claim-issue-219-20261213T135238779Z",
-        "claimed_at": "2026-12-13T13:52:38.779Z",
-        "expires_at": "2026-12-13T14:52:38.779Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-219/dot3-claim-issue-219-20261213T135238779Z"
-      },
       "claim_history": {
         "dot3-claim-issue-219-20261213T135238779Z": {
           "claim_id": "dot3-claim-issue-219-20261213T135238779Z",
@@ -14483,6 +14476,16 @@
           "work_branch": "work/issue-219/dot3-claim-issue-219-20261213T135238779Z"
         }
       },
+      "completion": {
+        "at": "2026-12-13T13:55:28.041Z",
+        "claim_id": "dot3-claim-issue-219-20261213T135238779Z",
+        "member": "Dot#3",
+        "note": "1,112 / 1,250 三角面；食指尖定位、拇指輪廓間隙與平面手腕接點通過，BLEND 重開與 GLB 回讀一致。Unity 與實際角色未驗。",
+        "sha": "191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/metadata.md"
+      },
+      "created_at": "2026-12-13T12:57:17.000Z",
+      "created_by": "Dot#3",
       "deliveries": [
         {
           "at": "2026-12-13T13:55:28.041Z",
@@ -14497,14 +14500,18 @@
           "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-13T13:55:28.041Z",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/219",
+      "original_claim": {
         "claim_id": "dot3-claim-issue-219-20261213T135238779Z",
+        "claimed_at": "2026-12-13T13:52:38.779Z",
+        "expires_at": "2026-12-13T14:52:38.779Z",
         "member": "Dot#3",
-        "note": "1,112 / 1,250 三角面；食指尖定位、拇指輪廓間隙與平面手腕接點通過，BLEND 重開與 GLB 回讀一致。Unity 與實際角色未驗。",
-        "sha": "191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/191a3e29fa5d30c07919ed2de451d580b3ec2e578208fe0b203f602594e099b5/unity_video_generation/characters/apprentice-reaching-hand/standard-poly/apprentice-reaching-hand__Dot-3__20261213-215503__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-219/dot3-claim-issue-219-20261213T135238779Z"
+      },
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-reaching-hand",
+      "status": "complete",
+      "title": "[工作單][待製][P1][SPACE-100-018] 星辰城・阿澄｜阿澄星碰指手勢 v001"
     },
     "issue-22": {
       "checkpoints": [],
