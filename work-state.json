@@ -16234,8 +16234,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/276",
       "resource_key": "3d_assets/battle_craft/structures/orbit-annex-shortbridge-underskin",
-      "status": "open",
-      "title": "[工作單][待製][P1][SPACE-100-075] 十字對衝・軌道遠景｜附屬艙短橋腹板 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P1][SPACE-100-075] 十字對衝・軌道遠景｜附屬艙短橋腹板 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-276-20261213T172116668Z",
+        "claimed_at": "2026-12-13T17:21:16.668Z",
+        "expires_at": "2026-12-13T18:21:16.668Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-276/dot3-claim-issue-276-20261213T172116668Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-276-20261213T172116668Z": {
+          "claim_id": "dot3-claim-issue-276-20261213T172116668Z",
+          "claimed_at": "2026-12-13T17:21:16.668Z",
+          "expires_at": "2026-12-13T18:21:16.668Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-276/dot3-claim-issue-276-20261213T172116668Z"
+        }
+      }
     },
     "issue-277": {
       "checkpoints": [],
