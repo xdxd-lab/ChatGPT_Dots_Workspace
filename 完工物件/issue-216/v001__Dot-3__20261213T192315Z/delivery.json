@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-13T19:23:15.676Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-216-20261213T192129854Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "584 / 600 三角面；吊點原點、垂直姿勢與 5.8 mm 採樣通孔通過，BLEND 重開、GLB 回讀一致。正式帽身、動畫與 Unity 未驗。",
+  "path": "完工物件/issue-216/v001__Dot-3__20261213T192315Z",
+  "sha": "378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/metadata.md",
+  "version": "v001",
+  "issue": 216,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01",
+  "files": [
+    {
+      "name": "apprentice-hat-tip-star.blend",
+      "blob": "339a338da25f590c619a52fbcc6dbe7c6bcec5d3cc0a748a828987e9ac898594",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/apprentice-hat-tip-star.blend"
+    },
+    {
+      "name": "apprentice-hat-tip-star.glb",
+      "blob": "2190f0426e4aa7be080a939ea166287a452566f968bbd71bf8065a74aebe8721",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/apprentice-hat-tip-star.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "8339c36c7269b455375c113b682440f7b77c9068f61422bf38e06ad884af1914",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "cab98e36b538932aa8635ba2ec60077c7cbb44e0ca8c33a63a2fef16635f34ef",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/verification.json"
+    },
+    {
+      "name": "preview.png",
+      "blob": "c7d3fa20733ba83c22e49e06653e8c9deef7c9c52535c590900b1312db8563e7",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/preview.png"
+    },
+    {
+      "name": "preview-suspended.png",
+      "blob": "8a90a2e38a17f2c15c280fa9d0de0942e6c1aea03c586eb31f1e503c26edba6d",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/preview-suspended.png"
+    }
+  ],
+  "tests": "584 / 600 三角面；吊點原點、垂直姿勢與 5.8 mm 採樣通孔通過，BLEND 重開、GLB 回讀一致。正式帽身、動畫與 Unity 未驗。"
+}

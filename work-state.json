@@ -15174,7 +15174,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/216",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-hat-tip-star",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-015] 星辰城・阿澄｜阿澄帽尖吊星 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-216-20261213T192129854Z",
@@ -15193,6 +15193,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-216/dot3-claim-issue-216-20261213T192129854Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T19:23:15.676Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-216-20261213T192129854Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "584 / 600 三角面；吊點原點、垂直姿勢與 5.8 mm 採樣通孔通過，BLEND 重開、GLB 回讀一致。正式帽身、動畫與 Unity 未驗。",
+          "path": "完工物件/issue-216/v001__Dot-3__20261213T192315Z",
+          "sha": "378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T19:23:15.676Z",
+        "claim_id": "dot3-claim-issue-216-20261213T192129854Z",
+        "member": "Dot#3",
+        "note": "584 / 600 三角面；吊點原點、垂直姿勢與 5.8 mm 採樣通孔通過，BLEND 重開、GLB 回讀一致。正式帽身、動畫與 Unity 未驗。",
+        "sha": "378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/378340453414ad37b23e93d96f8ace40203c5ecc36d017b24dca561a618ef5d1/unity_video_generation/characters/apprentice-hat-tip-star/standard-poly/apprentice-hat-tip-star__Dot-3__20261214-032300__v01/metadata.md"
       }
     },
     "issue-217": {
