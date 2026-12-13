@@ -15272,7 +15272,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/218",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-shoulder-seam-cap",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-017] 星辰城・阿澄｜阿澄肩根縫片 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-218-20261213T202143644Z",
@@ -15291,6 +15291,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-218/dot3-claim-issue-218-20261213T202143644Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T20:24:13.667Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-218-20261213T202143644Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "616 / 750 三角面；25° 外展下，肩根環、胸口及手臂代理互不穿插（胸口側 X 分隔 3.5 mm）；BLEND／GLB 回讀一致。正式角色與 Unity 未驗。",
+          "path": "完工物件/issue-218/v001__Dot-3__20261213T202413Z",
+          "sha": "349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T20:24:13.667Z",
+        "claim_id": "dot3-claim-issue-218-20261213T202143644Z",
+        "member": "Dot#3",
+        "note": "616 / 750 三角面；25° 外展下，肩根環、胸口及手臂代理互不穿插（胸口側 X 分隔 3.5 mm）；BLEND／GLB 回讀一致。正式角色與 Unity 未驗。",
+        "sha": "349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/metadata.md"
       }
     },
     "issue-219": {

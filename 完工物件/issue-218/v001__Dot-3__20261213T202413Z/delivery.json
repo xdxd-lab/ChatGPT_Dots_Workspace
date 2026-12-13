@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-13T20:24:13.667Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-218-20261213T202143644Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "616 / 750 三角面；25° 外展下，肩根環、胸口及手臂代理互不穿插（胸口側 X 分隔 3.5 mm）；BLEND／GLB 回讀一致。正式角色與 Unity 未驗。",
+  "path": "完工物件/issue-218/v001__Dot-3__20261213T202413Z",
+  "sha": "349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/metadata.md",
+  "version": "v001",
+  "issue": 218,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01",
+  "files": [
+    {
+      "name": "apprentice-shoulder-seam-cap.blend",
+      "blob": "d2be12b43afaa34e85b5829658fdd1c514bee8afeb641f98974727c2321e987b",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/apprentice-shoulder-seam-cap.blend"
+    },
+    {
+      "name": "apprentice-shoulder-seam-cap.glb",
+      "blob": "ef8d26da8d7dee2b3e7c28114cbc246b8e8ce28c4bde41f47e5d9baa5e9a5dae",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/apprentice-shoulder-seam-cap.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "36d90c6712faa6ca4b82b9c84a26fc8b322f246197b0e39cb49250a72b8f07a5",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "5df7364009fb8cbeb1eafbc25fbf87114910c2b8d9eb9c5667ccad9f85b01849",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/verification.json"
+    },
+    {
+      "name": "preview.png",
+      "blob": "e01657f6d317de19590938558e2375d7c10c3ac9b9c47007751261d07533fe78",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/preview.png"
+    },
+    {
+      "name": "preview-25deg-fit.png",
+      "blob": "78d5e485001d3b7dcc7eccb669d666b481b42c0048ff8a138d321ce3be647998",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/349e4f0e4c0e165a7147d9be74d26b862916101bed7727d6d9bf83d43e1dfd65/unity_video_generation/characters/apprentice-shoulder-seam-cap/standard-poly/apprentice-shoulder-seam-cap__Dot-3__20261214-042400__v01/preview-25deg-fit.png"
+    }
+  ],
+  "tests": "616 / 750 三角面；25° 外展下，肩根環、胸口及手臂代理互不穿插（胸口側 X 分隔 3.5 mm）；BLEND／GLB 回讀一致。正式角色與 Unity 未驗。"
+}
