@@ -15076,7 +15076,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/214",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-sitting-skirt-panel",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-013] 星辰城・阿澄｜阿澄坐姿袍身下片 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-214-20261213T182110297Z",
@@ -15095,6 +15095,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-214/dot3-claim-issue-214-20261213T182110297Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T18:29:17.459Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-214-20261213T182110297Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "1,056 / 1,150 三角面；雙大腿代理屈髖 80°，正面 428 點均被遮蔽，代理與布面未發現網格穿插。BLEND／GLB 回讀通過；未驗 Unity 或正式骨架。",
+          "path": "完工物件/issue-214/v001__Dot-3__20261213T182917Z",
+          "sha": "cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T18:29:17.459Z",
+        "claim_id": "dot3-claim-issue-214-20261213T182110297Z",
+        "member": "Dot#3",
+        "note": "1,056 / 1,150 三角面；雙大腿代理屈髖 80°，正面 428 點均被遮蔽，代理與布面未發現網格穿插。BLEND／GLB 回讀通過；未驗 Unity 或正式骨架。",
+        "sha": "cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/metadata.md"
       }
     },
     "issue-215": {

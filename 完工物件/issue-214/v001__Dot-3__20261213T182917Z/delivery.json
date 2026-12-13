@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T18:29:17.459Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-214-20261213T182110297Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "1,056 / 1,150 三角面；雙大腿代理屈髖 80°，正面 428 點均被遮蔽，代理與布面未發現網格穿插。BLEND／GLB 回讀通過；未驗 Unity 或正式骨架。",
+  "path": "完工物件/issue-214/v001__Dot-3__20261213T182917Z",
+  "sha": "cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/metadata.md",
+  "version": "v001",
+  "issue": 214,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01",
+  "files": [
+    {
+      "name": "apprentice-sitting-skirt-panel.blend",
+      "blob": "bd761fe60cd0a3da0c19b74dd3f868ef89649398e32bfd0ac13495c33fc69b3f",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/apprentice-sitting-skirt-panel.blend"
+    },
+    {
+      "name": "apprentice-sitting-skirt-panel.glb",
+      "blob": "ce2458feb9e71bd1a56109750da170c0c5e806d15db6fe37e16298846e0c91da",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/apprentice-sitting-skirt-panel.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "d4e31d171a80cea5a2ce8860206343e520c9a6b95c491385f5ed8e960529b628",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "cef84164d96a1f60dc93bd5a96856f4a1a8c43c9f0af90659bbacd3a9536f862",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/verification.json"
+    },
+    {
+      "name": "preview.png",
+      "blob": "c65a12b53ea53d848bc126475da7c1472ea49e9fe11de092dbd5ca05413ccf09",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/preview.png"
+    },
+    {
+      "name": "preview-front-fit.png",
+      "blob": "336ff6916f9e7f77597768c75133e649592f65a10cec7f17f4b763b29772b765",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/preview-front-fit.png"
+    },
+    {
+      "name": "preview-80deg-xray.png",
+      "blob": "c89863133dcfc4f4550cc24cf875cd9ad99fa150e42d4523b0421c54e8dd5efb",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/cd15f746493868cb49cc8bfdde0c5ee2031ec9ba543fd691f81653402e458068/unity_video_generation/characters/apprentice-sitting-skirt-panel/standard-poly/apprentice-sitting-skirt-panel__Dot-3__20261214-022903__v01/preview-80deg-xray.png"
+    }
+  ],
+  "tests": "1,056 / 1,150 三角面；雙大腿代理屈髖 80°，正面 428 點均被遮蔽，代理與布面未發現網格穿插。BLEND／GLB 回讀通過；未驗 Unity 或正式骨架。"
+}
