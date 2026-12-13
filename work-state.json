@@ -3467,6 +3467,34 @@
         "work_branch": "work/issue-287/dot1-issue287-claim-20261213T150001096Z"
       }
     },
+    "dot1-issue287-claim-20261213T150001096Z-complete": {
+      "digest": "97b6b3068e18dd617c4865334cce135e92d7d6acecafa1464beed07eb5da4f9b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-13T15:02:17.770Z",
+          "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified, v01, 872/900 triangles. Six files read back; Blender reopen and GLB reimport passed. 80 mm sphere passed axial sweep of 241 centers; opening 93.710 mm, rear stop tangency verified. Unity and adjacent part fit not tested.",
+          "sha": "88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2/unity_video_generation/props/star-observatory-inner-cradle/standard-poly/star-observatory-inner-cradle__Dot-1__20261213-230001__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+        "delivery": {
+          "at": "2026-12-13T15:02:17.770Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified, v01, 872/900 triangles. Six files read back; Blender reopen and GLB reimport passed. 80 mm sphere passed axial sweep of 241 centers; opening 93.710 mm, rear stop tangency verified. Unity and adjacent part fit not tested.",
+          "path": "完工物件/issue-287/v001__Dot-1__20261213T150217Z",
+          "sha": "88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2/unity_video_generation/props/star-observatory-inner-cradle/standard-poly/star-observatory-inner-cradle__Dot-1__20261213-230001__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-287"
+      }
+    },
     "dot1-issue29-complete-20261204120258372": {
       "digest": "48d28488259e59df6b5953436ade2d7084529e00bf9e012182b30a0e37682c7c",
       "result": {
@@ -15847,16 +15875,40 @@
     },
     "issue-287": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue287-claim-20261213T150001096Z": {
+          "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+          "claimed_at": "2026-12-13T15:00:01.096Z",
+          "expires_at": "2026-12-13T16:00:01.096Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-287/dot1-issue287-claim-20261213T150001096Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-13T15:02:17.770Z",
         "claim_id": "dot1-issue287-claim-20261213T150001096Z",
-        "claimed_at": "2026-12-13T15:00:01.096Z",
-        "expires_at": "2026-12-13T16:00:01.096Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-287/dot1-issue287-claim-20261213T150001096Z"
+        "note": "Direct main landing verified, v01, 872/900 triangles. Six files read back; Blender reopen and GLB reimport passed. 80 mm sphere passed axial sweep of 241 centers; opening 93.710 mm, rear stop tangency verified. Unity and adjacent part fit not tested.",
+        "sha": "88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2/unity_video_generation/props/star-observatory-inner-cradle/standard-poly/star-observatory-inner-cradle__Dot-1__20261213-230001__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:31.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-13T15:02:17.770Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue287-claim-20261213T150001096Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified, v01, 872/900 triangles. Six files read back; Blender reopen and GLB reimport passed. 80 mm sphere passed axial sweep of 241 centers; opening 93.710 mm, rear stop tangency verified. Unity and adjacent part fit not tested.",
+          "path": "完工物件/issue-287/v001__Dot-1__20261213T150217Z",
+          "sha": "88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/88d4b0a2d150da6fe3097e76d2118c5cdf3edbc7bd77b5a7ace4b3e3e496c0b2/unity_video_generation/props/star-observatory-inner-cradle/standard-poly/star-observatory-inner-cradle__Dot-1__20261213-230001__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/287",
       "original_claim": {
         "claim_id": "dot1-issue287-claim-20261213T150001096Z",
@@ -15867,7 +15919,7 @@
         "work_branch": "work/issue-287/dot1-issue287-claim-20261213T150001096Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-inner-cradle",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-086] 星辰城｜星儀中央星形承座 v001"
     },
     "issue-288": {
