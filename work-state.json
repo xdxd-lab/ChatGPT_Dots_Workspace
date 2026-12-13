@@ -14266,7 +14266,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/212",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-robe-bodice",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-011] 星辰城・阿澄｜阿澄法袍上身衣片 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
@@ -14285,6 +14285,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-212/dot3-claim-issue-212-20261213T132001370Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T13:22:25.963Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "1,136 / 1,400 三角面；Blender 重開、GLB 回讀、兩肩孔與腰部接合帶通過。未驗 Unity 或 A07 實配。",
+          "path": "完工物件/issue-212/v001__Dot-3__20261213T132225Z",
+          "sha": "bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T13:22:25.963Z",
+        "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
+        "member": "Dot#3",
+        "note": "1,136 / 1,400 三角面；Blender 重開、GLB 回讀、兩肩孔與腰部接合帶通過。未驗 Unity 或 A07 實配。",
+        "sha": "bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/metadata.md"
       }
     },
     "issue-213": {

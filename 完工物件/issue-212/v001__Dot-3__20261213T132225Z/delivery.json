@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-13T13:22:25.963Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-212-20261213T132001370Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "1,136 / 1,400 三角面；Blender 重開、GLB 回讀、兩肩孔與腰部接合帶通過。未驗 Unity 或 A07 實配。",
+  "path": "完工物件/issue-212/v001__Dot-3__20261213T132225Z",
+  "sha": "bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/metadata.md",
+  "version": "v001",
+  "issue": 212,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01",
+  "files": [
+    {
+      "name": "apprentice-robe-bodice.blend",
+      "blob": "069ce58adc3be118652e79099a80e18c4ee1709d17eb74cc93ba006b8126d00e",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/apprentice-robe-bodice.blend"
+    },
+    {
+      "name": "apprentice-robe-bodice.glb",
+      "blob": "2be57d1d6c9f5ec8fb4b6e7baf9b9f7a6756665e1cd16d9d55cae5e7719aef4c",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/apprentice-robe-bodice.glb"
+    },
+    {
+      "name": "preview.png",
+      "blob": "b9188d08c9a144ba24d4238eff3aa1e10512a215c4a995619d49497284d57194",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/preview.png"
+    },
+    {
+      "name": "preview-armhole.png",
+      "blob": "7be24ca2b14c6f59663dbf1b94ec2424e5a9d54907e621875869828d68543b88",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/preview-armhole.png"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "050023b0cf3ee9fb32dd31d6f9f5371a2446bec77c08551a94241bf6b65efcfa",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "a398d0e156f0aacc89d46d38ef8cb7f28daa48564c567e0a2e1328471588687e",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/bada4ba5d78c522cb6e54b1d3408d5243ee12b76ed4dd10876b72aa0eb194cc7/unity_video_generation/characters/apprentice-robe-bodice/standard-poly/apprentice-robe-bodice__Dot-3__20261213-212001__v01/verification.json"
+    }
+  ],
+  "tests": "1,136 / 1,400 三角面；Blender 重開、GLB 回讀、兩肩孔與腰部接合帶通過。未驗 Unity 或 A07 實配。"
+}
