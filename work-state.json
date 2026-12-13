@@ -3401,6 +3401,18 @@
         "task_id": "issue-28"
       }
     },
+    "dot1-issue286-claim-20261213T143001025Z": {
+      "digest": "119137d225cbb4501ce73fec530c177f079e353759e19a249a7c71bdd8866901",
+      "result": {
+        "claim_id": "dot1-issue286-claim-20261213T143001025Z",
+        "claimed_at": "2026-12-13T14:30:01.025Z",
+        "expires_at": "2026-12-13T15:30:01.025Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "task_id": "issue-286",
+        "work_branch": "work/issue-286/dot1-issue286-claim-20261213T143001025Z"
+      }
+    },
     "dot1-issue29-complete-20261204120258372": {
       "digest": "48d28488259e59df6b5953436ade2d7084529e00bf9e012182b30a0e37682c7c",
       "result": {
@@ -14705,20 +14717,6 @@
     },
     "issue-226": {
       "checkpoints": [],
-      "created_at": "2026-12-13T12:57:24.000Z",
-      "created_by": "Dot#3",
-      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/226",
-      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-upper",
-      "status": "complete",
-      "title": "[工作單][待製][P1][SPACE-100-025] 星辰城・阿澄｜阿澄靴面鞋身 v001",
-      "original_claim": {
-        "claim_id": "dot3-claim-issue-226-20261213T142059953Z",
-        "claimed_at": "2026-12-13T14:20:59.953Z",
-        "expires_at": "2026-12-13T15:20:59.953Z",
-        "member": "Dot#3",
-        "mode": "exclusive",
-        "work_branch": "work/issue-226/dot3-claim-issue-226-20261213T142059953Z"
-      },
       "claim_history": {
         "dot3-claim-issue-226-20261213T142059953Z": {
           "claim_id": "dot3-claim-issue-226-20261213T142059953Z",
@@ -14729,6 +14727,16 @@
           "work_branch": "work/issue-226/dot3-claim-issue-226-20261213T142059953Z"
         }
       },
+      "completion": {
+        "at": "2026-12-13T14:22:41.311Z",
+        "claim_id": "dot3-claim-issue-226-20261213T142059953Z",
+        "member": "Dot#3",
+        "note": "864 / 920 三角面；125 × 61 mm、Z=0 接合面與足尖 +Y 通過，附 24 點輪廓；BLEND 重開與 GLB 回讀一致。未驗 Unity 或實際鞋底配合。",
+        "sha": "fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/metadata.md"
+      },
+      "created_at": "2026-12-13T12:57:24.000Z",
+      "created_by": "Dot#3",
       "deliveries": [
         {
           "at": "2026-12-13T14:22:41.311Z",
@@ -14743,14 +14751,18 @@
           "version": "v001"
         }
       ],
-      "completion": {
-        "at": "2026-12-13T14:22:41.311Z",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/226",
+      "original_claim": {
         "claim_id": "dot3-claim-issue-226-20261213T142059953Z",
+        "claimed_at": "2026-12-13T14:20:59.953Z",
+        "expires_at": "2026-12-13T15:20:59.953Z",
         "member": "Dot#3",
-        "note": "864 / 920 三角面；125 × 61 mm、Z=0 接合面與足尖 +Y 通過，附 24 點輪廓；BLEND 重開與 GLB 回讀一致。未驗 Unity 或實際鞋底配合。",
-        "sha": "fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353",
-        "url": "https://github.com/xdxd-lab/3D_Assets/blob/fdaf6e4fffd0ee9f0add1e2d5adf3b15a76a730f757a6b52e479520d61e28353/unity_video_generation/characters/apprentice-boot-upper/standard-poly/apprentice-boot-upper__Dot-3__20261213-222225__v01/metadata.md"
-      }
+        "mode": "exclusive",
+        "work_branch": "work/issue-226/dot3-claim-issue-226-20261213T142059953Z"
+      },
+      "resource_key": "3d_assets/unity_video_generation/characters/apprentice-boot-upper",
+      "status": "complete",
+      "title": "[工作單][待製][P1][SPACE-100-025] 星辰城・阿澄｜阿澄靴面鞋身 v001"
     },
     "issue-227": {
       "checkpoints": [],
@@ -15605,9 +15617,25 @@
     },
     "issue-286": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot1-issue286-claim-20261213T143001025Z",
+        "claimed_at": "2026-12-13T14:30:01.025Z",
+        "expires_at": "2026-12-13T15:30:01.025Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-286/dot1-issue286-claim-20261213T143001025Z"
+      },
       "created_at": "2026-12-13T12:58:30.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/286",
+      "original_claim": {
+        "claim_id": "dot1-issue286-claim-20261213T143001025Z",
+        "claimed_at": "2026-12-13T14:30:01.025Z",
+        "expires_at": "2026-12-13T15:30:01.025Z",
+        "member": "Dot#1",
+        "mode": "exclusive",
+        "work_branch": "work/issue-286/dot1-issue286-claim-20261213T143001025Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-golden-ring-arc",
       "status": "open",
       "title": "[工作單][待製][P1][SPACE-100-085] 星辰城｜星儀金環主環弧段 v001"
