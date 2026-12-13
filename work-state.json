@@ -7535,6 +7535,34 @@
         "task_id": "issue-206"
       }
     },
+    "dot2-complete-issue-207-20261213T1540Z": {
+      "digest": "992691d79b6e661580605560955bb92d0e5873fa46fbbbc557e6c29d898f9b13",
+      "result": {
+        "artifact": {
+          "at": "2026-12-13T15:45:33.177Z",
+          "claim_id": "dot2-claim-issue-207-20261213T1540Z",
+          "member": "Dot#2",
+          "note": "v01；288/500 三角面，鼻根依 #202 曲面貼合並標記接觸面。25 個鼻根取樣點在面下 2.05–3.00 mm，Blender 重開與 GLB 回讀通過；未驗 Unity。",
+          "sha": "aca9d29453f06b347668ef2761a6c0b90c766a1132ea64cfb868ceae5bd84c7c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aca9d29453f06b347668ef2761a6c0b90c766a1132ea64cfb868ceae5bd84c7c/unity_video_generation/characters/apprentice-rounded-nose/standard-poly/apprentice-rounded-nose__Dot-2__20261213-234310__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-207-20261213T1540Z",
+        "delivery": {
+          "at": "2026-12-13T15:45:33.177Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-207-20261213T1540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；288/500 三角面，鼻根依 #202 曲面貼合並標記接觸面。25 個鼻根取樣點在面下 2.05–3.00 mm，Blender 重開與 GLB 回讀通過；未驗 Unity。",
+          "path": "完工物件/issue-207/v001__Dot-2__20261213T154533Z",
+          "sha": "aca9d29453f06b347668ef2761a6c0b90c766a1132ea64cfb868ceae5bd84c7c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aca9d29453f06b347668ef2761a6c0b90c766a1132ea64cfb868ceae5bd84c7c/unity_video_generation/characters/apprentice-rounded-nose/standard-poly/apprentice-rounded-nose__Dot-2__20261213-234310__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-207"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -14690,16 +14718,40 @@
     },
     "issue-207": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-207-20261213T1540Z": {
+          "claim_id": "dot2-claim-issue-207-20261213T1540Z",
+          "claimed_at": "2026-12-13T15:43:10.036Z",
+          "expires_at": "2026-12-13T16:43:10.036Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-207/dot2-claim-issue-207-20261213T1540Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-13T15:45:33.177Z",
         "claim_id": "dot2-claim-issue-207-20261213T1540Z",
-        "claimed_at": "2026-12-13T15:43:10.036Z",
-        "expires_at": "2026-12-13T16:43:10.036Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-207/dot2-claim-issue-207-20261213T1540Z"
+        "note": "v01；288/500 三角面，鼻根依 #202 曲面貼合並標記接觸面。25 個鼻根取樣點在面下 2.05–3.00 mm，Blender 重開與 GLB 回讀通過；未驗 Unity。",
+        "sha": "aca9d29453f06b347668ef2761a6c0b90c766a1132ea64cfb868ceae5bd84c7c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/aca9d29453f06b347668ef2761a6c0b90c766a1132ea64cfb868ceae5bd84c7c/unity_video_generation/characters/apprentice-rounded-nose/standard-poly/apprentice-rounded-nose__Dot-2__20261213-234310__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:04.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-13T15:45:33.177Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-207-20261213T1540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；288/500 三角面，鼻根依 #202 曲面貼合並標記接觸面。25 個鼻根取樣點在面下 2.05–3.00 mm，Blender 重開與 GLB 回讀通過；未驗 Unity。",
+          "path": "完工物件/issue-207/v001__Dot-2__20261213T154533Z",
+          "sha": "aca9d29453f06b347668ef2761a6c0b90c766a1132ea64cfb868ceae5bd84c7c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/aca9d29453f06b347668ef2761a6c0b90c766a1132ea64cfb868ceae5bd84c7c/unity_video_generation/characters/apprentice-rounded-nose/standard-poly/apprentice-rounded-nose__Dot-2__20261213-234310__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/207",
       "original_claim": {
         "claim_id": "dot2-claim-issue-207-20261213T1540Z",
@@ -14710,7 +14762,7 @@
         "work_branch": "work/issue-207/dot2-claim-issue-207-20261213T1540Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-rounded-nose",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-006] 星辰城・阿澄｜阿澄圓鼻嵌件 v001"
     },
     "issue-208": {
