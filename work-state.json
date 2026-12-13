@@ -7253,6 +7253,34 @@
         "task_id": "issue-203"
       }
     },
+    "dot2-complete-issue-204-20261213T1410Z": {
+      "digest": "d40d993ba06ae0e9f479866006dd3ac0761ae4636194371fcbdea4f11519001a",
+      "result": {
+        "artifact": {
+          "at": "2026-12-13T14:15:45.827Z",
+          "claim_id": "dot2-claim-issue-204-20261213T1410Z",
+          "member": "Dot#2",
+          "note": "v01；852/950 三角面，三束可獨立選取。用 #202 與 #203 按原點試裝，斜側可辨兩條束間輪廓；.blend 重開、GLB 回讀通過。未驗 Unity。",
+          "sha": "69fb15ba556f443abd37c7c01c05f5c0273ea23e6c89467d7ee91270aea0174c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/69fb15ba556f443abd37c7c01c05f5c0273ea23e6c89467d7ee91270aea0174c/unity_video_generation/characters/apprentice-three-lock-fringe/standard-poly/apprentice-three-lock-fringe__Dot-2__20261213-221225__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-204-20261213T1410Z",
+        "delivery": {
+          "at": "2026-12-13T14:15:45.827Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-204-20261213T1410Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；852/950 三角面，三束可獨立選取。用 #202 與 #203 按原點試裝，斜側可辨兩條束間輪廓；.blend 重開、GLB 回讀通過。未驗 Unity。",
+          "path": "完工物件/issue-204/v001__Dot-2__20261213T141545Z",
+          "sha": "69fb15ba556f443abd37c7c01c05f5c0273ea23e6c89467d7ee91270aea0174c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/69fb15ba556f443abd37c7c01c05f5c0273ea23e6c89467d7ee91270aea0174c/unity_video_generation/characters/apprentice-three-lock-fringe/standard-poly/apprentice-three-lock-fringe__Dot-2__20261213-221225__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-204"
+      }
+    },
     "dot2-complete-issue83-20261207T1440Z": {
       "digest": "3d1063d4c759e26a140b388c4aac269766fefdd0ac25896e550d668011ff065d",
       "result": {
@@ -14261,16 +14289,40 @@
     },
     "issue-204": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-204-20261213T1410Z": {
+          "claim_id": "dot2-claim-issue-204-20261213T1410Z",
+          "claimed_at": "2026-12-13T14:12:25.716Z",
+          "expires_at": "2026-12-13T15:12:25.716Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-204/dot2-claim-issue-204-20261213T1410Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-13T14:15:45.827Z",
         "claim_id": "dot2-claim-issue-204-20261213T1410Z",
-        "claimed_at": "2026-12-13T14:12:25.716Z",
-        "expires_at": "2026-12-13T15:12:25.716Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-204/dot2-claim-issue-204-20261213T1410Z"
+        "note": "v01；852/950 三角面，三束可獨立選取。用 #202 與 #203 按原點試裝，斜側可辨兩條束間輪廓；.blend 重開、GLB 回讀通過。未驗 Unity。",
+        "sha": "69fb15ba556f443abd37c7c01c05f5c0273ea23e6c89467d7ee91270aea0174c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/69fb15ba556f443abd37c7c01c05f5c0273ea23e6c89467d7ee91270aea0174c/unity_video_generation/characters/apprentice-three-lock-fringe/standard-poly/apprentice-three-lock-fringe__Dot-2__20261213-221225__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:00.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-13T14:15:45.827Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-204-20261213T1410Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；852/950 三角面，三束可獨立選取。用 #202 與 #203 按原點試裝，斜側可辨兩條束間輪廓；.blend 重開、GLB 回讀通過。未驗 Unity。",
+          "path": "完工物件/issue-204/v001__Dot-2__20261213T141545Z",
+          "sha": "69fb15ba556f443abd37c7c01c05f5c0273ea23e6c89467d7ee91270aea0174c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/69fb15ba556f443abd37c7c01c05f5c0273ea23e6c89467d7ee91270aea0174c/unity_video_generation/characters/apprentice-three-lock-fringe/standard-poly/apprentice-three-lock-fringe__Dot-2__20261213-221225__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/204",
       "original_claim": {
         "claim_id": "dot2-claim-issue-204-20261213T1410Z",
@@ -14281,7 +14333,7 @@
         "work_branch": "work/issue-204/dot2-claim-issue-204-20261213T1410Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-three-lock-fringe",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-003] 星辰城・阿澄｜阿澄三束前瀏海 v001"
     },
     "issue-205": {
