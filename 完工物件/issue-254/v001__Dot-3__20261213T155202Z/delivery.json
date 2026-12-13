@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T15:52:02.150Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "900 / 950 三角面；五芒、質心原點、前後 45° 辨識與 BLEND／GLB 重開通過。Unity、動畫及正式試裝未驗。",
+  "path": "完工物件/issue-254/v001__Dot-3__20261213T155202Z",
+  "sha": "978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/metadata.md",
+  "version": "v001",
+  "issue": 254,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01",
+  "files": [
+    {
+      "name": "blue-star-body.blend",
+      "blob": "fe15aa31960aae42436db9dfd3e35da5efdc211a268aa830e3c7f1010fc9f8b0",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/blue-star-body.blend"
+    },
+    {
+      "name": "blue-star-body.glb",
+      "blob": "962442e33b124cd7ee318839e09d9eaf7d405406446fff64aa6ad8b08c331d9d",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/blue-star-body.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "c68170d414459fee672d178ee0ad23488e05d562738a72ab67ec44bf149de30e",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "9ffd7c1812b7ea7bdbef64b61845093eb488cee627b99e9a2260106a399a4b06",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/verification.json"
+    },
+    {
+      "name": "preview.png",
+      "blob": "809e42bf923967e74b105053d0094d948dd20a9cb1c61d695053f5e1cb747e20",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/preview.png"
+    },
+    {
+      "name": "preview-front-45.png",
+      "blob": "ebfeab6514d18a653424bdbbd2ea87050237a60305e3559fa9f998cf680e5bcf",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/preview-front-45.png"
+    },
+    {
+      "name": "preview-back-45.png",
+      "blob": "f0aef6727c2dddad48d8c6949b26283ae249815cc36871bf58ae19444ba249a1",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/preview-back-45.png"
+    }
+  ],
+  "tests": "900 / 950 三角面；五芒、質心原點、前後 45° 辨識與 BLEND／GLB 重開通過。Unity、動畫及正式試裝未驗。"
+}

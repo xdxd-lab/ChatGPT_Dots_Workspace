@@ -15630,7 +15630,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/254",
       "resource_key": "3d_assets/unity_video_generation/characters/blue-star-body",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-053] 星辰城・藍色小星星｜藍色小星星角色本體 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
@@ -15649,6 +15649,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-254/dot3-claim-issue-254-20261213T155010462Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T15:52:02.150Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "900 / 950 三角面；五芒、質心原點、前後 45° 辨識與 BLEND／GLB 重開通過。Unity、動畫及正式試裝未驗。",
+          "path": "完工物件/issue-254/v001__Dot-3__20261213T155202Z",
+          "sha": "978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T15:52:02.150Z",
+        "claim_id": "dot3-claim-issue-254-20261213T155010462Z",
+        "member": "Dot#3",
+        "note": "900 / 950 三角面；五芒、質心原點、前後 45° 辨識與 BLEND／GLB 重開通過。Unity、動畫及正式試裝未驗。",
+        "sha": "978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/978c5579e4485230e8ab2df6f1d14d833bff71d564cf2bd7571fd896e4cce9e4/unity_video_generation/characters/blue-star-body/standard-poly/blue-star-body__Dot-3__20261213-235148__v01/metadata.md"
       }
     },
     "issue-255": {
