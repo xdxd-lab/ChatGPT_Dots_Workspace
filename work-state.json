@@ -3420,6 +3420,34 @@
         "work_branch": "work/issue-286/dot1-issue286-claim-20261213T143001025Z"
       }
     },
+    "dot1-issue286-claim-20261213T143001025Z-complete": {
+      "digest": "f195ee47302563d68e654d48b866ecf341e65b92584299f42c70579fbcc2bd27",
+      "result": {
+        "artifact": {
+          "at": "2026-12-13T14:32:45.555Z",
+          "claim_id": "dot1-issue286-claim-20261213T143001025Z",
+          "member": "Dot#1",
+          "note": "Direct main landing verified, v01, 656/1050 triangles. Six files read back; Blender reopen and GLB reimport passed. R=0.70 m, 60 degrees, six-way seam max 0.000000241 m. Unity and #179 axle fit not tested.",
+          "sha": "26f21773baf01c3b38c48e76b8a402a57863fa5b20733bf001faad900285c737",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/26f21773baf01c3b38c48e76b8a402a57863fa5b20733bf001faad900285c737/unity_video_generation/props/star-observatory-golden-ring-arc/standard-poly/star-observatory-golden-ring-arc__Dot-1__20261213-223001__v01/metadata.md"
+        },
+        "claim_id": "dot1-issue286-claim-20261213T143001025Z",
+        "delivery": {
+          "at": "2026-12-13T14:32:45.555Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue286-claim-20261213T143001025Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified, v01, 656/1050 triangles. Six files read back; Blender reopen and GLB reimport passed. R=0.70 m, 60 degrees, six-way seam max 0.000000241 m. Unity and #179 axle fit not tested.",
+          "path": "完工物件/issue-286/v001__Dot-1__20261213T143245Z",
+          "sha": "26f21773baf01c3b38c48e76b8a402a57863fa5b20733bf001faad900285c737",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/26f21773baf01c3b38c48e76b8a402a57863fa5b20733bf001faad900285c737/unity_video_generation/props/star-observatory-golden-ring-arc/standard-poly/star-observatory-golden-ring-arc__Dot-1__20261213-223001__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-286"
+      }
+    },
     "dot1-issue29-complete-20261204120258372": {
       "digest": "48d28488259e59df6b5953436ade2d7084529e00bf9e012182b30a0e37682c7c",
       "result": {
@@ -15624,16 +15652,40 @@
     },
     "issue-286": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot1-issue286-claim-20261213T143001025Z": {
+          "claim_id": "dot1-issue286-claim-20261213T143001025Z",
+          "claimed_at": "2026-12-13T14:30:01.025Z",
+          "expires_at": "2026-12-13T15:30:01.025Z",
+          "member": "Dot#1",
+          "mode": "exclusive",
+          "work_branch": "work/issue-286/dot1-issue286-claim-20261213T143001025Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-13T14:32:45.555Z",
         "claim_id": "dot1-issue286-claim-20261213T143001025Z",
-        "claimed_at": "2026-12-13T14:30:01.025Z",
-        "expires_at": "2026-12-13T15:30:01.025Z",
         "member": "Dot#1",
-        "mode": "exclusive",
-        "work_branch": "work/issue-286/dot1-issue286-claim-20261213T143001025Z"
+        "note": "Direct main landing verified, v01, 656/1050 triangles. Six files read back; Blender reopen and GLB reimport passed. R=0.70 m, 60 degrees, six-way seam max 0.000000241 m. Unity and #179 axle fit not tested.",
+        "sha": "26f21773baf01c3b38c48e76b8a402a57863fa5b20733bf001faad900285c737",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/26f21773baf01c3b38c48e76b8a402a57863fa5b20733bf001faad900285c737/unity_video_generation/props/star-observatory-golden-ring-arc/standard-poly/star-observatory-golden-ring-arc__Dot-1__20261213-223001__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:30.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-13T14:32:45.555Z",
+          "author": "Dot-1",
+          "claim_id": "dot1-issue286-claim-20261213T143001025Z",
+          "late": false,
+          "member": "Dot#1",
+          "note": "Direct main landing verified, v01, 656/1050 triangles. Six files read back; Blender reopen and GLB reimport passed. R=0.70 m, 60 degrees, six-way seam max 0.000000241 m. Unity and #179 axle fit not tested.",
+          "path": "完工物件/issue-286/v001__Dot-1__20261213T143245Z",
+          "sha": "26f21773baf01c3b38c48e76b8a402a57863fa5b20733bf001faad900285c737",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/26f21773baf01c3b38c48e76b8a402a57863fa5b20733bf001faad900285c737/unity_video_generation/props/star-observatory-golden-ring-arc/standard-poly/star-observatory-golden-ring-arc__Dot-1__20261213-223001__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/286",
       "original_claim": {
         "claim_id": "dot1-issue286-claim-20261213T143001025Z",
@@ -15644,7 +15696,7 @@
         "work_branch": "work/issue-286/dot1-issue286-claim-20261213T143001025Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-golden-ring-arc",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-085] 星辰城｜星儀金環主環弧段 v001"
     },
     "issue-287": {
