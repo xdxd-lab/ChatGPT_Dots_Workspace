@@ -15847,8 +15847,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/231",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-back-scarf-keeper",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-030] 星辰城・阿澄｜阿澄圍巾背面收束環 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-030] 星辰城・阿澄｜阿澄圍巾背面收束環 v001",
+      "original_claim": {
+        "claim_id": "dot3-231-20261213T235022Z",
+        "claimed_at": "2026-12-13T23:50:22.379Z",
+        "expires_at": "2026-12-14T00:50:22.379Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-231/dot3-231-20261213T235022Z"
+      },
+      "claim_history": {
+        "dot3-231-20261213T235022Z": {
+          "claim_id": "dot3-231-20261213T235022Z",
+          "claimed_at": "2026-12-13T23:50:22.379Z",
+          "expires_at": "2026-12-14T00:50:22.379Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-231/dot3-231-20261213T235022Z"
+        }
+      }
     },
     "issue-232": {
       "checkpoints": [],
