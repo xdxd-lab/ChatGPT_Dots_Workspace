@@ -15971,7 +15971,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/264",
       "resource_key": "3d_assets/unity_video_generation/sets/cloudsea-float-island-keel",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P1][SPACE-100-063] 星辰城｜雲海浮島倒錐岩基 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-264-20261213T165055666Z",
@@ -15990,6 +15990,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-264/dot3-claim-issue-264-20261213T165055666Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-13T16:53:29.701Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-264-20261213T165055666Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "912 / 1,500 三角面；三段岩層側視清楚；BLEND／GLB 的 4 × 4 m 平頂各 81 點通過，未驗正式平台或 Unity。",
+          "path": "完工物件/issue-264/v001__Dot-3__20261213T165329Z",
+          "sha": "b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-13T16:53:29.701Z",
+        "claim_id": "dot3-claim-issue-264-20261213T165055666Z",
+        "member": "Dot#3",
+        "note": "912 / 1,500 三角面；三段岩層側視清楚；BLEND／GLB 的 4 × 4 m 平頂各 81 點通過，未驗正式平台或 Unity。",
+        "sha": "b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/metadata.md"
       }
     },
     "issue-265": {

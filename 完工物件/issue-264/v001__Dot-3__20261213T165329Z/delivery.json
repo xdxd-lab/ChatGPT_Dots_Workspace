@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-13T16:53:29.701Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-264-20261213T165055666Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "912 / 1,500 三角面；三段岩層側視清楚；BLEND／GLB 的 4 × 4 m 平頂各 81 點通過，未驗正式平台或 Unity。",
+  "path": "完工物件/issue-264/v001__Dot-3__20261213T165329Z",
+  "sha": "b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/metadata.md",
+  "version": "v001",
+  "issue": 264,
+  "asset_repository": "xdxd-lab/3D_Assets",
+  "asset_directory": "unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01",
+  "files": [
+    {
+      "name": "cloudsea-float-island-keel.blend",
+      "blob": "0051b3f73f5ddb16ef57e99ff101c15bb5556a90afea88b0b31c7f63ffbeb2e2",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/cloudsea-float-island-keel.blend"
+    },
+    {
+      "name": "cloudsea-float-island-keel.glb",
+      "blob": "574a2d551b7a7f2621c295247d2eec0dde9d74bea44c4247b3fe6916dbedd75c",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/cloudsea-float-island-keel.glb"
+    },
+    {
+      "name": "metadata.md",
+      "blob": "6061fb414c2d38d29044f82e17c0ddfdb0c2aa48474d2cd407f0821dedd47ac1",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/metadata.md"
+    },
+    {
+      "name": "verification.json",
+      "blob": "57176e97b5fe686858e75a6ab8337d547fff21834b7b054114eaa22d5d39cf33",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/verification.json"
+    },
+    {
+      "name": "preview.png",
+      "blob": "0237e77245307bb2622c394b1e125945d45ff512362f061a39a1ef504738beb8",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/preview.png"
+    },
+    {
+      "name": "preview-platform-fit.png",
+      "blob": "08fae171243b795e41215c4a7fa7b595e7c506052330638da0b845f48758ffa9",
+      "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3edc0857a9d5546d87efece2b1c1b334a24dbce14c0449b8b50a73f05759beb/unity_video_generation/sets/cloudsea-float-island-keel/standard-poly/cloudsea-float-island-keel__Dot-3__20261214-005314__v01/preview-platform-fit.png"
+    }
+  ],
+  "tests": "912 / 1,500 三角面；三段岩層側視清楚；BLEND／GLB 的 4 × 4 m 平頂各 81 點通過，未驗正式平台或 Unity。"
+}
