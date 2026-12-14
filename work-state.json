@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-294-20261214T1740Z": {
+      "digest": "c0858005d79ba0526bd91fd9ea06d50e920499b2977538050305db16422822ac",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T17:42:03.817Z",
+          "claim_id": "dot2-claim-issue-294-20261214T1740Z",
+          "member": "Dot#2",
+          "note": "580 三角面；317 道射線驗證底面，燈罩／燈芯分件並附同燈光開關對照；BLEND 與 GLB 回讀一致，Unity 未驗。",
+          "sha": "8cbf19ac828bf2f6e90c2b09d9240154a47f73d86b51bbfbe8da0ec210f7bff8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8cbf19ac828bf2f6e90c2b09d9240154a47f73d86b51bbfbe8da0ec210f7bff8/unity_video_generation/props/star-city-path-lantern/standard-poly/star-city-path-lantern__Dot-2__20261215-014110__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-294-20261214T1740Z",
+        "delivery": {
+          "at": "2026-12-14T17:42:03.817Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-294-20261214T1740Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "580 三角面；317 道射線驗證底面，燈罩／燈芯分件並附同燈光開關對照；BLEND 與 GLB 回讀一致，Unity 未驗。",
+          "path": "unity_video_generation/props/star-city-path-lantern/standard-poly/star-city-path-lantern__Dot-2__20261215-014110__v01",
+          "sha": "8cbf19ac828bf2f6e90c2b09d9240154a47f73d86b51bbfbe8da0ec210f7bff8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8cbf19ac828bf2f6e90c2b09d9240154a47f73d86b51bbfbe8da0ec210f7bff8/unity_video_generation/props/star-city-path-lantern/standard-poly/star-city-path-lantern__Dot-2__20261215-014110__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-294"
+      }
+    },
     "dot2-claim-issue-294-20261214T1740Z": {
       "digest": "766b5b0445d5d491554b6c84d4b7e31b96ee40a9dd8541a9d089fe194acaed74",
       "result": {
@@ -20609,16 +20637,40 @@
     },
     "issue-294": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-294-20261214T1740Z": {
+          "claim_id": "dot2-claim-issue-294-20261214T1740Z",
+          "claimed_at": "2026-12-14T17:40:08.552Z",
+          "expires_at": "2026-12-14T18:40:08.552Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-294/dot2-claim-issue-294-20261214T1740Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T17:42:03.817Z",
         "claim_id": "dot2-claim-issue-294-20261214T1740Z",
-        "claimed_at": "2026-12-14T17:40:08.552Z",
-        "expires_at": "2026-12-14T18:40:08.552Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-294/dot2-claim-issue-294-20261214T1740Z"
+        "note": "580 三角面；317 道射線驗證底面，燈罩／燈芯分件並附同燈光開關對照；BLEND 與 GLB 回讀一致，Unity 未驗。",
+        "sha": "8cbf19ac828bf2f6e90c2b09d9240154a47f73d86b51bbfbe8da0ec210f7bff8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8cbf19ac828bf2f6e90c2b09d9240154a47f73d86b51bbfbe8da0ec210f7bff8/unity_video_generation/props/star-city-path-lantern/standard-poly/star-city-path-lantern__Dot-2__20261215-014110__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:39.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T17:42:03.817Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-294-20261214T1740Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "580 三角面；317 道射線驗證底面，燈罩／燈芯分件並附同燈光開關對照；BLEND 與 GLB 回讀一致，Unity 未驗。",
+          "path": "unity_video_generation/props/star-city-path-lantern/standard-poly/star-city-path-lantern__Dot-2__20261215-014110__v01",
+          "sha": "8cbf19ac828bf2f6e90c2b09d9240154a47f73d86b51bbfbe8da0ec210f7bff8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8cbf19ac828bf2f6e90c2b09d9240154a47f73d86b51bbfbe8da0ec210f7bff8/unity_video_generation/props/star-city-path-lantern/standard-poly/star-city-path-lantern__Dot-2__20261215-014110__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/294",
       "original_claim": {
         "claim_id": "dot2-claim-issue-294-20261214T1740Z",
@@ -20629,7 +20681,7 @@
         "work_branch": "work/issue-294/dot2-claim-issue-294-20261214T1740Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-city-path-lantern",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-093] 星辰城｜光河沿線小燈盞 v001"
     },
     "issue-295": {
