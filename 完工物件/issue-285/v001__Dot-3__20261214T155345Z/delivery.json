@@ -1,0 +1,12 @@
+{
+  "sha": "1229cee246c5bc462e56517e35c6e044db2b2b544dbaff4933d0d10925e2cf53",
+  "path": "battle_craft/structures/orbit-city-terrace-planter-ledge/standard-poly/orbit-city-terrace-planter-ledge__Dot-3__20261214-235321__v01",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/1229cee246c5bc462e56517e35c6e044db2b2b544dbaff4933d0d10925e2cf53/battle_craft/structures/orbit-city-terrace-planter-ledge/standard-poly/orbit-city-terrace-planter-ledge__Dot-3__20261214-235321__v01",
+  "at": "2026-12-14T15:53:45.893Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-285-20261214T155232Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "2 m 空槽，588 tris；385 個由上而下的測點均抵達槽底。街側和露臺側定位驗證、BLEND 重開及 GLB 回讀通過，遊戲未測。",
+  "version": "v001"
+}
