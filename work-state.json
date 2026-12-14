@@ -20206,7 +20206,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/289",
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-ring-stanchion",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-088] 星辰城｜星儀外環固定立腳 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-289-20261214T162105Z",
@@ -20225,6 +20225,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-289/dot3-claim-issue-289-20261214T162105Z"
         }
+      },
+      "deliveries": [
+        {
+          "sha": "2bef27b728c13f821263f697824f30de8f531f93306a7de45dc582bdb6f4b9f2",
+          "path": "unity_video_generation/props/star-observatory-ring-stanchion/standard-poly/star-observatory-ring-stanchion__Dot-3__20261215-002205__v01",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/2bef27b728c13f821263f697824f30de8f531f93306a7de45dc582bdb6f4b9f2/unity_video_generation/props/star-observatory-ring-stanchion/standard-poly/star-observatory-ring-stanchion__Dot-3__20261215-002205__v01",
+          "at": "2026-12-14T16:22:29.393Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-289-20261214T162105Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "488 tris，鏡像立腳與 Z=0 基準已驗證；對 R0.70 m 代理環的旋轉包絡保守淨空 105 mm。BLEND 重開與 GLB 回讀通過，Unity 未測。",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T16:22:29.393Z",
+        "claim_id": "dot3-claim-issue-289-20261214T162105Z",
+        "member": "Dot#3",
+        "note": "488 tris，鏡像立腳與 Z=0 基準已驗證；對 R0.70 m 代理環的旋轉包絡保守淨空 105 mm。BLEND 重開與 GLB 回讀通過，Unity 未測。",
+        "sha": "2bef27b728c13f821263f697824f30de8f531f93306a7de45dc582bdb6f4b9f2",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/2bef27b728c13f821263f697824f30de8f531f93306a7de45dc582bdb6f4b9f2/unity_video_generation/props/star-observatory-ring-stanchion/standard-poly/star-observatory-ring-stanchion__Dot-3__20261215-002205__v01"
       }
     },
     "issue-29": {
