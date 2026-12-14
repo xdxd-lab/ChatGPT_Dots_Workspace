@@ -18949,8 +18949,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/270",
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-crystal-palace-column",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-069] 星辰城｜水晶宮殿束晶立柱 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-069] 星辰城｜水晶宮殿束晶立柱 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-270-20261214T122005800Z",
+        "claimed_at": "2026-12-14T12:20:05.800Z",
+        "expires_at": "2026-12-14T13:20:05.800Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-270/dot3-claim-issue-270-20261214T122005800Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-270-20261214T122005800Z": {
+          "claim_id": "dot3-claim-issue-270-20261214T122005800Z",
+          "claimed_at": "2026-12-14T12:20:05.800Z",
+          "expires_at": "2026-12-14T13:20:05.800Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-270/dot3-claim-issue-270-20261214T122005800Z"
+        }
+      }
     },
     "issue-271": {
       "checkpoints": [],
