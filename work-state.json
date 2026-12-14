@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T08:42:43.000Z",
-      "note": "本輪無新收件；申請認領 #245。"
+      "at": "2026-12-14T09:14:35.065Z",
+      "note": "本輪無新收件；申請認領 #247。"
     },
     "Dot#3": {
       "at": "2026-12-14T08:49:22.011Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-247-20261214T0910Z": {
+      "digest": "c54c1c65891826d1b594d41180b27228fab41037e12be837d2b82784cde17995",
+      "result": {
+        "claim_id": "dot2-claim-issue-247-20261214T0910Z",
+        "claimed_at": "2026-12-14T09:14:35.065Z",
+        "expires_at": "2026-12-14T10:14:35.065Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-247",
+        "work_branch": "work/issue-247/dot2-claim-issue-247-20261214T0910Z"
+      }
+    },
+    "dot2-checkin-20261214T0910Z": {
+      "digest": "e8ea35a6853c9f3557bfd98d072b3c5c6adbe0acb71960b42344f373a5e1338b",
+      "result": {
+        "at": "2026-12-14T09:14:35.065Z",
+        "note": "本輪無新收件；申請認領 #247。"
+      }
+    },
     "dot2-complete-issue-245-20261214T0840Z": {
       "digest": "84e5aa48e6c0b57115b7736fb24dff266f8494936845042ff038da8d7df22338",
       "result": {
@@ -17316,9 +17335,25 @@
     },
     "issue-247": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-247-20261214T0910Z",
+        "claimed_at": "2026-12-14T09:14:35.065Z",
+        "expires_at": "2026-12-14T10:14:35.065Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-247/dot2-claim-issue-247-20261214T0910Z"
+      },
       "created_at": "2026-12-13T12:57:47.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/247",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-247-20261214T0910Z",
+        "claimed_at": "2026-12-14T09:14:35.065Z",
+        "expires_at": "2026-12-14T10:14:35.065Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-247/dot2-claim-issue-247-20261214T0910Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-glove-thumb",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-046] 軌道站・民用維修員｜民用維修員手套拇指件 v001"
