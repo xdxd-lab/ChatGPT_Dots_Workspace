@@ -16628,8 +16628,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/258",
       "resource_key": "3d_assets/unity_video_generation/characters/blue-star-touch-spark-seed",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-057] 星辰城・藍色小星星｜藍色小星星指尖火花種 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-057] 星辰城・藍色小星星｜藍色小星星指尖火花種 v001",
+      "original_claim": {
+        "claim_id": "dot3-258-20261214T035100803Z",
+        "claimed_at": "2026-12-14T03:51:00.803Z",
+        "expires_at": "2026-12-14T04:51:00.803Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-258/dot3-258-20261214T035100803Z"
+      },
+      "claim_history": {
+        "dot3-258-20261214T035100803Z": {
+          "claim_id": "dot3-258-20261214T035100803Z",
+          "claimed_at": "2026-12-14T03:51:00.803Z",
+          "expires_at": "2026-12-14T04:51:00.803Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-258/dot3-258-20261214T035100803Z"
+        }
+      }
     },
     "issue-259": {
       "checkpoints": [],
