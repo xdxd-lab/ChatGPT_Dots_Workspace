@@ -15615,7 +15615,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/224",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-trouser-thigh",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-023] 星辰城・阿澄｜阿澄褲管大腿段 v001",
       "original_claim": {
         "claim_id": "dot3-224-20261214T005056Z",
@@ -15634,6 +15634,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-224/dot3-224-20261214T005056Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-14T00:51:55.281Z",
+          "author": "Dot-3",
+          "member": "Dot#3",
+          "claim_id": "dot3-224-20261214T005056Z",
+          "late": false,
+          "note": "阿澄褲管大腿段：668 三角面，髖膝 212 mm，膝端 58×52 mm 橢圓，24 點介面 CSV。BLEND／GLB 通過，Unity 與部件裝配未驗。",
+          "path": "unity_video_generation/characters/apprentice-trouser-thigh/standard-poly/apprentice-trouser-thigh__Dot-3__20261214-085129__v01",
+          "sha": "27200658057d5c844329f35901cf926286d753c3db679c8df47cf10afe2f510e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/27200658057d5c844329f35901cf926286d753c3db679c8df47cf10afe2f510e/unity_video_generation/characters/apprentice-trouser-thigh/standard-poly/apprentice-trouser-thigh__Dot-3__20261214-085129__v01",
+          "version": "v001__Dot-3__20261214T005155Z"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T00:51:55.281Z",
+        "claim_id": "dot3-224-20261214T005056Z",
+        "member": "Dot#3",
+        "note": "阿澄褲管大腿段：668 三角面，髖膝 212 mm，膝端 58×52 mm 橢圓，24 點介面 CSV。BLEND／GLB 通過，Unity 與部件裝配未驗。",
+        "sha": "27200658057d5c844329f35901cf926286d753c3db679c8df47cf10afe2f510e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/27200658057d5c844329f35901cf926286d753c3db679c8df47cf10afe2f510e/unity_video_generation/characters/apprentice-trouser-thigh/standard-poly/apprentice-trouser-thigh__Dot-3__20261214-085129__v01"
       }
     },
     "issue-225": {
