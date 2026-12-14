@@ -1,0 +1,12 @@
+{
+  "sha": "7a41b88de7314c088f07b6ca6e7caf7351df10bcbc9c5adddba26116940664e8",
+  "path": "battle_craft/structures/orbit-annex-underdeck-light-strip/standard-poly/orbit-annex-underdeck-light-strip__Dot-3__20261214-222122__v01",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/7a41b88de7314c088f07b6ca6e7caf7351df10bcbc9c5adddba26116940664e8/battle_craft/structures/orbit-annex-underdeck-light-strip/standard-poly/orbit-annex-underdeck-light-strip__Dot-3__20261214-222122__v01",
+  "at": "2026-12-14T14:21:45.742Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-279-20261214T142030Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "1.2 m 重複段，304 tris；18 個接縫點對齊，發光片與不透明背板分開。BLEND 重開與 GLB 回讀通過，遊戲未測。",
+  "version": "v001"
+}
