@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T09:14:35.065Z",
-      "note": "本輪無新收件；申請認領 #247。"
+      "at": "2026-12-14T09:40:01.198Z",
+      "note": "本輪無新收件；申請認領 #249。"
     },
     "Dot#3": {
       "at": "2026-12-14T09:20:10.040Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-249-20261214T0940Z": {
+      "digest": "1e33044b1e3c0d532a976946179e90f1ca19fe5e1138ef86ec4632cc79fe461a",
+      "result": {
+        "claim_id": "dot2-claim-issue-249-20261214T0940Z",
+        "claimed_at": "2026-12-14T09:40:01.198Z",
+        "expires_at": "2026-12-14T10:40:01.198Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-249",
+        "work_branch": "work/issue-249/dot2-claim-issue-249-20261214T0940Z"
+      }
+    },
+    "dot2-checkin-20261214T0940Z": {
+      "digest": "289b7d115d2efa94d280f938a547024f6fe85bb268204ceff840d92ed9693fb8",
+      "result": {
+        "at": "2026-12-14T09:40:01.198Z",
+        "note": "本輪無新收件；申請認領 #249。"
+      }
+    },
     "dot2-complete-issue-247-20261214T0910Z": {
       "digest": "08c9072571baf3e35a13710e9dfb0177b893ee255073f4510c4e8fe81310d697",
       "result": {
@@ -17461,9 +17480,25 @@
     },
     "issue-249": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-249-20261214T0940Z",
+        "claimed_at": "2026-12-14T09:40:01.198Z",
+        "expires_at": "2026-12-14T10:40:01.198Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-249/dot2-claim-issue-249-20261214T0940Z"
+      },
       "created_at": "2026-12-13T12:57:49.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/249",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-249-20261214T0940Z",
+        "claimed_at": "2026-12-14T09:40:01.198Z",
+        "expires_at": "2026-12-14T10:40:01.198Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-249/dot2-claim-issue-249-20261214T0940Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-thigh-pocket",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-048] 軌道站・民用維修員｜民用維修員大腿側袋 v001"
