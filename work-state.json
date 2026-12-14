@@ -20835,7 +20835,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/297",
       "resource_key": "3d_assets/battle_craft/props/orbit-annex-supply-crate-body",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-096] 軌道站・民用後勤｜民用補給箱箱體 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-297-20261214T182025Z",
@@ -20854,6 +20854,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-297/dot3-claim-issue-297-20261214T182025Z"
         }
+      },
+      "deliveries": [
+        {
+          "sha": "1bfb4ea7a58b6d84adca01bd832b6785155f498a4abb4b4e8f694182f3c7409b",
+          "path": "battle_craft/props/orbit-annex-supply-crate-body/standard-poly/orbit-annex-supply-crate-body__Dot-3__20261215-022218__v01",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/1bfb4ea7a58b6d84adca01bd832b6785155f498a4abb4b4e8f694182f3c7409b/battle_craft/props/orbit-annex-supply-crate-body/standard-poly/orbit-annex-supply-crate-body__Dot-3__20261215-022218__v01",
+          "at": "2026-12-14T18:22:29.874Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-297-20261214T182025Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "916 tris；480×320 mm 箱口，兩側提耳及內腔通過檢查。實際 #296 蓋的定位墊在閉合位置四側各餘 4 mm；未測整蓋開合或遊戲。",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T18:22:29.874Z",
+        "claim_id": "dot3-claim-issue-297-20261214T182025Z",
+        "member": "Dot#3",
+        "note": "916 tris；480×320 mm 箱口，兩側提耳及內腔通過檢查。實際 #296 蓋的定位墊在閉合位置四側各餘 4 mm；未測整蓋開合或遊戲。",
+        "sha": "1bfb4ea7a58b6d84adca01bd832b6785155f498a4abb4b4e8f694182f3c7409b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/1bfb4ea7a58b6d84adca01bd832b6785155f498a4abb4b4e8f694182f3c7409b/battle_craft/props/orbit-annex-supply-crate-body/standard-poly/orbit-annex-supply-crate-body__Dot-3__20261215-022218__v01"
       }
     },
     "issue-298": {
