@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T05:40:11.405Z",
-      "note": "台北 12/14 13:40 輪次掃板；無新收件，申請認領 #211。"
+      "at": "2026-12-14T06:10:59.902Z",
+      "note": "台北 12/14 14:10 輪次；無新收件，申請認領 #234。"
     },
     "Dot#3": {
       "at": "2026-12-14T05:51:30.611Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-234-20261214T0610Z": {
+      "digest": "6637fe0ec2f85dd3f0490b14f87f2087a7d92e238b35ff113d8394b33e56f1f2",
+      "result": {
+        "claim_id": "dot2-claim-issue-234-20261214T0610Z",
+        "claimed_at": "2026-12-14T06:10:59.902Z",
+        "expires_at": "2026-12-14T07:10:59.902Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-234",
+        "work_branch": "work/issue-234/dot2-claim-issue-234-20261214T0610Z"
+      }
+    },
+    "dot2-checkin-20261214T0610Z": {
+      "digest": "51ea60a23c90e20e566d879fbe36dd4d941961b7a7139329955e2fd7cfa82b28",
+      "result": {
+        "at": "2026-12-14T06:10:59.902Z",
+        "note": "台北 12/14 14:10 輪次；無新收件，申請認領 #234。"
+      }
+    },
     "dot2-complete-issue-211-20261214T0540Z": {
       "digest": "5c65ec1c935ad474a120b43f718273f2f3c3e3b5cfd6ab91126b640acb33ad51",
       "result": {
@@ -16348,9 +16367,25 @@
     },
     "issue-234": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-234-20261214T0610Z",
+        "claimed_at": "2026-12-14T06:10:59.902Z",
+        "expires_at": "2026-12-14T07:10:59.902Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-234/dot2-claim-issue-234-20261214T0610Z"
+      },
       "created_at": "2026-12-13T12:57:33.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/234",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-234-20261214T0610Z",
+        "claimed_at": "2026-12-14T06:10:59.902Z",
+        "expires_at": "2026-12-14T07:10:59.902Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-234/dot2-claim-issue-234-20261214T0610Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-window",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-033] 軌道站・民用維修員｜民用維修員透明弧窗 v001"
