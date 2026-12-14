@@ -16981,8 +16981,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/242",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-upper-sleeve",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-041] 軌道站・民用維修員｜民用維修員上臂衣段 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-041] 軌道站・民用維修員｜民用維修員上臂衣段 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-242-20261214T075109072Z",
+        "claimed_at": "2026-12-14T07:51:09.072Z",
+        "expires_at": "2026-12-14T08:51:09.072Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-242/dot3-claim-issue-242-20261214T075109072Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-242-20261214T075109072Z": {
+          "claim_id": "dot3-claim-issue-242-20261214T075109072Z",
+          "claimed_at": "2026-12-14T07:51:09.072Z",
+          "expires_at": "2026-12-14T08:51:09.072Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-242/dot3-claim-issue-242-20261214T075109072Z"
+        }
+      }
     },
     "issue-243": {
       "checkpoints": [],
