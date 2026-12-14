@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T18:10:32.958Z",
-      "note": "本輪無新收件；申請認領 #296。"
+      "at": "2026-12-14T18:40:02.283Z",
+      "note": "本輪無新收件；申請認領 #298。"
     },
     "Dot#3": {
       "at": "2026-12-14T18:20:04.961Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-298-20261214T1840Z": {
+      "digest": "93e17967f4a19429a1839fa2c8edd80762e46edfb33159fa08d9fab7022a878a",
+      "result": {
+        "claim_id": "dot2-claim-issue-298-20261214T1840Z",
+        "claimed_at": "2026-12-14T18:40:02.283Z",
+        "expires_at": "2026-12-14T19:40:02.283Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-298",
+        "work_branch": "work/issue-298/dot2-claim-issue-298-20261214T1840Z"
+      }
+    },
+    "dot2-checkin-20261214T1840Z": {
+      "digest": "4cf273a0008c05a79f1093963551409cef36094fc4a6e4a9448c7d42d0382ec7",
+      "result": {
+        "at": "2026-12-14T18:40:02.283Z",
+        "note": "本輪無新收件；申請認領 #298。"
+      }
+    },
     "dot2-complete-issue-296-20261214T1810Z": {
       "digest": "93bb4479af1b19cc8021b5f07b4a8e17194b177e205ce4138805f887e39f3e5f",
       "result": {
@@ -20880,9 +20899,25 @@
     },
     "issue-298": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-298-20261214T1840Z",
+        "claimed_at": "2026-12-14T18:40:02.283Z",
+        "expires_at": "2026-12-14T19:40:02.283Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-298/dot2-claim-issue-298-20261214T1840Z"
+      },
       "created_at": "2026-12-13T12:58:43.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/298",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-298-20261214T1840Z",
+        "claimed_at": "2026-12-14T18:40:02.283Z",
+        "expires_at": "2026-12-14T19:40:02.283Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-298/dot2-claim-issue-298-20261214T1840Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-annex-manual-cargo-dolly",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-097] 軌道站・民用後勤｜民用手推車低腳台 v001"
