@@ -16836,8 +16836,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/240",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-shoulder-chevron",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-039] 軌道站・民用維修員｜民用維修員肩章 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-039] 軌道站・民用維修員｜民用維修員肩章 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-240-20261214T072135316Z",
+        "claimed_at": "2026-12-14T07:21:35.316Z",
+        "expires_at": "2026-12-14T08:21:35.316Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-240/dot3-claim-issue-240-20261214T072135316Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-240-20261214T072135316Z": {
+          "claim_id": "dot3-claim-issue-240-20261214T072135316Z",
+          "claimed_at": "2026-12-14T07:21:35.316Z",
+          "expires_at": "2026-12-14T08:21:35.316Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-240/dot3-claim-issue-240-20261214T072135316Z"
+        }
+      }
     },
     "issue-241": {
       "checkpoints": [],
