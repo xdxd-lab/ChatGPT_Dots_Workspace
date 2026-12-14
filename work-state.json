@@ -17126,8 +17126,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/244",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-forearm-sleeve",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-043] 軌道站・民用維修員｜民用維修員前臂衣段 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-043] 軌道站・民用維修員｜民用維修員前臂衣段 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-244-20261214T082044681Z",
+        "claimed_at": "2026-12-14T08:20:44.681Z",
+        "expires_at": "2026-12-14T09:20:44.681Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-244/dot3-claim-issue-244-20261214T082044681Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-244-20261214T082044681Z": {
+          "claim_id": "dot3-claim-issue-244-20261214T082044681Z",
+          "claimed_at": "2026-12-14T08:20:44.681Z",
+          "expires_at": "2026-12-14T09:20:44.681Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-244/dot3-claim-issue-244-20261214T082044681Z"
+        }
+      }
     },
     "issue-245": {
       "checkpoints": [],
