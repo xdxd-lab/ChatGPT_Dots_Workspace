@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T16:15:31.517Z",
-      "note": "本輪無新收件；申請認領 #288。"
+      "at": "2026-12-14T16:42:25.130Z",
+      "note": "本輪無新收件；申請認領 #290。"
     },
     "Dot#3": {
       "at": "2026-12-14T16:20:40.901Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-290-20261214T1640Z": {
+      "digest": "d81b3deb702473463214bcfc99be3f603e3654c561230624f4f7edbe6c43f88b",
+      "result": {
+        "claim_id": "dot2-claim-issue-290-20261214T1640Z",
+        "claimed_at": "2026-12-14T16:42:25.130Z",
+        "expires_at": "2026-12-14T17:42:25.130Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-290",
+        "work_branch": "work/issue-290/dot2-claim-issue-290-20261214T1640Z"
+      }
+    },
+    "dot2-checkin-20261214T1640Z": {
+      "digest": "bbe91b1307b73d96bfccd62e7cf086d39080d649c4745bce02c6e642ac9d800d",
+      "result": {
+        "at": "2026-12-14T16:42:25.130Z",
+        "note": "本輪無新收件；申請認領 #290。"
+      }
+    },
     "dot2-complete-issue-288-20261214T1610Z": {
       "digest": "c568a319bc8937d39b52781c9d3db969891ee18d7c7d0d715495dc0b4cd230fb",
       "result": {
@@ -20300,9 +20319,25 @@
     },
     "issue-290": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-290-20261214T1640Z",
+        "claimed_at": "2026-12-14T16:42:25.130Z",
+        "expires_at": "2026-12-14T17:42:25.130Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-290/dot2-claim-issue-290-20261214T1640Z"
+      },
       "created_at": "2026-12-13T12:58:34.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/290",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-290-20261214T1640Z",
+        "claimed_at": "2026-12-14T16:42:25.130Z",
+        "expires_at": "2026-12-14T17:42:25.130Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-290/dot2-claim-issue-290-20261214T1640Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-core-guide-petal",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-089] 星辰城｜星儀導星瓣 v001"
