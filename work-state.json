@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T11:45:06.805Z",
-      "note": "本輪無新收件；申請認領 #267。"
+      "at": "2026-12-14T12:11:42.788Z",
+      "note": "本輪無新收件；申請認領 #269。"
     },
     "Dot#3": {
       "at": "2026-12-14T11:49:54.650Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-269-20261214T1210Z": {
+      "digest": "23fb7ba2e948c77e1eed484a3aa50a85560fe0df712d8542ff3f2598ed00e863",
+      "result": {
+        "claim_id": "dot2-claim-issue-269-20261214T1210Z",
+        "claimed_at": "2026-12-14T12:11:42.788Z",
+        "expires_at": "2026-12-14T13:11:42.788Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-269",
+        "work_branch": "work/issue-269/dot2-claim-issue-269-20261214T1210Z"
+      }
+    },
+    "dot2-checkin-20261214T1210Z": {
+      "digest": "ad695926f0ab14b3e2f1d19300e0a52878b535342698a3b31b14b110b68d7818",
+      "result": {
+        "at": "2026-12-14T12:11:42.788Z",
+        "note": "本輪無新收件；申請認領 #269。"
+      }
+    },
     "dot2-complete-issue-267-20261214T1140Z": {
       "digest": "61b7bc6086756838a75094441d16f89234d3eb0be779c277217dae44897527e3",
       "result": {
@@ -18774,9 +18793,25 @@
     },
     "issue-269": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-269-20261214T1210Z",
+        "claimed_at": "2026-12-14T12:11:42.788Z",
+        "expires_at": "2026-12-14T13:11:42.788Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-269/dot2-claim-issue-269-20261214T1210Z"
+      },
       "created_at": "2026-12-13T12:58:11.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/269",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-269-20261214T1210Z",
+        "claimed_at": "2026-12-14T12:11:42.788Z",
+        "expires_at": "2026-12-14T13:11:42.788Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-269/dot2-claim-issue-269-20261214T1210Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-ridge-switchback",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-068] 星辰城｜浮島狹岩路轉角 v001"
