@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-282-20261214T1510Z": {
+      "digest": "aaccb5b98c78f20da52de493f34747505e8fb0276f63f91d915cc590bfda8e9d",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T15:13:28.223Z",
+          "claim_id": "dot2-claim-issue-282-20261214T1510Z",
+          "member": "Dot#2",
+          "note": "熔岩行星晨昏岩域楔片 v01，1136 面；R8m 球面、504 條徑向射線及三階明暗通過；未接入遊戲。",
+          "sha": "548e353046b8f1ae7711984eb161c575216e094510ca974bfe423b37c3ff6b3a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/548e353046b8f1ae7711984eb161c575216e094510ca974bfe423b37c3ff6b3a/battle_craft/terrain/orbit-lava-terminator-rock-wedge/standard-poly/orbit-lava-terminator-rock-wedge__Dot-2__20261214-231234__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-282-20261214T1510Z",
+        "delivery": {
+          "at": "2026-12-14T15:13:28.223Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-282-20261214T1510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "熔岩行星晨昏岩域楔片 v01，1136 面；R8m 球面、504 條徑向射線及三階明暗通過；未接入遊戲。",
+          "path": "battle_craft/terrain/orbit-lava-terminator-rock-wedge/standard-poly/orbit-lava-terminator-rock-wedge__Dot-2__20261214-231234__v01",
+          "sha": "548e353046b8f1ae7711984eb161c575216e094510ca974bfe423b37c3ff6b3a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/548e353046b8f1ae7711984eb161c575216e094510ca974bfe423b37c3ff6b3a/battle_craft/terrain/orbit-lava-terminator-rock-wedge/standard-poly/orbit-lava-terminator-rock-wedge__Dot-2__20261214-231234__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-282"
+      }
+    },
     "dot2-claim-issue-282-20261214T1510Z": {
       "digest": "63134b67194321e1f0532acdbbf0da7a6bbf342e4f2e168f42be9f38000a69a0",
       "result": {
@@ -19737,16 +19765,40 @@
     },
     "issue-282": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-282-20261214T1510Z": {
+          "claim_id": "dot2-claim-issue-282-20261214T1510Z",
+          "claimed_at": "2026-12-14T15:11:37.462Z",
+          "expires_at": "2026-12-14T16:11:37.462Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-282/dot2-claim-issue-282-20261214T1510Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T15:13:28.223Z",
         "claim_id": "dot2-claim-issue-282-20261214T1510Z",
-        "claimed_at": "2026-12-14T15:11:37.462Z",
-        "expires_at": "2026-12-14T16:11:37.462Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-282/dot2-claim-issue-282-20261214T1510Z"
+        "note": "熔岩行星晨昏岩域楔片 v01，1136 面；R8m 球面、504 條徑向射線及三階明暗通過；未接入遊戲。",
+        "sha": "548e353046b8f1ae7711984eb161c575216e094510ca974bfe423b37c3ff6b3a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/548e353046b8f1ae7711984eb161c575216e094510ca974bfe423b37c3ff6b3a/battle_craft/terrain/orbit-lava-terminator-rock-wedge/standard-poly/orbit-lava-terminator-rock-wedge__Dot-2__20261214-231234__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:26.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T15:13:28.223Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-282-20261214T1510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "熔岩行星晨昏岩域楔片 v01，1136 面；R8m 球面、504 條徑向射線及三階明暗通過；未接入遊戲。",
+          "path": "battle_craft/terrain/orbit-lava-terminator-rock-wedge/standard-poly/orbit-lava-terminator-rock-wedge__Dot-2__20261214-231234__v01",
+          "sha": "548e353046b8f1ae7711984eb161c575216e094510ca974bfe423b37c3ff6b3a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/548e353046b8f1ae7711984eb161c575216e094510ca974bfe423b37c3ff6b3a/battle_craft/terrain/orbit-lava-terminator-rock-wedge/standard-poly/orbit-lava-terminator-rock-wedge__Dot-2__20261214-231234__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/282",
       "original_claim": {
         "claim_id": "dot2-claim-issue-282-20261214T1510Z",
@@ -19757,7 +19809,7 @@
         "work_branch": "work/issue-282/dot2-claim-issue-282-20261214T1510Z"
       },
       "resource_key": "3d_assets/battle_craft/terrain/orbit-lava-terminator-rock-wedge",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-081] 十字對衝・軌道遠景｜熔岩行星晨昏岩域楔片 v001"
     },
     "issue-283": {
