@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T06:10:59.902Z",
-      "note": "台北 12/14 14:10 輪次；無新收件，申請認領 #234。"
+      "at": "2026-12-14T06:41:09.813Z",
+      "note": "台北 12/14 14:40 輪次；無新收件，申請認領 #236。"
     },
     "Dot#3": {
       "at": "2026-12-14T06:21:27.150Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-236-20261214T0640Z": {
+      "digest": "494a6777c5e826ab758d3f726dfa8db1253706f1efef0aea71cf114cf1ae7a03",
+      "result": {
+        "claim_id": "dot2-claim-issue-236-20261214T0640Z",
+        "claimed_at": "2026-12-14T06:41:09.813Z",
+        "expires_at": "2026-12-14T07:41:09.813Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-236",
+        "work_branch": "work/issue-236/dot2-claim-issue-236-20261214T0640Z"
+      }
+    },
+    "dot2-checkin-20261214T0640Z": {
+      "digest": "960475066524ef1a48d2d71460644745d6d68d1c63c49859536d467a6ad74dba",
+      "result": {
+        "at": "2026-12-14T06:41:09.813Z",
+        "note": "台北 12/14 14:40 輪次；無新收件，申請認領 #236。"
+      }
+    },
     "dot2-complete-issue-234-20261214T0610Z": {
       "digest": "674b67463c69f1208115a4bbf14045dbc70af03171f7b9ab126a6ff5d09991a5",
       "result": {
@@ -16493,9 +16512,25 @@
     },
     "issue-236": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-236-20261214T0640Z",
+        "claimed_at": "2026-12-14T06:41:09.813Z",
+        "expires_at": "2026-12-14T07:41:09.813Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-236/dot2-claim-issue-236-20261214T0640Z"
+      },
       "created_at": "2026-12-13T12:57:35.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/236",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-236-20261214T0640Z",
+        "claimed_at": "2026-12-14T06:41:09.813Z",
+        "expires_at": "2026-12-14T07:41:09.813Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-236/dot2-claim-issue-236-20261214T0640Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-brow-shade",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-035] 軌道站・民用維修員｜民用維修員遮陽眉板 v001"
