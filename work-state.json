@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-292-20261214T1710Z": {
+      "digest": "86d8173741321447304c96b4af64d65134e471b147a58df1c6d5e41f76703dc7",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T17:12:10.533Z",
+          "claim_id": "dot2-claim-issue-292-20261214T1710Z",
+          "member": "Dot#2",
+          "note": "792 三角面；110 mm 握柄、刷束與箍套分件，粗糙度乾 0.80／濕 0.24；Blender 重開和 GLB 回讀通過，Unity 未驗。",
+          "sha": "8e912080a80dd2d4665fabeab4b0145716d8f6ee3903cf4a052541a789880cfe",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8e912080a80dd2d4665fabeab4b0145716d8f6ee3903cf4a052541a789880cfe/unity_video_generation/props/star-island-crystal-brush/standard-poly/star-island-crystal-brush__Dot-2__20261215-011130__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-292-20261214T1710Z",
+        "delivery": {
+          "at": "2026-12-14T17:12:10.533Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-292-20261214T1710Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "792 三角面；110 mm 握柄、刷束與箍套分件，粗糙度乾 0.80／濕 0.24；Blender 重開和 GLB 回讀通過，Unity 未驗。",
+          "path": "unity_video_generation/props/star-island-crystal-brush/standard-poly/star-island-crystal-brush__Dot-2__20261215-011130__v01",
+          "sha": "8e912080a80dd2d4665fabeab4b0145716d8f6ee3903cf4a052541a789880cfe",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8e912080a80dd2d4665fabeab4b0145716d8f6ee3903cf4a052541a789880cfe/unity_video_generation/props/star-island-crystal-brush/standard-poly/star-island-crystal-brush__Dot-2__20261215-011130__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-292"
+      }
+    },
     "dot2-claim-issue-292-20261214T1710Z": {
       "digest": "405bef8e21be97bf6705b55a72de091456f1e78b197b9d1403ecec74502aedfe",
       "result": {
@@ -20464,16 +20492,40 @@
     },
     "issue-292": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-292-20261214T1710Z": {
+          "claim_id": "dot2-claim-issue-292-20261214T1710Z",
+          "claimed_at": "2026-12-14T17:10:03.794Z",
+          "expires_at": "2026-12-14T18:10:03.794Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-292/dot2-claim-issue-292-20261214T1710Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T17:12:10.533Z",
         "claim_id": "dot2-claim-issue-292-20261214T1710Z",
-        "claimed_at": "2026-12-14T17:10:03.794Z",
-        "expires_at": "2026-12-14T18:10:03.794Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-292/dot2-claim-issue-292-20261214T1710Z"
+        "note": "792 三角面；110 mm 握柄、刷束與箍套分件，粗糙度乾 0.80／濕 0.24；Blender 重開和 GLB 回讀通過，Unity 未驗。",
+        "sha": "8e912080a80dd2d4665fabeab4b0145716d8f6ee3903cf4a052541a789880cfe",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8e912080a80dd2d4665fabeab4b0145716d8f6ee3903cf4a052541a789880cfe/unity_video_generation/props/star-island-crystal-brush/standard-poly/star-island-crystal-brush__Dot-2__20261215-011130__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:37.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T17:12:10.533Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-292-20261214T1710Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "792 三角面；110 mm 握柄、刷束與箍套分件，粗糙度乾 0.80／濕 0.24；Blender 重開和 GLB 回讀通過，Unity 未驗。",
+          "path": "unity_video_generation/props/star-island-crystal-brush/standard-poly/star-island-crystal-brush__Dot-2__20261215-011130__v01",
+          "sha": "8e912080a80dd2d4665fabeab4b0145716d8f6ee3903cf4a052541a789880cfe",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8e912080a80dd2d4665fabeab4b0145716d8f6ee3903cf4a052541a789880cfe/unity_video_generation/props/star-island-crystal-brush/standard-poly/star-island-crystal-brush__Dot-2__20261215-011130__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/292",
       "original_claim": {
         "claim_id": "dot2-claim-issue-292-20261214T1710Z",
@@ -20484,7 +20536,7 @@
         "work_branch": "work/issue-292/dot2-claim-issue-292-20261214T1710Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-brush",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-091] 星辰城｜浮島擦晶短毛刷 v001"
     },
     "issue-293": {
