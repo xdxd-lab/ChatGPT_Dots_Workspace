@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T12:41:41.361Z",
-      "note": "本輪無新收件；申請認領 #271。"
+      "at": "2026-12-14T13:41:43.163Z",
+      "note": "本輪無新收件；申請認領 #275。"
     },
     "Dot#3": {
       "at": "2026-12-14T13:19:27.397Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-275-20261214T1340Z": {
+      "digest": "1c437506b503075a982bf7f410d733cd38db1e605b5cee25e8090d350a498e00",
+      "result": {
+        "claim_id": "dot2-claim-issue-275-20261214T1340Z",
+        "claimed_at": "2026-12-14T13:41:43.163Z",
+        "expires_at": "2026-12-14T14:41:43.163Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-275",
+        "work_branch": "work/issue-275/dot2-claim-issue-275-20261214T1340Z"
+      }
+    },
+    "dot2-checkin-20261214T1340Z": {
+      "digest": "2aa8dc58ef6cd5a2df15840898b3f1ed4ae36869b95e9a4ef51d044d1f0760a0",
+      "result": {
+        "at": "2026-12-14T13:41:43.163Z",
+        "note": "本輪無新收件；申請認領 #275。"
+      }
+    },
     "dot2-claim-issue-271-20261214T1240Z": {
       "digest": "fe8d4c1e27e5f39d6f5c73e09beafac83fe556fba9d86c90d47a37a5de994234",
       "result": {
@@ -19185,9 +19204,25 @@
     },
     "issue-275": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-275-20261214T1340Z",
+        "claimed_at": "2026-12-14T13:41:43.163Z",
+        "expires_at": "2026-12-14T14:41:43.163Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-275/dot2-claim-issue-275-20261214T1340Z"
+      },
       "created_at": "2026-12-13T12:58:18.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/275",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-275-20261214T1340Z",
+        "claimed_at": "2026-12-14T13:41:43.163Z",
+        "expires_at": "2026-12-14T14:41:43.163Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-275/dot2-claim-issue-275-20261214T1340Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-lightriver-split",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-074] 星辰城｜光河分岔河道塊 v001"
