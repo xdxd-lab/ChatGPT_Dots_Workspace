@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-267-20261214T1140Z": {
+      "digest": "61b7bc6086756838a75094441d16f89234d3eb0be779c277217dae44897527e3",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T11:47:21.312Z",
+          "claim_id": "dot2-claim-issue-267-20261214T1140Z",
+          "member": "Dot#2",
+          "note": "674／1050 三角面；旋轉 180° 配對後 X 向最窄淨寬 2.10 m，中央 2 m 網格雙向共 4,182 條射線都通過。BLEND 重開、GLB 回讀通過；未在 Unity 試裝。",
+          "sha": "f9ec784d4a9953d6c8f603d56c001a2b8abbd8011ad9fd43923419d4409ec76d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f9ec784d4a9953d6c8f603d56c001a2b8abbd8011ad9fd43923419d4409ec76d/unity_video_generation/sets/star-city-cave-jamb/standard-poly/star-city-cave-jamb__Dot-2__20261214-194630__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-267-20261214T1140Z",
+        "delivery": {
+          "at": "2026-12-14T11:47:21.312Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-267-20261214T1140Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "674／1050 三角面；旋轉 180° 配對後 X 向最窄淨寬 2.10 m，中央 2 m 網格雙向共 4,182 條射線都通過。BLEND 重開、GLB 回讀通過；未在 Unity 試裝。",
+          "path": "unity_video_generation/sets/star-city-cave-jamb/standard-poly/star-city-cave-jamb__Dot-2__20261214-194630__v01",
+          "sha": "f9ec784d4a9953d6c8f603d56c001a2b8abbd8011ad9fd43923419d4409ec76d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f9ec784d4a9953d6c8f603d56c001a2b8abbd8011ad9fd43923419d4409ec76d/unity_video_generation/sets/star-city-cave-jamb/standard-poly/star-city-cave-jamb__Dot-2__20261214-194630__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-267"
+      }
+    },
     "dot2-claim-issue-267-20261214T1140Z": {
       "digest": "652c57fb0fad0bd3b4701081abf6c355a7f2becfee75064b281740fb14731962",
       "result": {
@@ -18648,16 +18676,40 @@
     },
     "issue-267": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-267-20261214T1140Z": {
+          "claim_id": "dot2-claim-issue-267-20261214T1140Z",
+          "claimed_at": "2026-12-14T11:45:06.805Z",
+          "expires_at": "2026-12-14T12:45:06.805Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-267/dot2-claim-issue-267-20261214T1140Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T11:47:21.312Z",
         "claim_id": "dot2-claim-issue-267-20261214T1140Z",
-        "claimed_at": "2026-12-14T11:45:06.805Z",
-        "expires_at": "2026-12-14T12:45:06.805Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-267/dot2-claim-issue-267-20261214T1140Z"
+        "note": "674／1050 三角面；旋轉 180° 配對後 X 向最窄淨寬 2.10 m，中央 2 m 網格雙向共 4,182 條射線都通過。BLEND 重開、GLB 回讀通過；未在 Unity 試裝。",
+        "sha": "f9ec784d4a9953d6c8f603d56c001a2b8abbd8011ad9fd43923419d4409ec76d",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/f9ec784d4a9953d6c8f603d56c001a2b8abbd8011ad9fd43923419d4409ec76d/unity_video_generation/sets/star-city-cave-jamb/standard-poly/star-city-cave-jamb__Dot-2__20261214-194630__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:09.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T11:47:21.312Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-267-20261214T1140Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "674／1050 三角面；旋轉 180° 配對後 X 向最窄淨寬 2.10 m，中央 2 m 網格雙向共 4,182 條射線都通過。BLEND 重開、GLB 回讀通過；未在 Unity 試裝。",
+          "path": "unity_video_generation/sets/star-city-cave-jamb/standard-poly/star-city-cave-jamb__Dot-2__20261214-194630__v01",
+          "sha": "f9ec784d4a9953d6c8f603d56c001a2b8abbd8011ad9fd43923419d4409ec76d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f9ec784d4a9953d6c8f603d56c001a2b8abbd8011ad9fd43923419d4409ec76d/unity_video_generation/sets/star-city-cave-jamb/standard-poly/star-city-cave-jamb__Dot-2__20261214-194630__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/267",
       "original_claim": {
         "claim_id": "dot2-claim-issue-267-20261214T1140Z",
@@ -18668,7 +18720,7 @@
         "work_branch": "work/issue-267/dot2-claim-issue-267-20261214T1140Z"
       },
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-cave-jamb",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-066] 星辰城｜岩洞口側立岩件 v001"
     },
     "issue-268": {
