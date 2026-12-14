@@ -19140,7 +19140,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/274",
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-lightriver-curve",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-073] 星辰城｜光河重織弧形鋪面 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-274-20261214T132002Z",
@@ -19159,6 +19159,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-274/dot3-claim-issue-274-20261214T132002Z"
         }
+      },
+      "deliveries": [
+        {
+          "sha": "4e331ebe15cc772f5c85fbea82d3e4bceb283043e9f09f0ca62cfe676fcb1238",
+          "path": "unity_video_generation/sets/star-city-lightriver-curve/standard-poly/star-city-lightriver-curve__Dot-3__20261214-212046__v01",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/4e331ebe15cc772f5c85fbea82d3e4bceb283043e9f09f0ca62cfe676fcb1238/unity_video_generation/sets/star-city-lightriver-curve/standard-poly/star-city-lightriver-curve__Dot-3__20261214-212046__v01",
+          "at": "2026-12-14T13:21:10.885Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-274-20261214T132002Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "45°、1.2 m 寬、R 3 m；696 tris，兩端 28 點與直段代理對齊。BLEND 重開與 GLB 回讀通過；Unity 未測。",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T13:21:10.885Z",
+        "claim_id": "dot3-claim-issue-274-20261214T132002Z",
+        "member": "Dot#3",
+        "note": "45°、1.2 m 寬、R 3 m；696 tris，兩端 28 點與直段代理對齊。BLEND 重開與 GLB 回讀通過；Unity 未測。",
+        "sha": "4e331ebe15cc772f5c85fbea82d3e4bceb283043e9f09f0ca62cfe676fcb1238",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/4e331ebe15cc772f5c85fbea82d3e4bceb283043e9f09f0ca62cfe676fcb1238/unity_video_generation/sets/star-city-lightriver-curve/standard-poly/star-city-lightriver-curve__Dot-3__20261214-212046__v01"
       }
     },
     "issue-275": {
