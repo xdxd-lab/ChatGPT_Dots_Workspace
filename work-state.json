@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T06:41:09.813Z",
-      "note": "台北 12/14 14:40 輪次；無新收件，申請認領 #236。"
+      "at": "2026-12-14T07:13:28.870Z",
+      "note": "本輪無新收件；申請認領 #239。"
     },
     "Dot#3": {
       "at": "2026-12-14T06:51:15.581Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-239-20261214T0710Z": {
+      "digest": "38f61e4d713becb1ac320e9f08e647890e713f0a27f4e69c4965a9662b26d7cd",
+      "result": {
+        "claim_id": "dot2-claim-issue-239-20261214T0710Z",
+        "claimed_at": "2026-12-14T07:13:28.870Z",
+        "expires_at": "2026-12-14T08:13:28.870Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-239",
+        "work_branch": "work/issue-239/dot2-claim-issue-239-20261214T0710Z"
+      }
+    },
+    "dot2-checkin-20261214T0710Z": {
+      "digest": "f0da19c609a9c8ab75304eb295a28fce5fab2f892d7c09859008b616e44b6a94",
+      "result": {
+        "at": "2026-12-14T07:13:28.870Z",
+        "note": "本輪無新收件；申請認領 #239。"
+      }
+    },
     "dot2-complete-issue-236-20261214T0640Z": {
       "digest": "4458f833eb395a8526e03e0faefb431ec3794a3010d86d694382b03f7afcb67c",
       "result": {
@@ -16687,9 +16706,25 @@
     },
     "issue-239": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-239-20261214T0710Z",
+        "claimed_at": "2026-12-14T07:13:28.870Z",
+        "expires_at": "2026-12-14T08:13:28.870Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-239/dot2-claim-issue-239-20261214T0710Z"
+      },
       "created_at": "2026-12-13T12:57:39.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/239",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-239-20261214T0710Z",
+        "claimed_at": "2026-12-14T07:13:28.870Z",
+        "expires_at": "2026-12-14T08:13:28.870Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-239/dot2-claim-issue-239-20261214T0710Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-chest-id-patch",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-038] 軌道站・民用維修員｜民用維修員胸前識別貼 v001"
