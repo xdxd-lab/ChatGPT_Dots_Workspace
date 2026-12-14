@@ -1,0 +1,12 @@
+{
+  "sha": "2c7d0291f4b447221a77496f69f8b69a12221ddf2d19ea527fcb6247014f7901",
+  "path": "battle_craft/structures/orbit-annex-docking-bay-face/standard-poly/orbit-annex-docking-bay-face__Dot-3__20261214-215241__v01",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/2c7d0291f4b447221a77496f69f8b69a12221ddf2d19ea527fcb6247014f7901/battle_craft/structures/orbit-annex-docking-bay-face/standard-poly/orbit-annex-docking-bay-face__Dot-3__20261214-215241__v01",
+  "at": "2026-12-14T13:53:01.952Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-277-20261214T135129Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "民用接駁口淨空 1.8×2.2 m，門檻 Z=0；1,505 條軸向射線全部通過。1,112 tris；BLEND 重開、GLB 回讀通過，遊戲未測。",
+  "version": "v001"
+}
