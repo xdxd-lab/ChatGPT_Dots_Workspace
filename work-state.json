@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T07:40:56.178Z",
-      "note": "本輪無新收件；申請認領 #241。"
+      "at": "2026-12-14T08:10:01.486Z",
+      "note": "本輪無新收件；申請認領 #243。"
     },
     "Dot#3": {
       "at": "2026-12-14T07:50:32.897Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-243-20261214T0810Z": {
+      "digest": "eb4cef3c585213e06ab108fbb2e9f756239a609788eee048e09f9986cddb48b4",
+      "result": {
+        "claim_id": "dot2-claim-issue-243-20261214T0810Z",
+        "claimed_at": "2026-12-14T08:10:01.486Z",
+        "expires_at": "2026-12-14T09:10:01.486Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-243",
+        "work_branch": "work/issue-243/dot2-claim-issue-243-20261214T0810Z"
+      }
+    },
+    "dot2-checkin-20261214T0810Z": {
+      "digest": "29de72a9e1ef69ad887582d6c5facf8d968d2f2f2ad3cecd909e882842fd2f07",
+      "result": {
+        "at": "2026-12-14T08:10:01.486Z",
+        "note": "本輪無新收件；申請認領 #243。"
+      }
+    },
     "dot2-complete-issue-241-20261214T0740Z": {
       "digest": "fd08a4a6b0b7ae0ad2cc6d1b2de48f9df118d9f434410cb757700cc0948ee603",
       "result": {
@@ -17026,9 +17045,25 @@
     },
     "issue-243": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-243-20261214T0810Z",
+        "claimed_at": "2026-12-14T08:10:01.486Z",
+        "expires_at": "2026-12-14T09:10:01.486Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-243/dot2-claim-issue-243-20261214T0810Z"
+      },
       "created_at": "2026-12-13T12:57:43.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/243",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-243-20261214T0810Z",
+        "claimed_at": "2026-12-14T08:10:01.486Z",
+        "expires_at": "2026-12-14T09:10:01.486Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-243/dot2-claim-issue-243-20261214T0810Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-elbow-backfold",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-042] 軌道站・民用維修員｜民用維修員肘後折片 v001"
