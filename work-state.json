@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-210-20261214T0510Z": {
+      "digest": "efe5e757e24c29edd7783c0269138a76d3e455c7f291c3379a2d0d83c91b9d53",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T05:13:11.431Z",
+          "claim_id": "dot2-claim-issue-210-20261214T0510Z",
+          "member": "Dot#2",
+          "note": "v01；476/550 三角面，31 mm 寬，15,834 表面樣點未穿出臉皮。Blender 重開、GLB 回讀及靜態頭模試裝通過；未驗 Unity 或動畫。",
+          "sha": "146f0cd94f25f4bd46650d8be1f4431121d5731b1017ee585f34498e4e6d98c1",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/146f0cd94f25f4bd46650d8be1f4431121d5731b1017ee585f34498e4e6d98c1/unity_video_generation/characters/apprentice-worried-mouth/standard-poly/apprentice-worried-mouth__Dot-2__20261214-131205__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-210-20261214T0510Z",
+        "delivery": {
+          "at": "2026-12-14T05:13:11.431Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-210-20261214T0510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；476/550 三角面，31 mm 寬，15,834 表面樣點未穿出臉皮。Blender 重開、GLB 回讀及靜態頭模試裝通過；未驗 Unity 或動畫。",
+          "path": "unity_video_generation/characters/apprentice-worried-mouth/standard-poly/apprentice-worried-mouth__Dot-2__20261214-131205__v01",
+          "sha": "146f0cd94f25f4bd46650d8be1f4431121d5731b1017ee585f34498e4e6d98c1",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/146f0cd94f25f4bd46650d8be1f4431121d5731b1017ee585f34498e4e6d98c1/unity_video_generation/characters/apprentice-worried-mouth/standard-poly/apprentice-worried-mouth__Dot-2__20261214-131205__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-210"
+      }
+    },
     "dot2-claim-issue-210-20261214T0510Z": {
       "digest": "f5386416dbba197246e8a55b9597e6757eaf6849eae580c6d1b439baaf28ea8a",
       "result": {
@@ -14999,16 +15027,40 @@
     },
     "issue-210": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-210-20261214T0510Z": {
+          "claim_id": "dot2-claim-issue-210-20261214T0510Z",
+          "claimed_at": "2026-12-14T05:11:19.557Z",
+          "expires_at": "2026-12-14T06:11:19.557Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-210/dot2-claim-issue-210-20261214T0510Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T05:13:11.431Z",
         "claim_id": "dot2-claim-issue-210-20261214T0510Z",
-        "claimed_at": "2026-12-14T05:11:19.557Z",
-        "expires_at": "2026-12-14T06:11:19.557Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-210/dot2-claim-issue-210-20261214T0510Z"
+        "note": "v01；476/550 三角面，31 mm 寬，15,834 表面樣點未穿出臉皮。Blender 重開、GLB 回讀及靜態頭模試裝通過；未驗 Unity 或動畫。",
+        "sha": "146f0cd94f25f4bd46650d8be1f4431121d5731b1017ee585f34498e4e6d98c1",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/146f0cd94f25f4bd46650d8be1f4431121d5731b1017ee585f34498e4e6d98c1/unity_video_generation/characters/apprentice-worried-mouth/standard-poly/apprentice-worried-mouth__Dot-2__20261214-131205__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:07.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T05:13:11.431Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-210-20261214T0510Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；476/550 三角面，31 mm 寬，15,834 表面樣點未穿出臉皮。Blender 重開、GLB 回讀及靜態頭模試裝通過；未驗 Unity 或動畫。",
+          "path": "unity_video_generation/characters/apprentice-worried-mouth/standard-poly/apprentice-worried-mouth__Dot-2__20261214-131205__v01",
+          "sha": "146f0cd94f25f4bd46650d8be1f4431121d5731b1017ee585f34498e4e6d98c1",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/146f0cd94f25f4bd46650d8be1f4431121d5731b1017ee585f34498e4e6d98c1/unity_video_generation/characters/apprentice-worried-mouth/standard-poly/apprentice-worried-mouth__Dot-2__20261214-131205__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/210",
       "original_claim": {
         "claim_id": "dot2-claim-issue-210-20261214T0510Z",
@@ -15019,7 +15071,7 @@
         "work_branch": "work/issue-210/dot2-claim-issue-210-20261214T0510Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-worried-mouth",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-009] 星辰城・阿澄｜阿澄迷路抿嘴片 v001"
     },
     "issue-211": {
