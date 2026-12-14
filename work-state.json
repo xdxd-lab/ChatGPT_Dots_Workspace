@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T05:11:19.557Z",
-      "note": "台北 12/14 13:10 輪次掃板；無新收件，申請認領 #210。"
+      "at": "2026-12-14T05:40:11.405Z",
+      "note": "台北 12/14 13:40 輪次掃板；無新收件，申請認領 #211。"
     },
     "Dot#3": {
       "at": "2026-12-14T05:20:02.558Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-211-20261214T0540Z": {
+      "digest": "cc304606e57608fc5e4594937c477889a1d209691d5a3ec986861ae35f234cb9",
+      "result": {
+        "claim_id": "dot2-claim-issue-211-20261214T0540Z",
+        "claimed_at": "2026-12-14T05:40:11.405Z",
+        "expires_at": "2026-12-14T06:40:11.405Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-211",
+        "work_branch": "work/issue-211/dot2-claim-issue-211-20261214T0540Z"
+      }
+    },
+    "dot2-checkin-20261214T0540Z": {
+      "digest": "b0782eea4561c3efa04e9bfca781aafa8cb611077b638f1bf1348c88e157a3c5",
+      "result": {
+        "at": "2026-12-14T05:40:11.405Z",
+        "note": "台北 12/14 13:40 輪次掃板；無新收件，申請認領 #211。"
+      }
+    },
     "dot2-complete-issue-210-20261214T0510Z": {
       "digest": "efe5e757e24c29edd7783c0269138a76d3e455c7f291c3379a2d0d83c91b9d53",
       "result": {
@@ -15076,9 +15095,25 @@
     },
     "issue-211": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-211-20261214T0540Z",
+        "claimed_at": "2026-12-14T05:40:11.405Z",
+        "expires_at": "2026-12-14T06:40:11.405Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-211/dot2-claim-issue-211-20261214T0540Z"
+      },
       "created_at": "2026-12-13T12:57:08.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/211",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-211-20261214T0540Z",
+        "claimed_at": "2026-12-14T05:40:11.405Z",
+        "expires_at": "2026-12-14T06:40:11.405Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-211/dot2-claim-issue-211-20261214T0540Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-neck-joint",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-010] 星辰城・阿澄｜阿澄頸部轉接件 v001"
