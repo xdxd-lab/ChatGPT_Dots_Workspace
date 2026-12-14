@@ -16677,8 +16677,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/259",
       "resource_key": "3d_assets/unity_video_generation/characters/blue-star-cradle-halo",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-058] 星辰城・藍色小星星｜藍色小星星掌中薄暈 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-058] 星辰城・藍色小星星｜藍色小星星掌中薄暈 v001",
+      "original_claim": {
+        "claim_id": "dot3-259-20261214T042145519Z",
+        "claimed_at": "2026-12-14T04:21:45.519Z",
+        "expires_at": "2026-12-14T05:21:45.519Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-259/dot3-259-20261214T042145519Z"
+      },
+      "claim_history": {
+        "dot3-259-20261214T042145519Z": {
+          "claim_id": "dot3-259-20261214T042145519Z",
+          "claimed_at": "2026-12-14T04:21:45.519Z",
+          "expires_at": "2026-12-14T05:21:45.519Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-259/dot3-259-20261214T042145519Z"
+        }
+      }
     },
     "issue-26": {
       "checkpoints": [],
