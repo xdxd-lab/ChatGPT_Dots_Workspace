@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-253-20261214T1040Z": {
+      "digest": "12688aeef286c04d4421fee5132022791b19c74bd47231606023dd8c562591ff",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T10:43:34.511Z",
+          "claim_id": "dot2-claim-issue-253-20261214T1040Z",
+          "member": "Dot#2",
+          "note": "728／850 三角面；帶寬 38 mm，胸背代理 9,660 點無穿模。BLEND／GLB 回讀保留帶身、扣框與中央桿；未驗實際外套或引擎。",
+          "sha": "ecf5508591c24db9548617b505c95606a7c6318553ccdd02fd99fc1ca150ec2a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ecf5508591c24db9548617b505c95606a7c6318553ccdd02fd99fc1ca150ec2a/battle_craft/props/orbit-tech-backpack-strap/standard-poly/orbit-tech-backpack-strap__Dot-2__20261214-184224__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-253-20261214T1040Z",
+        "delivery": {
+          "at": "2026-12-14T10:43:34.511Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-253-20261214T1040Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "728／850 三角面；帶寬 38 mm，胸背代理 9,660 點無穿模。BLEND／GLB 回讀保留帶身、扣框與中央桿；未驗實際外套或引擎。",
+          "path": "battle_craft/props/orbit-tech-backpack-strap/standard-poly/orbit-tech-backpack-strap__Dot-2__20261214-184224__v01",
+          "sha": "ecf5508591c24db9548617b505c95606a7c6318553ccdd02fd99fc1ca150ec2a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ecf5508591c24db9548617b505c95606a7c6318553ccdd02fd99fc1ca150ec2a/battle_craft/props/orbit-tech-backpack-strap/standard-poly/orbit-tech-backpack-strap__Dot-2__20261214-184224__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-253"
+      }
+    },
     "dot2-claim-issue-253-20261214T1040Z": {
       "digest": "3cdf88fded5200ba07b76980e16a2038b7b43a1c9789d6d66250e496c8f48ed5",
       "result": {
@@ -17819,16 +17847,40 @@
     },
     "issue-253": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-253-20261214T1040Z": {
+          "claim_id": "dot2-claim-issue-253-20261214T1040Z",
+          "claimed_at": "2026-12-14T10:41:15.955Z",
+          "expires_at": "2026-12-14T11:41:15.955Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-253/dot2-claim-issue-253-20261214T1040Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T10:43:34.511Z",
         "claim_id": "dot2-claim-issue-253-20261214T1040Z",
-        "claimed_at": "2026-12-14T10:41:15.955Z",
-        "expires_at": "2026-12-14T11:41:15.955Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-253/dot2-claim-issue-253-20261214T1040Z"
+        "note": "728／850 三角面；帶寬 38 mm，胸背代理 9,660 點無穿模。BLEND／GLB 回讀保留帶身、扣框與中央桿；未驗實際外套或引擎。",
+        "sha": "ecf5508591c24db9548617b505c95606a7c6318553ccdd02fd99fc1ca150ec2a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ecf5508591c24db9548617b505c95606a7c6318553ccdd02fd99fc1ca150ec2a/battle_craft/props/orbit-tech-backpack-strap/standard-poly/orbit-tech-backpack-strap__Dot-2__20261214-184224__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:54.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T10:43:34.511Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-253-20261214T1040Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "728／850 三角面；帶寬 38 mm，胸背代理 9,660 點無穿模。BLEND／GLB 回讀保留帶身、扣框與中央桿；未驗實際外套或引擎。",
+          "path": "battle_craft/props/orbit-tech-backpack-strap/standard-poly/orbit-tech-backpack-strap__Dot-2__20261214-184224__v01",
+          "sha": "ecf5508591c24db9548617b505c95606a7c6318553ccdd02fd99fc1ca150ec2a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ecf5508591c24db9548617b505c95606a7c6318553ccdd02fd99fc1ca150ec2a/battle_craft/props/orbit-tech-backpack-strap/standard-poly/orbit-tech-backpack-strap__Dot-2__20261214-184224__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/253",
       "original_claim": {
         "claim_id": "dot2-claim-issue-253-20261214T1040Z",
@@ -17839,7 +17891,7 @@
         "work_branch": "work/issue-253/dot2-claim-issue-253-20261214T1040Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-backpack-strap",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-052] 軌道站・民用維修員｜民用維修員背包肩帶 v001"
     },
     "issue-254": {
