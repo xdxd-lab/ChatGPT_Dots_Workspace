@@ -18949,7 +18949,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/270",
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-crystal-palace-column",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-069] 星辰城｜水晶宮殿束晶立柱 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-270-20261214T122005800Z",
@@ -18968,6 +18968,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-270/dot3-claim-issue-270-20261214T122005800Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-14T12:21:10.213Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-270-20261214T122005800Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "668／1200 三角面；1×1 m 平底、3.20 m 高、0.8×0.8 m 柱頂。正面三個縱向晶面通過 9 條採樣。BLEND 重開、GLB 回讀通過；未驗拱冠或 Unity。",
+          "path": "unity_video_generation/sets/star-city-crystal-palace-column/standard-poly/star-city-crystal-palace-column__Dot-3__20261214-202101__v01",
+          "sha": "5dee7b814959478ad4e0d0eda0612357bc0602aa8ea1034f90b4250a167ca7a8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/5dee7b814959478ad4e0d0eda0612357bc0602aa8ea1034f90b4250a167ca7a8/unity_video_generation/sets/star-city-crystal-palace-column/standard-poly/star-city-crystal-palace-column__Dot-3__20261214-202101__v01",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T12:21:10.213Z",
+        "claim_id": "dot3-claim-issue-270-20261214T122005800Z",
+        "member": "Dot#3",
+        "note": "668／1200 三角面；1×1 m 平底、3.20 m 高、0.8×0.8 m 柱頂。正面三個縱向晶面通過 9 條採樣。BLEND 重開、GLB 回讀通過；未驗拱冠或 Unity。",
+        "sha": "5dee7b814959478ad4e0d0eda0612357bc0602aa8ea1034f90b4250a167ca7a8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/5dee7b814959478ad4e0d0eda0612357bc0602aa8ea1034f90b4250a167ca7a8/unity_video_generation/sets/star-city-crystal-palace-column/standard-poly/star-city-crystal-palace-column__Dot-3__20261214-202101__v01"
       }
     },
     "issue-271": {
