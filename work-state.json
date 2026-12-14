@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T08:10:01.486Z",
-      "note": "本輪無新收件；申請認領 #243。"
+      "at": "2026-12-14T08:42:43.000Z",
+      "note": "本輪無新收件；申請認領 #245。"
     },
     "Dot#3": {
       "at": "2026-12-14T08:20:22.216Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-245-20261214T0840Z": {
+      "digest": "17d9deed70733811c2442f8afb02c2648cfe175e86f8fa6cbde9570c1b8b63ff",
+      "result": {
+        "claim_id": "dot2-claim-issue-245-20261214T0840Z",
+        "claimed_at": "2026-12-14T08:42:43.000Z",
+        "expires_at": "2026-12-14T09:42:43.000Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-245",
+        "work_branch": "work/issue-245/dot2-claim-issue-245-20261214T0840Z"
+      }
+    },
+    "dot2-checkin-20261214T0840Z": {
+      "digest": "0e646a71677a11a87852079de049f3b932220c1ca75a7a9c219662fcad733a42",
+      "result": {
+        "at": "2026-12-14T08:42:43.000Z",
+        "note": "本輪無新收件；申請認領 #245。"
+      }
+    },
     "dot2-complete-issue-243-20261214T0810Z": {
       "digest": "40e3c5c08bd7e8e98b8db4a270e987706c6d9e7c8835fd08256cc297fde13c0b",
       "result": {
@@ -17171,9 +17190,25 @@
     },
     "issue-245": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-245-20261214T0840Z",
+        "claimed_at": "2026-12-14T08:42:43.000Z",
+        "expires_at": "2026-12-14T09:42:43.000Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-245/dot2-claim-issue-245-20261214T0840Z"
+      },
       "created_at": "2026-12-13T12:57:45.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/245",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-245-20261214T0840Z",
+        "claimed_at": "2026-12-14T08:42:43.000Z",
+        "expires_at": "2026-12-14T09:42:43.000Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-245/dot2-claim-issue-245-20261214T0840Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-wrist-cuff",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-044] 軌道站・民用維修員｜民用維修員腕口軟圈 v001"
