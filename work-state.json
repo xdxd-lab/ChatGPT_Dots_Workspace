@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-241-20261214T0740Z": {
+      "digest": "fd08a4a6b0b7ae0ad2cc6d1b2de48f9df118d9f434410cb757700cc0948ee603",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T07:42:55.727Z",
+          "claim_id": "dot2-claim-issue-241-20261214T0740Z",
+          "member": "Dot#2",
+          "note": "800/850 三角面；Ø140 mm 袖孔代理在 30° 外展仍看得出三層。BLEND 重開與 GLB 回讀通過，含 30° 形變目標；未驗正式袖段或引擎。",
+          "sha": "b2476a33bba2ba3ba584ccbfea2070d48430a43473f2d0d9b4d0e3f5f814cd7e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b2476a33bba2ba3ba584ccbfea2070d48430a43473f2d0d9b4d0e3f5f814cd7e/battle_craft/props/orbit-tech-shoulder-soft-ring/standard-poly/orbit-tech-shoulder-soft-ring__Dot-2__20261214-154154__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-241-20261214T0740Z",
+        "delivery": {
+          "at": "2026-12-14T07:42:55.727Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-241-20261214T0740Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "800/850 三角面；Ø140 mm 袖孔代理在 30° 外展仍看得出三層。BLEND 重開與 GLB 回讀通過，含 30° 形變目標；未驗正式袖段或引擎。",
+          "path": "battle_craft/props/orbit-tech-shoulder-soft-ring/standard-poly/orbit-tech-shoulder-soft-ring__Dot-2__20261214-154154__v01",
+          "sha": "b2476a33bba2ba3ba584ccbfea2070d48430a43473f2d0d9b4d0e3f5f814cd7e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b2476a33bba2ba3ba584ccbfea2070d48430a43473f2d0d9b4d0e3f5f814cd7e/battle_craft/props/orbit-tech-shoulder-soft-ring/standard-poly/orbit-tech-shoulder-soft-ring__Dot-2__20261214-154154__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-241"
+      }
+    },
     "dot2-claim-issue-241-20261214T0740Z": {
       "digest": "88e4005b61e5aed0c7d5465efa547e1011c33eb0d6034eb12fbae9bb819ea666",
       "result": {
@@ -16900,16 +16928,40 @@
     },
     "issue-241": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-241-20261214T0740Z": {
+          "claim_id": "dot2-claim-issue-241-20261214T0740Z",
+          "claimed_at": "2026-12-14T07:40:56.178Z",
+          "expires_at": "2026-12-14T08:40:56.178Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-241/dot2-claim-issue-241-20261214T0740Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T07:42:55.727Z",
         "claim_id": "dot2-claim-issue-241-20261214T0740Z",
-        "claimed_at": "2026-12-14T07:40:56.178Z",
-        "expires_at": "2026-12-14T08:40:56.178Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-241/dot2-claim-issue-241-20261214T0740Z"
+        "note": "800/850 三角面；Ø140 mm 袖孔代理在 30° 外展仍看得出三層。BLEND 重開與 GLB 回讀通過，含 30° 形變目標；未驗正式袖段或引擎。",
+        "sha": "b2476a33bba2ba3ba584ccbfea2070d48430a43473f2d0d9b4d0e3f5f814cd7e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/b2476a33bba2ba3ba584ccbfea2070d48430a43473f2d0d9b4d0e3f5f814cd7e/battle_craft/props/orbit-tech-shoulder-soft-ring/standard-poly/orbit-tech-shoulder-soft-ring__Dot-2__20261214-154154__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:41.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T07:42:55.727Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-241-20261214T0740Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "800/850 三角面；Ø140 mm 袖孔代理在 30° 外展仍看得出三層。BLEND 重開與 GLB 回讀通過，含 30° 形變目標；未驗正式袖段或引擎。",
+          "path": "battle_craft/props/orbit-tech-shoulder-soft-ring/standard-poly/orbit-tech-shoulder-soft-ring__Dot-2__20261214-154154__v01",
+          "sha": "b2476a33bba2ba3ba584ccbfea2070d48430a43473f2d0d9b4d0e3f5f814cd7e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/b2476a33bba2ba3ba584ccbfea2070d48430a43473f2d0d9b4d0e3f5f814cd7e/battle_craft/props/orbit-tech-shoulder-soft-ring/standard-poly/orbit-tech-shoulder-soft-ring__Dot-2__20261214-154154__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/241",
       "original_claim": {
         "claim_id": "dot2-claim-issue-241-20261214T0740Z",
@@ -16920,7 +16972,7 @@
         "work_branch": "work/issue-241/dot2-claim-issue-241-20261214T0740Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-shoulder-soft-ring",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-040] 軌道站・民用維修員｜民用維修員肩根活動褶環 v001"
     },
     "issue-242": {
