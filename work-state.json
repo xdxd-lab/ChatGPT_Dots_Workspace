@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T10:41:15.955Z",
-      "note": "本輪無新收件；申請認領 #253。"
+      "at": "2026-12-14T11:10:01.359Z",
+      "note": "本輪無新收件；申請認領 #265。"
     },
     "Dot#3": {
       "at": "2026-12-14T10:50:19.934Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-265-20261214T1110Z": {
+      "digest": "0482db1e15c17e055cf7d81b122d67f1321099e3532b7dbe62d6141989d959f2",
+      "result": {
+        "claim_id": "dot2-claim-issue-265-20261214T1110Z",
+        "claimed_at": "2026-12-14T11:10:01.359Z",
+        "expires_at": "2026-12-14T12:10:01.359Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-265",
+        "work_branch": "work/issue-265/dot2-claim-issue-265-20261214T1110Z"
+      }
+    },
+    "dot2-checkin-20261214T1110Z": {
+      "digest": "3cc612017d29908186184e62781a1ff11b4c96742e9ee34601d10908e51722f2",
+      "result": {
+        "at": "2026-12-14T11:10:01.359Z",
+        "note": "本輪無新收件；申請認領 #265。"
+      }
+    },
     "dot2-complete-issue-253-20261214T1040Z": {
       "digest": "12688aeef286c04d4421fee5132022791b19c74bd47231606023dd8c562591ff",
       "result": {
@@ -18484,9 +18503,25 @@
     },
     "issue-265": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-265-20261214T1110Z",
+        "claimed_at": "2026-12-14T11:10:01.359Z",
+        "expires_at": "2026-12-14T12:10:01.359Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-265/dot2-claim-issue-265-20261214T1110Z"
+      },
       "created_at": "2026-12-13T12:58:07.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/265",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-265-20261214T1110Z",
+        "claimed_at": "2026-12-14T11:10:01.359Z",
+        "expires_at": "2026-12-14T12:10:01.359Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-265/dot2-claim-issue-265-20261214T1110Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/sets/cloudsea-waterfall-lip",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-064] 星辰城｜浮島瀑布岩口 v001"
