@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T10:15:13.065Z",
-      "note": "本輪無新收件；申請認領 #251。"
+      "at": "2026-12-14T10:41:15.955Z",
+      "note": "本輪無新收件；申請認領 #253。"
     },
     "Dot#3": {
       "at": "2026-12-14T10:21:45.920Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-253-20261214T1040Z": {
+      "digest": "3cdf88fded5200ba07b76980e16a2038b7b43a1c9789d6d66250e496c8f48ed5",
+      "result": {
+        "claim_id": "dot2-claim-issue-253-20261214T1040Z",
+        "claimed_at": "2026-12-14T10:41:15.955Z",
+        "expires_at": "2026-12-14T11:41:15.955Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-253",
+        "work_branch": "work/issue-253/dot2-claim-issue-253-20261214T1040Z"
+      }
+    },
+    "dot2-checkin-20261214T1040Z": {
+      "digest": "c0b97bae20b471c5ec5a52b20bbbddf81ffdcad507275fe1e5e3a625a0eeaae6",
+      "result": {
+        "at": "2026-12-14T10:41:15.955Z",
+        "note": "本輪無新收件；申請認領 #253。"
+      }
+    },
     "dot2-complete-issue-251-20261214T1010Z": {
       "digest": "83308e0174cd469870af76f98d2f84a7e4a8faefea07d48fcf2f9f33efef927e",
       "result": {
@@ -17800,9 +17819,25 @@
     },
     "issue-253": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-253-20261214T1040Z",
+        "claimed_at": "2026-12-14T10:41:15.955Z",
+        "expires_at": "2026-12-14T11:41:15.955Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-253/dot2-claim-issue-253-20261214T1040Z"
+      },
       "created_at": "2026-12-13T12:57:54.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/253",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-253-20261214T1040Z",
+        "claimed_at": "2026-12-14T10:41:15.955Z",
+        "expires_at": "2026-12-14T11:41:15.955Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-253/dot2-claim-issue-253-20261214T1040Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-backpack-strap",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-052] 軌道站・民用維修員｜民用維修員背包肩帶 v001"
