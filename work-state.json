@@ -19963,8 +19963,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/285",
       "resource_key": "3d_assets/battle_craft/structures/orbit-city-terrace-planter-ledge",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-084] 十字對衝・軌道遠景｜星際都市退台植栽沿 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-084] 十字對衝・軌道遠景｜星際都市退台植栽沿 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-285-20261214T155232Z",
+        "claimed_at": "2026-12-14T15:52:32.961Z",
+        "expires_at": "2026-12-14T16:52:32.961Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-285/dot3-claim-issue-285-20261214T155232Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-285-20261214T155232Z": {
+          "claim_id": "dot3-claim-issue-285-20261214T155232Z",
+          "claimed_at": "2026-12-14T15:52:32.961Z",
+          "expires_at": "2026-12-14T16:52:32.961Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-285/dot3-claim-issue-285-20261214T155232Z"
+        }
+      }
     },
     "issue-286": {
       "checkpoints": [],
