@@ -16981,7 +16981,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/242",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-upper-sleeve",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-041] 軌道站・民用維修員｜民用維修員上臂衣段 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-242-20261214T075109072Z",
@@ -17000,6 +17000,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-242/dot3-claim-issue-242-20261214T075109072Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-14T07:52:08.737Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-242-20261214T075109072Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "784／950 三角面；雙端定位相距 224 mm，65 條軸向射線均通；織帶弦寬由 30.263 縮至 20.447 mm。BLEND 重開與 GLB 回讀通過；未驗正式組裝或遊戲。",
+          "path": "battle_craft/props/orbit-tech-upper-sleeve/standard-poly/orbit-tech-upper-sleeve__Dot-3__20261214-155200__v01",
+          "sha": "358799026d7843304693212b7b63d2519307a05c1dbfea4633f955a7793e849a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/358799026d7843304693212b7b63d2519307a05c1dbfea4633f955a7793e849a/battle_craft/props/orbit-tech-upper-sleeve/standard-poly/orbit-tech-upper-sleeve__Dot-3__20261214-155200__v01",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T07:52:08.737Z",
+        "claim_id": "dot3-claim-issue-242-20261214T075109072Z",
+        "member": "Dot#3",
+        "note": "784／950 三角面；雙端定位相距 224 mm，65 條軸向射線均通；織帶弦寬由 30.263 縮至 20.447 mm。BLEND 重開與 GLB 回讀通過；未驗正式組裝或遊戲。",
+        "sha": "358799026d7843304693212b7b63d2519307a05c1dbfea4633f955a7793e849a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/358799026d7843304693212b7b63d2519307a05c1dbfea4633f955a7793e849a/battle_craft/props/orbit-tech-upper-sleeve/standard-poly/orbit-tech-upper-sleeve__Dot-3__20261214-155200__v01"
       }
     },
     "issue-243": {
