@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-275-20261214T1340Z": {
+      "digest": "80b7f643c28ec187785b88399346d96c23c2075a1bfd3ca01954792ac6bf4e78",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T13:44:04.073Z",
+          "claim_id": "dot2-claim-issue-275-20261214T1340Z",
+          "member": "Dot#2",
+          "note": "光河分岔河道塊 v01，662 面；GLB 回讀三端各 1.200m，531 條橫切射線通過，河芯與實體河岸分開；Unity 未驗。",
+          "sha": "11c8616bb704801c173fbb3eaeb0a729d4d8c6ee0d12eace809ad17341dc6348",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/11c8616bb704801c173fbb3eaeb0a729d4d8c6ee0d12eace809ad17341dc6348/unity_video_generation/sets/star-city-lightriver-split/standard-poly/star-city-lightriver-split__Dot-2__20261214-214250__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-275-20261214T1340Z",
+        "delivery": {
+          "at": "2026-12-14T13:44:04.073Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-275-20261214T1340Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "光河分岔河道塊 v01，662 面；GLB 回讀三端各 1.200m，531 條橫切射線通過，河芯與實體河岸分開；Unity 未驗。",
+          "path": "unity_video_generation/sets/star-city-lightriver-split/standard-poly/star-city-lightriver-split__Dot-2__20261214-214250__v01",
+          "sha": "11c8616bb704801c173fbb3eaeb0a729d4d8c6ee0d12eace809ad17341dc6348",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/11c8616bb704801c173fbb3eaeb0a729d4d8c6ee0d12eace809ad17341dc6348/unity_video_generation/sets/star-city-lightriver-split/standard-poly/star-city-lightriver-split__Dot-2__20261214-214250__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-275"
+      }
+    },
     "dot2-claim-issue-275-20261214T1340Z": {
       "digest": "1c437506b503075a982bf7f410d733cd38db1e605b5cee25e8090d350a498e00",
       "result": {
@@ -19204,16 +19232,40 @@
     },
     "issue-275": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-275-20261214T1340Z": {
+          "claim_id": "dot2-claim-issue-275-20261214T1340Z",
+          "claimed_at": "2026-12-14T13:41:43.163Z",
+          "expires_at": "2026-12-14T14:41:43.163Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-275/dot2-claim-issue-275-20261214T1340Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T13:44:04.073Z",
         "claim_id": "dot2-claim-issue-275-20261214T1340Z",
-        "claimed_at": "2026-12-14T13:41:43.163Z",
-        "expires_at": "2026-12-14T14:41:43.163Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-275/dot2-claim-issue-275-20261214T1340Z"
+        "note": "光河分岔河道塊 v01，662 面；GLB 回讀三端各 1.200m，531 條橫切射線通過，河芯與實體河岸分開；Unity 未驗。",
+        "sha": "11c8616bb704801c173fbb3eaeb0a729d4d8c6ee0d12eace809ad17341dc6348",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/11c8616bb704801c173fbb3eaeb0a729d4d8c6ee0d12eace809ad17341dc6348/unity_video_generation/sets/star-city-lightriver-split/standard-poly/star-city-lightriver-split__Dot-2__20261214-214250__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:18.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T13:44:04.073Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-275-20261214T1340Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "光河分岔河道塊 v01，662 面；GLB 回讀三端各 1.200m，531 條橫切射線通過，河芯與實體河岸分開；Unity 未驗。",
+          "path": "unity_video_generation/sets/star-city-lightriver-split/standard-poly/star-city-lightriver-split__Dot-2__20261214-214250__v01",
+          "sha": "11c8616bb704801c173fbb3eaeb0a729d4d8c6ee0d12eace809ad17341dc6348",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/11c8616bb704801c173fbb3eaeb0a729d4d8c6ee0d12eace809ad17341dc6348/unity_video_generation/sets/star-city-lightriver-split/standard-poly/star-city-lightriver-split__Dot-2__20261214-214250__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/275",
       "original_claim": {
         "claim_id": "dot2-claim-issue-275-20261214T1340Z",
@@ -19224,7 +19276,7 @@
         "work_branch": "work/issue-275/dot2-claim-issue-275-20261214T1340Z"
       },
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-lightriver-split",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-074] 星辰城｜光河分岔河道塊 v001"
     },
     "issue-276": {
