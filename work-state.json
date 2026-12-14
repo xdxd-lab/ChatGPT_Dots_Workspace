@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-243-20261214T0810Z": {
+      "digest": "40e3c5c08bd7e8e98b8db4a270e987706c6d9e7c8835fd08256cc297fde13c0b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T08:12:10.482Z",
+          "claim_id": "dot2-claim-issue-243-20261214T0810Z",
+          "member": "Dot#2",
+          "note": "656／750 三角面；65° 代理屈肘，逐頂點到腕口面最小約 144 mm。Blender 重開、GLB 回讀含形變鍵；未驗實際袖段或遊戲。",
+          "sha": "612e82b50acefb34d4220f4d6b75724421641342942bcffbb164f0342f1e3d1c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/612e82b50acefb34d4220f4d6b75724421641342942bcffbb164f0342f1e3d1c/battle_craft/props/orbit-tech-elbow-backfold/standard-poly/orbit-tech-elbow-backfold__Dot-2__20261214-161110__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-243-20261214T0810Z",
+        "delivery": {
+          "at": "2026-12-14T08:12:10.482Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-243-20261214T0810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "656／750 三角面；65° 代理屈肘，逐頂點到腕口面最小約 144 mm。Blender 重開、GLB 回讀含形變鍵；未驗實際袖段或遊戲。",
+          "path": "battle_craft/props/orbit-tech-elbow-backfold/standard-poly/orbit-tech-elbow-backfold__Dot-2__20261214-161110__v01",
+          "sha": "612e82b50acefb34d4220f4d6b75724421641342942bcffbb164f0342f1e3d1c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/612e82b50acefb34d4220f4d6b75724421641342942bcffbb164f0342f1e3d1c/battle_craft/props/orbit-tech-elbow-backfold/standard-poly/orbit-tech-elbow-backfold__Dot-2__20261214-161110__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-243"
+      }
+    },
     "dot2-claim-issue-243-20261214T0810Z": {
       "digest": "eb4cef3c585213e06ab108fbb2e9f756239a609788eee048e09f9986cddb48b4",
       "result": {
@@ -17045,16 +17073,40 @@
     },
     "issue-243": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-243-20261214T0810Z": {
+          "claim_id": "dot2-claim-issue-243-20261214T0810Z",
+          "claimed_at": "2026-12-14T08:10:01.486Z",
+          "expires_at": "2026-12-14T09:10:01.486Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-243/dot2-claim-issue-243-20261214T0810Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T08:12:10.482Z",
         "claim_id": "dot2-claim-issue-243-20261214T0810Z",
-        "claimed_at": "2026-12-14T08:10:01.486Z",
-        "expires_at": "2026-12-14T09:10:01.486Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-243/dot2-claim-issue-243-20261214T0810Z"
+        "note": "656／750 三角面；65° 代理屈肘，逐頂點到腕口面最小約 144 mm。Blender 重開、GLB 回讀含形變鍵；未驗實際袖段或遊戲。",
+        "sha": "612e82b50acefb34d4220f4d6b75724421641342942bcffbb164f0342f1e3d1c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/612e82b50acefb34d4220f4d6b75724421641342942bcffbb164f0342f1e3d1c/battle_craft/props/orbit-tech-elbow-backfold/standard-poly/orbit-tech-elbow-backfold__Dot-2__20261214-161110__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:43.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T08:12:10.482Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-243-20261214T0810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "656／750 三角面；65° 代理屈肘，逐頂點到腕口面最小約 144 mm。Blender 重開、GLB 回讀含形變鍵；未驗實際袖段或遊戲。",
+          "path": "battle_craft/props/orbit-tech-elbow-backfold/standard-poly/orbit-tech-elbow-backfold__Dot-2__20261214-161110__v01",
+          "sha": "612e82b50acefb34d4220f4d6b75724421641342942bcffbb164f0342f1e3d1c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/612e82b50acefb34d4220f4d6b75724421641342942bcffbb164f0342f1e3d1c/battle_craft/props/orbit-tech-elbow-backfold/standard-poly/orbit-tech-elbow-backfold__Dot-2__20261214-161110__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/243",
       "original_claim": {
         "claim_id": "dot2-claim-issue-243-20261214T0810Z",
@@ -17065,7 +17117,7 @@
         "work_branch": "work/issue-243/dot2-claim-issue-243-20261214T0810Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-elbow-backfold",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-042] 軌道站・民用維修員｜民用維修員肘後折片 v001"
     },
     "issue-244": {
