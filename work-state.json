@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-236-20261214T0640Z": {
+      "digest": "4458f833eb395a8526e03e0faefb431ec3794a3010d86d694382b03f7afcb67c",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T06:43:06.124Z",
+          "claim_id": "dot2-claim-issue-236-20261214T0640Z",
+          "member": "Dot#2",
+          "note": "428/750 三角面；實際 #233 框與 #234 窗片試裝，0° 至 35° 的 36 個靜態姿勢無穿模，140 條正向視線各角度無遮擋。BLEND 重開、GLB 回讀通過，未接入遊戲。",
+          "sha": "2c2ada2a9a68196b3bce684384afbab32873c08d26a0230c087050cd36aca00e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2c2ada2a9a68196b3bce684384afbab32873c08d26a0230c087050cd36aca00e/battle_craft/props/orbit-tech-helmet-brow-shade/standard-poly/orbit-tech-helmet-brow-shade__Dot-2__20261214-144208__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-236-20261214T0640Z",
+        "delivery": {
+          "at": "2026-12-14T06:43:06.124Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-236-20261214T0640Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "428/750 三角面；實際 #233 框與 #234 窗片試裝，0° 至 35° 的 36 個靜態姿勢無穿模，140 條正向視線各角度無遮擋。BLEND 重開、GLB 回讀通過，未接入遊戲。",
+          "path": "battle_craft/props/orbit-tech-helmet-brow-shade/standard-poly/orbit-tech-helmet-brow-shade__Dot-2__20261214-144208__v01",
+          "sha": "2c2ada2a9a68196b3bce684384afbab32873c08d26a0230c087050cd36aca00e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2c2ada2a9a68196b3bce684384afbab32873c08d26a0230c087050cd36aca00e/battle_craft/props/orbit-tech-helmet-brow-shade/standard-poly/orbit-tech-helmet-brow-shade__Dot-2__20261214-144208__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-236"
+      }
+    },
     "dot2-claim-issue-236-20261214T0640Z": {
       "digest": "494a6777c5e826ab758d3f726dfa8db1253706f1efef0aea71cf114cf1ae7a03",
       "result": {
@@ -16512,16 +16540,40 @@
     },
     "issue-236": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-236-20261214T0640Z": {
+          "claim_id": "dot2-claim-issue-236-20261214T0640Z",
+          "claimed_at": "2026-12-14T06:41:09.813Z",
+          "expires_at": "2026-12-14T07:41:09.813Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-236/dot2-claim-issue-236-20261214T0640Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T06:43:06.124Z",
         "claim_id": "dot2-claim-issue-236-20261214T0640Z",
-        "claimed_at": "2026-12-14T06:41:09.813Z",
-        "expires_at": "2026-12-14T07:41:09.813Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-236/dot2-claim-issue-236-20261214T0640Z"
+        "note": "428/750 三角面；實際 #233 框與 #234 窗片試裝，0° 至 35° 的 36 個靜態姿勢無穿模，140 條正向視線各角度無遮擋。BLEND 重開、GLB 回讀通過，未接入遊戲。",
+        "sha": "2c2ada2a9a68196b3bce684384afbab32873c08d26a0230c087050cd36aca00e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2c2ada2a9a68196b3bce684384afbab32873c08d26a0230c087050cd36aca00e/battle_craft/props/orbit-tech-helmet-brow-shade/standard-poly/orbit-tech-helmet-brow-shade__Dot-2__20261214-144208__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:35.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T06:43:06.124Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-236-20261214T0640Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "428/750 三角面；實際 #233 框與 #234 窗片試裝，0° 至 35° 的 36 個靜態姿勢無穿模，140 條正向視線各角度無遮擋。BLEND 重開、GLB 回讀通過，未接入遊戲。",
+          "path": "battle_craft/props/orbit-tech-helmet-brow-shade/standard-poly/orbit-tech-helmet-brow-shade__Dot-2__20261214-144208__v01",
+          "sha": "2c2ada2a9a68196b3bce684384afbab32873c08d26a0230c087050cd36aca00e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2c2ada2a9a68196b3bce684384afbab32873c08d26a0230c087050cd36aca00e/battle_craft/props/orbit-tech-helmet-brow-shade/standard-poly/orbit-tech-helmet-brow-shade__Dot-2__20261214-144208__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/236",
       "original_claim": {
         "claim_id": "dot2-claim-issue-236-20261214T0640Z",
@@ -16532,7 +16584,7 @@
         "work_branch": "work/issue-236/dot2-claim-issue-236-20261214T0640Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-brow-shade",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-035] 軌道站・民用維修員｜民用維修員遮陽眉板 v001"
     },
     "issue-237": {
