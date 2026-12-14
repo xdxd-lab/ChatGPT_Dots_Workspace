@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T12:11:42.788Z",
-      "note": "本輪無新收件；申請認領 #269。"
+      "at": "2026-12-14T12:41:41.361Z",
+      "note": "本輪無新收件；申請認領 #271。"
     },
     "Dot#3": {
       "at": "2026-12-14T12:19:20.990Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-271-20261214T1240Z": {
+      "digest": "fe8d4c1e27e5f39d6f5c73e09beafac83fe556fba9d86c90d47a37a5de994234",
+      "result": {
+        "claim_id": "dot2-claim-issue-271-20261214T1240Z",
+        "claimed_at": "2026-12-14T12:41:41.361Z",
+        "expires_at": "2026-12-14T13:41:41.361Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-271",
+        "work_branch": "work/issue-271/dot2-claim-issue-271-20261214T1240Z"
+      }
+    },
+    "dot2-checkin-20261214T1240Z": {
+      "digest": "61498edc5fab491cf06ac7277f61c4c17910bbc59f4489a395bb9788e1df8860",
+      "result": {
+        "at": "2026-12-14T12:41:41.361Z",
+        "note": "本輪無新收件；申請認領 #271。"
+      }
+    },
     "dot2-complete-issue-269-20261214T1210Z": {
       "digest": "3545fb0da1ea08be9ab5f87181fc3c71bd989c42461febd24e590769d8256226",
       "result": {
@@ -18994,9 +19013,25 @@
     },
     "issue-271": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-271-20261214T1240Z",
+        "claimed_at": "2026-12-14T12:41:41.361Z",
+        "expires_at": "2026-12-14T13:41:41.361Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-271/dot2-claim-issue-271-20261214T1240Z"
+      },
       "created_at": "2026-12-13T12:58:13.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/271",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-271-20261214T1240Z",
+        "claimed_at": "2026-12-14T12:41:41.361Z",
+        "expires_at": "2026-12-14T13:41:41.361Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-271/dot2-claim-issue-271-20261214T1240Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-palace-arch-crown",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-070] 星辰城｜水晶宮拱冠段 v001"
