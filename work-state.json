@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T16:42:25.130Z",
-      "note": "本輪無新收件；申請認領 #290。"
+      "at": "2026-12-14T17:10:03.794Z",
+      "note": "本輪無新收件；申請認領 #292。"
     },
     "Dot#3": {
       "at": "2026-12-14T16:49:18.064Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-292-20261214T1710Z": {
+      "digest": "405bef8e21be97bf6705b55a72de091456f1e78b197b9d1403ecec74502aedfe",
+      "result": {
+        "claim_id": "dot2-claim-issue-292-20261214T1710Z",
+        "claimed_at": "2026-12-14T17:10:03.794Z",
+        "expires_at": "2026-12-14T18:10:03.794Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-292",
+        "work_branch": "work/issue-292/dot2-claim-issue-292-20261214T1710Z"
+      }
+    },
+    "dot2-checkin-20261214T1710Z": {
+      "digest": "193d3547909e1c5fd5d043567827ef371fd1cdea5c37e8ff4d0080dc84d01b9c",
+      "result": {
+        "at": "2026-12-14T17:10:03.794Z",
+        "note": "本輪無新收件；申請認領 #292。"
+      }
+    },
     "dot2-complete-issue-290-20261214T1640Z": {
       "digest": "661be0a3e55ea94d72a405bf320dd238b7e566eaec3690be71f2056a8151b339",
       "result": {
@@ -20445,9 +20464,25 @@
     },
     "issue-292": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-292-20261214T1710Z",
+        "claimed_at": "2026-12-14T17:10:03.794Z",
+        "expires_at": "2026-12-14T18:10:03.794Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-292/dot2-claim-issue-292-20261214T1710Z"
+      },
       "created_at": "2026-12-13T12:58:37.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/292",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-292-20261214T1710Z",
+        "claimed_at": "2026-12-14T17:10:03.794Z",
+        "expires_at": "2026-12-14T18:10:03.794Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-292/dot2-claim-issue-292-20261214T1710Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-brush",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-091] 星辰城｜浮島擦晶短毛刷 v001"
