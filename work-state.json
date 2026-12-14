@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T11:10:01.359Z",
-      "note": "本輪無新收件；申請認領 #265。"
+      "at": "2026-12-14T11:45:06.805Z",
+      "note": "本輪無新收件；申請認領 #267。"
     },
     "Dot#3": {
       "at": "2026-12-14T11:20:18.756Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-267-20261214T1140Z": {
+      "digest": "652c57fb0fad0bd3b4701081abf6c355a7f2becfee75064b281740fb14731962",
+      "result": {
+        "claim_id": "dot2-claim-issue-267-20261214T1140Z",
+        "claimed_at": "2026-12-14T11:45:06.805Z",
+        "expires_at": "2026-12-14T12:45:06.805Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-267",
+        "work_branch": "work/issue-267/dot2-claim-issue-267-20261214T1140Z"
+      }
+    },
+    "dot2-checkin-20261214T1140Z": {
+      "digest": "85af592b1d0723eef3505ecfef553804745b9ed4580d2f27fa0cf6717cfa54e9",
+      "result": {
+        "at": "2026-12-14T11:45:06.805Z",
+        "note": "本輪無新收件；申請認領 #267。"
+      }
+    },
     "dot2-complete-issue-265-20261214T1110Z": {
       "digest": "6eb3e85de2bf63e4f3124bbf276697cfaa45e578c6d596153731480154c23cc3",
       "result": {
@@ -18629,9 +18648,25 @@
     },
     "issue-267": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-267-20261214T1140Z",
+        "claimed_at": "2026-12-14T11:45:06.805Z",
+        "expires_at": "2026-12-14T12:45:06.805Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-267/dot2-claim-issue-267-20261214T1140Z"
+      },
       "created_at": "2026-12-13T12:58:09.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/267",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-267-20261214T1140Z",
+        "claimed_at": "2026-12-14T11:45:06.805Z",
+        "expires_at": "2026-12-14T12:45:06.805Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-267/dot2-claim-issue-267-20261214T1140Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-cave-jamb",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-066] 星辰城｜岩洞口側立岩件 v001"
