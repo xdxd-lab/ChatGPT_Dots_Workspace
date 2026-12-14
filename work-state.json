@@ -18584,8 +18584,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/266",
       "resource_key": "3d_assets/unity_video_generation/sets/cloudsea-waterfall-sheet",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-065] 星辰城｜浮島瀑布水幕片 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-065] 星辰城｜浮島瀑布水幕片 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-266-20261214T112048410Z",
+        "claimed_at": "2026-12-14T11:20:48.410Z",
+        "expires_at": "2026-12-14T12:20:48.410Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-266/dot3-claim-issue-266-20261214T112048410Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-266-20261214T112048410Z": {
+          "claim_id": "dot3-claim-issue-266-20261214T112048410Z",
+          "claimed_at": "2026-12-14T11:20:48.410Z",
+          "expires_at": "2026-12-14T12:20:48.410Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-266/dot3-claim-issue-266-20261214T112048410Z"
+        }
+      }
     },
     "issue-267": {
       "checkpoints": [],
