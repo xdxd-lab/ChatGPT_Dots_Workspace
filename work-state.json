@@ -17610,8 +17610,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/250",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-knee-textile-pad",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-049] 軌道站・民用維修員｜民用維修員膝面布墊 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-049] 軌道站・民用維修員｜民用維修員膝面布墊 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-250-20261214T095124955Z",
+        "claimed_at": "2026-12-14T09:51:24.955Z",
+        "expires_at": "2026-12-14T10:51:24.955Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-250/dot3-claim-issue-250-20261214T095124955Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-250-20261214T095124955Z": {
+          "claim_id": "dot3-claim-issue-250-20261214T095124955Z",
+          "claimed_at": "2026-12-14T09:51:24.955Z",
+          "expires_at": "2026-12-14T10:51:24.955Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-250/dot3-claim-issue-250-20261214T095124955Z"
+        }
+      }
     },
     "issue-251": {
       "checkpoints": [],
