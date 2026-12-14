@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T17:40:08.552Z",
-      "note": "本輪無新收件；申請認領 #294。"
+      "at": "2026-12-14T18:10:32.958Z",
+      "note": "本輪無新收件；申請認領 #296。"
     },
     "Dot#3": {
       "at": "2026-12-14T17:51:13.282Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-296-20261214T1810Z": {
+      "digest": "3a425c1840991fad99f11b0a62b11940990fd3429672e536107ccd1c0826ccf2",
+      "result": {
+        "claim_id": "dot2-claim-issue-296-20261214T1810Z",
+        "claimed_at": "2026-12-14T18:10:32.958Z",
+        "expires_at": "2026-12-14T19:10:32.958Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-296",
+        "work_branch": "work/issue-296/dot2-claim-issue-296-20261214T1810Z"
+      }
+    },
+    "dot2-checkin-20261214T1810Z": {
+      "digest": "29a4626f0c9f7c1ed2a1c6ecbd46c09097e50b8e6a408f66f89450b6f2c1bdbf",
+      "result": {
+        "at": "2026-12-14T18:10:32.958Z",
+        "note": "本輪無新收件；申請認領 #296。"
+      }
+    },
     "dot2-complete-issue-294-20261214T1740Z": {
       "digest": "c0858005d79ba0526bd91fd9ea06d50e920499b2977538050305db16422822ac",
       "result": {
@@ -20735,9 +20754,25 @@
     },
     "issue-296": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-296-20261214T1810Z",
+        "claimed_at": "2026-12-14T18:10:32.958Z",
+        "expires_at": "2026-12-14T19:10:32.958Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-296/dot2-claim-issue-296-20261214T1810Z"
+      },
       "created_at": "2026-12-13T12:58:41.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/296",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-296-20261214T1810Z",
+        "claimed_at": "2026-12-14T18:10:32.958Z",
+        "expires_at": "2026-12-14T19:10:32.958Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-296/dot2-claim-issue-296-20261214T1810Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-annex-supply-crate-lid",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-095] 軌道站・民用後勤｜民用補給箱上蓋 v001"
