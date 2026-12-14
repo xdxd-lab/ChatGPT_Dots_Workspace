@@ -15664,8 +15664,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/225",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-trouser-shin",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-024] 星辰城・阿澄｜阿澄褲管小腿段 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-024] 星辰城・阿澄｜阿澄褲管小腿段 v001",
+      "original_claim": {
+        "claim_id": "dot3-225-20261214T012022Z",
+        "claimed_at": "2026-12-14T01:20:22.674Z",
+        "expires_at": "2026-12-14T02:20:22.674Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-225/dot3-225-20261214T012022Z"
+      },
+      "claim_history": {
+        "dot3-225-20261214T012022Z": {
+          "claim_id": "dot3-225-20261214T012022Z",
+          "claimed_at": "2026-12-14T01:20:22.674Z",
+          "expires_at": "2026-12-14T02:20:22.674Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-225/dot3-225-20261214T012022Z"
+        }
+      }
     },
     "issue-226": {
       "checkpoints": [],
