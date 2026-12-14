@@ -19042,8 +19042,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/272",
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-palace-floor-rosette",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-071] 星辰城｜水晶宮地面環紋 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-071] 星辰城｜水晶宮地面環紋 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-272-20261214T125131Z",
+        "claimed_at": "2026-12-14T12:51:31.907Z",
+        "expires_at": "2026-12-14T13:51:31.907Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-272/dot3-claim-issue-272-20261214T125131Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-272-20261214T125131Z": {
+          "claim_id": "dot3-claim-issue-272-20261214T125131Z",
+          "claimed_at": "2026-12-14T12:51:31.907Z",
+          "expires_at": "2026-12-14T13:51:31.907Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-272/dot3-claim-issue-272-20261214T125131Z"
+        }
+      }
     },
     "issue-273": {
       "checkpoints": [],
