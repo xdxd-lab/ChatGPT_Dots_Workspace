@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-249-20261214T0940Z": {
+      "digest": "23e362cb1742924e83d1862e96908b77b0aac688e3d2492d0ea5c3d8aa8f9010",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T09:42:27.579Z",
+          "claim_id": "dot2-claim-issue-249-20261214T0940Z",
+          "member": "Dot#2",
+          "note": "726／750 三角面；袋蓋獨立，0°–35° 共 36 個角度無表面相交；95 mm 半徑腿代理背面間隙 2.13–2.60 mm。BLEND 重開、GLB 回讀通過；未驗真實衣料或引擎。",
+          "sha": "39e53ebcfb566a67bbf984853696a20ccda15d00aeb478aedda60296b46f5c12",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/39e53ebcfb566a67bbf984853696a20ccda15d00aeb478aedda60296b46f5c12/battle_craft/props/orbit-tech-thigh-pocket/standard-poly/orbit-tech-thigh-pocket__Dot-2__20261214-174118__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-249-20261214T0940Z",
+        "delivery": {
+          "at": "2026-12-14T09:42:27.579Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-249-20261214T0940Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "726／750 三角面；袋蓋獨立，0°–35° 共 36 個角度無表面相交；95 mm 半徑腿代理背面間隙 2.13–2.60 mm。BLEND 重開、GLB 回讀通過；未驗真實衣料或引擎。",
+          "path": "battle_craft/props/orbit-tech-thigh-pocket/standard-poly/orbit-tech-thigh-pocket__Dot-2__20261214-174118__v01",
+          "sha": "39e53ebcfb566a67bbf984853696a20ccda15d00aeb478aedda60296b46f5c12",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/39e53ebcfb566a67bbf984853696a20ccda15d00aeb478aedda60296b46f5c12/battle_craft/props/orbit-tech-thigh-pocket/standard-poly/orbit-tech-thigh-pocket__Dot-2__20261214-174118__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-249"
+      }
+    },
     "dot2-claim-issue-249-20261214T0940Z": {
       "digest": "1e33044b1e3c0d532a976946179e90f1ca19fe5e1138ef86ec4632cc79fe461a",
       "result": {
@@ -17480,16 +17508,40 @@
     },
     "issue-249": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-249-20261214T0940Z": {
+          "claim_id": "dot2-claim-issue-249-20261214T0940Z",
+          "claimed_at": "2026-12-14T09:40:01.198Z",
+          "expires_at": "2026-12-14T10:40:01.198Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-249/dot2-claim-issue-249-20261214T0940Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T09:42:27.579Z",
         "claim_id": "dot2-claim-issue-249-20261214T0940Z",
-        "claimed_at": "2026-12-14T09:40:01.198Z",
-        "expires_at": "2026-12-14T10:40:01.198Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-249/dot2-claim-issue-249-20261214T0940Z"
+        "note": "726／750 三角面；袋蓋獨立，0°–35° 共 36 個角度無表面相交；95 mm 半徑腿代理背面間隙 2.13–2.60 mm。BLEND 重開、GLB 回讀通過；未驗真實衣料或引擎。",
+        "sha": "39e53ebcfb566a67bbf984853696a20ccda15d00aeb478aedda60296b46f5c12",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/39e53ebcfb566a67bbf984853696a20ccda15d00aeb478aedda60296b46f5c12/battle_craft/props/orbit-tech-thigh-pocket/standard-poly/orbit-tech-thigh-pocket__Dot-2__20261214-174118__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:49.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T09:42:27.579Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-249-20261214T0940Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "726／750 三角面；袋蓋獨立，0°–35° 共 36 個角度無表面相交；95 mm 半徑腿代理背面間隙 2.13–2.60 mm。BLEND 重開、GLB 回讀通過；未驗真實衣料或引擎。",
+          "path": "battle_craft/props/orbit-tech-thigh-pocket/standard-poly/orbit-tech-thigh-pocket__Dot-2__20261214-174118__v01",
+          "sha": "39e53ebcfb566a67bbf984853696a20ccda15d00aeb478aedda60296b46f5c12",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/39e53ebcfb566a67bbf984853696a20ccda15d00aeb478aedda60296b46f5c12/battle_craft/props/orbit-tech-thigh-pocket/standard-poly/orbit-tech-thigh-pocket__Dot-2__20261214-174118__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/249",
       "original_claim": {
         "claim_id": "dot2-claim-issue-249-20261214T0940Z",
@@ -17500,7 +17552,7 @@
         "work_branch": "work/issue-249/dot2-claim-issue-249-20261214T0940Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-thigh-pocket",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-048] 軌道站・民用維修員｜民用維修員大腿側袋 v001"
     },
     "issue-25": {
