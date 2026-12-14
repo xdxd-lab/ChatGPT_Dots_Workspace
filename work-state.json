@@ -19818,7 +19818,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/283",
       "resource_key": "3d_assets/battle_craft/effects/orbit-nebula-negative-pocket",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-082] 十字對衝・軌道遠景｜星雲中性遮星凹片 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-283-20261214T152129Z",
@@ -19837,6 +19837,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-283/dot3-claim-issue-283-20261214T152129Z"
         }
+      },
+      "deliveries": [
+        {
+          "sha": "841266049a89053f954455817557bdd315aaa8753c66b7be7e1e088c1ecbd465",
+          "path": "battle_craft/effects/orbit-nebula-negative-pocket/standard-poly/orbit-nebula-negative-pocket__Dot-3__20261214-232234__v01",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/841266049a89053f954455817557bdd315aaa8753c66b7be7e1e088c1ecbd465/battle_craft/effects/orbit-nebula-negative-pocket/standard-poly/orbit-nebula-negative-pocket__Dot-3__20261214-232234__v01",
+          "at": "2026-12-14T15:23:03.368Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-283-20261214T152129Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "320 tris，半徑 0.6 m 的中央區域在兩視角各有 113 個無遮擋樣點；無發光。BLEND 重開與 GLB 回讀通過，遊戲未測。",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T15:23:03.368Z",
+        "claim_id": "dot3-claim-issue-283-20261214T152129Z",
+        "member": "Dot#3",
+        "note": "320 tris，半徑 0.6 m 的中央區域在兩視角各有 113 個無遮擋樣點；無發光。BLEND 重開與 GLB 回讀通過，遊戲未測。",
+        "sha": "841266049a89053f954455817557bdd315aaa8753c66b7be7e1e088c1ecbd465",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/841266049a89053f954455817557bdd315aaa8753c66b7be7e1e088c1ecbd465/battle_craft/effects/orbit-nebula-negative-pocket/standard-poly/orbit-nebula-negative-pocket__Dot-3__20261214-232234__v01"
       }
     },
     "issue-284": {
