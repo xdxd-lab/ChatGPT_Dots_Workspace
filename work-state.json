@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-239-20261214T0710Z": {
+      "digest": "150ab97a105915cbfcb71b1c60f994b04bb0be26b263647ec42746856dbb5718",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T07:15:20.857Z",
+          "claim_id": "dot2-claim-issue-239-20261214T0710Z",
+          "member": "Dot#2",
+          "note": "520/550 三角面；底布與抽象色塊可分，無國旗與商標。Blender 原檔重開及 GLB 回讀通過；未與正式上衣試裝或接入遊戲。",
+          "sha": "526c65796453d999a216bc03cde8898ad0ba22d952d1b47b4da2c6f5b25a2c88",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/526c65796453d999a216bc03cde8898ad0ba22d952d1b47b4da2c6f5b25a2c88/battle_craft/props/orbit-tech-chest-id-patch/standard-poly/orbit-tech-chest-id-patch__Dot-2__20261214-151433__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-239-20261214T0710Z",
+        "delivery": {
+          "at": "2026-12-14T07:15:20.857Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-239-20261214T0710Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "520/550 三角面；底布與抽象色塊可分，無國旗與商標。Blender 原檔重開及 GLB 回讀通過；未與正式上衣試裝或接入遊戲。",
+          "path": "battle_craft/props/orbit-tech-chest-id-patch/standard-poly/orbit-tech-chest-id-patch__Dot-2__20261214-151433__v01",
+          "sha": "526c65796453d999a216bc03cde8898ad0ba22d952d1b47b4da2c6f5b25a2c88",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/526c65796453d999a216bc03cde8898ad0ba22d952d1b47b4da2c6f5b25a2c88/battle_craft/props/orbit-tech-chest-id-patch/standard-poly/orbit-tech-chest-id-patch__Dot-2__20261214-151433__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-239"
+      }
+    },
     "dot2-claim-issue-239-20261214T0710Z": {
       "digest": "38f61e4d713becb1ac320e9f08e647890e713f0a27f4e69c4965a9662b26d7cd",
       "result": {
@@ -16706,16 +16734,40 @@
     },
     "issue-239": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-239-20261214T0710Z": {
+          "claim_id": "dot2-claim-issue-239-20261214T0710Z",
+          "claimed_at": "2026-12-14T07:13:28.870Z",
+          "expires_at": "2026-12-14T08:13:28.870Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-239/dot2-claim-issue-239-20261214T0710Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T07:15:20.857Z",
         "claim_id": "dot2-claim-issue-239-20261214T0710Z",
-        "claimed_at": "2026-12-14T07:13:28.870Z",
-        "expires_at": "2026-12-14T08:13:28.870Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-239/dot2-claim-issue-239-20261214T0710Z"
+        "note": "520/550 三角面；底布與抽象色塊可分，無國旗與商標。Blender 原檔重開及 GLB 回讀通過；未與正式上衣試裝或接入遊戲。",
+        "sha": "526c65796453d999a216bc03cde8898ad0ba22d952d1b47b4da2c6f5b25a2c88",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/526c65796453d999a216bc03cde8898ad0ba22d952d1b47b4da2c6f5b25a2c88/battle_craft/props/orbit-tech-chest-id-patch/standard-poly/orbit-tech-chest-id-patch__Dot-2__20261214-151433__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:39.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T07:15:20.857Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-239-20261214T0710Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "520/550 三角面；底布與抽象色塊可分，無國旗與商標。Blender 原檔重開及 GLB 回讀通過；未與正式上衣試裝或接入遊戲。",
+          "path": "battle_craft/props/orbit-tech-chest-id-patch/standard-poly/orbit-tech-chest-id-patch__Dot-2__20261214-151433__v01",
+          "sha": "526c65796453d999a216bc03cde8898ad0ba22d952d1b47b4da2c6f5b25a2c88",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/526c65796453d999a216bc03cde8898ad0ba22d952d1b47b4da2c6f5b25a2c88/battle_craft/props/orbit-tech-chest-id-patch/standard-poly/orbit-tech-chest-id-patch__Dot-2__20261214-151433__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/239",
       "original_claim": {
         "claim_id": "dot2-claim-issue-239-20261214T0710Z",
@@ -16726,7 +16778,7 @@
         "work_branch": "work/issue-239/dot2-claim-issue-239-20261214T0710Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-chest-id-patch",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-038] 軌道站・民用維修員｜民用維修員胸前識別貼 v001"
     },
     "issue-24": {
