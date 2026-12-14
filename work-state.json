@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T17:10:03.794Z",
-      "note": "本輪無新收件；申請認領 #292。"
+      "at": "2026-12-14T17:40:08.552Z",
+      "note": "本輪無新收件；申請認領 #294。"
     },
     "Dot#3": {
       "at": "2026-12-14T17:19:58.753Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-294-20261214T1740Z": {
+      "digest": "766b5b0445d5d491554b6c84d4b7e31b96ee40a9dd8541a9d089fe194acaed74",
+      "result": {
+        "claim_id": "dot2-claim-issue-294-20261214T1740Z",
+        "claimed_at": "2026-12-14T17:40:08.552Z",
+        "expires_at": "2026-12-14T18:40:08.552Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-294",
+        "work_branch": "work/issue-294/dot2-claim-issue-294-20261214T1740Z"
+      }
+    },
+    "dot2-checkin-20261214T1740Z": {
+      "digest": "f928515e098298d1c8f3a8cf040c98b3978952e67b2e60d5fafa35ae9bf8606a",
+      "result": {
+        "at": "2026-12-14T17:40:08.552Z",
+        "note": "本輪無新收件；申請認領 #294。"
+      }
+    },
     "dot2-complete-issue-292-20261214T1710Z": {
       "digest": "86d8173741321447304c96b4af64d65134e471b147a58df1c6d5e41f76703dc7",
       "result": {
@@ -20590,9 +20609,25 @@
     },
     "issue-294": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-294-20261214T1740Z",
+        "claimed_at": "2026-12-14T17:40:08.552Z",
+        "expires_at": "2026-12-14T18:40:08.552Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-294/dot2-claim-issue-294-20261214T1740Z"
+      },
       "created_at": "2026-12-13T12:58:39.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/294",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-294-20261214T1740Z",
+        "claimed_at": "2026-12-14T17:40:08.552Z",
+        "expires_at": "2026-12-14T18:40:08.552Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-294/dot2-claim-issue-294-20261214T1740Z"
+      },
       "resource_key": "3d_assets/unity_video_generation/props/star-city-path-lantern",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-093] 星辰城｜光河沿線小燈盞 v001"
