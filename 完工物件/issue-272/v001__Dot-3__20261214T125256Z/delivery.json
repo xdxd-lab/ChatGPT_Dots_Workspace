@@ -1,0 +1,12 @@
+{
+  "sha": "70ad3d7aeaacac162ba922816fa13bec54d892c41e76edea81d4d9d589490458",
+  "path": "unity_video_generation/sets/star-city-palace-floor-rosette/standard-poly/star-city-palace-floor-rosette__Dot-3__20261214-205238__v01",
+  "at": "2026-12-14T12:52:56.397Z",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/70ad3d7aeaacac162ba922816fa13bec54d892c41e76edea81d4d9d589490458/unity_video_generation/sets/star-city-palace-floor-rosette/standard-poly/star-city-palace-floor-rosette__Dot-3__20261214-205238__v01",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-272-20261214T125131Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "1×1 m 平齊鑲紋，718 tris，961 點頂面測試；Blender 重開與 GLB 回讀通過，Unity 未測。",
+  "version": "v001"
+}
