@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T13:41:43.163Z",
-      "note": "本輪無新收件；申請認領 #275。"
+      "at": "2026-12-14T14:12:45.381Z",
+      "note": "本輪無新收件；申請認領 #278。"
     },
     "Dot#3": {
       "at": "2026-12-14T13:51:11.122Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-278-20261214T1410Z": {
+      "digest": "2f05209fee636deda9dc60dc4922cbc192c5d2851b5b20abf40afd88e90c6c13",
+      "result": {
+        "claim_id": "dot2-claim-issue-278-20261214T1410Z",
+        "claimed_at": "2026-12-14T14:12:45.381Z",
+        "expires_at": "2026-12-14T15:12:45.381Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-278",
+        "work_branch": "work/issue-278/dot2-claim-issue-278-20261214T1410Z"
+      }
+    },
+    "dot2-checkin-20261214T1410Z": {
+      "digest": "82f41482505cee90c889cafe01cbf82e8751dbda937dbedf5761b38cb7c87fb9",
+      "result": {
+        "at": "2026-12-14T14:12:45.381Z",
+        "note": "本輪無新收件；申請認領 #278。"
+      }
+    },
     "dot2-complete-issue-275-20261214T1340Z": {
       "digest": "80b7f643c28ec187785b88399346d96c23c2075a1bfd3ca01954792ac6bf4e78",
       "result": {
@@ -19379,9 +19398,25 @@
     },
     "issue-278": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-278-20261214T1410Z",
+        "claimed_at": "2026-12-14T14:12:45.381Z",
+        "expires_at": "2026-12-14T15:12:45.381Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-278/dot2-claim-issue-278-20261214T1410Z"
+      },
       "created_at": "2026-12-13T12:58:21.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/278",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-278-20261214T1410Z",
+        "claimed_at": "2026-12-14T14:12:45.381Z",
+        "expires_at": "2026-12-14T15:12:45.381Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-278/dot2-claim-issue-278-20261214T1410Z"
+      },
       "resource_key": "3d_assets/battle_craft/structures/orbit-annex-window-insert",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-077] 十字對衝・軌道遠景｜附屬艙觀景窗嵌件 v001"
