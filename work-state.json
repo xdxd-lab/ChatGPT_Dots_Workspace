@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T14:41:29.619Z",
-      "note": "本輪無新收件；申請認領 #280。"
+      "at": "2026-12-14T15:11:37.462Z",
+      "note": "本輪無新收件；申請認領 #282。"
     },
     "Dot#3": {
       "at": "2026-12-14T14:51:13.845Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-282-20261214T1510Z": {
+      "digest": "63134b67194321e1f0532acdbbf0da7a6bbf342e4f2e168f42be9f38000a69a0",
+      "result": {
+        "claim_id": "dot2-claim-issue-282-20261214T1510Z",
+        "claimed_at": "2026-12-14T15:11:37.462Z",
+        "expires_at": "2026-12-14T16:11:37.462Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-282",
+        "work_branch": "work/issue-282/dot2-claim-issue-282-20261214T1510Z"
+      }
+    },
+    "dot2-checkin-20261214T1510Z": {
+      "digest": "51353a1950a6c1b0983310c1fcf4f89b7cd5463e1a9dc116cd6c40a5d47e616e",
+      "result": {
+        "at": "2026-12-14T15:11:37.462Z",
+        "note": "本輪無新收件；申請認領 #282。"
+      }
+    },
     "dot2-complete-issue-280-20261214T1440Z": {
       "digest": "20438d7f345f63ba2f4af27be27e033fee561b28b59c78879b1b2a2531b8f4f1",
       "result": {
@@ -19718,9 +19737,25 @@
     },
     "issue-282": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-282-20261214T1510Z",
+        "claimed_at": "2026-12-14T15:11:37.462Z",
+        "expires_at": "2026-12-14T16:11:37.462Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-282/dot2-claim-issue-282-20261214T1510Z"
+      },
       "created_at": "2026-12-13T12:58:26.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/282",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-282-20261214T1510Z",
+        "claimed_at": "2026-12-14T15:11:37.462Z",
+        "expires_at": "2026-12-14T16:11:37.462Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-282/dot2-claim-issue-282-20261214T1510Z"
+      },
       "resource_key": "3d_assets/battle_craft/terrain/orbit-lava-terminator-rock-wedge",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-081] 十字對衝・軌道遠景｜熔岩行星晨昏岩域楔片 v001"
