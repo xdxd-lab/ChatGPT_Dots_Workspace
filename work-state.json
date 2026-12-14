@@ -16481,8 +16481,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/255",
       "resource_key": "3d_assets/unity_video_generation/characters/blue-star-core-insert",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-054] 星辰城・藍色小星星｜藍色小星星發光內芯 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-054] 星辰城・藍色小星星｜藍色小星星發光內芯 v001",
+      "original_claim": {
+        "claim_id": "dot3-255-20261214T022059Z",
+        "claimed_at": "2026-12-14T02:20:59.478Z",
+        "expires_at": "2026-12-14T03:20:59.478Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-255/dot3-255-20261214T022059Z"
+      },
+      "claim_history": {
+        "dot3-255-20261214T022059Z": {
+          "claim_id": "dot3-255-20261214T022059Z",
+          "claimed_at": "2026-12-14T02:20:59.478Z",
+          "expires_at": "2026-12-14T03:20:59.478Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-255/dot3-255-20261214T022059Z"
+        }
+      }
     },
     "issue-256": {
       "checkpoints": [],
