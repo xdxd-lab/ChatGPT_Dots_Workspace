@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-247-20261214T0910Z": {
+      "digest": "08c9072571baf3e35a13710e9dfb0177b893ee255073f4510c4e8fe81310d697",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T09:16:37.187Z",
+          "claim_id": "dot2-claim-issue-247-20261214T0910Z",
+          "member": "Dot#2",
+          "note": "508／650 三角面；THUMB_ROOT 保留；Ø32 mm 圓桿代理對握，最小間隙 0.606 mm。BLEND 重開、GLB 回讀通過，未驗實際掌件或遊戲。",
+          "sha": "54402b84a9dd1908502db42f5f8c219937bfad33657e346663dae932530f6337",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/54402b84a9dd1908502db42f5f8c219937bfad33657e346663dae932530f6337/battle_craft/props/orbit-tech-glove-thumb/standard-poly/orbit-tech-glove-thumb__Dot-2__20261214-171546__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-247-20261214T0910Z",
+        "delivery": {
+          "at": "2026-12-14T09:16:37.187Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-247-20261214T0910Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "508／650 三角面；THUMB_ROOT 保留；Ø32 mm 圓桿代理對握，最小間隙 0.606 mm。BLEND 重開、GLB 回讀通過，未驗實際掌件或遊戲。",
+          "path": "battle_craft/props/orbit-tech-glove-thumb/standard-poly/orbit-tech-glove-thumb__Dot-2__20261214-171546__v01",
+          "sha": "54402b84a9dd1908502db42f5f8c219937bfad33657e346663dae932530f6337",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/54402b84a9dd1908502db42f5f8c219937bfad33657e346663dae932530f6337/battle_craft/props/orbit-tech-glove-thumb/standard-poly/orbit-tech-glove-thumb__Dot-2__20261214-171546__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-247"
+      }
+    },
     "dot2-claim-issue-247-20261214T0910Z": {
       "digest": "c54c1c65891826d1b594d41180b27228fab41037e12be837d2b82784cde17995",
       "result": {
@@ -17335,16 +17363,40 @@
     },
     "issue-247": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-247-20261214T0910Z": {
+          "claim_id": "dot2-claim-issue-247-20261214T0910Z",
+          "claimed_at": "2026-12-14T09:14:35.065Z",
+          "expires_at": "2026-12-14T10:14:35.065Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-247/dot2-claim-issue-247-20261214T0910Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T09:16:37.187Z",
         "claim_id": "dot2-claim-issue-247-20261214T0910Z",
-        "claimed_at": "2026-12-14T09:14:35.065Z",
-        "expires_at": "2026-12-14T10:14:35.065Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-247/dot2-claim-issue-247-20261214T0910Z"
+        "note": "508／650 三角面；THUMB_ROOT 保留；Ø32 mm 圓桿代理對握，最小間隙 0.606 mm。BLEND 重開、GLB 回讀通過，未驗實際掌件或遊戲。",
+        "sha": "54402b84a9dd1908502db42f5f8c219937bfad33657e346663dae932530f6337",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/54402b84a9dd1908502db42f5f8c219937bfad33657e346663dae932530f6337/battle_craft/props/orbit-tech-glove-thumb/standard-poly/orbit-tech-glove-thumb__Dot-2__20261214-171546__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:47.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T09:16:37.187Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-247-20261214T0910Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "508／650 三角面；THUMB_ROOT 保留；Ø32 mm 圓桿代理對握，最小間隙 0.606 mm。BLEND 重開、GLB 回讀通過，未驗實際掌件或遊戲。",
+          "path": "battle_craft/props/orbit-tech-glove-thumb/standard-poly/orbit-tech-glove-thumb__Dot-2__20261214-171546__v01",
+          "sha": "54402b84a9dd1908502db42f5f8c219937bfad33657e346663dae932530f6337",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/54402b84a9dd1908502db42f5f8c219937bfad33657e346663dae932530f6337/battle_craft/props/orbit-tech-glove-thumb/standard-poly/orbit-tech-glove-thumb__Dot-2__20261214-171546__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/247",
       "original_claim": {
         "claim_id": "dot2-claim-issue-247-20261214T0910Z",
@@ -17355,7 +17407,7 @@
         "work_branch": "work/issue-247/dot2-claim-issue-247-20261214T0910Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-glove-thumb",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-046] 軌道站・民用維修員｜民用維修員手套拇指件 v001"
     },
     "issue-248": {
