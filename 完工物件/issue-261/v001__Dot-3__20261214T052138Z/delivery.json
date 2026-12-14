@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-14T05:21:38.021Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-261-20261214T052038761Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "休止收合翼片 414 tris，翼根原點固定；+Y 軸剛體折下 40°，翼尖位移約 44.896 mm。BLEND 重開與 GLB 回讀通過，無骨架或動畫；未驗星體裝配與 Unity。",
+  "path": "unity_video_generation/characters/blue-star-rest-petal/standard-poly/blue-star-rest-petal__Dot-3__20261214-132121__v01",
+  "sha": "83bbad9a001abf2b9181f3edf472a7d2bd39c11e80d8b595626c18263dc8fa35",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/83bbad9a001abf2b9181f3edf472a7d2bd39c11e80d8b595626c18263dc8fa35/unity_video_generation/characters/blue-star-rest-petal/standard-poly/blue-star-rest-petal__Dot-3__20261214-132121__v01",
+  "version": "v001"
+}
