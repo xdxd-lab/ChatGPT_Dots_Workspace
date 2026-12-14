@@ -17755,8 +17755,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/252",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-boot-heel-tab",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-051] 軌道站・民用維修員｜民用維修員靴跟拉環 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-051] 軌道站・民用維修員｜民用維修員靴跟拉環 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-252-20261214T102220922Z",
+        "claimed_at": "2026-12-14T10:22:20.922Z",
+        "expires_at": "2026-12-14T11:22:20.922Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-252/dot3-claim-issue-252-20261214T102220922Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-252-20261214T102220922Z": {
+          "claim_id": "dot3-claim-issue-252-20261214T102220922Z",
+          "claimed_at": "2026-12-14T10:22:20.922Z",
+          "expires_at": "2026-12-14T11:22:20.922Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-252/dot3-claim-issue-252-20261214T102220922Z"
+        }
+      }
     },
     "issue-253": {
       "checkpoints": [],
