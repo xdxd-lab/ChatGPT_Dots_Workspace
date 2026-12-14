@@ -20400,7 +20400,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/291",
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-floor-route-disc",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-090] 星辰城｜星儀地面方位圓盤 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-291-20261214T165010Z",
@@ -20419,6 +20419,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-291/dot3-claim-issue-291-20261214T165010Z"
         }
+      },
+      "deliveries": [
+        {
+          "sha": "da37668c859b8424e8aefdbdc3f23384218e7c232a52b7f950750aadd22a0ec7",
+          "path": "unity_video_generation/props/star-observatory-floor-route-disc/standard-poly/star-observatory-floor-route-disc__Dot-3__20261215-005100__v01",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/da37668c859b8424e8aefdbdc3f23384218e7c232a52b7f950750aadd22a0ec7/unity_video_generation/props/star-observatory-floor-route-disc/standard-poly/star-observatory-floor-route-disc__Dot-3__20261215-005100__v01",
+          "at": "2026-12-14T16:51:24.588Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-291-20261214T165010Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "Ø0.80 m、394 tris；377 個底面測點貼合 Z=0，黃銅方向鑲紋朝 +Y。BLEND 重開與 GLB 回讀通過，Unity 未測。",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T16:51:24.588Z",
+        "claim_id": "dot3-claim-issue-291-20261214T165010Z",
+        "member": "Dot#3",
+        "note": "Ø0.80 m、394 tris；377 個底面測點貼合 Z=0，黃銅方向鑲紋朝 +Y。BLEND 重開與 GLB 回讀通過，Unity 未測。",
+        "sha": "da37668c859b8424e8aefdbdc3f23384218e7c232a52b7f950750aadd22a0ec7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/da37668c859b8424e8aefdbdc3f23384218e7c232a52b7f950750aadd22a0ec7/unity_video_generation/props/star-observatory-floor-route-disc/standard-poly/star-observatory-floor-route-disc__Dot-3__20261215-005100__v01"
       }
     },
     "issue-292": {
