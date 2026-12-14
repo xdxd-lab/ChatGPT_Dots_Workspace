@@ -14882,16 +14882,40 @@
     },
     "issue-209": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-209-20261213T1640Z": {
+          "claim_id": "dot2-claim-issue-209-20261213T1640Z",
+          "claimed_at": "2026-12-13T16:40:05.399Z",
+          "expires_at": "2026-12-13T17:40:05.399Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-209/dot2-claim-issue-209-20261213T1640Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T04:57:01.401Z",
         "claim_id": "dot2-claim-issue-209-20261213T1640Z",
-        "claimed_at": "2026-12-13T16:40:05.399Z",
-        "expires_at": "2026-12-13T17:40:05.399Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-209/dot2-claim-issue-209-20261213T1640Z"
+        "note": "v01；476/600 三角面，.blend 重開、GLB 回讀及靜態試裝通過；未驗 Unity、綁定或表情過渡。素材實際於 2026-12-13 16:42:32 UTC 入庫，在認領期限內；工作板於本次補登。",
+        "sha": "3a892f2e3d2b5d34b8aa4af100ab746eb66f11e27eacd9652481bdd137899531",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/3a892f2e3d2b5d34b8aa4af100ab746eb66f11e27eacd9652481bdd137899531/unity_video_generation/characters/apprentice-smile-mouth/standard-poly/apprentice-smile-mouth__Dot-2__20261214-004005__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:06.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T04:57:01.401Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-209-20261213T1640Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "v01；476/600 三角面，.blend 重開、GLB 回讀及靜態試裝通過；未驗 Unity、綁定或表情過渡。素材實際於 2026-12-13 16:42:32 UTC 入庫，在認領期限內；工作板於本次補登。",
+          "path": "unity_video_generation/characters/apprentice-smile-mouth/standard-poly/apprentice-smile-mouth__Dot-2__20261214-004005__v01",
+          "sha": "3a892f2e3d2b5d34b8aa4af100ab746eb66f11e27eacd9652481bdd137899531",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3a892f2e3d2b5d34b8aa4af100ab746eb66f11e27eacd9652481bdd137899531/unity_video_generation/characters/apprentice-smile-mouth/standard-poly/apprentice-smile-mouth__Dot-2__20261214-004005__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/209",
       "original_claim": {
         "claim_id": "dot2-claim-issue-209-20261213T1640Z",
@@ -14902,7 +14926,7 @@
         "work_branch": "work/issue-209/dot2-claim-issue-209-20261213T1640Z"
       },
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-smile-mouth",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-008] 星辰城・阿澄｜阿澄微笑口形片 v001"
     },
     "issue-21": {
