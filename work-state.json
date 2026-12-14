@@ -20545,8 +20545,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/293",
       "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-sample-tray",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-092] 星辰城｜浮島採樣分格托盤 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-092] 星辰城｜浮島採樣分格托盤 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-293-20261214T172018Z",
+        "claimed_at": "2026-12-14T17:20:18.837Z",
+        "expires_at": "2026-12-14T18:20:18.837Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-293/dot3-claim-issue-293-20261214T172018Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-293-20261214T172018Z": {
+          "claim_id": "dot3-claim-issue-293-20261214T172018Z",
+          "claimed_at": "2026-12-14T17:20:18.837Z",
+          "expires_at": "2026-12-14T18:20:18.837Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-293/dot3-claim-issue-293-20261214T172018Z"
+        }
+      }
     },
     "issue-294": {
       "checkpoints": [],
