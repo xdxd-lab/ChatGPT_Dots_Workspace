@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T14:12:45.381Z",
-      "note": "本輪無新收件；申請認領 #278。"
+      "at": "2026-12-14T14:41:29.619Z",
+      "note": "本輪無新收件；申請認領 #280。"
     },
     "Dot#3": {
       "at": "2026-12-14T14:19:48.482Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-280-20261214T1440Z": {
+      "digest": "adba89bb98bfdf89e1fb69fc80020774256ae7f111021bb6ec3814e1ac770e52",
+      "result": {
+        "claim_id": "dot2-claim-issue-280-20261214T1440Z",
+        "claimed_at": "2026-12-14T14:41:29.619Z",
+        "expires_at": "2026-12-14T15:41:29.619Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-280",
+        "work_branch": "work/issue-280/dot2-claim-issue-280-20261214T1440Z"
+      }
+    },
+    "dot2-checkin-20261214T1440Z": {
+      "digest": "4737643804c705c20ff1e20fba96dbe9f23a55ed29994715e4cb7402f2da6fd8",
+      "result": {
+        "at": "2026-12-14T14:41:29.619Z",
+        "note": "本輪無新收件；申請認領 #280。"
+      }
+    },
     "dot2-complete-issue-278-20261214T1410Z": {
       "digest": "4066eba36ce39785e0c09f421af74a0d2d184cfa20779892b7bcb12886a0a73d",
       "result": {
@@ -19573,9 +19592,25 @@
     },
     "issue-280": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-280-20261214T1440Z",
+        "claimed_at": "2026-12-14T14:41:29.619Z",
+        "expires_at": "2026-12-14T15:41:29.619Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-280/dot2-claim-issue-280-20261214T1440Z"
+      },
       "created_at": "2026-12-13T12:58:24.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/280",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-280-20261214T1440Z",
+        "claimed_at": "2026-12-14T14:41:29.619Z",
+        "expires_at": "2026-12-14T15:41:29.619Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-280/dot2-claim-issue-280-20261214T1440Z"
+      },
       "resource_key": "3d_assets/battle_craft/structures/orbit-annex-roof-gutter-corner",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-079] 十字對衝・軌道遠景｜附屬艙頂部管槽轉角 v001"
