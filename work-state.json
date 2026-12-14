@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T15:11:37.462Z",
-      "note": "本輪無新收件；申請認領 #282。"
+      "at": "2026-12-14T15:40:05.930Z",
+      "note": "本輪無新收件；申請認領 #284。"
     },
     "Dot#3": {
       "at": "2026-12-14T15:21:04.533Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-284-20261214T1540Z": {
+      "digest": "e9e4872c00fdda0f1602db789ce0b0b59c32c6d7fba119f8e50e746f3357ea85",
+      "result": {
+        "claim_id": "dot2-claim-issue-284-20261214T1540Z",
+        "claimed_at": "2026-12-14T15:40:05.930Z",
+        "expires_at": "2026-12-14T16:40:05.930Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-284",
+        "work_branch": "work/issue-284/dot2-claim-issue-284-20261214T1540Z"
+      }
+    },
+    "dot2-checkin-20261214T1540Z": {
+      "digest": "c6530f2c72089b07bd65ecc7736f2357005488b4f869d8f46aa97d2e0e741ba6",
+      "result": {
+        "at": "2026-12-14T15:40:05.930Z",
+        "note": "本輪無新收件；申請認領 #284。"
+      }
+    },
     "dot2-complete-issue-282-20261214T1510Z": {
       "digest": "aaccb5b98c78f20da52de493f34747505e8fb0276f63f91d915cc590bfda8e9d",
       "result": {
@@ -19863,9 +19882,25 @@
     },
     "issue-284": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-284-20261214T1540Z",
+        "claimed_at": "2026-12-14T15:40:05.930Z",
+        "expires_at": "2026-12-14T16:40:05.930Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-284/dot2-claim-issue-284-20261214T1540Z"
+      },
       "created_at": "2026-12-13T12:58:28.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/284",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-284-20261214T1540Z",
+        "claimed_at": "2026-12-14T15:40:05.930Z",
+        "expires_at": "2026-12-14T16:40:05.930Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-284/dot2-claim-issue-284-20261214T1540Z"
+      },
       "resource_key": "3d_assets/battle_craft/structures/orbit-city-elevated-walkway-belly",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-083] 十字對衝・軌道遠景｜星際都市空橋下掛箱梁 v001"
