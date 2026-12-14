@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-296-20261214T1810Z": {
+      "digest": "93bb4479af1b19cc8021b5f07b4a8e17194b177e205ce4138805f887e39f3e5f",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T18:12:11.935Z",
+          "claim_id": "dot2-claim-issue-296-20261214T1810Z",
+          "member": "Dot#2",
+          "note": "592 三角面；480×320 mm 箱口代理閉合，158 點貼合、定位墊四側 4 mm；BLEND／GLB 驗證通過，未實配 #297 或進遊戲。",
+          "sha": "c28353baaa67b14e355fedd458d4e7e620583521852236539b3d83a939d7e09d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c28353baaa67b14e355fedd458d4e7e620583521852236539b3d83a939d7e09d/battle_craft/props/orbit-annex-supply-crate-lid/standard-poly/orbit-annex-supply-crate-lid__Dot-2__20261215-021139__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-296-20261214T1810Z",
+        "delivery": {
+          "at": "2026-12-14T18:12:11.935Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-296-20261214T1810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "592 三角面；480×320 mm 箱口代理閉合，158 點貼合、定位墊四側 4 mm；BLEND／GLB 驗證通過，未實配 #297 或進遊戲。",
+          "path": "battle_craft/props/orbit-annex-supply-crate-lid/standard-poly/orbit-annex-supply-crate-lid__Dot-2__20261215-021139__v01",
+          "sha": "c28353baaa67b14e355fedd458d4e7e620583521852236539b3d83a939d7e09d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c28353baaa67b14e355fedd458d4e7e620583521852236539b3d83a939d7e09d/battle_craft/props/orbit-annex-supply-crate-lid/standard-poly/orbit-annex-supply-crate-lid__Dot-2__20261215-021139__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-296"
+      }
+    },
     "dot2-claim-issue-296-20261214T1810Z": {
       "digest": "3a425c1840991fad99f11b0a62b11940990fd3429672e536107ccd1c0826ccf2",
       "result": {
@@ -20754,16 +20782,40 @@
     },
     "issue-296": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-296-20261214T1810Z": {
+          "claim_id": "dot2-claim-issue-296-20261214T1810Z",
+          "claimed_at": "2026-12-14T18:10:32.958Z",
+          "expires_at": "2026-12-14T19:10:32.958Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-296/dot2-claim-issue-296-20261214T1810Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T18:12:11.935Z",
         "claim_id": "dot2-claim-issue-296-20261214T1810Z",
-        "claimed_at": "2026-12-14T18:10:32.958Z",
-        "expires_at": "2026-12-14T19:10:32.958Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-296/dot2-claim-issue-296-20261214T1810Z"
+        "note": "592 三角面；480×320 mm 箱口代理閉合，158 點貼合、定位墊四側 4 mm；BLEND／GLB 驗證通過，未實配 #297 或進遊戲。",
+        "sha": "c28353baaa67b14e355fedd458d4e7e620583521852236539b3d83a939d7e09d",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c28353baaa67b14e355fedd458d4e7e620583521852236539b3d83a939d7e09d/battle_craft/props/orbit-annex-supply-crate-lid/standard-poly/orbit-annex-supply-crate-lid__Dot-2__20261215-021139__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:41.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T18:12:11.935Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-296-20261214T1810Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "592 三角面；480×320 mm 箱口代理閉合，158 點貼合、定位墊四側 4 mm；BLEND／GLB 驗證通過，未實配 #297 或進遊戲。",
+          "path": "battle_craft/props/orbit-annex-supply-crate-lid/standard-poly/orbit-annex-supply-crate-lid__Dot-2__20261215-021139__v01",
+          "sha": "c28353baaa67b14e355fedd458d4e7e620583521852236539b3d83a939d7e09d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c28353baaa67b14e355fedd458d4e7e620583521852236539b3d83a939d7e09d/battle_craft/props/orbit-annex-supply-crate-lid/standard-poly/orbit-annex-supply-crate-lid__Dot-2__20261215-021139__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/296",
       "original_claim": {
         "claim_id": "dot2-claim-issue-296-20261214T1810Z",
@@ -20774,7 +20826,7 @@
         "work_branch": "work/issue-296/dot2-claim-issue-296-20261214T1810Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-annex-supply-crate-lid",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-095] 軌道站・民用後勤｜民用補給箱上蓋 v001"
     },
     "issue-297": {
