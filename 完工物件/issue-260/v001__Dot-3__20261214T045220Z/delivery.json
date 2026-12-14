@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-14T04:52:20.578Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-260-20261214T045108483Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "飄動尾絲 498 tris，25 截面加尾尖中心弧長 180.0 mm，首端 17.4 mm 逐段縮細；GLB 保留頂點色，BLEND 重開及 GLB 回讀通過。未驗實際星體接合、動畫或 Unity。",
+  "path": "unity_video_generation/characters/blue-star-floating-wisp/standard-poly/blue-star-floating-wisp__Dot-3__20261214-125204__v01",
+  "sha": "a0cdf007bec1374b92868f8f7a6f4cb1fedc016b8a6b5d0e7f03b587fca92dfa",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/a0cdf007bec1374b92868f8f7a6f4cb1fedc016b8a6b5d0e7f03b587fca92dfa/unity_video_generation/characters/blue-star-floating-wisp/standard-poly/blue-star-floating-wisp__Dot-3__20261214-125204__v01",
+  "version": "v001"
+}
