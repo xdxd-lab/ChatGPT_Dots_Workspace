@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-269-20261214T1210Z": {
+      "digest": "3545fb0da1ea08be9ab5f87181fc3c71bd989c42461febd24e590769d8256226",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T12:14:32.235Z",
+          "claim_id": "dot2-claim-issue-269-20261214T1210Z",
+          "member": "Dot#2",
+          "note": "888／1050 三角面；45° 轉角、兩端精確 1.20 m，GLB 保有兩個正向定位；900 路面射線都有命中。BLEND 重開、GLB 回讀通過；未在 Unity 試走。",
+          "sha": "544260b19225c6e3b7098e024910869b2d34660b49226cdae42b0c32a0053ce5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/544260b19225c6e3b7098e024910869b2d34660b49226cdae42b0c32a0053ce5/unity_video_generation/sets/star-city-ridge-switchback/standard-poly/star-city-ridge-switchback__Dot-2__20261214-201307__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-269-20261214T1210Z",
+        "delivery": {
+          "at": "2026-12-14T12:14:32.235Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-269-20261214T1210Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "888／1050 三角面；45° 轉角、兩端精確 1.20 m，GLB 保有兩個正向定位；900 路面射線都有命中。BLEND 重開、GLB 回讀通過；未在 Unity 試走。",
+          "path": "unity_video_generation/sets/star-city-ridge-switchback/standard-poly/star-city-ridge-switchback__Dot-2__20261214-201307__v01",
+          "sha": "544260b19225c6e3b7098e024910869b2d34660b49226cdae42b0c32a0053ce5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/544260b19225c6e3b7098e024910869b2d34660b49226cdae42b0c32a0053ce5/unity_video_generation/sets/star-city-ridge-switchback/standard-poly/star-city-ridge-switchback__Dot-2__20261214-201307__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-269"
+      }
+    },
     "dot2-claim-issue-269-20261214T1210Z": {
       "digest": "23fb7ba2e948c77e1eed484a3aa50a85560fe0df712d8542ff3f2598ed00e863",
       "result": {
@@ -18793,16 +18821,40 @@
     },
     "issue-269": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-269-20261214T1210Z": {
+          "claim_id": "dot2-claim-issue-269-20261214T1210Z",
+          "claimed_at": "2026-12-14T12:11:42.788Z",
+          "expires_at": "2026-12-14T13:11:42.788Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-269/dot2-claim-issue-269-20261214T1210Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T12:14:32.235Z",
         "claim_id": "dot2-claim-issue-269-20261214T1210Z",
-        "claimed_at": "2026-12-14T12:11:42.788Z",
-        "expires_at": "2026-12-14T13:11:42.788Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-269/dot2-claim-issue-269-20261214T1210Z"
+        "note": "888／1050 三角面；45° 轉角、兩端精確 1.20 m，GLB 保有兩個正向定位；900 路面射線都有命中。BLEND 重開、GLB 回讀通過；未在 Unity 試走。",
+        "sha": "544260b19225c6e3b7098e024910869b2d34660b49226cdae42b0c32a0053ce5",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/544260b19225c6e3b7098e024910869b2d34660b49226cdae42b0c32a0053ce5/unity_video_generation/sets/star-city-ridge-switchback/standard-poly/star-city-ridge-switchback__Dot-2__20261214-201307__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:11.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T12:14:32.235Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-269-20261214T1210Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "888／1050 三角面；45° 轉角、兩端精確 1.20 m，GLB 保有兩個正向定位；900 路面射線都有命中。BLEND 重開、GLB 回讀通過；未在 Unity 試走。",
+          "path": "unity_video_generation/sets/star-city-ridge-switchback/standard-poly/star-city-ridge-switchback__Dot-2__20261214-201307__v01",
+          "sha": "544260b19225c6e3b7098e024910869b2d34660b49226cdae42b0c32a0053ce5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/544260b19225c6e3b7098e024910869b2d34660b49226cdae42b0c32a0053ce5/unity_video_generation/sets/star-city-ridge-switchback/standard-poly/star-city-ridge-switchback__Dot-2__20261214-201307__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/269",
       "original_claim": {
         "claim_id": "dot2-claim-issue-269-20261214T1210Z",
@@ -18813,7 +18865,7 @@
         "work_branch": "work/issue-269/dot2-claim-issue-269-20261214T1210Z"
       },
       "resource_key": "3d_assets/unity_video_generation/sets/star-city-ridge-switchback",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-068] 星辰城｜浮島狹岩路轉角 v001"
     },
     "issue-27": {
