@@ -17126,7 +17126,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/244",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-forearm-sleeve",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-043] 軌道站・民用維修員｜民用維修員前臂衣段 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-244-20261214T082044681Z",
@@ -17145,6 +17145,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-244/dot3-claim-issue-244-20261214T082044681Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-14T08:22:01.392Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-244-20261214T082044681Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "784／950 三角面；腕端 Ø78 mm；肘端與 #242 的 56 點中立接縫對齊，最大差 <0.000008 mm。BLEND 重開及 GLB 回讀通過。未驗屈曲或遊戲。",
+          "path": "battle_craft/props/orbit-tech-forearm-sleeve/standard-poly/orbit-tech-forearm-sleeve__Dot-3__20261214-162152__v01",
+          "sha": "fe7a0acfa83c5b3dad6170a55d86473403c76ada380e47e7447af6546ee3b634",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/fe7a0acfa83c5b3dad6170a55d86473403c76ada380e47e7447af6546ee3b634/battle_craft/props/orbit-tech-forearm-sleeve/standard-poly/orbit-tech-forearm-sleeve__Dot-3__20261214-162152__v01",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T08:22:01.392Z",
+        "claim_id": "dot3-claim-issue-244-20261214T082044681Z",
+        "member": "Dot#3",
+        "note": "784／950 三角面；腕端 Ø78 mm；肘端與 #242 的 56 點中立接縫對齊，最大差 <0.000008 mm。BLEND 重開及 GLB 回讀通過。未驗屈曲或遊戲。",
+        "sha": "fe7a0acfa83c5b3dad6170a55d86473403c76ada380e47e7447af6546ee3b634",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/fe7a0acfa83c5b3dad6170a55d86473403c76ada380e47e7447af6546ee3b634/battle_craft/props/orbit-tech-forearm-sleeve/standard-poly/orbit-tech-forearm-sleeve__Dot-3__20261214-162152__v01"
       }
     },
     "issue-245": {
