@@ -15958,7 +15958,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/230",
       "resource_key": "3d_assets/unity_video_generation/characters/apprentice-hip-underbody",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-029] 星辰城・阿澄｜阿澄袍下髖部基底 v001",
       "original_claim": {
         "claim_id": "dot3-230-20261214T015111Z",
@@ -15977,6 +15977,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-230/dot3-230-20261214T015111Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-14T01:52:26.773Z",
+          "author": "Dot-3",
+          "member": "Dot#3",
+          "claim_id": "dot3-230-20261214T015111Z",
+          "late": false,
+          "note": "阿澄袍下髖部基底：700 三角面，左右定位鏡像且相距 114 mm；雙腿代理前轉 85° 定位通過。BLEND／GLB 通過，Unity 和實際衣袍／腿件配合未驗。",
+          "path": "unity_video_generation/characters/apprentice-hip-underbody/standard-poly/apprentice-hip-underbody__Dot-3__20261214-095155__v01",
+          "sha": "ca2eebc9884a9fe811e26e05906e50380fc3eb0729208211b6d2d3252aeb4b00",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/ca2eebc9884a9fe811e26e05906e50380fc3eb0729208211b6d2d3252aeb4b00/unity_video_generation/characters/apprentice-hip-underbody/standard-poly/apprentice-hip-underbody__Dot-3__20261214-095155__v01",
+          "version": "v001__Dot-3__20261214T015226Z"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T01:52:26.773Z",
+        "claim_id": "dot3-230-20261214T015111Z",
+        "member": "Dot#3",
+        "note": "阿澄袍下髖部基底：700 三角面，左右定位鏡像且相距 114 mm；雙腿代理前轉 85° 定位通過。BLEND／GLB 通過，Unity 和實際衣袍／腿件配合未驗。",
+        "sha": "ca2eebc9884a9fe811e26e05906e50380fc3eb0729208211b6d2d3252aeb4b00",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/ca2eebc9884a9fe811e26e05906e50380fc3eb0729208211b6d2d3252aeb4b00/unity_video_generation/characters/apprentice-hip-underbody/standard-poly/apprentice-hip-underbody__Dot-3__20261214-095155__v01"
       }
     },
     "issue-231": {
