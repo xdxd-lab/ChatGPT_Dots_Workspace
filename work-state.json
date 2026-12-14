@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-265-20261214T1110Z": {
+      "digest": "6eb3e85de2bf63e4f3124bbf276697cfaa45e578c6d596153731480154c23cc3",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T11:12:12.969Z",
+          "claim_id": "dot2-claim-issue-265-20261214T1110Z",
+          "member": "Dot#2",
+          "note": "674／900 三角面；0.60 m 出口具中心與兩端定位；305 條沿流向測試射線全通。BLEND 重開、GLB 回讀通過；不含水幕，未在 Unity 試裝。",
+          "sha": "1d15fafe0b2a772eca7df1c5989e8dadb6997c9c15fe5efe11d8667e45c9f978",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/1d15fafe0b2a772eca7df1c5989e8dadb6997c9c15fe5efe11d8667e45c9f978/unity_video_generation/sets/cloudsea-waterfall-lip/standard-poly/cloudsea-waterfall-lip__Dot-2__20261214-191108__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-265-20261214T1110Z",
+        "delivery": {
+          "at": "2026-12-14T11:12:12.969Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-265-20261214T1110Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "674／900 三角面；0.60 m 出口具中心與兩端定位；305 條沿流向測試射線全通。BLEND 重開、GLB 回讀通過；不含水幕，未在 Unity 試裝。",
+          "path": "unity_video_generation/sets/cloudsea-waterfall-lip/standard-poly/cloudsea-waterfall-lip__Dot-2__20261214-191108__v01",
+          "sha": "1d15fafe0b2a772eca7df1c5989e8dadb6997c9c15fe5efe11d8667e45c9f978",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/1d15fafe0b2a772eca7df1c5989e8dadb6997c9c15fe5efe11d8667e45c9f978/unity_video_generation/sets/cloudsea-waterfall-lip/standard-poly/cloudsea-waterfall-lip__Dot-2__20261214-191108__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-265"
+      }
+    },
     "dot2-claim-issue-265-20261214T1110Z": {
       "digest": "0482db1e15c17e055cf7d81b122d67f1321099e3532b7dbe62d6141989d959f2",
       "result": {
@@ -18503,16 +18531,40 @@
     },
     "issue-265": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-265-20261214T1110Z": {
+          "claim_id": "dot2-claim-issue-265-20261214T1110Z",
+          "claimed_at": "2026-12-14T11:10:01.359Z",
+          "expires_at": "2026-12-14T12:10:01.359Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-265/dot2-claim-issue-265-20261214T1110Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T11:12:12.969Z",
         "claim_id": "dot2-claim-issue-265-20261214T1110Z",
-        "claimed_at": "2026-12-14T11:10:01.359Z",
-        "expires_at": "2026-12-14T12:10:01.359Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-265/dot2-claim-issue-265-20261214T1110Z"
+        "note": "674／900 三角面；0.60 m 出口具中心與兩端定位；305 條沿流向測試射線全通。BLEND 重開、GLB 回讀通過；不含水幕，未在 Unity 試裝。",
+        "sha": "1d15fafe0b2a772eca7df1c5989e8dadb6997c9c15fe5efe11d8667e45c9f978",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/1d15fafe0b2a772eca7df1c5989e8dadb6997c9c15fe5efe11d8667e45c9f978/unity_video_generation/sets/cloudsea-waterfall-lip/standard-poly/cloudsea-waterfall-lip__Dot-2__20261214-191108__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:07.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T11:12:12.969Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-265-20261214T1110Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "674／900 三角面；0.60 m 出口具中心與兩端定位；305 條沿流向測試射線全通。BLEND 重開、GLB 回讀通過；不含水幕，未在 Unity 試裝。",
+          "path": "unity_video_generation/sets/cloudsea-waterfall-lip/standard-poly/cloudsea-waterfall-lip__Dot-2__20261214-191108__v01",
+          "sha": "1d15fafe0b2a772eca7df1c5989e8dadb6997c9c15fe5efe11d8667e45c9f978",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/1d15fafe0b2a772eca7df1c5989e8dadb6997c9c15fe5efe11d8667e45c9f978/unity_video_generation/sets/cloudsea-waterfall-lip/standard-poly/cloudsea-waterfall-lip__Dot-2__20261214-191108__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/265",
       "original_claim": {
         "claim_id": "dot2-claim-issue-265-20261214T1110Z",
@@ -18523,7 +18575,7 @@
         "work_branch": "work/issue-265/dot2-claim-issue-265-20261214T1110Z"
       },
       "resource_key": "3d_assets/unity_video_generation/sets/cloudsea-waterfall-lip",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-064] 星辰城｜浮島瀑布岩口 v001"
     },
     "issue-266": {
