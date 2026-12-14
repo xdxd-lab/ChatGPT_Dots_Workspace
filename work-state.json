@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-300-20261214T1910Z": {
+      "digest": "afda53915a709b454ad93fa7b48f811bab285d5bd690bdbcb752fd9d1a83a49b",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T19:17:37.245Z",
+          "claim_id": "dot2-claim-issue-300-20261214T1910Z",
+          "member": "Dot#2",
+          "note": "229 三角面；兩頁獨立圖形，0–115° 翻轉檢查通過；BLEND 重開及 GLB 回讀，遊戲未驗。",
+          "sha": "ae8fcfe55e83b32932fb46d6d18d12b52ac0b1396b2bc588d37351b907dfb871",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae8fcfe55e83b32932fb46d6d18d12b52ac0b1396b2bc588d37351b907dfb871/battle_craft/props/orbit-annex-checklist-slate/standard-poly/orbit-annex-checklist-slate__Dot-2__20261215-031621__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-300-20261214T1910Z",
+        "delivery": {
+          "at": "2026-12-14T19:17:37.245Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-300-20261214T1910Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "229 三角面；兩頁獨立圖形，0–115° 翻轉檢查通過；BLEND 重開及 GLB 回讀，遊戲未驗。",
+          "path": "battle_craft/props/orbit-annex-checklist-slate/standard-poly/orbit-annex-checklist-slate__Dot-2__20261215-031621__v01",
+          "sha": "ae8fcfe55e83b32932fb46d6d18d12b52ac0b1396b2bc588d37351b907dfb871",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae8fcfe55e83b32932fb46d6d18d12b52ac0b1396b2bc588d37351b907dfb871/battle_craft/props/orbit-annex-checklist-slate/standard-poly/orbit-annex-checklist-slate__Dot-2__20261215-031621__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-300"
+      }
+    },
     "dot2-claim-issue-300-20261214T1910Z": {
       "digest": "670b21b336f1b9300bc31090fc59682fee660375adbb40d4d754ae8cfcc9f6c4",
       "result": {
@@ -21142,16 +21170,40 @@
     },
     "issue-300": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-300-20261214T1910Z": {
+          "claim_id": "dot2-claim-issue-300-20261214T1910Z",
+          "claimed_at": "2026-12-14T19:15:06.322Z",
+          "expires_at": "2026-12-14T20:15:06.322Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-300/dot2-claim-issue-300-20261214T1910Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T19:17:37.245Z",
         "claim_id": "dot2-claim-issue-300-20261214T1910Z",
-        "claimed_at": "2026-12-14T19:15:06.322Z",
-        "expires_at": "2026-12-14T20:15:06.322Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-300/dot2-claim-issue-300-20261214T1910Z"
+        "note": "229 三角面；兩頁獨立圖形，0–115° 翻轉檢查通過；BLEND 重開及 GLB 回讀，遊戲未驗。",
+        "sha": "ae8fcfe55e83b32932fb46d6d18d12b52ac0b1396b2bc588d37351b907dfb871",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae8fcfe55e83b32932fb46d6d18d12b52ac0b1396b2bc588d37351b907dfb871/battle_craft/props/orbit-annex-checklist-slate/standard-poly/orbit-annex-checklist-slate__Dot-2__20261215-031621__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:45.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T19:17:37.245Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-300-20261214T1910Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "229 三角面；兩頁獨立圖形，0–115° 翻轉檢查通過；BLEND 重開及 GLB 回讀，遊戲未驗。",
+          "path": "battle_craft/props/orbit-annex-checklist-slate/standard-poly/orbit-annex-checklist-slate__Dot-2__20261215-031621__v01",
+          "sha": "ae8fcfe55e83b32932fb46d6d18d12b52ac0b1396b2bc588d37351b907dfb871",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ae8fcfe55e83b32932fb46d6d18d12b52ac0b1396b2bc588d37351b907dfb871/battle_craft/props/orbit-annex-checklist-slate/standard-poly/orbit-annex-checklist-slate__Dot-2__20261215-031621__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/300",
       "original_claim": {
         "claim_id": "dot2-claim-issue-300-20261214T1910Z",
@@ -21162,7 +21214,7 @@
         "work_branch": "work/issue-300/dot2-claim-issue-300-20261214T1910Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-annex-checklist-slate",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-099] 軌道站・民用後勤｜附屬艙翻頁點檢板 v001"
     },
     "issue-301": {
