@@ -19673,8 +19673,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/281",
       "resource_key": "3d_assets/battle_craft/effects/orbit-foreground-eclipse-card",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-080] 十字對衝・軌道遠景｜地球軌道掩食薄片 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-080] 十字對衝・軌道遠景｜地球軌道掩食薄片 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-281-20261214T145130Z",
+        "claimed_at": "2026-12-14T14:51:30.031Z",
+        "expires_at": "2026-12-14T15:51:30.031Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-281/dot3-claim-issue-281-20261214T145130Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-281-20261214T145130Z": {
+          "claim_id": "dot3-claim-issue-281-20261214T145130Z",
+          "claimed_at": "2026-12-14T14:51:30.031Z",
+          "expires_at": "2026-12-14T15:51:30.031Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-281/dot3-claim-issue-281-20261214T145130Z"
+        }
+      }
     },
     "issue-282": {
       "checkpoints": [],
