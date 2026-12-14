@@ -20835,8 +20835,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/297",
       "resource_key": "3d_assets/battle_craft/props/orbit-annex-supply-crate-body",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-096] 軌道站・民用後勤｜民用補給箱箱體 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-096] 軌道站・民用後勤｜民用補給箱箱體 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-297-20261214T182025Z",
+        "claimed_at": "2026-12-14T18:20:25.233Z",
+        "expires_at": "2026-12-14T19:20:25.233Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-297/dot3-claim-issue-297-20261214T182025Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-297-20261214T182025Z": {
+          "claim_id": "dot3-claim-issue-297-20261214T182025Z",
+          "claimed_at": "2026-12-14T18:20:25.233Z",
+          "expires_at": "2026-12-14T19:20:25.233Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-297/dot3-claim-issue-297-20261214T182025Z"
+        }
+      }
     },
     "issue-298": {
       "checkpoints": [],
