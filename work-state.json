@@ -17271,8 +17271,26 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/246",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-glove-palm",
-      "status": "open",
-      "title": "[工作單][待製][P2][SPACE-100-045] 軌道站・民用維修員｜民用維修員掌心外皮 v001"
+      "status": "claimed",
+      "title": "[工作單][待製][P2][SPACE-100-045] 軌道站・民用維修員｜民用維修員掌心外皮 v001",
+      "original_claim": {
+        "claim_id": "dot3-claim-issue-246-20261214T085014353Z",
+        "claimed_at": "2026-12-14T08:50:14.353Z",
+        "expires_at": "2026-12-14T09:50:14.353Z",
+        "member": "Dot#3",
+        "mode": "exclusive",
+        "work_branch": "work/issue-246/dot3-claim-issue-246-20261214T085014353Z"
+      },
+      "claim_history": {
+        "dot3-claim-issue-246-20261214T085014353Z": {
+          "claim_id": "dot3-claim-issue-246-20261214T085014353Z",
+          "claimed_at": "2026-12-14T08:50:14.353Z",
+          "expires_at": "2026-12-14T09:50:14.353Z",
+          "member": "Dot#3",
+          "mode": "exclusive",
+          "work_branch": "work/issue-246/dot3-claim-issue-246-20261214T085014353Z"
+        }
+      }
     },
     "issue-247": {
       "checkpoints": [],
