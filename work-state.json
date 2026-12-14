@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-298-20261214T1840Z": {
+      "digest": "deb1efb762ee844960a34ea631c9ad6aeaf8a149fa3caf97bd5fc1b7b78f3ca9",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T18:42:15.387Z",
+          "claim_id": "dot2-claim-issue-298-20261214T1840Z",
+          "member": "Dot#2",
+          "note": "1,000 三角面；600×400 mm 承載面，651 點齊平，四輪獨立且共面接地；BLEND／GLB 回讀一致，遊戲未驗。",
+          "sha": "88c714b6024e837334e5fd4481ccb1f6ed13ccc4becd2c7e41bcbd5fc0bdf962",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/88c714b6024e837334e5fd4481ccb1f6ed13ccc4becd2c7e41bcbd5fc0bdf962/battle_craft/props/orbit-annex-manual-cargo-dolly/standard-poly/orbit-annex-manual-cargo-dolly__Dot-2__20261215-024117__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-298-20261214T1840Z",
+        "delivery": {
+          "at": "2026-12-14T18:42:15.387Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-298-20261214T1840Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "1,000 三角面；600×400 mm 承載面，651 點齊平，四輪獨立且共面接地；BLEND／GLB 回讀一致，遊戲未驗。",
+          "path": "battle_craft/props/orbit-annex-manual-cargo-dolly/standard-poly/orbit-annex-manual-cargo-dolly__Dot-2__20261215-024117__v01",
+          "sha": "88c714b6024e837334e5fd4481ccb1f6ed13ccc4becd2c7e41bcbd5fc0bdf962",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/88c714b6024e837334e5fd4481ccb1f6ed13ccc4becd2c7e41bcbd5fc0bdf962/battle_craft/props/orbit-annex-manual-cargo-dolly/standard-poly/orbit-annex-manual-cargo-dolly__Dot-2__20261215-024117__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-298"
+      }
+    },
     "dot2-claim-issue-298-20261214T1840Z": {
       "digest": "93e17967f4a19429a1839fa2c8edd80762e46edfb33159fa08d9fab7022a878a",
       "result": {
@@ -20899,16 +20927,40 @@
     },
     "issue-298": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-298-20261214T1840Z": {
+          "claim_id": "dot2-claim-issue-298-20261214T1840Z",
+          "claimed_at": "2026-12-14T18:40:02.283Z",
+          "expires_at": "2026-12-14T19:40:02.283Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-298/dot2-claim-issue-298-20261214T1840Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T18:42:15.387Z",
         "claim_id": "dot2-claim-issue-298-20261214T1840Z",
-        "claimed_at": "2026-12-14T18:40:02.283Z",
-        "expires_at": "2026-12-14T19:40:02.283Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-298/dot2-claim-issue-298-20261214T1840Z"
+        "note": "1,000 三角面；600×400 mm 承載面，651 點齊平，四輪獨立且共面接地；BLEND／GLB 回讀一致，遊戲未驗。",
+        "sha": "88c714b6024e837334e5fd4481ccb1f6ed13ccc4becd2c7e41bcbd5fc0bdf962",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/88c714b6024e837334e5fd4481ccb1f6ed13ccc4becd2c7e41bcbd5fc0bdf962/battle_craft/props/orbit-annex-manual-cargo-dolly/standard-poly/orbit-annex-manual-cargo-dolly__Dot-2__20261215-024117__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:43.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T18:42:15.387Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-298-20261214T1840Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "1,000 三角面；600×400 mm 承載面，651 點齊平，四輪獨立且共面接地；BLEND／GLB 回讀一致，遊戲未驗。",
+          "path": "battle_craft/props/orbit-annex-manual-cargo-dolly/standard-poly/orbit-annex-manual-cargo-dolly__Dot-2__20261215-024117__v01",
+          "sha": "88c714b6024e837334e5fd4481ccb1f6ed13ccc4becd2c7e41bcbd5fc0bdf962",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/88c714b6024e837334e5fd4481ccb1f6ed13ccc4becd2c7e41bcbd5fc0bdf962/battle_craft/props/orbit-annex-manual-cargo-dolly/standard-poly/orbit-annex-manual-cargo-dolly__Dot-2__20261215-024117__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/298",
       "original_claim": {
         "claim_id": "dot2-claim-issue-298-20261214T1840Z",
@@ -20919,7 +20971,7 @@
         "work_branch": "work/issue-298/dot2-claim-issue-298-20261214T1840Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-annex-manual-cargo-dolly",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-097] 軌道站・民用後勤｜民用手推車低腳台 v001"
     },
     "issue-299": {
