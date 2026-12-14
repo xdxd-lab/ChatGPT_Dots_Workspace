@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-288-20261214T1610Z": {
+      "digest": "c568a319bc8937d39b52781c9d3db969891ee18d7c7d0d715495dc0b4cd230fb",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T16:17:46.117Z",
+          "claim_id": "dot2-claim-issue-288-20261214T1610Z",
+          "member": "Dot#2",
+          "note": "368 三角面，0.70 m 環治具底腳離外緣至少 20 mm；.blend 重開及 GLB 回讀一致，Unity 未驗。",
+          "sha": "3e7491fde98de485a2c054d7070b41da2d5a61c6917915f29cccd9c67a6f1a4a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3e7491fde98de485a2c054d7070b41da2d5a61c6917915f29cccd9c67a6f1a4a/unity_video_generation/props/star-observatory-meridian-tick/standard-poly/star-observatory-meridian-tick__Dot-2__20261215-001641__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-288-20261214T1610Z",
+        "delivery": {
+          "at": "2026-12-14T16:17:46.117Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-288-20261214T1610Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "368 三角面，0.70 m 環治具底腳離外緣至少 20 mm；.blend 重開及 GLB 回讀一致，Unity 未驗。",
+          "path": "unity_video_generation/props/star-observatory-meridian-tick/standard-poly/star-observatory-meridian-tick__Dot-2__20261215-001641__v01",
+          "sha": "3e7491fde98de485a2c054d7070b41da2d5a61c6917915f29cccd9c67a6f1a4a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3e7491fde98de485a2c054d7070b41da2d5a61c6917915f29cccd9c67a6f1a4a/unity_video_generation/props/star-observatory-meridian-tick/standard-poly/star-observatory-meridian-tick__Dot-2__20261215-001641__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-288"
+      }
+    },
     "dot2-claim-issue-288-20261214T1610Z": {
       "digest": "375e5b4993f14ed2f3e44c20b2812e1ffaa4113d96488cab3327e6a0bec1cc71",
       "result": {
@@ -20125,16 +20153,40 @@
     },
     "issue-288": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-288-20261214T1610Z": {
+          "claim_id": "dot2-claim-issue-288-20261214T1610Z",
+          "claimed_at": "2026-12-14T16:15:31.517Z",
+          "expires_at": "2026-12-14T17:15:31.517Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-288/dot2-claim-issue-288-20261214T1610Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T16:17:46.117Z",
         "claim_id": "dot2-claim-issue-288-20261214T1610Z",
-        "claimed_at": "2026-12-14T16:15:31.517Z",
-        "expires_at": "2026-12-14T17:15:31.517Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-288/dot2-claim-issue-288-20261214T1610Z"
+        "note": "368 三角面，0.70 m 環治具底腳離外緣至少 20 mm；.blend 重開及 GLB 回讀一致，Unity 未驗。",
+        "sha": "3e7491fde98de485a2c054d7070b41da2d5a61c6917915f29cccd9c67a6f1a4a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/3e7491fde98de485a2c054d7070b41da2d5a61c6917915f29cccd9c67a6f1a4a/unity_video_generation/props/star-observatory-meridian-tick/standard-poly/star-observatory-meridian-tick__Dot-2__20261215-001641__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:32.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T16:17:46.117Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-288-20261214T1610Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "368 三角面，0.70 m 環治具底腳離外緣至少 20 mm；.blend 重開及 GLB 回讀一致，Unity 未驗。",
+          "path": "unity_video_generation/props/star-observatory-meridian-tick/standard-poly/star-observatory-meridian-tick__Dot-2__20261215-001641__v01",
+          "sha": "3e7491fde98de485a2c054d7070b41da2d5a61c6917915f29cccd9c67a6f1a4a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3e7491fde98de485a2c054d7070b41da2d5a61c6917915f29cccd9c67a6f1a4a/unity_video_generation/props/star-observatory-meridian-tick/standard-poly/star-observatory-meridian-tick__Dot-2__20261215-001641__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/288",
       "original_claim": {
         "claim_id": "dot2-claim-issue-288-20261214T1610Z",
@@ -20145,7 +20197,7 @@
         "work_branch": "work/issue-288/dot2-claim-issue-288-20261214T1610Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-meridian-tick",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-087] 星辰城｜星儀外圈方位刻度牌 v001"
     },
     "issue-289": {
