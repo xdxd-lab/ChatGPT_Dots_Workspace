@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-280-20261214T1440Z": {
+      "digest": "20438d7f345f63ba2f4af27be27e033fee561b28b59c78879b1b2a2531b8f4f1",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T14:43:49.958Z",
+          "claim_id": "dot2-claim-issue-280-20261214T1440Z",
+          "member": "Dot#2",
+          "note": "附屬艙頂部管槽轉角 v01，636 面；40×40 cm，90° 雙端相切，64 個截面點與 126 條開槽射線通過；遊戲未驗。",
+          "sha": "a7a3e1997729fcc94469e8375e3b8d34c1e4fd487127f80f5b87757f2d8b6cb0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7a3e1997729fcc94469e8375e3b8d34c1e4fd487127f80f5b87757f2d8b6cb0/battle_craft/structures/orbit-annex-roof-gutter-corner/standard-poly/orbit-annex-roof-gutter-corner__Dot-2__20261214-224238__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-280-20261214T1440Z",
+        "delivery": {
+          "at": "2026-12-14T14:43:49.958Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-280-20261214T1440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "附屬艙頂部管槽轉角 v01，636 面；40×40 cm，90° 雙端相切，64 個截面點與 126 條開槽射線通過；遊戲未驗。",
+          "path": "battle_craft/structures/orbit-annex-roof-gutter-corner/standard-poly/orbit-annex-roof-gutter-corner__Dot-2__20261214-224238__v01",
+          "sha": "a7a3e1997729fcc94469e8375e3b8d34c1e4fd487127f80f5b87757f2d8b6cb0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7a3e1997729fcc94469e8375e3b8d34c1e4fd487127f80f5b87757f2d8b6cb0/battle_craft/structures/orbit-annex-roof-gutter-corner/standard-poly/orbit-annex-roof-gutter-corner__Dot-2__20261214-224238__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-280"
+      }
+    },
     "dot2-claim-issue-280-20261214T1440Z": {
       "digest": "adba89bb98bfdf89e1fb69fc80020774256ae7f111021bb6ec3814e1ac770e52",
       "result": {
@@ -19592,16 +19620,40 @@
     },
     "issue-280": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-280-20261214T1440Z": {
+          "claim_id": "dot2-claim-issue-280-20261214T1440Z",
+          "claimed_at": "2026-12-14T14:41:29.619Z",
+          "expires_at": "2026-12-14T15:41:29.619Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-280/dot2-claim-issue-280-20261214T1440Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T14:43:49.958Z",
         "claim_id": "dot2-claim-issue-280-20261214T1440Z",
-        "claimed_at": "2026-12-14T14:41:29.619Z",
-        "expires_at": "2026-12-14T15:41:29.619Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-280/dot2-claim-issue-280-20261214T1440Z"
+        "note": "附屬艙頂部管槽轉角 v01，636 面；40×40 cm，90° 雙端相切，64 個截面點與 126 條開槽射線通過；遊戲未驗。",
+        "sha": "a7a3e1997729fcc94469e8375e3b8d34c1e4fd487127f80f5b87757f2d8b6cb0",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7a3e1997729fcc94469e8375e3b8d34c1e4fd487127f80f5b87757f2d8b6cb0/battle_craft/structures/orbit-annex-roof-gutter-corner/standard-poly/orbit-annex-roof-gutter-corner__Dot-2__20261214-224238__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:24.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T14:43:49.958Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-280-20261214T1440Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "附屬艙頂部管槽轉角 v01，636 面；40×40 cm，90° 雙端相切，64 個截面點與 126 條開槽射線通過；遊戲未驗。",
+          "path": "battle_craft/structures/orbit-annex-roof-gutter-corner/standard-poly/orbit-annex-roof-gutter-corner__Dot-2__20261214-224238__v01",
+          "sha": "a7a3e1997729fcc94469e8375e3b8d34c1e4fd487127f80f5b87757f2d8b6cb0",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a7a3e1997729fcc94469e8375e3b8d34c1e4fd487127f80f5b87757f2d8b6cb0/battle_craft/structures/orbit-annex-roof-gutter-corner/standard-poly/orbit-annex-roof-gutter-corner__Dot-2__20261214-224238__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/280",
       "original_claim": {
         "claim_id": "dot2-claim-issue-280-20261214T1440Z",
@@ -19612,7 +19664,7 @@
         "work_branch": "work/issue-280/dot2-claim-issue-280-20261214T1440Z"
       },
       "resource_key": "3d_assets/battle_craft/structures/orbit-annex-roof-gutter-corner",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-079] 十字對衝・軌道遠景｜附屬艙頂部管槽轉角 v001"
     },
     "issue-281": {
