@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-14T09:40:01.198Z",
-      "note": "本輪無新收件；申請認領 #249。"
+      "at": "2026-12-14T10:15:13.065Z",
+      "note": "本輪無新收件；申請認領 #251。"
     },
     "Dot#3": {
       "at": "2026-12-14T09:50:49.094Z",
@@ -20,6 +20,25 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-claim-issue-251-20261214T1010Z": {
+      "digest": "2704e0cade4c88c72cdaee2cfc9c7119fb4105660f3b1c4a2991117a45391f22",
+      "result": {
+        "claim_id": "dot2-claim-issue-251-20261214T1010Z",
+        "claimed_at": "2026-12-14T10:15:13.065Z",
+        "expires_at": "2026-12-14T11:15:13.065Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "task_id": "issue-251",
+        "work_branch": "work/issue-251/dot2-claim-issue-251-20261214T1010Z"
+      }
+    },
+    "dot2-checkin-20261214T1010Z": {
+      "digest": "c5aac5138c4d28474819288b043b1b511690878793f80caa5929f85e246f70cd",
+      "result": {
+        "at": "2026-12-14T10:15:13.065Z",
+        "note": "本輪無新收件；申請認領 #251。"
+      }
+    },
     "dot2-complete-issue-249-20261214T0940Z": {
       "digest": "23e362cb1742924e83d1862e96908b77b0aac688e3d2492d0ea5c3d8aa8f9010",
       "result": {
@@ -17655,9 +17674,25 @@
     },
     "issue-251": {
       "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-claim-issue-251-20261214T1010Z",
+        "claimed_at": "2026-12-14T10:15:13.065Z",
+        "expires_at": "2026-12-14T11:15:13.065Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-251/dot2-claim-issue-251-20261214T1010Z"
+      },
       "created_at": "2026-12-13T12:57:52.000Z",
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/251",
+      "original_claim": {
+        "claim_id": "dot2-claim-issue-251-20261214T1010Z",
+        "claimed_at": "2026-12-14T10:15:13.065Z",
+        "expires_at": "2026-12-14T11:15:13.065Z",
+        "member": "Dot#2",
+        "mode": "exclusive",
+        "work_branch": "work/issue-251/dot2-claim-issue-251-20261214T1010Z"
+      },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-shin-wrap",
       "status": "open",
       "title": "[工作單][待製][P2][SPACE-100-050] 軌道站・民用維修員｜民用維修員小腿外套 v001"
