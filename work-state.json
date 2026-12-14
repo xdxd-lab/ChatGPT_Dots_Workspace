@@ -16448,7 +16448,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/235",
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-helmet-ear-pod",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-034] 軌道站・民用維修員｜民用維修員頭盔耳側艙 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-235-20261214T062158355Z",
@@ -16467,6 +16467,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-235/dot3-claim-issue-235-20261214T062158355Z"
         }
+      },
+      "deliveries": [
+        {
+          "at": "2026-12-14T06:23:24.767Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-235-20261214T062158355Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "524／650 三角面、Ø46 mm 接觸面；左右鏡像治具逐點對位。BLEND 重開與 GLB 回讀通過。未驗正式頭盔裝配或遊戲引擎。",
+          "path": "battle_craft/props/orbit-tech-helmet-ear-pod/standard-poly/orbit-tech-helmet-ear-pod__Dot-3__20261214-142311__v01",
+          "sha": "0fff84f2ac84ab7da78474d8b2b98520f870f9dbd8be1d198944743885461552",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/0fff84f2ac84ab7da78474d8b2b98520f870f9dbd8be1d198944743885461552/battle_craft/props/orbit-tech-helmet-ear-pod/standard-poly/orbit-tech-helmet-ear-pod__Dot-3__20261214-142311__v01",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T06:23:24.767Z",
+        "claim_id": "dot3-claim-issue-235-20261214T062158355Z",
+        "member": "Dot#3",
+        "note": "524／650 三角面、Ø46 mm 接觸面；左右鏡像治具逐點對位。BLEND 重開與 GLB 回讀通過。未驗正式頭盔裝配或遊戲引擎。",
+        "sha": "0fff84f2ac84ab7da78474d8b2b98520f870f9dbd8be1d198944743885461552",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/0fff84f2ac84ab7da78474d8b2b98520f870f9dbd8be1d198944743885461552/battle_craft/props/orbit-tech-helmet-ear-pod/standard-poly/orbit-tech-helmet-ear-pod__Dot-3__20261214-142311__v01"
       }
     },
     "issue-236": {
