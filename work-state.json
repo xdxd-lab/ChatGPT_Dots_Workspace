@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-245-20261214T0840Z": {
+      "digest": "84e5aa48e6c0b57115b7736fb24dff266f8494936845042ff038da8d7df22338",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T08:46:04.623Z",
+          "claim_id": "dot2-claim-issue-245-20261214T0840Z",
+          "member": "Dot#2",
+          "note": "672／700 三角面；實際 #244 中立袖口 56 點對齊，49 條通孔射線全通；Blender 重開、GLB 回讀；未驗手套或引擎。",
+          "sha": "befc1f70ef5f8aa19148c96615d1931939493058b3a1cab3ca9686c19a75efdb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/befc1f70ef5f8aa19148c96615d1931939493058b3a1cab3ca9686c19a75efdb/battle_craft/props/orbit-tech-wrist-cuff/standard-poly/orbit-tech-wrist-cuff__Dot-2__20261214-164410__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-245-20261214T0840Z",
+        "delivery": {
+          "at": "2026-12-14T08:46:04.623Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-245-20261214T0840Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "672／700 三角面；實際 #244 中立袖口 56 點對齊，49 條通孔射線全通；Blender 重開、GLB 回讀；未驗手套或引擎。",
+          "path": "battle_craft/props/orbit-tech-wrist-cuff/standard-poly/orbit-tech-wrist-cuff__Dot-2__20261214-164410__v01",
+          "sha": "befc1f70ef5f8aa19148c96615d1931939493058b3a1cab3ca9686c19a75efdb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/befc1f70ef5f8aa19148c96615d1931939493058b3a1cab3ca9686c19a75efdb/battle_craft/props/orbit-tech-wrist-cuff/standard-poly/orbit-tech-wrist-cuff__Dot-2__20261214-164410__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-245"
+      }
+    },
     "dot2-claim-issue-245-20261214T0840Z": {
       "digest": "17d9deed70733811c2442f8afb02c2648cfe175e86f8fa6cbde9570c1b8b63ff",
       "result": {
@@ -17190,16 +17218,40 @@
     },
     "issue-245": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-245-20261214T0840Z": {
+          "claim_id": "dot2-claim-issue-245-20261214T0840Z",
+          "claimed_at": "2026-12-14T08:42:43.000Z",
+          "expires_at": "2026-12-14T09:42:43.000Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-245/dot2-claim-issue-245-20261214T0840Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T08:46:04.623Z",
         "claim_id": "dot2-claim-issue-245-20261214T0840Z",
-        "claimed_at": "2026-12-14T08:42:43.000Z",
-        "expires_at": "2026-12-14T09:42:43.000Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-245/dot2-claim-issue-245-20261214T0840Z"
+        "note": "672／700 三角面；實際 #244 中立袖口 56 點對齊，49 條通孔射線全通；Blender 重開、GLB 回讀；未驗手套或引擎。",
+        "sha": "befc1f70ef5f8aa19148c96615d1931939493058b3a1cab3ca9686c19a75efdb",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/befc1f70ef5f8aa19148c96615d1931939493058b3a1cab3ca9686c19a75efdb/battle_craft/props/orbit-tech-wrist-cuff/standard-poly/orbit-tech-wrist-cuff__Dot-2__20261214-164410__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:57:45.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T08:46:04.623Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-245-20261214T0840Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "672／700 三角面；實際 #244 中立袖口 56 點對齊，49 條通孔射線全通；Blender 重開、GLB 回讀；未驗手套或引擎。",
+          "path": "battle_craft/props/orbit-tech-wrist-cuff/standard-poly/orbit-tech-wrist-cuff__Dot-2__20261214-164410__v01",
+          "sha": "befc1f70ef5f8aa19148c96615d1931939493058b3a1cab3ca9686c19a75efdb",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/befc1f70ef5f8aa19148c96615d1931939493058b3a1cab3ca9686c19a75efdb/battle_craft/props/orbit-tech-wrist-cuff/standard-poly/orbit-tech-wrist-cuff__Dot-2__20261214-164410__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/245",
       "original_claim": {
         "claim_id": "dot2-claim-issue-245-20261214T0840Z",
@@ -17210,7 +17262,7 @@
         "work_branch": "work/issue-245/dot2-claim-issue-245-20261214T0840Z"
       },
       "resource_key": "3d_assets/battle_craft/props/orbit-tech-wrist-cuff",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-044] 軌道站・民用維修員｜民用維修員腕口軟圈 v001"
     },
     "issue-246": {
