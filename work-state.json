@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-284-20261214T1540Z": {
+      "digest": "4fb1275855535b6130b1505a3328c0d908fc75043ffb69a80e452211aac692eb",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T15:41:50.636Z",
+          "claim_id": "dot2-claim-issue-284-20261214T1540Z",
+          "member": "Dot#2",
+          "note": "星際都市空橋下掛箱梁 v01，356 面；單段 4 m，兩端各 26 截面點相同、雙件無軸向縫，342 條射線通過；遊戲未驗。",
+          "sha": "752dc6f7235c85393b20618c9a5aa7cad1f23769833847f6c894aa773f3c4299",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/752dc6f7235c85393b20618c9a5aa7cad1f23769833847f6c894aa773f3c4299/battle_craft/structures/orbit-city-elevated-walkway-belly/standard-poly/orbit-city-elevated-walkway-belly__Dot-2__20261214-234103__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-284-20261214T1540Z",
+        "delivery": {
+          "at": "2026-12-14T15:41:50.636Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-284-20261214T1540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "星際都市空橋下掛箱梁 v01，356 面；單段 4 m，兩端各 26 截面點相同、雙件無軸向縫，342 條射線通過；遊戲未驗。",
+          "path": "battle_craft/structures/orbit-city-elevated-walkway-belly/standard-poly/orbit-city-elevated-walkway-belly__Dot-2__20261214-234103__v01",
+          "sha": "752dc6f7235c85393b20618c9a5aa7cad1f23769833847f6c894aa773f3c4299",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/752dc6f7235c85393b20618c9a5aa7cad1f23769833847f6c894aa773f3c4299/battle_craft/structures/orbit-city-elevated-walkway-belly/standard-poly/orbit-city-elevated-walkway-belly__Dot-2__20261214-234103__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-284"
+      }
+    },
     "dot2-claim-issue-284-20261214T1540Z": {
       "digest": "e9e4872c00fdda0f1602db789ce0b0b59c32c6d7fba119f8e50e746f3357ea85",
       "result": {
@@ -19882,16 +19910,40 @@
     },
     "issue-284": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-284-20261214T1540Z": {
+          "claim_id": "dot2-claim-issue-284-20261214T1540Z",
+          "claimed_at": "2026-12-14T15:40:05.930Z",
+          "expires_at": "2026-12-14T16:40:05.930Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-284/dot2-claim-issue-284-20261214T1540Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T15:41:50.636Z",
         "claim_id": "dot2-claim-issue-284-20261214T1540Z",
-        "claimed_at": "2026-12-14T15:40:05.930Z",
-        "expires_at": "2026-12-14T16:40:05.930Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-284/dot2-claim-issue-284-20261214T1540Z"
+        "note": "星際都市空橋下掛箱梁 v01，356 面；單段 4 m，兩端各 26 截面點相同、雙件無軸向縫，342 條射線通過；遊戲未驗。",
+        "sha": "752dc6f7235c85393b20618c9a5aa7cad1f23769833847f6c894aa773f3c4299",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/752dc6f7235c85393b20618c9a5aa7cad1f23769833847f6c894aa773f3c4299/battle_craft/structures/orbit-city-elevated-walkway-belly/standard-poly/orbit-city-elevated-walkway-belly__Dot-2__20261214-234103__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:28.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T15:41:50.636Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-284-20261214T1540Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "星際都市空橋下掛箱梁 v01，356 面；單段 4 m，兩端各 26 截面點相同、雙件無軸向縫，342 條射線通過；遊戲未驗。",
+          "path": "battle_craft/structures/orbit-city-elevated-walkway-belly/standard-poly/orbit-city-elevated-walkway-belly__Dot-2__20261214-234103__v01",
+          "sha": "752dc6f7235c85393b20618c9a5aa7cad1f23769833847f6c894aa773f3c4299",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/752dc6f7235c85393b20618c9a5aa7cad1f23769833847f6c894aa773f3c4299/battle_craft/structures/orbit-city-elevated-walkway-belly/standard-poly/orbit-city-elevated-walkway-belly__Dot-2__20261214-234103__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/284",
       "original_claim": {
         "claim_id": "dot2-claim-issue-284-20261214T1540Z",
@@ -19902,7 +19954,7 @@
         "work_branch": "work/issue-284/dot2-claim-issue-284-20261214T1540Z"
       },
       "resource_key": "3d_assets/battle_craft/structures/orbit-city-elevated-walkway-belly",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-083] 十字對衝・軌道遠景｜星際都市空橋下掛箱梁 v001"
     },
     "issue-285": {
