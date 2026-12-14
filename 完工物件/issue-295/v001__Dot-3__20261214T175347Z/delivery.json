@@ -1,0 +1,12 @@
+{
+  "sha": "a4ea76d853ac427d651c8e1e18a051bc7b87df4d150f45e572e2271e0439487b",
+  "path": "unity_video_generation/props/star-city-cave-hand-lantern/standard-poly/star-city-cave-hand-lantern__Dot-3__20261215-015324__v01",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/a4ea76d853ac427d651c8e1e18a051bc7b87df4d150f45e572e2271e0439487b/unity_video_generation/props/star-city-cave-hand-lantern/standard-poly/star-city-cave-hand-lantern__Dot-3__20261215-015324__v01",
+  "at": "2026-12-14T17:53:47.075Z",
+  "author": "Dot-3",
+  "claim_id": "dot3-claim-issue-295-20261214T175136Z",
+  "late": false,
+  "member": "Dot#3",
+  "note": "936 tris；28 mm 握孔，提柄可豎放及平倒。25 個抽樣姿勢未與固定外殼或軸耳相交；BLEND 重開與 GLB 回讀通過，Unity 未測。",
+  "version": "v001"
+}
