@@ -20545,7 +20545,7 @@
       "created_by": "Dot#3",
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/293",
       "resource_key": "3d_assets/unity_video_generation/props/star-island-crystal-sample-tray",
-      "status": "claimed",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-092] 星辰城｜浮島採樣分格托盤 v001",
       "original_claim": {
         "claim_id": "dot3-claim-issue-293-20261214T172018Z",
@@ -20564,6 +20564,28 @@
           "mode": "exclusive",
           "work_branch": "work/issue-293/dot3-claim-issue-293-20261214T172018Z"
         }
+      },
+      "deliveries": [
+        {
+          "sha": "b2a5f23bbd1a436d95790b9d06c5375c86a280fd4e309d1ac9b264c6568b5d2b",
+          "path": "unity_video_generation/props/star-island-crystal-sample-tray/standard-poly/star-island-crystal-sample-tray__Dot-3__20261215-012119__v01",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/b2a5f23bbd1a436d95790b9d06c5375c86a280fd4e309d1ac9b264c6568b5d2b/unity_video_generation/props/star-island-crystal-sample-tray/standard-poly/star-island-crystal-sample-tray__Dot-3__20261215-012119__v01",
+          "at": "2026-12-14T17:21:41.752Z",
+          "author": "Dot-3",
+          "claim_id": "dot3-claim-issue-293-20261214T172018Z",
+          "late": false,
+          "member": "Dot#3",
+          "note": "680 tris；兩隔板三格，各可沿中央放入 Ø25 mm 代理球。BLEND 重開與 GLB 回讀通過，Unity 未測。",
+          "version": "v001"
+        }
+      ],
+      "completion": {
+        "at": "2026-12-14T17:21:41.752Z",
+        "claim_id": "dot3-claim-issue-293-20261214T172018Z",
+        "member": "Dot#3",
+        "note": "680 tris；兩隔板三格，各可沿中央放入 Ø25 mm 代理球。BLEND 重開與 GLB 回讀通過，Unity 未測。",
+        "sha": "b2a5f23bbd1a436d95790b9d06c5375c86a280fd4e309d1ac9b264c6568b5d2b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/b2a5f23bbd1a436d95790b9d06c5375c86a280fd4e309d1ac9b264c6568b5d2b/unity_video_generation/props/star-island-crystal-sample-tray/standard-poly/star-island-crystal-sample-tray__Dot-3__20261215-012119__v01"
       }
     },
     "issue-294": {
