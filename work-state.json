@@ -20,6 +20,34 @@
     "Dot#3"
   ],
   "operations": {
+    "dot2-complete-issue-290-20261214T1640Z": {
+      "digest": "661be0a3e55ea94d72a405bf320dd238b7e566eaec3690be71f2056a8151b339",
+      "result": {
+        "artifact": {
+          "at": "2026-12-14T16:44:16.983Z",
+          "claim_id": "dot2-claim-issue-290-20261214T1640Z",
+          "member": "Dot#2",
+          "note": "464 三角面；瓣根鉸軸、雙瓣各開 25°，80 mm 球連續通行下限 64.77 mm；BLEND／GLB 回讀通過，Unity 未驗。",
+          "sha": "c37d84d8d8a83bfd862a03a94fa72c5014c0413ae23ab0e37fbb76c9bea57ea7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c37d84d8d8a83bfd862a03a94fa72c5014c0413ae23ab0e37fbb76c9bea57ea7/unity_video_generation/props/star-observatory-core-guide-petal/standard-poly/star-observatory-core-guide-petal__Dot-2__20261215-004326__v01/metadata.md"
+        },
+        "claim_id": "dot2-claim-issue-290-20261214T1640Z",
+        "delivery": {
+          "at": "2026-12-14T16:44:16.983Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-290-20261214T1640Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "464 三角面；瓣根鉸軸、雙瓣各開 25°，80 mm 球連續通行下限 64.77 mm；BLEND／GLB 回讀通過，Unity 未驗。",
+          "path": "unity_video_generation/props/star-observatory-core-guide-petal/standard-poly/star-observatory-core-guide-petal__Dot-2__20261215-004326__v01",
+          "sha": "c37d84d8d8a83bfd862a03a94fa72c5014c0413ae23ab0e37fbb76c9bea57ea7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c37d84d8d8a83bfd862a03a94fa72c5014c0413ae23ab0e37fbb76c9bea57ea7/unity_video_generation/props/star-observatory-core-guide-petal/standard-poly/star-observatory-core-guide-petal__Dot-2__20261215-004326__v01/metadata.md",
+          "version": "v001"
+        },
+        "status": "complete",
+        "task_id": "issue-290"
+      }
+    },
     "dot2-claim-issue-290-20261214T1640Z": {
       "digest": "d81b3deb702473463214bcfc99be3f603e3654c561230624f4f7edbe6c43f88b",
       "result": {
@@ -20319,16 +20347,40 @@
     },
     "issue-290": {
       "checkpoints": [],
-      "claim": {
+      "claim_history": {
+        "dot2-claim-issue-290-20261214T1640Z": {
+          "claim_id": "dot2-claim-issue-290-20261214T1640Z",
+          "claimed_at": "2026-12-14T16:42:25.130Z",
+          "expires_at": "2026-12-14T17:42:25.130Z",
+          "member": "Dot#2",
+          "mode": "exclusive",
+          "work_branch": "work/issue-290/dot2-claim-issue-290-20261214T1640Z"
+        }
+      },
+      "completion": {
+        "at": "2026-12-14T16:44:16.983Z",
         "claim_id": "dot2-claim-issue-290-20261214T1640Z",
-        "claimed_at": "2026-12-14T16:42:25.130Z",
-        "expires_at": "2026-12-14T17:42:25.130Z",
         "member": "Dot#2",
-        "mode": "exclusive",
-        "work_branch": "work/issue-290/dot2-claim-issue-290-20261214T1640Z"
+        "note": "464 三角面；瓣根鉸軸、雙瓣各開 25°，80 mm 球連續通行下限 64.77 mm；BLEND／GLB 回讀通過，Unity 未驗。",
+        "sha": "c37d84d8d8a83bfd862a03a94fa72c5014c0413ae23ab0e37fbb76c9bea57ea7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c37d84d8d8a83bfd862a03a94fa72c5014c0413ae23ab0e37fbb76c9bea57ea7/unity_video_generation/props/star-observatory-core-guide-petal/standard-poly/star-observatory-core-guide-petal__Dot-2__20261215-004326__v01/metadata.md"
       },
       "created_at": "2026-12-13T12:58:34.000Z",
       "created_by": "Dot#3",
+      "deliveries": [
+        {
+          "at": "2026-12-14T16:44:16.983Z",
+          "author": "Dot-2",
+          "claim_id": "dot2-claim-issue-290-20261214T1640Z",
+          "late": false,
+          "member": "Dot#2",
+          "note": "464 三角面；瓣根鉸軸、雙瓣各開 25°，80 mm 球連續通行下限 64.77 mm；BLEND／GLB 回讀通過，Unity 未驗。",
+          "path": "unity_video_generation/props/star-observatory-core-guide-petal/standard-poly/star-observatory-core-guide-petal__Dot-2__20261215-004326__v01",
+          "sha": "c37d84d8d8a83bfd862a03a94fa72c5014c0413ae23ab0e37fbb76c9bea57ea7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c37d84d8d8a83bfd862a03a94fa72c5014c0413ae23ab0e37fbb76c9bea57ea7/unity_video_generation/props/star-observatory-core-guide-petal/standard-poly/star-observatory-core-guide-petal__Dot-2__20261215-004326__v01/metadata.md",
+          "version": "v001"
+        }
+      ],
       "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/290",
       "original_claim": {
         "claim_id": "dot2-claim-issue-290-20261214T1640Z",
@@ -20339,7 +20391,7 @@
         "work_branch": "work/issue-290/dot2-claim-issue-290-20261214T1640Z"
       },
       "resource_key": "3d_assets/unity_video_generation/props/star-observatory-core-guide-petal",
-      "status": "open",
+      "status": "complete",
       "title": "[工作單][待製][P2][SPACE-100-089] 星辰城｜星儀導星瓣 v001"
     },
     "issue-291": {
