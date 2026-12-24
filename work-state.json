@@ -13478,6 +13478,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue357-20261224T225213359Z": {
+      "digest": "19dd51ca5892c31f4ad5000ca1a35ea599b2793ada77ca29a33568131034a7ed",
+      "result": {
+        "task_id": "issue-357",
+        "claim_id": "dot3-issue357-20261224T225213359Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T22:52:13.359Z",
+        "expires_at": "2026-12-24T23:52:13.359Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-357/dot3-issue357-20261224T225213359Z"
+      }
     }
   },
   "tasks": {
@@ -28774,7 +28786,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue357-20261224T225213359Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T22:52:13.359Z",
+        "expires_at": "2026-12-24T23:52:13.359Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-357/dot3-issue357-20261224T225213359Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue357-20261224T225213359Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T22:52:13.359Z",
+        "expires_at": "2026-12-24T23:52:13.359Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-357/dot3-issue357-20261224T225213359Z"
+      }
     },
     "issue-354": {
       "title": "[工作單][待製][P2][L2D-120-056] 竹影小熊貓（新分件版）｜左眉情緒層 v001",
