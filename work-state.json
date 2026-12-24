@@ -13450,6 +13450,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-356/dot3-issue356-20261224T222232212Z"
       }
+    },
+    "dot3-issue356-complete-2026-12-24T22:25:32.054Z": {
+      "digest": "1bdf760484626816b4189e2539911a130e4e3305ad1bafd9306ae3eb322a7c2c",
+      "result": {
+        "task_id": "issue-356",
+        "claim_id": "dot3-issue356-20261224T222232212Z",
+        "artifact": {
+          "sha": "a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae/beast_fighter/characters/bamboo-panda-l2d-eye-l/standard-poly/bamboo-panda-l2d-eye-l__Dot-3__20261225-062431__v01/metadata.md",
+          "note": "竹影小熊貓左眼原創三態，256 tris；Blender/GLB、2048 RGBA、24,234 曲面樣本最小間隙2.105 mm、錨點零漂移；留獨立眼圈空間，實際眼圈/Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue356-20261224T222232212Z",
+          "at": "2026-12-24T22:25:32.054Z"
+        },
+        "delivery": {
+          "sha": "a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae/beast_fighter/characters/bamboo-panda-l2d-eye-l/standard-poly/bamboo-panda-l2d-eye-l__Dot-3__20261225-062431__v01/metadata.md",
+          "note": "竹影小熊貓左眼原創三態，256 tris；Blender/GLB、2048 RGBA、24,234 曲面樣本最小間隙2.105 mm、錨點零漂移；留獨立眼圈空間，實際眼圈/Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue356-20261224T222232212Z",
+          "at": "2026-12-24T22:25:32.054Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-356/v001__Dot-3__20261224T222532Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28696,16 +28724,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-eye-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue356-20261224T222232212Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T22:22:32.212Z",
-        "expires_at": "2026-12-24T23:22:32.212Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-356/dot3-issue356-20261224T222232212Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue356-20261224T222232212Z",
         "member": "Dot#3",
@@ -28713,6 +28733,38 @@
         "expires_at": "2026-12-24T23:22:32.212Z",
         "mode": "exclusive",
         "work_branch": "work/issue-356/dot3-issue356-20261224T222232212Z"
+      },
+      "deliveries": [
+        {
+          "sha": "a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae/beast_fighter/characters/bamboo-panda-l2d-eye-l/standard-poly/bamboo-panda-l2d-eye-l__Dot-3__20261225-062431__v01/metadata.md",
+          "note": "竹影小熊貓左眼原創三態，256 tris；Blender/GLB、2048 RGBA、24,234 曲面樣本最小間隙2.105 mm、錨點零漂移；留獨立眼圈空間，實際眼圈/Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue356-20261224T222232212Z",
+          "at": "2026-12-24T22:25:32.054Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-356/v001__Dot-3__20261224T222532Z"
+        }
+      ],
+      "completion": {
+        "sha": "a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/a494e48e7cd408acc0f5e73fa714b839746eed3c30e7577b745658520320a4ae/beast_fighter/characters/bamboo-panda-l2d-eye-l/standard-poly/bamboo-panda-l2d-eye-l__Dot-3__20261225-062431__v01/metadata.md",
+        "note": "竹影小熊貓左眼原創三態，256 tris；Blender/GLB、2048 RGBA、24,234 曲面樣本最小間隙2.105 mm、錨點零漂移；留獨立眼圈空間，實際眼圈/Cubism/遊戲未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue356-20261224T222232212Z",
+        "at": "2026-12-24T22:25:32.054Z"
+      },
+      "claim_history": {
+        "dot3-issue356-20261224T222232212Z": {
+          "claim_id": "dot3-issue356-20261224T222232212Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T22:22:32.212Z",
+          "expires_at": "2026-12-24T23:22:32.212Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-356/dot3-issue356-20261224T222232212Z"
+        }
       }
     },
     "issue-357": {
