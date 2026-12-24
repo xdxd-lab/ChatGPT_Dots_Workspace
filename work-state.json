@@ -13038,6 +13038,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue306-20261224T172036776Z": {
+      "digest": "2c16aa3c7f8606dd96b83023f7828cd54a73cd2450bb131b769f29932af18b4d",
+      "result": {
+        "task_id": "issue-306",
+        "claim_id": "dot3-issue306-20261224T172036776Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T17:20:36.776Z",
+        "expires_at": "2026-12-24T18:20:36.776Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-306/dot3-issue306-20261224T172036776Z"
+      }
     }
   },
   "tasks": {
@@ -27453,7 +27465,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue306-20261224T172036776Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T17:20:36.776Z",
+        "expires_at": "2026-12-24T18:20:36.776Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-306/dot3-issue306-20261224T172036776Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue306-20261224T172036776Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T17:20:36.776Z",
+        "expires_at": "2026-12-24T18:20:36.776Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-306/dot3-issue306-20261224T172036776Z"
+      }
     },
     "issue-310": {
       "title": "[工作單][待製][P1][L2D-120-007] 奶油色垂耳郵差犬（原創）｜右眼眨眼層 v001",
