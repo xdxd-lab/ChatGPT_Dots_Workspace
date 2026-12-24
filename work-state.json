@@ -13530,6 +13530,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-361/dot3-issue361-20261224T232126534Z"
       }
+    },
+    "dot3-issue361-complete-2026-12-24T23:25:32.978Z": {
+      "digest": "ea5dc3bdd7c0dd7537ddc21b265f4c6a5a6e7c2e4b70ab0cdbbf7b7acec04b04",
+      "result": {
+        "task_id": "issue-361",
+        "claim_id": "dot3-issue361-20261224T232126534Z",
+        "artifact": {
+          "sha": "359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b/beast_fighter/characters/bamboo-panda-l2d-mouth-forms/standard-poly/bamboo-panda-l2d-mouth-forms__Dot-3__20261225-072420__v01/metadata.md",
+          "note": "竹影小熊貓七態口型；384 tris/2材質，六 morph targets、105 組兩態插值測試 181650 取樣，實際頭面最小間距1.015mm，7張2048²獨立透明層、2 yaw、7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來口鼻。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue361-20261224T232126534Z",
+          "at": "2026-12-24T23:25:32.978Z"
+        },
+        "delivery": {
+          "sha": "359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b/beast_fighter/characters/bamboo-panda-l2d-mouth-forms/standard-poly/bamboo-panda-l2d-mouth-forms__Dot-3__20261225-072420__v01/metadata.md",
+          "note": "竹影小熊貓七態口型；384 tris/2材質，六 morph targets、105 組兩態插值測試 181650 取樣，實際頭面最小間距1.015mm，7張2048²獨立透明層、2 yaw、7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來口鼻。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue361-20261224T232126534Z",
+          "at": "2026-12-24T23:25:32.978Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-361/v001__Dot-3__20261224T232532Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28901,16 +28929,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-mouth-forms",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue361-20261224T232126534Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T23:21:26.534Z",
-        "expires_at": "2026-12-25T00:21:26.534Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-361/dot3-issue361-20261224T232126534Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue361-20261224T232126534Z",
         "member": "Dot#3",
@@ -28918,6 +28938,38 @@
         "expires_at": "2026-12-25T00:21:26.534Z",
         "mode": "exclusive",
         "work_branch": "work/issue-361/dot3-issue361-20261224T232126534Z"
+      },
+      "deliveries": [
+        {
+          "sha": "359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b/beast_fighter/characters/bamboo-panda-l2d-mouth-forms/standard-poly/bamboo-panda-l2d-mouth-forms__Dot-3__20261225-072420__v01/metadata.md",
+          "note": "竹影小熊貓七態口型；384 tris/2材質，六 morph targets、105 組兩態插值測試 181650 取樣，實際頭面最小間距1.015mm，7張2048²獨立透明層、2 yaw、7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來口鼻。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue361-20261224T232126534Z",
+          "at": "2026-12-24T23:25:32.978Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-361/v001__Dot-3__20261224T232532Z"
+        }
+      ],
+      "completion": {
+        "sha": "359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b/beast_fighter/characters/bamboo-panda-l2d-mouth-forms/standard-poly/bamboo-panda-l2d-mouth-forms__Dot-3__20261225-072420__v01/metadata.md",
+        "note": "竹影小熊貓七態口型；384 tris/2材質，六 morph targets、105 組兩態插值測試 181650 取樣，實際頭面最小間距1.015mm，7張2048²獨立透明層、2 yaw、7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來口鼻。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue361-20261224T232126534Z",
+        "at": "2026-12-24T23:25:32.978Z"
+      },
+      "claim_history": {
+        "dot3-issue361-20261224T232126534Z": {
+          "claim_id": "dot3-issue361-20261224T232126534Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T23:21:26.534Z",
+          "expires_at": "2026-12-25T00:21:26.534Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-361/dot3-issue361-20261224T232126534Z"
+        }
       }
     },
     "issue-360": {

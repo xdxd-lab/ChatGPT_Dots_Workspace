@@ -1,0 +1,12 @@
+{
+  "sha": "359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/359ebc9a7a6f6a89276d75eedbb85e15b03acb2f69646b78d206abe2bff39b2b/beast_fighter/characters/bamboo-panda-l2d-mouth-forms/standard-poly/bamboo-panda-l2d-mouth-forms__Dot-3__20261225-072420__v01/metadata.md",
+  "note": "竹影小熊貓七態口型；384 tris/2材質，六 morph targets、105 組兩態插值測試 181650 取樣，實際頭面最小間距1.015mm，7張2048²獨立透明層、2 yaw、7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來口鼻。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue361-20261224T232126534Z",
+  "at": "2026-12-24T23:25:32.978Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-361/v001__Dot-3__20261224T232532Z"
+}
