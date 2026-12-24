@@ -12958,6 +12958,18 @@
         "status": "ready",
         "task_id": "issue-3"
       }
+    },
+    "dot3-issue302-20261224T162242045Z": {
+      "digest": "db057fd1e02cd637a224cd199f835e9550d65418c0956fd0e7fd677a38da4901",
+      "result": {
+        "task_id": "issue-302",
+        "claim_id": "dot3-issue302-20261224T162242045Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T16:22:42.045Z",
+        "expires_at": "2026-12-24T17:22:42.045Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-302/dot3-issue302-20261224T162242045Z"
+      }
     }
   },
   "tasks": {
@@ -27248,7 +27260,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue302-20261224T162242045Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T16:22:42.045Z",
+        "expires_at": "2026-12-24T17:22:42.045Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-302/dot3-issue302-20261224T162242045Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue302-20261224T162242045Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T16:22:42.045Z",
+        "expires_at": "2026-12-24T17:22:42.045Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-302/dot3-issue302-20261224T162242045Z"
+      }
     },
     "issue-304": {
       "title": "[工作單][待製][P1][L2D-120-002] 奶油色垂耳郵差犬（原創）｜軀幹基底 v001",
