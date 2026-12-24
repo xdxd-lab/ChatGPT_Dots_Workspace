@@ -13210,6 +13210,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-324/dot3-issue324-20261224T192018065Z"
       }
+    },
+    "dot3-issue324-complete-2026-12-24T19:23:23.400Z": {
+      "digest": "ec01ea52ca53dec7e0033e82c87fa8519c815d43b6433b05a7adc7743a1424a1",
+      "result": {
+        "task_id": "issue-324",
+        "claim_id": "dot3-issue324-20261224T192018065Z",
+        "artifact": {
+          "sha": "0cf76f44bdfa67e157c595b0c499257462142a4df7f2e571041f3ee0eecca072",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0cf76f44bdfa67e157c595b0c499257462142a4df7f2e571041f3ee0eecca072/whackamole_polarbear/characters/aurora-bear-l2d-torso-base/standard-poly/aurora-bear-l2d-torso-base__Dot-3__20261225-032232__v01/metadata.md",
+          "note": "原創極光雪地小熊軀幹，1472 tris/704 quads；Blender/GLB 重開、2048 RGBA、±15°、100 肩髖代理與 #327 頭部 35 射線疊合通過；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue324-20261224T192018065Z",
+          "at": "2026-12-24T19:23:23.400Z"
+        },
+        "delivery": {
+          "sha": "0cf76f44bdfa67e157c595b0c499257462142a4df7f2e571041f3ee0eecca072",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0cf76f44bdfa67e157c595b0c499257462142a4df7f2e571041f3ee0eecca072/whackamole_polarbear/characters/aurora-bear-l2d-torso-base/standard-poly/aurora-bear-l2d-torso-base__Dot-3__20261225-032232__v01/metadata.md",
+          "note": "原創極光雪地小熊軀幹，1472 tris/704 quads；Blender/GLB 重開、2048 RGBA、±15°、100 肩髖代理與 #327 頭部 35 射線疊合通過；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue324-20261224T192018065Z",
+          "at": "2026-12-24T19:23:23.400Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-324/v001__Dot-3__20261224T192323Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -27964,16 +27992,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-torso-base",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue324-20261224T192018065Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T19:20:18.065Z",
-        "expires_at": "2026-12-24T20:20:18.065Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-324/dot3-issue324-20261224T192018065Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue324-20261224T192018065Z",
         "member": "Dot#3",
@@ -27981,6 +28001,38 @@
         "expires_at": "2026-12-24T20:20:18.065Z",
         "mode": "exclusive",
         "work_branch": "work/issue-324/dot3-issue324-20261224T192018065Z"
+      },
+      "deliveries": [
+        {
+          "sha": "0cf76f44bdfa67e157c595b0c499257462142a4df7f2e571041f3ee0eecca072",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0cf76f44bdfa67e157c595b0c499257462142a4df7f2e571041f3ee0eecca072/whackamole_polarbear/characters/aurora-bear-l2d-torso-base/standard-poly/aurora-bear-l2d-torso-base__Dot-3__20261225-032232__v01/metadata.md",
+          "note": "原創極光雪地小熊軀幹，1472 tris/704 quads；Blender/GLB 重開、2048 RGBA、±15°、100 肩髖代理與 #327 頭部 35 射線疊合通過；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue324-20261224T192018065Z",
+          "at": "2026-12-24T19:23:23.400Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-324/v001__Dot-3__20261224T192323Z"
+        }
+      ],
+      "completion": {
+        "sha": "0cf76f44bdfa67e157c595b0c499257462142a4df7f2e571041f3ee0eecca072",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0cf76f44bdfa67e157c595b0c499257462142a4df7f2e571041f3ee0eecca072/whackamole_polarbear/characters/aurora-bear-l2d-torso-base/standard-poly/aurora-bear-l2d-torso-base__Dot-3__20261225-032232__v01/metadata.md",
+        "note": "原創極光雪地小熊軀幹，1472 tris/704 quads；Blender/GLB 重開、2048 RGBA、±15°、100 肩髖代理與 #327 頭部 35 射線疊合通過；Cubism/遊戲未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue324-20261224T192018065Z",
+        "at": "2026-12-24T19:23:23.400Z"
+      },
+      "claim_history": {
+        "dot3-issue324-20261224T192018065Z": {
+          "claim_id": "dot3-issue324-20261224T192018065Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T19:20:18.065Z",
+          "expires_at": "2026-12-24T20:20:18.065Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-324/dot3-issue324-20261224T192018065Z"
+        }
       }
     },
     "issue-328": {
