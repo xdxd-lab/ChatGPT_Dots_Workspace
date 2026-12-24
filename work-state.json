@@ -13050,6 +13050,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-306/dot3-issue306-20261224T172036776Z"
       }
+    },
+    "dot3-issue306-complete-20261224T172446Z": {
+      "digest": "b0c1acbc3a78e580cd189b79297bf057d2b5b9301c2eb94f4dc0bba185062f64",
+      "result": {
+        "task_id": "issue-306",
+        "claim_id": "dot3-issue306-20261224T172036776Z",
+        "artifact": {
+          "sha": "ee80527f6638d03465ee3473e90419f84f27f3226f2c0fd77527ad0dca827f8f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ee80527f6638d03465ee3473e90419f84f27f3226f2c0fd77527ad0dca827f8f/plush_rescue/characters/custard-courier-l2d-eye-l/standard-poly/custard-courier-l2d-eye-l__Dot-3__20261225-012333__v01/metadata.md",
+          "note": "256/350 tris、BLEND/GLB 開半閉閉三態 morph 回讀；24234 頭殼間隙取樣最小0.628mm、錨點位移0；2048² RGBA 三態、±15°與貼合QA；17檔主分支回讀。Cubism/引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue306-20261224T172036776Z",
+          "at": "2026-12-24T17:24:46.938Z"
+        },
+        "delivery": {
+          "sha": "ee80527f6638d03465ee3473e90419f84f27f3226f2c0fd77527ad0dca827f8f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ee80527f6638d03465ee3473e90419f84f27f3226f2c0fd77527ad0dca827f8f/plush_rescue/characters/custard-courier-l2d-eye-l/standard-poly/custard-courier-l2d-eye-l__Dot-3__20261225-012333__v01/metadata.md",
+          "note": "256/350 tris、BLEND/GLB 開半閉閉三態 morph 回讀；24234 頭殼間隙取樣最小0.628mm、錨點位移0；2048² RGBA 三態、±15°與貼合QA；17檔主分支回讀。Cubism/引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue306-20261224T172036776Z",
+          "at": "2026-12-24T17:24:46.938Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-306/v001__Dot-3__20261224T172446Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -27464,16 +27492,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-eye-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue306-20261224T172036776Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T17:20:36.776Z",
-        "expires_at": "2026-12-24T18:20:36.776Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-306/dot3-issue306-20261224T172036776Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue306-20261224T172036776Z",
         "member": "Dot#3",
@@ -27481,6 +27501,38 @@
         "expires_at": "2026-12-24T18:20:36.776Z",
         "mode": "exclusive",
         "work_branch": "work/issue-306/dot3-issue306-20261224T172036776Z"
+      },
+      "deliveries": [
+        {
+          "sha": "ee80527f6638d03465ee3473e90419f84f27f3226f2c0fd77527ad0dca827f8f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ee80527f6638d03465ee3473e90419f84f27f3226f2c0fd77527ad0dca827f8f/plush_rescue/characters/custard-courier-l2d-eye-l/standard-poly/custard-courier-l2d-eye-l__Dot-3__20261225-012333__v01/metadata.md",
+          "note": "256/350 tris、BLEND/GLB 開半閉閉三態 morph 回讀；24234 頭殼間隙取樣最小0.628mm、錨點位移0；2048² RGBA 三態、±15°與貼合QA；17檔主分支回讀。Cubism/引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue306-20261224T172036776Z",
+          "at": "2026-12-24T17:24:46.938Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-306/v001__Dot-3__20261224T172446Z"
+        }
+      ],
+      "completion": {
+        "sha": "ee80527f6638d03465ee3473e90419f84f27f3226f2c0fd77527ad0dca827f8f",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ee80527f6638d03465ee3473e90419f84f27f3226f2c0fd77527ad0dca827f8f/plush_rescue/characters/custard-courier-l2d-eye-l/standard-poly/custard-courier-l2d-eye-l__Dot-3__20261225-012333__v01/metadata.md",
+        "note": "256/350 tris、BLEND/GLB 開半閉閉三態 morph 回讀；24234 頭殼間隙取樣最小0.628mm、錨點位移0；2048² RGBA 三態、±15°與貼合QA；17檔主分支回讀。Cubism/引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue306-20261224T172036776Z",
+        "at": "2026-12-24T17:24:46.938Z"
+      },
+      "claim_history": {
+        "dot3-issue306-20261224T172036776Z": {
+          "claim_id": "dot3-issue306-20261224T172036776Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T17:20:36.776Z",
+          "expires_at": "2026-12-24T18:20:36.776Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-306/dot3-issue306-20261224T172036776Z"
+        }
       }
     },
     "issue-310": {
