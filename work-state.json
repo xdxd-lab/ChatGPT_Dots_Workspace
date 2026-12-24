@@ -13518,6 +13518,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue361-20261224T232126534Z": {
+      "digest": "232c6e7309082ac0c51ed8181795194093c718c082bdd4f6f9629f6f07d2c0b4",
+      "result": {
+        "task_id": "issue-361",
+        "claim_id": "dot3-issue361-20261224T232126534Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T23:21:26.534Z",
+        "expires_at": "2026-12-25T00:21:26.534Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-361/dot3-issue361-20261224T232126534Z"
+      }
     }
   },
   "tasks": {
@@ -28890,7 +28902,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue361-20261224T232126534Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T23:21:26.534Z",
+        "expires_at": "2026-12-25T00:21:26.534Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-361/dot3-issue361-20261224T232126534Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue361-20261224T232126534Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T23:21:26.534Z",
+        "expires_at": "2026-12-25T00:21:26.534Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-361/dot3-issue361-20261224T232126534Z"
+      }
     },
     "issue-360": {
       "title": "[工作單][待製][P2][L2D-120-060] 竹影小熊貓（新分件版）｜雙頰羞色層 v001",
