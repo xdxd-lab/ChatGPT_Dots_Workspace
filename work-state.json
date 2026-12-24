@@ -13170,6 +13170,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-327/dot3-issue327-20261224T185101206Z"
       }
+    },
+    "dot3-issue327-complete-20261224T185443Z": {
+      "digest": "2bfed2173c476aed3a3e98daf230f06993544a77aaf735b0c7df1a65af9f7209",
+      "result": {
+        "task_id": "issue-327",
+        "claim_id": "dot3-issue327-20261224T185101206Z",
+        "artifact": {
+          "sha": "c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716/whackamole_polarbear/characters/aurora-bear-l2d-head-base/standard-poly/aurora-bear-l2d-head-base__Dot-3__20261225-025326__v01/metadata.md",
+          "note": "1216/1400 tris、BLEND/GLB回讀，.46×.36×.40m；231 頸部代理射線無漏失，最小覆蓋55.677mm；2048²透明及±15°，六個定位點；13檔主分支回讀。Cubism/引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue327-20261224T185101206Z",
+          "at": "2026-12-24T18:54:43.536Z"
+        },
+        "delivery": {
+          "sha": "c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716/whackamole_polarbear/characters/aurora-bear-l2d-head-base/standard-poly/aurora-bear-l2d-head-base__Dot-3__20261225-025326__v01/metadata.md",
+          "note": "1216/1400 tris、BLEND/GLB回讀，.46×.36×.40m；231 頸部代理射線無漏失，最小覆蓋55.677mm；2048²透明及±15°，六個定位點；13檔主分支回讀。Cubism/引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue327-20261224T185101206Z",
+          "at": "2026-12-24T18:54:43.536Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-327/v001__Dot-3__20261224T185443Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -27875,16 +27903,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-head-base",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue327-20261224T185101206Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T18:51:01.206Z",
-        "expires_at": "2026-12-24T19:51:01.206Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-327/dot3-issue327-20261224T185101206Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue327-20261224T185101206Z",
         "member": "Dot#3",
@@ -27892,6 +27912,38 @@
         "expires_at": "2026-12-24T19:51:01.206Z",
         "mode": "exclusive",
         "work_branch": "work/issue-327/dot3-issue327-20261224T185101206Z"
+      },
+      "deliveries": [
+        {
+          "sha": "c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716/whackamole_polarbear/characters/aurora-bear-l2d-head-base/standard-poly/aurora-bear-l2d-head-base__Dot-3__20261225-025326__v01/metadata.md",
+          "note": "1216/1400 tris、BLEND/GLB回讀，.46×.36×.40m；231 頸部代理射線無漏失，最小覆蓋55.677mm；2048²透明及±15°，六個定位點；13檔主分支回讀。Cubism/引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue327-20261224T185101206Z",
+          "at": "2026-12-24T18:54:43.536Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-327/v001__Dot-3__20261224T185443Z"
+        }
+      ],
+      "completion": {
+        "sha": "c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c733ba2eb653eb32286fa11bb384326114a36fc7f60e09ae791ce89f9eb96716/whackamole_polarbear/characters/aurora-bear-l2d-head-base/standard-poly/aurora-bear-l2d-head-base__Dot-3__20261225-025326__v01/metadata.md",
+        "note": "1216/1400 tris、BLEND/GLB回讀，.46×.36×.40m；231 頸部代理射線無漏失，最小覆蓋55.677mm；2048²透明及±15°，六個定位點；13檔主分支回讀。Cubism/引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue327-20261224T185101206Z",
+        "at": "2026-12-24T18:54:43.536Z"
+      },
+      "claim_history": {
+        "dot3-issue327-20261224T185101206Z": {
+          "claim_id": "dot3-issue327-20261224T185101206Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T18:51:01.206Z",
+          "expires_at": "2026-12-24T19:51:01.206Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-327/dot3-issue327-20261224T185101206Z"
+        }
       }
     },
     "issue-324": {
