@@ -13238,6 +13238,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue332-20261224T195107425Z": {
+      "digest": "fdd6a7e7804c855008b2e6f6e8ea66dd44572276f48d57d043f7e1e43046141d",
+      "result": {
+        "task_id": "issue-332",
+        "claim_id": "dot3-issue332-20261224T195107425Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T19:51:07.425Z",
+        "expires_at": "2026-12-24T20:51:07.425Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-332/dot3-issue332-20261224T195107425Z"
+      }
     }
   },
   "tasks": {
@@ -28069,7 +28081,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue332-20261224T195107425Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T19:51:07.425Z",
+        "expires_at": "2026-12-24T20:51:07.425Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-332/dot3-issue332-20261224T195107425Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue332-20261224T195107425Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T19:51:07.425Z",
+        "expires_at": "2026-12-24T20:51:07.425Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-332/dot3-issue332-20261224T195107425Z"
+      }
     },
     "issue-330": {
       "title": "[工作單][待製][P1][L2D-120-031] 極光雪地小熊（原創）｜右眼眨眼層 v001",
