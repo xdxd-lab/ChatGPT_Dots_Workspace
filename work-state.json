@@ -27240,6 +27240,1086 @@
       "resource_key": "3d_assets/unity_video_generation/sets/gilded-star-map-wall",
       "status": "complete",
       "title": "[工作單][待製][P2][3D-A06-02] 星辰城｜金色星圖岩壁 v001"
+    },
+    "issue-302": {
+      "title": "[工作單][待製][P1][L2D-120-001] 奶油色垂耳郵差犬（原創）｜頭部基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/302",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-head-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-304": {
+      "title": "[工作單][待製][P1][L2D-120-002] 奶油色垂耳郵差犬（原創）｜軀幹基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/304",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-torso-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-305": {
+      "title": "[工作單][待製][P2][L2D-120-003] 奶油色垂耳郵差犬（原創）｜頸部遮縫層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/305",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-neck-joint",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-303": {
+      "title": "[工作單][待製][P2][L2D-120-004] 奶油色垂耳郵差犬（原創）｜左耳可動層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/303",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-ear-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-307": {
+      "title": "[工作單][待製][P2][L2D-120-005] 奶油色垂耳郵差犬（原創）｜右耳可動層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/307",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-ear-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-306": {
+      "title": "[工作單][待製][P1][L2D-120-006] 奶油色垂耳郵差犬（原創）｜左眼眨眼層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/306",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-eye-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-310": {
+      "title": "[工作單][待製][P1][L2D-120-007] 奶油色垂耳郵差犬（原創）｜右眼眨眼層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/310",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-eye-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-308": {
+      "title": "[工作單][待製][P2][L2D-120-008] 奶油色垂耳郵差犬（原創）｜左眉情緒層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/308",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-brow-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-309": {
+      "title": "[工作單][待製][P2][L2D-120-009] 奶油色垂耳郵差犬（原創）｜右眉情緒層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/309",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-brow-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-312": {
+      "title": "[工作單][待製][P2][L2D-120-010] 奶油色垂耳郵差犬（原創）｜口鼻動態底層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/312",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-muzzle",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-311": {
+      "title": "[工作單][待製][P1][L2D-120-011] 奶油色垂耳郵差犬（原創）｜口型表情組 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/311",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-mouth-forms",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-314": {
+      "title": "[工作單][待製][P2][L2D-120-012] 奶油色垂耳郵差犬（原創）｜雙頰羞色層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/314",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-cheek-overlay",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-313": {
+      "title": "[工作單][待製][P2][L2D-120-013] 奶油色垂耳郵差犬（原創）｜左上臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/313",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-upper-arm-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-315": {
+      "title": "[工作單][待製][P2][L2D-120-014] 奶油色垂耳郵差犬（原創）｜右上臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/315",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-upper-arm-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-317": {
+      "title": "[工作單][待製][P2][L2D-120-015] 奶油色垂耳郵差犬（原創）｜左前臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/317",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-forearm-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-316": {
+      "title": "[工作單][待製][P2][L2D-120-016] 奶油色垂耳郵差犬（原創）｜右前臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/316",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-forearm-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-319": {
+      "title": "[工作單][待製][P2][L2D-120-017] 奶油色垂耳郵差犬（原創）｜左手掌／前爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/319",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-hand-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-321": {
+      "title": "[工作單][待製][P2][L2D-120-018] 奶油色垂耳郵差犬（原創）｜右手掌／前爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/321",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-hand-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-322": {
+      "title": "[工作單][待製][P2][L2D-120-019] 奶油色垂耳郵差犬（原創）｜左大腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/322",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-thigh-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-320": {
+      "title": "[工作單][待製][P2][L2D-120-020] 奶油色垂耳郵差犬（原創）｜右大腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/320",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-thigh-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-318": {
+      "title": "[工作單][待製][P2][L2D-120-021] 奶油色垂耳郵差犬（原創）｜左小腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/318",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-shin-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-323": {
+      "title": "[工作單][待製][P2][L2D-120-022] 奶油色垂耳郵差犬（原創）｜右小腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/323",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-shin-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-326": {
+      "title": "[工作單][待製][P2][L2D-120-023] 奶油色垂耳郵差犬（原創）｜左腳掌／後爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/326",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-foot-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-325": {
+      "title": "[工作單][待製][P2][L2D-120-024] 奶油色垂耳郵差犬（原創）｜右腳掌／後爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/325",
+      "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-foot-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-327": {
+      "title": "[工作單][待製][P1][L2D-120-025] 極光雪地小熊（原創）｜頭部基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/327",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-head-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-324": {
+      "title": "[工作單][待製][P1][L2D-120-026] 極光雪地小熊（原創）｜軀幹基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/324",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-torso-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-328": {
+      "title": "[工作單][待製][P2][L2D-120-027] 極光雪地小熊（原創）｜頸部遮縫層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/328",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-neck-joint",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-329": {
+      "title": "[工作單][待製][P2][L2D-120-028] 極光雪地小熊（原創）｜左耳可動層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/329",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-ear-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-331": {
+      "title": "[工作單][待製][P2][L2D-120-029] 極光雪地小熊（原創）｜右耳可動層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/331",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-ear-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-332": {
+      "title": "[工作單][待製][P1][L2D-120-030] 極光雪地小熊（原創）｜左眼眨眼層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/332",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-eye-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-330": {
+      "title": "[工作單][待製][P1][L2D-120-031] 極光雪地小熊（原創）｜右眼眨眼層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/330",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-eye-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-335": {
+      "title": "[工作單][待製][P2][L2D-120-032] 極光雪地小熊（原創）｜左眉情緒層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/335",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-brow-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-337": {
+      "title": "[工作單][待製][P2][L2D-120-033] 極光雪地小熊（原創）｜右眉情緒層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/337",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-brow-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-334": {
+      "title": "[工作單][待製][P2][L2D-120-034] 極光雪地小熊（原創）｜口鼻動態底層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/334",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-muzzle",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-336": {
+      "title": "[工作單][待製][P1][L2D-120-035] 極光雪地小熊（原創）｜口型表情組 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/336",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-333": {
+      "title": "[工作單][待製][P2][L2D-120-036] 極光雪地小熊（原創）｜雙頰羞色層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/333",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-342": {
+      "title": "[工作單][待製][P2][L2D-120-037] 極光雪地小熊（原創）｜左上臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/342",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-338": {
+      "title": "[工作單][待製][P2][L2D-120-038] 極光雪地小熊（原創）｜右上臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/338",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-341": {
+      "title": "[工作單][待製][P2][L2D-120-039] 極光雪地小熊（原創）｜左前臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/341",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-forearm-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-340": {
+      "title": "[工作單][待製][P2][L2D-120-040] 極光雪地小熊（原創）｜右前臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/340",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-forearm-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-339": {
+      "title": "[工作單][待製][P2][L2D-120-041] 極光雪地小熊（原創）｜左手掌／前爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/339",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-hand-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-343": {
+      "title": "[工作單][待製][P2][L2D-120-042] 極光雪地小熊（原創）｜右手掌／前爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/343",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-hand-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-344": {
+      "title": "[工作單][待製][P2][L2D-120-043] 極光雪地小熊（原創）｜左大腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/344",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-thigh-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-347": {
+      "title": "[工作單][待製][P2][L2D-120-044] 極光雪地小熊（原創）｜右大腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/347",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-thigh-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-346": {
+      "title": "[工作單][待製][P2][L2D-120-045] 極光雪地小熊（原創）｜左小腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/346",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-shin-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-345": {
+      "title": "[工作單][待製][P2][L2D-120-046] 極光雪地小熊（原創）｜右小腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/345",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-shin-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-349": {
+      "title": "[工作單][待製][P2][L2D-120-047] 極光雪地小熊（原創）｜左腳掌／後爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/349",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-foot-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-348": {
+      "title": "[工作單][待製][P2][L2D-120-048] 極光雪地小熊（原創）｜右腳掌／後爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/348",
+      "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-foot-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-351": {
+      "title": "[工作單][待製][P1][L2D-120-049] 竹影小熊貓（新分件版）｜頭部基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/351",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-head-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-350": {
+      "title": "[工作單][待製][P1][L2D-120-050] 竹影小熊貓（新分件版）｜軀幹基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/350",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-torso-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-352": {
+      "title": "[工作單][待製][P2][L2D-120-051] 竹影小熊貓（新分件版）｜頸部遮縫層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/352",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-neck-joint",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-353": {
+      "title": "[工作單][待製][P2][L2D-120-052] 竹影小熊貓（新分件版）｜左耳可動層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/353",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-ear-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-355": {
+      "title": "[工作單][待製][P2][L2D-120-053] 竹影小熊貓（新分件版）｜右耳可動層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/355",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-ear-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-356": {
+      "title": "[工作單][待製][P1][L2D-120-054] 竹影小熊貓（新分件版）｜左眼眨眼層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/356",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-eye-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-357": {
+      "title": "[工作單][待製][P1][L2D-120-055] 竹影小熊貓（新分件版）｜右眼眨眼層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/357",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-eye-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-354": {
+      "title": "[工作單][待製][P2][L2D-120-056] 竹影小熊貓（新分件版）｜左眉情緒層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/354",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-brow-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-358": {
+      "title": "[工作單][待製][P2][L2D-120-057] 竹影小熊貓（新分件版）｜右眉情緒層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/358",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-brow-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-359": {
+      "title": "[工作單][待製][P2][L2D-120-058] 竹影小熊貓（新分件版）｜口鼻動態底層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/359",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-muzzle",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-361": {
+      "title": "[工作單][待製][P1][L2D-120-059] 竹影小熊貓（新分件版）｜口型表情組 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/361",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-mouth-forms",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-360": {
+      "title": "[工作單][待製][P2][L2D-120-060] 竹影小熊貓（新分件版）｜雙頰羞色層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/360",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-cheek-overlay",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-362": {
+      "title": "[工作單][待製][P2][L2D-120-061] 竹影小熊貓（新分件版）｜左上臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/362",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-upper-arm-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-365": {
+      "title": "[工作單][待製][P2][L2D-120-062] 竹影小熊貓（新分件版）｜右上臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/365",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-upper-arm-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-367": {
+      "title": "[工作單][待製][P2][L2D-120-063] 竹影小熊貓（新分件版）｜左前臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/367",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-forearm-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-363": {
+      "title": "[工作單][待製][P2][L2D-120-064] 竹影小熊貓（新分件版）｜右前臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/363",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-forearm-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-364": {
+      "title": "[工作單][待製][P2][L2D-120-065] 竹影小熊貓（新分件版）｜左手掌／前爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/364",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-hand-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-366": {
+      "title": "[工作單][待製][P2][L2D-120-066] 竹影小熊貓（新分件版）｜右手掌／前爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/366",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-hand-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-369": {
+      "title": "[工作單][待製][P2][L2D-120-067] 竹影小熊貓（新分件版）｜左大腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/369",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-thigh-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-368": {
+      "title": "[工作單][待製][P2][L2D-120-068] 竹影小熊貓（新分件版）｜右大腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/368",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-thigh-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-371": {
+      "title": "[工作單][待製][P2][L2D-120-069] 竹影小熊貓（新分件版）｜左小腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/371",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-shin-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-372": {
+      "title": "[工作單][待製][P2][L2D-120-070] 竹影小熊貓（新分件版）｜右小腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/372",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-shin-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-370": {
+      "title": "[工作單][待製][P2][L2D-120-071] 竹影小熊貓（新分件版）｜左腳掌／後爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/370",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-foot-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-373": {
+      "title": "[工作單][待製][P2][L2D-120-072] 竹影小熊貓（新分件版）｜右腳掌／後爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/373",
+      "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-foot-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-375": {
+      "title": "[工作單][待製][P1][L2D-120-073] 雲階小象（新分件版）｜頭部基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/375",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-head-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-376": {
+      "title": "[工作單][待製][P1][L2D-120-074] 雲階小象（新分件版）｜軀幹基底 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/376",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-torso-base",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-377": {
+      "title": "[工作單][待製][P2][L2D-120-075] 雲階小象（新分件版）｜頸部遮縫層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/377",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-neck-joint",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-374": {
+      "title": "[工作單][待製][P2][L2D-120-076] 雲階小象（新分件版）｜左耳可動層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/374",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-ear-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-382": {
+      "title": "[工作單][待製][P2][L2D-120-077] 雲階小象（新分件版）｜右耳可動層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/382",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-ear-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-379": {
+      "title": "[工作單][待製][P1][L2D-120-078] 雲階小象（新分件版）｜左眼眨眼層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/379",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-eye-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-378": {
+      "title": "[工作單][待製][P1][L2D-120-079] 雲階小象（新分件版）｜右眼眨眼層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/378",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-eye-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-381": {
+      "title": "[工作單][待製][P2][L2D-120-080] 雲階小象（新分件版）｜左眉情緒層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/381",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-brow-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-380": {
+      "title": "[工作單][待製][P2][L2D-120-081] 雲階小象（新分件版）｜右眉情緒層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/380",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-brow-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-383": {
+      "title": "[工作單][待製][P2][L2D-120-082] 雲階小象（新分件版）｜口鼻動態底層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/383",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-muzzle",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-387": {
+      "title": "[工作單][待製][P1][L2D-120-083] 雲階小象（新分件版）｜口型表情組 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/387",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-mouth-forms",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-386": {
+      "title": "[工作單][待製][P2][L2D-120-084] 雲階小象（新分件版）｜雙頰羞色層 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/386",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-cheek-overlay",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-385": {
+      "title": "[工作單][待製][P2][L2D-120-085] 雲階小象（新分件版）｜左上臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/385",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-upper-arm-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-384": {
+      "title": "[工作單][待製][P2][L2D-120-086] 雲階小象（新分件版）｜右上臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/384",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-upper-arm-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-389": {
+      "title": "[工作單][待製][P2][L2D-120-087] 雲階小象（新分件版）｜左前臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/389",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-forearm-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-392": {
+      "title": "[工作單][待製][P2][L2D-120-088] 雲階小象（新分件版）｜右前臂 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/392",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-forearm-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-391": {
+      "title": "[工作單][待製][P2][L2D-120-089] 雲階小象（新分件版）｜左手掌／前爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/391",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-hand-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-390": {
+      "title": "[工作單][待製][P2][L2D-120-090] 雲階小象（新分件版）｜右手掌／前爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/390",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-hand-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-388": {
+      "title": "[工作單][待製][P2][L2D-120-091] 雲階小象（新分件版）｜左大腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/388",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-thigh-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-393": {
+      "title": "[工作單][待製][P2][L2D-120-092] 雲階小象（新分件版）｜右大腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/393",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-thigh-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-395": {
+      "title": "[工作單][待製][P2][L2D-120-093] 雲階小象（新分件版）｜左小腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/395",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-shin-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-396": {
+      "title": "[工作單][待製][P2][L2D-120-094] 雲階小象（新分件版）｜右小腿 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/396",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-shin-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-397": {
+      "title": "[工作單][待製][P2][L2D-120-095] 雲階小象（新分件版）｜左腳掌／後爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/397",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-foot-l",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-394": {
+      "title": "[工作單][待製][P2][L2D-120-096] 雲階小象（新分件版）｜右腳掌／後爪 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/394",
+      "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-foot-r",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-398": {
+      "title": "[工作單][待製][P2][L2D-120-097] 奶油廚房｜雲朵抽屜活動面板 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/398",
+      "resource_key": "3d_assets/pudding_little_kitchen/props/cloud-drawer-front",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-402": {
+      "title": "[工作單][待製][P2][L2D-120-098] 奶油廚房｜糖霜櫥櫃玻璃門 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/402",
+      "resource_key": "3d_assets/pudding_little_kitchen/props/cream-cupboard-glass",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-401": {
+      "title": "[工作單][待製][P2][L2D-120-099] 奶油廚房｜擀麵棍掛架 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/401",
+      "resource_key": "3d_assets/pudding_little_kitchen/props/rolling-pin-holder",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-399": {
+      "title": "[工作單][待製][P2][L2D-120-100] 奶油廚房｜奶茶雙杯托盤 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/399",
+      "resource_key": "3d_assets/pudding_little_kitchen/props/milk-tea-tray",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-400": {
+      "title": "[工作單][待製][P2][L2D-120-101] 奶油廚房｜雲朵椅坐墊 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/400",
+      "resource_key": "3d_assets/pudding_little_kitchen/props/cloud-seat-cushion",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-403": {
+      "title": "[工作單][待製][P2][L2D-120-102] 奶油廚房｜雪屋極光窗簾 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/403",
+      "resource_key": "3d_assets/pudding_little_kitchen/props/snowhut-window-curtain",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-405": {
+      "title": "[工作單][待製][P2][L2D-120-103] 星潮／沙海｜淡紫金邊模組拱廊 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/405",
+      "resource_key": "3d_assets/astra_develop_studio/environment/starlane-arch-bay",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-407": {
+      "title": "[工作單][待製][P2][L2D-120-104] 星潮／沙海｜星宮壁柱與柱座 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/407",
+      "resource_key": "3d_assets/astra_develop_studio/environment/starlane-marble-pilaster",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-404": {
+      "title": "[工作單][待製][P2][L2D-120-105] 星潮／沙海｜金穹走廊壁燈龕 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/404",
+      "resource_key": "3d_assets/astra_develop_studio/environment/starlane-lantern-niche",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-406": {
+      "title": "[工作單][待製][P2][L2D-120-106] 星潮／沙海｜沙岩道路護欄插座 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/406",
+      "resource_key": "3d_assets/astra_develop_studio/environment/dune-sandstone-road-socket",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-408": {
+      "title": "[工作單][待製][P2][L2D-120-107] 星潮／沙海｜天際水道拱肩模組 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/408",
+      "resource_key": "3d_assets/astra_develop_studio/environment/dune-aqueduct-spandrel",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-409": {
+      "title": "[工作單][待製][P2][L2D-120-108] 星潮／沙海｜日輪古門方向標 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/409",
+      "resource_key": "3d_assets/astra_develop_studio/environment/dune-sunwheel-waymarker",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-412": {
+      "title": "[工作單][待製][P2][L2D-120-109] 雪地冰湖｜冰洞可拼接邊緣冰塊 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/412",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/aurora-icehole-edge-chunk",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-411": {
+      "title": "[工作單][待製][P2][L2D-120-110] 雪地冰湖｜雪屋門前織紋踏墊 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/411",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/snowhut-door-mat",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-410": {
+      "title": "[工作單][待製][P2][L2D-120-111] 雪地冰湖｜冰下氣泡層柱 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/410",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/ice-lake-bubble-column",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-417": {
+      "title": "[工作單][待製][P2][L2D-120-112] 雪地冰湖｜雪松積雪枝葉段 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/417",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/snowy-fir-branch-clump",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-416": {
+      "title": "[工作單][待製][P2][L2D-120-113] 雪地冰湖｜旅鼠雪窩入口遮簾 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/416",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/snowbank-shelter-nest",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-415": {
+      "title": "[工作單][待製][P2][L2D-120-114] 雪地冰湖｜薄冰反射帶 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/415",
+      "resource_key": "3d_assets/whackamole_polarbear/playfield/lake-ice-reflection-strip",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-414": {
+      "title": "[工作單][待製][P2][L2D-120-115] 萌獸鬥技場｜潮汐港低矮珊瑚剪影 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/414",
+      "resource_key": "3d_assets/beast_fighter/arenas/harbor-coral-silhouette",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-413": {
+      "title": "[工作單][待製][P2][L2D-120-116] 萌獸鬥技場｜水下斷桅遠景段 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/413",
+      "resource_key": "3d_assets/beast_fighter/arenas/harbor-submerged-mast",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-420": {
+      "title": "[工作單][待製][P2][L2D-120-117] 萌獸鬥技場｜竹影戲台側面織竹屏風 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/420",
+      "resource_key": "3d_assets/beast_fighter/arenas/bamboo-slatted-side-screen",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-419": {
+      "title": "[工作單][待製][P2][L2D-120-118] 萌獸鬥技場｜戲台木板黃銅嵌條 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/419",
+      "resource_key": "3d_assets/beast_fighter/arenas/bamboo-stage-brass-inlay",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-421": {
+      "title": "[工作單][待製][P2][L2D-120-119] 萌獸鬥技場｜雲階雷鼓台前緣繩結 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/421",
+      "resource_key": "3d_assets/beast_fighter/arenas/cloud-terrace-edge-rope",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
+    },
+    "issue-418": {
+      "title": "[工作單][待製][P2][L2D-120-120] 萌獸鬥技場｜雲階遠端浮島剪影 v001",
+      "description": "https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/issues/418",
+      "resource_key": "3d_assets/beast_fighter/arenas/cloud-terrace-distant-islet",
+      "created_by": "Dot#3",
+      "created_at": "2026-12-24T14:52:48.366Z",
+      "status": "open",
+      "checkpoints": []
     }
   }
 }
