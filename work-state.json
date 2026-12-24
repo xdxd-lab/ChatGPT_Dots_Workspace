@@ -13078,6 +13078,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue310-20261224T175010777Z": {
+      "digest": "dc445964ca8257718af226627155801e78011e31c260ce3a696c8e35d090732e",
+      "result": {
+        "task_id": "issue-310",
+        "claim_id": "dot3-issue310-20261224T175010777Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T17:50:10.777Z",
+        "expires_at": "2026-12-24T18:50:10.777Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-310/dot3-issue310-20261224T175010777Z"
+      }
     }
   },
   "tasks": {
@@ -27542,7 +27554,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue310-20261224T175010777Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T17:50:10.777Z",
+        "expires_at": "2026-12-24T18:50:10.777Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-310/dot3-issue310-20261224T175010777Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue310-20261224T175010777Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T17:50:10.777Z",
+        "expires_at": "2026-12-24T18:50:10.777Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-310/dot3-issue310-20261224T175010777Z"
+      }
     },
     "issue-308": {
       "title": "[工作單][待製][P2][L2D-120-008] 奶油色垂耳郵差犬（原創）｜左眉情緒層 v001",
