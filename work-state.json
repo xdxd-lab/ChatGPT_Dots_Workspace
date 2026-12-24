@@ -13198,6 +13198,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue324-20261224T192018065Z": {
+      "digest": "25c26425e981f3924e054b8479922223b2ce7b42bd2b747249ed3723b2151053",
+      "result": {
+        "task_id": "issue-324",
+        "claim_id": "dot3-issue324-20261224T192018065Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T19:20:18.065Z",
+        "expires_at": "2026-12-24T20:20:18.065Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-324/dot3-issue324-20261224T192018065Z"
+      }
     }
   },
   "tasks": {
@@ -27953,7 +27965,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue324-20261224T192018065Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T19:20:18.065Z",
+        "expires_at": "2026-12-24T20:20:18.065Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-324/dot3-issue324-20261224T192018065Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue324-20261224T192018065Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T19:20:18.065Z",
+        "expires_at": "2026-12-24T20:20:18.065Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-324/dot3-issue324-20261224T192018065Z"
+      }
     },
     "issue-328": {
       "title": "[工作單][待製][P2][L2D-120-027] 極光雪地小熊（原創）｜頸部遮縫層 v001",
