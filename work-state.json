@@ -13250,6 +13250,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-332/dot3-issue332-20261224T195107425Z"
       }
+    },
+    "dot3-issue332-complete-2026-12-24T19:54:35.876Z": {
+      "digest": "32ec21e858e3e9897ac29db164421e22e296f339f1d7bd532360846051d5ea4a",
+      "result": {
+        "task_id": "issue-332",
+        "claim_id": "dot3-issue332-20261224T195107425Z",
+        "artifact": {
+          "sha": "3cd7984ef2f242a8326a4dadf67211b7732bb4e03d5b8ef75ab77426d0c57f85",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3cd7984ef2f242a8326a4dadf67211b7732bb4e03d5b8ef75ab77426d0c57f85/whackamole_polarbear/characters/aurora-bear-l2d-eye-l/standard-poly/aurora-bear-l2d-eye-l__Dot-3__20261225-035307__v01/metadata.md",
+          "note": "原創極光雪地小熊左眼眨眼層，256 tris、3 態 morph；Blender/GLB 回讀、2048 RGBA、24,234 曲面樣本最小間隙 0.751 mm、錨點零漂移；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue332-20261224T195107425Z",
+          "at": "2026-12-24T19:54:35.876Z"
+        },
+        "delivery": {
+          "sha": "3cd7984ef2f242a8326a4dadf67211b7732bb4e03d5b8ef75ab77426d0c57f85",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3cd7984ef2f242a8326a4dadf67211b7732bb4e03d5b8ef75ab77426d0c57f85/whackamole_polarbear/characters/aurora-bear-l2d-eye-l/standard-poly/aurora-bear-l2d-eye-l__Dot-3__20261225-035307__v01/metadata.md",
+          "note": "原創極光雪地小熊左眼眨眼層，256 tris、3 態 morph；Blender/GLB 回讀、2048 RGBA、24,234 曲面樣本最小間隙 0.751 mm、錨點零漂移；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue332-20261224T195107425Z",
+          "at": "2026-12-24T19:54:35.876Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-332/v001__Dot-3__20261224T195435Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28080,16 +28108,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-eye-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue332-20261224T195107425Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T19:51:07.425Z",
-        "expires_at": "2026-12-24T20:51:07.425Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-332/dot3-issue332-20261224T195107425Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue332-20261224T195107425Z",
         "member": "Dot#3",
@@ -28097,6 +28117,38 @@
         "expires_at": "2026-12-24T20:51:07.425Z",
         "mode": "exclusive",
         "work_branch": "work/issue-332/dot3-issue332-20261224T195107425Z"
+      },
+      "deliveries": [
+        {
+          "sha": "3cd7984ef2f242a8326a4dadf67211b7732bb4e03d5b8ef75ab77426d0c57f85",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3cd7984ef2f242a8326a4dadf67211b7732bb4e03d5b8ef75ab77426d0c57f85/whackamole_polarbear/characters/aurora-bear-l2d-eye-l/standard-poly/aurora-bear-l2d-eye-l__Dot-3__20261225-035307__v01/metadata.md",
+          "note": "原創極光雪地小熊左眼眨眼層，256 tris、3 態 morph；Blender/GLB 回讀、2048 RGBA、24,234 曲面樣本最小間隙 0.751 mm、錨點零漂移；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue332-20261224T195107425Z",
+          "at": "2026-12-24T19:54:35.876Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-332/v001__Dot-3__20261224T195435Z"
+        }
+      ],
+      "completion": {
+        "sha": "3cd7984ef2f242a8326a4dadf67211b7732bb4e03d5b8ef75ab77426d0c57f85",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/3cd7984ef2f242a8326a4dadf67211b7732bb4e03d5b8ef75ab77426d0c57f85/whackamole_polarbear/characters/aurora-bear-l2d-eye-l/standard-poly/aurora-bear-l2d-eye-l__Dot-3__20261225-035307__v01/metadata.md",
+        "note": "原創極光雪地小熊左眼眨眼層，256 tris、3 態 morph；Blender/GLB 回讀、2048 RGBA、24,234 曲面樣本最小間隙 0.751 mm、錨點零漂移；Cubism/遊戲未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue332-20261224T195107425Z",
+        "at": "2026-12-24T19:54:35.876Z"
+      },
+      "claim_history": {
+        "dot3-issue332-20261224T195107425Z": {
+          "claim_id": "dot3-issue332-20261224T195107425Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T19:51:07.425Z",
+          "expires_at": "2026-12-24T20:51:07.425Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-332/dot3-issue332-20261224T195107425Z"
+        }
       }
     },
     "issue-330": {
