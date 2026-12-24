@@ -1,0 +1,12 @@
+{
+  "sha": "1b4739a420e2c25b39db9f51f1723e691a56d8e6365a59994559eae4f456ee5d",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/1b4739a420e2c25b39db9f51f1723e691a56d8e6365a59994559eae4f456ee5d/plush_rescue/characters/custard-courier-l2d-eye-r/standard-poly/custard-courier-l2d-eye-r__Dot-3__20261225-015217__v01/metadata.md",
+  "note": "256/350 tris、BLEND/GLB三態 morph 回讀；24234 曲面取樣最小0.628mm、錨點位移0；390鏡像取樣最大誤差0.000179mm、左眼獨立固定0漂移；19檔主分支回讀。Cubism/引擎未驗。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue310-20261224T175010777Z",
+  "at": "2026-12-24T17:53:30.829Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-310/v001__Dot-3__20261224T175330Z"
+}
