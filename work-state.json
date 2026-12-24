@@ -13118,6 +13118,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue311-20261224T182231206Z": {
+      "digest": "0a02684310ca4ec17ac38b25861a8e531920aa9649f9cb1df2ac03bcf4f54279",
+      "result": {
+        "task_id": "issue-311",
+        "claim_id": "dot3-issue311-20261224T182231206Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T18:22:31.206Z",
+        "expires_at": "2026-12-24T19:22:31.206Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-311/dot3-issue311-20261224T182231206Z"
+      }
     }
   },
   "tasks": {
@@ -27658,7 +27670,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue311-20261224T182231206Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T18:22:31.206Z",
+        "expires_at": "2026-12-24T19:22:31.206Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-311/dot3-issue311-20261224T182231206Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue311-20261224T182231206Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T18:22:31.206Z",
+        "expires_at": "2026-12-24T19:22:31.206Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-311/dot3-issue311-20261224T182231206Z"
+      }
     },
     "issue-314": {
       "title": "[工作單][待製][P2][L2D-120-012] 奶油色垂耳郵差犬（原創）｜雙頰羞色層 v001",
