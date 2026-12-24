@@ -13570,6 +13570,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-375/dot3-issue375-20261224T235008652Z"
       }
+    },
+    "dot3-issue375-complete-2026-12-24T23:53:07.240Z": {
+      "digest": "bd96281ca805df074bf461170ce151be144fee6bf15d4fcfb4659b1c70e6e82c",
+      "result": {
+        "task_id": "issue-375",
+        "claim_id": "dot3-issue375-20261224T235008652Z",
+        "artifact": {
+          "sha": "e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f/beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01/metadata.md",
+          "note": "雲階小象霧藍頭部；.48×.37×.43m、1216 tris/576 quads，231 頸部遮蔽射線無漏、最小61.748mm；已記眼耳口與鼻根定位，2048² RGBA及±15°；Blender/GLB回讀通過，未驗Cubism與其他部件。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue375-20261224T235008652Z",
+          "at": "2026-12-24T23:53:07.240Z"
+        },
+        "delivery": {
+          "sha": "e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f/beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01/metadata.md",
+          "note": "雲階小象霧藍頭部；.48×.37×.43m、1216 tris/576 quads，231 頸部遮蔽射線無漏、最小61.748mm；已記眼耳口與鼻根定位，2048² RGBA及±15°；Blender/GLB回讀通過，未驗Cubism與其他部件。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue375-20261224T235008652Z",
+          "at": "2026-12-24T23:53:07.240Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-375/v001__Dot-3__20261224T235307Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29107,16 +29135,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-head-base",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue375-20261224T235008652Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T23:50:08.652Z",
-        "expires_at": "2026-12-25T00:50:08.652Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-375/dot3-issue375-20261224T235008652Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue375-20261224T235008652Z",
         "member": "Dot#3",
@@ -29124,6 +29144,38 @@
         "expires_at": "2026-12-25T00:50:08.652Z",
         "mode": "exclusive",
         "work_branch": "work/issue-375/dot3-issue375-20261224T235008652Z"
+      },
+      "deliveries": [
+        {
+          "sha": "e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f/beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01/metadata.md",
+          "note": "雲階小象霧藍頭部；.48×.37×.43m、1216 tris/576 quads，231 頸部遮蔽射線無漏、最小61.748mm；已記眼耳口與鼻根定位，2048² RGBA及±15°；Blender/GLB回讀通過，未驗Cubism與其他部件。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue375-20261224T235008652Z",
+          "at": "2026-12-24T23:53:07.240Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-375/v001__Dot-3__20261224T235307Z"
+        }
+      ],
+      "completion": {
+        "sha": "e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/e688fbf1a9fd2db9505c8467702dd24b69605581dd9101a0fd0f553dce5c3d8f/beast_fighter/characters/cloud-elephant-l2d-head-base/standard-poly/cloud-elephant-l2d-head-base__Dot-3__20261225-075208__v01/metadata.md",
+        "note": "雲階小象霧藍頭部；.48×.37×.43m、1216 tris/576 quads，231 頸部遮蔽射線無漏、最小61.748mm；已記眼耳口與鼻根定位，2048² RGBA及±15°；Blender/GLB回讀通過，未驗Cubism與其他部件。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue375-20261224T235008652Z",
+        "at": "2026-12-24T23:53:07.240Z"
+      },
+      "claim_history": {
+        "dot3-issue375-20261224T235008652Z": {
+          "claim_id": "dot3-issue375-20261224T235008652Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T23:50:08.652Z",
+          "expires_at": "2026-12-25T00:50:08.652Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-375/dot3-issue375-20261224T235008652Z"
+        }
       }
     },
     "issue-376": {
