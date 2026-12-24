@@ -13438,6 +13438,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue356-20261224T222232212Z": {
+      "digest": "409bda187b963c897ac3925b0bdc5949f99e277d664827d06883eab3874f9a22",
+      "result": {
+        "task_id": "issue-356",
+        "claim_id": "dot3-issue356-20261224T222232212Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T22:22:32.212Z",
+        "expires_at": "2026-12-24T23:22:32.212Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-356/dot3-issue356-20261224T222232212Z"
+      }
     }
   },
   "tasks": {
@@ -28685,7 +28697,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue356-20261224T222232212Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T22:22:32.212Z",
+        "expires_at": "2026-12-24T23:22:32.212Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-356/dot3-issue356-20261224T222232212Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue356-20261224T222232212Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T22:22:32.212Z",
+        "expires_at": "2026-12-24T23:22:32.212Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-356/dot3-issue356-20261224T222232212Z"
+      }
     },
     "issue-357": {
       "title": "[工作單][待製][P1][L2D-120-055] 竹影小熊貓（新分件版）｜右眼眨眼層 v001",
