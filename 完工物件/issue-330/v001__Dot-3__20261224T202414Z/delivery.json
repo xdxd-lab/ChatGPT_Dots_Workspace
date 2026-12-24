@@ -1,0 +1,12 @@
+{
+  "sha": "7577f0ff12d2c1f2bc0b2150d6187a2a4627bcfb77b0da6f29b047083fff0f02",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/7577f0ff12d2c1f2bc0b2150d6187a2a4627bcfb77b0da6f29b047083fff0f02/whackamole_polarbear/characters/aurora-bear-l2d-eye-r/standard-poly/aurora-bear-l2d-eye-r__Dot-3__20261225-042310__v01/metadata.md",
+  "note": "原創極光雪地小熊右眼，256 tris、3 態 morph；Blender/GLB 回讀、2048 RGBA、24,234 曲面測點、兩眼鏡像誤差≤0.105 mm、左眼獨立零漂移；Cubism/遊戲未驗。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue330-20261224T202104517Z",
+  "at": "2026-12-24T20:24:14.538Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-330/v001__Dot-3__20261224T202414Z"
+}
