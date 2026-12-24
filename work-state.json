@@ -12970,6 +12970,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-302/dot3-issue302-20261224T162242045Z"
       }
+    },
+    "dot3-issue302-complete-20261224T162714Z": {
+      "digest": "d26bc9ab01d67f36135f1593c9c0c9001e8c0900ffebe9312f0560f6f302da26",
+      "result": {
+        "task_id": "issue-302",
+        "claim_id": "dot3-issue302-20261224T162242045Z",
+        "artifact": {
+          "sha": "351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7/plush_rescue/characters/custard-courier-l2d-head-base/standard-poly/custard-courier-l2d-head-base__Dot-3__20261225-002606__v01/metadata.md",
+          "note": "1216/1400 tris；BLEND及GLB回讀、2048²透明正面與±15°預覽、231條頸部遮蔽射線零漏失；13檔主分支已回讀。Cubism與引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue302-20261224T162242045Z",
+          "at": "2026-12-24T16:27:14.879Z"
+        },
+        "delivery": {
+          "sha": "351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7/plush_rescue/characters/custard-courier-l2d-head-base/standard-poly/custard-courier-l2d-head-base__Dot-3__20261225-002606__v01/metadata.md",
+          "note": "1216/1400 tris；BLEND及GLB回讀、2048²透明正面與±15°預覽、231條頸部遮蔽射線零漏失；13檔主分支已回讀。Cubism與引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue302-20261224T162242045Z",
+          "at": "2026-12-24T16:27:14.879Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-302/v001__Dot-3__20261224T162714Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -27259,16 +27287,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-head-base",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue302-20261224T162242045Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T16:22:42.045Z",
-        "expires_at": "2026-12-24T17:22:42.045Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-302/dot3-issue302-20261224T162242045Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue302-20261224T162242045Z",
         "member": "Dot#3",
@@ -27276,6 +27296,38 @@
         "expires_at": "2026-12-24T17:22:42.045Z",
         "mode": "exclusive",
         "work_branch": "work/issue-302/dot3-issue302-20261224T162242045Z"
+      },
+      "deliveries": [
+        {
+          "sha": "351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7/plush_rescue/characters/custard-courier-l2d-head-base/standard-poly/custard-courier-l2d-head-base__Dot-3__20261225-002606__v01/metadata.md",
+          "note": "1216/1400 tris；BLEND及GLB回讀、2048²透明正面與±15°預覽、231條頸部遮蔽射線零漏失；13檔主分支已回讀。Cubism與引擎未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue302-20261224T162242045Z",
+          "at": "2026-12-24T16:27:14.879Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-302/v001__Dot-3__20261224T162714Z"
+        }
+      ],
+      "completion": {
+        "sha": "351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/351054b258881826624b4f7bfb05b120573706dc71ad9220e4aef9899801ecd7/plush_rescue/characters/custard-courier-l2d-head-base/standard-poly/custard-courier-l2d-head-base__Dot-3__20261225-002606__v01/metadata.md",
+        "note": "1216/1400 tris；BLEND及GLB回讀、2048²透明正面與±15°預覽、231條頸部遮蔽射線零漏失；13檔主分支已回讀。Cubism與引擎未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue302-20261224T162242045Z",
+        "at": "2026-12-24T16:27:14.879Z"
+      },
+      "claim_history": {
+        "dot3-issue302-20261224T162242045Z": {
+          "claim_id": "dot3-issue302-20261224T162242045Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T16:22:42.045Z",
+          "expires_at": "2026-12-24T17:22:42.045Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-302/dot3-issue302-20261224T162242045Z"
+        }
       }
     },
     "issue-304": {
