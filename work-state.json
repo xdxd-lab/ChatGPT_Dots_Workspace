@@ -13398,6 +13398,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue350-20261224T215122624Z": {
+      "digest": "aea1ab5697b34ef9b5323910502b4b71c90d5184fe28fa09f32b4d7304c5304c",
+      "result": {
+        "task_id": "issue-350",
+        "claim_id": "dot3-issue350-20261224T215122624Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T21:51:22.624Z",
+        "expires_at": "2026-12-24T22:51:22.624Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-350/dot3-issue350-20261224T215122624Z"
+      }
     }
   },
   "tasks": {
@@ -28569,7 +28581,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue350-20261224T215122624Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T21:51:22.624Z",
+        "expires_at": "2026-12-24T22:51:22.624Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-350/dot3-issue350-20261224T215122624Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue350-20261224T215122624Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T21:51:22.624Z",
+        "expires_at": "2026-12-24T22:51:22.624Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-350/dot3-issue350-20261224T215122624Z"
+      }
     },
     "issue-352": {
       "title": "[工作單][待製][P2][L2D-120-051] 竹影小熊貓（新分件版）｜頸部遮縫層 v001",
