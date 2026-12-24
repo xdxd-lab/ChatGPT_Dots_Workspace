@@ -13370,6 +13370,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-351/dot3-issue351-20261224T212055806Z"
       }
+    },
+    "dot3-issue351-complete-2026-12-24T21:24:45.375Z": {
+      "digest": "03e364592f3bafbf933e41d8ecceeeeec6715459e5a6f631b2c2a4ff4a75b10f",
+      "result": {
+        "task_id": "issue-351",
+        "claim_id": "dot3-issue351-20261224T212055806Z",
+        "artifact": {
+          "sha": "25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c/beast_fighter/characters/bamboo-panda-l2d-head-base/standard-poly/bamboo-panda-l2d-head-base__Dot-3__20261225-052354__v01/metadata.md",
+          "note": "竹影小熊貓原創新分件頭殼，1216 tris/576 quads，.52×.37×.42 m；Blender/GLB、2048 RGBA、±15° 231 頸部代理射線通過，六個五官/耳根定錨；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue351-20261224T212055806Z",
+          "at": "2026-12-24T21:24:45.375Z"
+        },
+        "delivery": {
+          "sha": "25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c/beast_fighter/characters/bamboo-panda-l2d-head-base/standard-poly/bamboo-panda-l2d-head-base__Dot-3__20261225-052354__v01/metadata.md",
+          "note": "竹影小熊貓原創新分件頭殼，1216 tris/576 quads，.52×.37×.42 m；Blender/GLB、2048 RGBA、±15° 231 頸部代理射線通過，六個五官/耳根定錨；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue351-20261224T212055806Z",
+          "at": "2026-12-24T21:24:45.375Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-351/v001__Dot-3__20261224T212445Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28491,16 +28519,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-head-base",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue351-20261224T212055806Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T21:20:55.806Z",
-        "expires_at": "2026-12-24T22:20:55.806Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-351/dot3-issue351-20261224T212055806Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue351-20261224T212055806Z",
         "member": "Dot#3",
@@ -28508,6 +28528,38 @@
         "expires_at": "2026-12-24T22:20:55.806Z",
         "mode": "exclusive",
         "work_branch": "work/issue-351/dot3-issue351-20261224T212055806Z"
+      },
+      "deliveries": [
+        {
+          "sha": "25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c/beast_fighter/characters/bamboo-panda-l2d-head-base/standard-poly/bamboo-panda-l2d-head-base__Dot-3__20261225-052354__v01/metadata.md",
+          "note": "竹影小熊貓原創新分件頭殼，1216 tris/576 quads，.52×.37×.42 m；Blender/GLB、2048 RGBA、±15° 231 頸部代理射線通過，六個五官/耳根定錨；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue351-20261224T212055806Z",
+          "at": "2026-12-24T21:24:45.375Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-351/v001__Dot-3__20261224T212445Z"
+        }
+      ],
+      "completion": {
+        "sha": "25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/25538c8ce0d33bf158c48550f3943377cfb423957a2cac1d02a6cd6fe1d2b29c/beast_fighter/characters/bamboo-panda-l2d-head-base/standard-poly/bamboo-panda-l2d-head-base__Dot-3__20261225-052354__v01/metadata.md",
+        "note": "竹影小熊貓原創新分件頭殼，1216 tris/576 quads，.52×.37×.42 m；Blender/GLB、2048 RGBA、±15° 231 頸部代理射線通過，六個五官/耳根定錨；Cubism/遊戲未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue351-20261224T212055806Z",
+        "at": "2026-12-24T21:24:45.375Z"
+      },
+      "claim_history": {
+        "dot3-issue351-20261224T212055806Z": {
+          "claim_id": "dot3-issue351-20261224T212055806Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T21:20:55.806Z",
+          "expires_at": "2026-12-24T22:20:55.806Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-351/dot3-issue351-20261224T212055806Z"
+        }
       }
     },
     "issue-350": {
