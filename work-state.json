@@ -13330,6 +13330,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-336/dot3-issue336-20261224T205114781Z"
       }
+    },
+    "dot3-issue336-complete-2026-12-24T20:57:07.475Z": {
+      "digest": "0e8f5002d80440ab6858ce436b091de6f8f0f8a3588ce46c9be3e64573d7168b",
+      "result": {
+        "task_id": "issue-336",
+        "claim_id": "dot3-issue336-20261224T205114781Z",
+        "artifact": {
+          "sha": "6a630eaec6da3d2335d67115153f0ee6e71b5771e6105421cdf013f3c4dc795a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6a630eaec6da3d2335d67115153f0ee6e71b5771e6105421cdf013f3c4dc795a/whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms/standard-poly/aurora-bear-l2d-mouth-forms__Dot-3__20261225-045453__v01/metadata.md",
+          "note": "原創極光雪地小熊七態口型，384 tris、六個 morph targets、預設單一閉口；Blender/GLB、7×2048 RGBA、105 組形狀 181,650 曲面樣本最小間隙0.966 mm，錨點零漂移；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue336-20261224T205114781Z",
+          "at": "2026-12-24T20:57:07.475Z"
+        },
+        "delivery": {
+          "sha": "6a630eaec6da3d2335d67115153f0ee6e71b5771e6105421cdf013f3c4dc795a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6a630eaec6da3d2335d67115153f0ee6e71b5771e6105421cdf013f3c4dc795a/whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms/standard-poly/aurora-bear-l2d-mouth-forms__Dot-3__20261225-045453__v01/metadata.md",
+          "note": "原創極光雪地小熊七態口型，384 tris、六個 morph targets、預設單一閉口；Blender/GLB、7×2048 RGBA、105 組形狀 181,650 曲面樣本最小間隙0.966 mm，錨點零漂移；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue336-20261224T205114781Z",
+          "at": "2026-12-24T20:57:07.475Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-336/v001__Dot-3__20261224T205707Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28285,16 +28313,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue336-20261224T205114781Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-24T20:51:14.781Z",
-        "expires_at": "2026-12-24T21:51:14.781Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-336/dot3-issue336-20261224T205114781Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue336-20261224T205114781Z",
         "member": "Dot#3",
@@ -28302,6 +28322,38 @@
         "expires_at": "2026-12-24T21:51:14.781Z",
         "mode": "exclusive",
         "work_branch": "work/issue-336/dot3-issue336-20261224T205114781Z"
+      },
+      "deliveries": [
+        {
+          "sha": "6a630eaec6da3d2335d67115153f0ee6e71b5771e6105421cdf013f3c4dc795a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/6a630eaec6da3d2335d67115153f0ee6e71b5771e6105421cdf013f3c4dc795a/whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms/standard-poly/aurora-bear-l2d-mouth-forms__Dot-3__20261225-045453__v01/metadata.md",
+          "note": "原創極光雪地小熊七態口型，384 tris、六個 morph targets、預設單一閉口；Blender/GLB、7×2048 RGBA、105 組形狀 181,650 曲面樣本最小間隙0.966 mm，錨點零漂移；Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue336-20261224T205114781Z",
+          "at": "2026-12-24T20:57:07.475Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-336/v001__Dot-3__20261224T205707Z"
+        }
+      ],
+      "completion": {
+        "sha": "6a630eaec6da3d2335d67115153f0ee6e71b5771e6105421cdf013f3c4dc795a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/6a630eaec6da3d2335d67115153f0ee6e71b5771e6105421cdf013f3c4dc795a/whackamole_polarbear/characters/aurora-bear-l2d-mouth-forms/standard-poly/aurora-bear-l2d-mouth-forms__Dot-3__20261225-045453__v01/metadata.md",
+        "note": "原創極光雪地小熊七態口型，384 tris、六個 morph targets、預設單一閉口；Blender/GLB、7×2048 RGBA、105 組形狀 181,650 曲面樣本最小間隙0.966 mm，錨點零漂移；Cubism/遊戲未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue336-20261224T205114781Z",
+        "at": "2026-12-24T20:57:07.475Z"
+      },
+      "claim_history": {
+        "dot3-issue336-20261224T205114781Z": {
+          "claim_id": "dot3-issue336-20261224T205114781Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-24T20:51:14.781Z",
+          "expires_at": "2026-12-24T21:51:14.781Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-336/dot3-issue336-20261224T205114781Z"
+        }
       }
     },
     "issue-333": {
