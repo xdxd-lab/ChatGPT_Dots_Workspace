@@ -13158,6 +13158,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue327-20261224T185101206Z": {
+      "digest": "c674f32a2be7086a26552bc3744792239dfe6dcd14be5dfe4a056679bf7bd126",
+      "result": {
+        "task_id": "issue-327",
+        "claim_id": "dot3-issue327-20261224T185101206Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T18:51:01.206Z",
+        "expires_at": "2026-12-24T19:51:01.206Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-327/dot3-issue327-20261224T185101206Z"
+      }
     }
   },
   "tasks": {
@@ -27864,7 +27876,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue327-20261224T185101206Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T18:51:01.206Z",
+        "expires_at": "2026-12-24T19:51:01.206Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-327/dot3-issue327-20261224T185101206Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue327-20261224T185101206Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-24T18:51:01.206Z",
+        "expires_at": "2026-12-24T19:51:01.206Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-327/dot3-issue327-20261224T185101206Z"
+      }
     },
     "issue-324": {
       "title": "[工作單][待製][P1][L2D-120-026] 極光雪地小熊（原創）｜軀幹基底 v001",
