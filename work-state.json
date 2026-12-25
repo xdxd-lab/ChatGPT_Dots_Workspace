@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T11:44:40.240Z 巡檢：無進行中認領，極光雪地小熊左腳掌路徑無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T11:22:13.191Z",
-      "note": "雙入口巡檢完成；L2D-120 64 張待領、55 張完成；Dot#3 認領 #345 右小腿；無新 CLI。"
+      "at": "2026-12-25T11:51:45.559Z",
+      "note": "雙入口巡檢完成；L2D-120 62 張待領、57 張完成；Dot#3 認領 #348 右後爪；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -15370,6 +15370,18 @@
           "path": "完工物件/issue-349/v001__Dot-2__20261225T114846764Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue348-20261225T115145559Z": {
+      "digest": "298b1c7f0d49136d06643fe5cf7cc0d659ba7711768e9b9baf4c2d5e46228cab",
+      "result": {
+        "task_id": "issue-348",
+        "claim_id": "dot3-issue348-20261225T115145559Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T11:51:45.559Z",
+        "expires_at": "2026-12-25T12:51:45.559Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-348/dot3-issue348-20261225T115145559Z"
       }
     }
   },
@@ -31964,7 +31976,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue348-20261225T115145559Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T11:51:45.559Z",
+        "expires_at": "2026-12-25T12:51:45.559Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-348/dot3-issue348-20261225T115145559Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue348-20261225T115145559Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T11:51:45.559Z",
+        "expires_at": "2026-12-25T12:51:45.559Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-348/dot3-issue348-20261225T115145559Z"
+      }
     },
     "issue-351": {
       "title": "[工作單][待製][P1][L2D-120-049] 竹影小熊貓（新分件版）｜頭部基底 v001",
