@@ -16441,6 +16441,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-380/dot2-issue380-claim-20261225T184101898Z"
       }
+    },
+    "dot2-issue380-complete-20261225T184701440Z": {
+      "digest": "61a57d1e98098097307a6024dd5193b42f325eaadd3147ba0475aeca9b9e6a8c",
+      "result": {
+        "task_id": "issue-380",
+        "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+        "artifact": {
+          "sha": "f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465/beast_fighter/characters/cloud-elephant-l2d-brow-r/standard-poly/cloud-elephant-l2d-brow-r__Dot-2__20261226-024423__v01",
+          "note": "右眉 128 tris/260；三態與混合 36 組/格式，69,120 頭表面取樣/格式 min1.226mm，眼間32.208mm；6 組左右鏡像零誤差、獨立形變，BLEND/GLB、2048² RGBA、±15°、8 PNG。20檔遠端核對，未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+          "at": "2026-12-25T18:47:01.440Z"
+        },
+        "delivery": {
+          "sha": "f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465/beast_fighter/characters/cloud-elephant-l2d-brow-r/standard-poly/cloud-elephant-l2d-brow-r__Dot-2__20261226-024423__v01",
+          "note": "右眉 128 tris/260；三態與混合 36 組/格式，69,120 頭表面取樣/格式 min1.226mm，眼間32.208mm；6 組左右鏡像零誤差、獨立形變，BLEND/GLB、2048² RGBA、±15°、8 PNG。20檔遠端核對，未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+          "at": "2026-12-25T18:47:01.440Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-380/v001__Dot-2__20261225T184701440Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -34650,16 +34678,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-brow-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue380-claim-20261225T184101898Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T18:41:01.898Z",
-        "expires_at": "2026-12-25T19:41:01.898Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-380/dot2-issue380-claim-20261225T184101898Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue380-claim-20261225T184101898Z",
         "member": "Dot#2",
@@ -34667,6 +34687,38 @@
         "expires_at": "2026-12-25T19:41:01.898Z",
         "mode": "exclusive",
         "work_branch": "work/issue-380/dot2-issue380-claim-20261225T184101898Z"
+      },
+      "deliveries": [
+        {
+          "sha": "f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465/beast_fighter/characters/cloud-elephant-l2d-brow-r/standard-poly/cloud-elephant-l2d-brow-r__Dot-2__20261226-024423__v01",
+          "note": "右眉 128 tris/260；三態與混合 36 組/格式，69,120 頭表面取樣/格式 min1.226mm，眼間32.208mm；6 組左右鏡像零誤差、獨立形變，BLEND/GLB、2048² RGBA、±15°、8 PNG。20檔遠端核對，未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+          "at": "2026-12-25T18:47:01.440Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-380/v001__Dot-2__20261225T184701440Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue380-claim-20261225T184101898Z": {
+          "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T18:41:01.898Z",
+          "expires_at": "2026-12-25T19:41:01.898Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-380/dot2-issue380-claim-20261225T184101898Z"
+        }
+      },
+      "completion": {
+        "sha": "f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465/beast_fighter/characters/cloud-elephant-l2d-brow-r/standard-poly/cloud-elephant-l2d-brow-r__Dot-2__20261226-024423__v01",
+        "note": "右眉 128 tris/260；三態與混合 36 組/格式，69,120 頭表面取樣/格式 min1.226mm，眼間32.208mm；6 組左右鏡像零誤差、獨立形變，BLEND/GLB、2048² RGBA、±15°、8 PNG。20檔遠端核對，未驗Cubism/引擎。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+        "at": "2026-12-25T18:47:01.440Z"
       }
     },
     "issue-383": {

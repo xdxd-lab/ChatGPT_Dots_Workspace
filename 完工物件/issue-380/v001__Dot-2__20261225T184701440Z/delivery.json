@@ -1,0 +1,12 @@
+{
+  "sha": "f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/f73ea0ec6e421847e1732ae8c94fee7339bef3f898c9bccf03187fc881047465/beast_fighter/characters/cloud-elephant-l2d-brow-r/standard-poly/cloud-elephant-l2d-brow-r__Dot-2__20261226-024423__v01",
+  "note": "右眉 128 tris/260；三態與混合 36 組/格式，69,120 頭表面取樣/格式 min1.226mm，眼間32.208mm；6 組左右鏡像零誤差、獨立形變，BLEND/GLB、2048² RGBA、±15°、8 PNG。20檔遠端核對，未驗Cubism/引擎。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+  "at": "2026-12-25T18:47:01.440Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-380/v001__Dot-2__20261225T184701440Z"
+}
