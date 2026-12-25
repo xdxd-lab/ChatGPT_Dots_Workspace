@@ -1,0 +1,12 @@
+{
+  "sha": "9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2/whackamole_polarbear/characters/aurora-bear-l2d-shin-l/standard-poly/aurora-bear-l2d-shin-l__Dot-2__20261225-191607__v01",
+  "note": "左小腿720 tris、1材質，膝(-.10,0,.16)→踝(-.10,0,.05)，31組姿態/格式實際大腿膝搭接≥63.633mm，灰足代理≥45.127mm，18組髖膝父子姿態≥73點、錨點<1µm；Blend/GLB、8 PNG、20檔回讀通過，未驗真足/Cubism/遊戲。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue346-20261225T111131100Z",
+  "at": "2026-12-25T11:16:35.208Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-346/v001__Dot-2__20261225T111635208Z"
+}

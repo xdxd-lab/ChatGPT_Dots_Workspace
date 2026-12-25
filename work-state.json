@@ -15256,6 +15256,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-346/dot2-issue346-20261225T111131100Z"
       }
+    },
+    "dot2-complete346-20261225T111635208Z": {
+      "digest": "a77fef2a098e7d403d2a8aa4fdb5b4262060ae896811acb237da994a33646391",
+      "result": {
+        "task_id": "issue-346",
+        "claim_id": "dot2-issue346-20261225T111131100Z",
+        "artifact": {
+          "sha": "9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2/whackamole_polarbear/characters/aurora-bear-l2d-shin-l/standard-poly/aurora-bear-l2d-shin-l__Dot-2__20261225-191607__v01",
+          "note": "左小腿720 tris、1材質，膝(-.10,0,.16)→踝(-.10,0,.05)，31組姿態/格式實際大腿膝搭接≥63.633mm，灰足代理≥45.127mm，18組髖膝父子姿態≥73點、錨點<1µm；Blend/GLB、8 PNG、20檔回讀通過，未驗真足/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue346-20261225T111131100Z",
+          "at": "2026-12-25T11:16:35.208Z"
+        },
+        "delivery": {
+          "sha": "9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2/whackamole_polarbear/characters/aurora-bear-l2d-shin-l/standard-poly/aurora-bear-l2d-shin-l__Dot-2__20261225-191607__v01",
+          "note": "左小腿720 tris、1材質，膝(-.10,0,.16)→踝(-.10,0,.05)，31組姿態/格式實際大腿膝搭接≥63.633mm，灰足代理≥45.127mm，18組髖膝父子姿態≥73點、錨點<1µm；Blend/GLB、8 PNG、20檔回讀通過，未驗真足/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue346-20261225T111131100Z",
+          "at": "2026-12-25T11:16:35.208Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-346/v001__Dot-2__20261225T111635208Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -31701,16 +31729,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-shin-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue346-20261225T111131100Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T11:11:31.100Z",
-        "expires_at": "2026-12-25T12:11:31.100Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-346/dot2-issue346-20261225T111131100Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue346-20261225T111131100Z",
         "member": "Dot#2",
@@ -31718,6 +31738,38 @@
         "expires_at": "2026-12-25T12:11:31.100Z",
         "mode": "exclusive",
         "work_branch": "work/issue-346/dot2-issue346-20261225T111131100Z"
+      },
+      "deliveries": [
+        {
+          "sha": "9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2/whackamole_polarbear/characters/aurora-bear-l2d-shin-l/standard-poly/aurora-bear-l2d-shin-l__Dot-2__20261225-191607__v01",
+          "note": "左小腿720 tris、1材質，膝(-.10,0,.16)→踝(-.10,0,.05)，31組姿態/格式實際大腿膝搭接≥63.633mm，灰足代理≥45.127mm，18組髖膝父子姿態≥73點、錨點<1µm；Blend/GLB、8 PNG、20檔回讀通過，未驗真足/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue346-20261225T111131100Z",
+          "at": "2026-12-25T11:16:35.208Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-346/v001__Dot-2__20261225T111635208Z"
+        }
+      ],
+      "completion": {
+        "sha": "9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f3275b3eee7cb4c7c7486907806e8b4c1ac828731bc30f5229f1f0dd76877d2/whackamole_polarbear/characters/aurora-bear-l2d-shin-l/standard-poly/aurora-bear-l2d-shin-l__Dot-2__20261225-191607__v01",
+        "note": "左小腿720 tris、1材質，膝(-.10,0,.16)→踝(-.10,0,.05)，31組姿態/格式實際大腿膝搭接≥63.633mm，灰足代理≥45.127mm，18組髖膝父子姿態≥73點、錨點<1µm；Blend/GLB、8 PNG、20檔回讀通過，未驗真足/Cubism/遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue346-20261225T111131100Z",
+        "at": "2026-12-25T11:16:35.208Z"
+      },
+      "claim_history": {
+        "dot2-issue346-20261225T111131100Z": {
+          "claim_id": "dot2-issue346-20261225T111131100Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T11:11:31.100Z",
+          "expires_at": "2026-12-25T12:11:31.100Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-346/dot2-issue346-20261225T111131100Z"
+        }
       }
     },
     "issue-345": {
