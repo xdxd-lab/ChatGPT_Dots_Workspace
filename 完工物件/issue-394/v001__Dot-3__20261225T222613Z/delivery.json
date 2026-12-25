@@ -1,0 +1,12 @@
+{
+  "sha": "a6befb288b98d58cdba2cdb0304ea1a52bc3e44dde16a613f78948c45802149d",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/a6befb288b98d58cdba2cdb0304ea1a52bc3e44dde16a613f78948c45802149d/beast_fighter/characters/cloud-elephant-l2d-foot-r/standard-poly/cloud-elephant-l2d-foot-r__Dot-3__20261226-062521__v01/metadata.md",
+  "note": "右腳掌 648 tris、326 vertices；125.765×140.665×82 mm；中性 Z=0、19 點接地；左右鏡像誤差零，31 踝姿／格式、實際小腿最小重疊 56.221 mm；2048² RGBA；24 個真實分件組裝 26 meshes、15,316 tris；未測 Cubism／遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue394-20261225T222157228Z",
+  "at": "2026-12-25T22:26:13.992Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-394/v001__Dot-3__20261225T222613Z"
+}
