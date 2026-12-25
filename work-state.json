@@ -14379,6 +14379,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-320/dot3-issue320-20261225T055109473Z"
       }
+    },
+    "dot3-issue320-complete-2026-12-25T05:54:53.120Z": {
+      "digest": "741a1aec369025b87064a06b588221361fd74cf9aa7921745d756fe429f688a4",
+      "result": {
+        "task_id": "issue-320",
+        "claim_id": "dot3-issue320-20261225T055109473Z",
+        "artifact": {
+          "sha": "bc17c2d7e6bf3e03167dd12a9e87e8037fc4079189691b876c84634a2334b26b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc17c2d7e6bf3e03167dd12a9e87e8037fc4079189691b876c84634a2334b26b/plush_rescue/characters/custard-courier-l2d-thigh-r/standard-poly/custard-courier-l2d-thigh-r__Dot-3__20261225-135351__v01/metadata.md",
+          "note": "郵差犬右大腿720 tris，Dot#2左大腿原創鏡像、頂點/顏色差0；±30°共31態，實際軀幹髖軸向最小搭接54.589mm、膝灰模67.290mm；2048²三姿態透明層及QA；真實小腿/Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue320-20261225T055109473Z",
+          "at": "2026-12-25T05:54:53.120Z"
+        },
+        "delivery": {
+          "sha": "bc17c2d7e6bf3e03167dd12a9e87e8037fc4079189691b876c84634a2334b26b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc17c2d7e6bf3e03167dd12a9e87e8037fc4079189691b876c84634a2334b26b/plush_rescue/characters/custard-courier-l2d-thigh-r/standard-poly/custard-courier-l2d-thigh-r__Dot-3__20261225-135351__v01/metadata.md",
+          "note": "郵差犬右大腿720 tris，Dot#2左大腿原創鏡像、頂點/顏色差0；±30°共31態，實際軀幹髖軸向最小搭接54.589mm、膝灰模67.290mm；2048²三姿態透明層及QA；真實小腿/Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue320-20261225T055109473Z",
+          "at": "2026-12-25T05:54:53.120Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-320/v001__Dot-3__20261225T055453Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29599,16 +29627,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-thigh-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue320-20261225T055109473Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T05:51:09.473Z",
-        "expires_at": "2026-12-25T06:51:09.473Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-320/dot3-issue320-20261225T055109473Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue320-20261225T055109473Z",
         "member": "Dot#3",
@@ -29616,6 +29636,38 @@
         "expires_at": "2026-12-25T06:51:09.473Z",
         "mode": "exclusive",
         "work_branch": "work/issue-320/dot3-issue320-20261225T055109473Z"
+      },
+      "deliveries": [
+        {
+          "sha": "bc17c2d7e6bf3e03167dd12a9e87e8037fc4079189691b876c84634a2334b26b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc17c2d7e6bf3e03167dd12a9e87e8037fc4079189691b876c84634a2334b26b/plush_rescue/characters/custard-courier-l2d-thigh-r/standard-poly/custard-courier-l2d-thigh-r__Dot-3__20261225-135351__v01/metadata.md",
+          "note": "郵差犬右大腿720 tris，Dot#2左大腿原創鏡像、頂點/顏色差0；±30°共31態，實際軀幹髖軸向最小搭接54.589mm、膝灰模67.290mm；2048²三姿態透明層及QA；真實小腿/Cubism/遊戲未驗。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue320-20261225T055109473Z",
+          "at": "2026-12-25T05:54:53.120Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-320/v001__Dot-3__20261225T055453Z"
+        }
+      ],
+      "completion": {
+        "sha": "bc17c2d7e6bf3e03167dd12a9e87e8037fc4079189691b876c84634a2334b26b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/bc17c2d7e6bf3e03167dd12a9e87e8037fc4079189691b876c84634a2334b26b/plush_rescue/characters/custard-courier-l2d-thigh-r/standard-poly/custard-courier-l2d-thigh-r__Dot-3__20261225-135351__v01/metadata.md",
+        "note": "郵差犬右大腿720 tris，Dot#2左大腿原創鏡像、頂點/顏色差0；±30°共31態，實際軀幹髖軸向最小搭接54.589mm、膝灰模67.290mm；2048²三姿態透明層及QA；真實小腿/Cubism/遊戲未驗。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue320-20261225T055109473Z",
+        "at": "2026-12-25T05:54:53.120Z"
+      },
+      "claim_history": {
+        "dot3-issue320-20261225T055109473Z": {
+          "claim_id": "dot3-issue320-20261225T055109473Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T05:51:09.473Z",
+          "expires_at": "2026-12-25T06:51:09.473Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-320/dot3-issue320-20261225T055109473Z"
+        }
       }
     },
     "issue-318": {
