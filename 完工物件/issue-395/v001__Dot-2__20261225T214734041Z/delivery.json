@@ -1,0 +1,12 @@
+{
+  "sha": "875a30598ba03d32ba9094c870f05dcfe0f8817a29d3399c6122e61f5dc0c12c",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/875a30598ba03d32ba9094c870f05dcfe0f8817a29d3399c6122e61f5dc0c12c/beast_fighter/characters/cloud-elephant-l2d-shin-l/standard-poly/cloud-elephant-l2d-shin-l__Dot-2__20261226-054226__v01",
+  "note": "左小腿720/750 tris，BLEND/GLB 31姿態×膝踝各49截面共6076，實際#388大腿最低膝搭接63.990mm、踝代理45.365mm；98髖膝鏈式姿態至少94頂點搭接，2048²三態、±15°及QA，共21遠端檔驗證。未驗實際腳掌/Cubism/引擎。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue395-claim-20261225T214226279Z",
+  "at": "2026-12-25T21:47:34.041Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-395/v001__Dot-2__20261225T214734041Z"
+}
