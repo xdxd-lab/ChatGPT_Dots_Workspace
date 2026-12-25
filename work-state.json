@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T12:13:17.272Z 巡檢：雪熊24件完成，無進行中認領，竹影小熊貓頸部路徑無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T11:51:45.559Z",
-      "note": "雙入口巡檢完成；L2D-120 62 張待領、57 張完成；Dot#3 認領 #348 右後爪；無新 CLI。"
+      "at": "2026-12-25T12:21:41.282Z",
+      "note": "雙入口巡檢完成；L2D-120 60 張待領、59 張完成；Dot#3 認領 #353 熊貓左耳；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -15457,6 +15457,18 @@
           "path": "完工物件/issue-352/v001__Dot-2__20261225T121945989Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue353-20261225T122141282Z": {
+      "digest": "b6c0ab150df6725265956c834c72f1f1257b68d0c175582426bc38698c225229",
+      "result": {
+        "task_id": "issue-353",
+        "claim_id": "dot3-issue353-20261225T122141282Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T12:21:41.282Z",
+        "expires_at": "2026-12-25T13:21:41.282Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-353/dot3-issue353-20261225T122141282Z"
       }
     }
   },
@@ -32247,7 +32259,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue353-20261225T122141282Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T12:21:41.282Z",
+        "expires_at": "2026-12-25T13:21:41.282Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-353/dot3-issue353-20261225T122141282Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue353-20261225T122141282Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T12:21:41.282Z",
+        "expires_at": "2026-12-25T13:21:41.282Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-353/dot3-issue353-20261225T122141282Z"
+      }
     },
     "issue-355": {
       "title": "[工作單][待製][P2][L2D-120-053] 竹影小熊貓（新分件版）｜右耳可動層 v001",
