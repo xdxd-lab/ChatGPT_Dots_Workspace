@@ -14292,6 +14292,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-321/dot3-issue321-20261225T052136311Z"
       }
+    },
+    "dot3-issue321-complete-2026-12-25T05:24:54.690Z": {
+      "digest": "402fc98e72d2df4f1c9b5e446233543fb1a0ab9a54f591b09f2a6d728ba725f1",
+      "result": {
+        "task_id": "issue-321",
+        "claim_id": "dot3-issue321-20261225T052136311Z",
+        "artifact": {
+          "sha": "08ffc6302b07ae47a21e01961897c73232ddea957dbd06140e85f30b9a546a20",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/08ffc6302b07ae47a21e01961897c73232ddea957dbd06140e85f30b9a546a20/plush_rescue/characters/custard-courier-l2d-hand-r/standard-poly/custard-courier-l2d-hand-r__Dot-3__20261225-132407__v01/metadata.md",
+          "note": "郵差犬右前爪720 tris，Dot#2左掌原創鏡像、Open形態寬度+24.1%；11態鏡像頂點/顏色差0，與實際右前臂231組肘腕/開掌姿態最小搭接45.908mm。2048²放鬆/張開透明層，四張雙臂雙掌組合QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue321-20261225T052136311Z",
+          "at": "2026-12-25T05:24:54.690Z"
+        },
+        "delivery": {
+          "sha": "08ffc6302b07ae47a21e01961897c73232ddea957dbd06140e85f30b9a546a20",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/08ffc6302b07ae47a21e01961897c73232ddea957dbd06140e85f30b9a546a20/plush_rescue/characters/custard-courier-l2d-hand-r/standard-poly/custard-courier-l2d-hand-r__Dot-3__20261225-132407__v01/metadata.md",
+          "note": "郵差犬右前爪720 tris，Dot#2左掌原創鏡像、Open形態寬度+24.1%；11態鏡像頂點/顏色差0，與實際右前臂231組肘腕/開掌姿態最小搭接45.908mm。2048²放鬆/張開透明層，四張雙臂雙掌組合QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue321-20261225T052136311Z",
+          "at": "2026-12-25T05:24:54.690Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-321/v001__Dot-3__20261225T052454Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29414,16 +29442,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-hand-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue321-20261225T052136311Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T05:21:36.311Z",
-        "expires_at": "2026-12-25T06:21:36.311Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-321/dot3-issue321-20261225T052136311Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue321-20261225T052136311Z",
         "member": "Dot#3",
@@ -29431,6 +29451,38 @@
         "expires_at": "2026-12-25T06:21:36.311Z",
         "mode": "exclusive",
         "work_branch": "work/issue-321/dot3-issue321-20261225T052136311Z"
+      },
+      "deliveries": [
+        {
+          "sha": "08ffc6302b07ae47a21e01961897c73232ddea957dbd06140e85f30b9a546a20",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/08ffc6302b07ae47a21e01961897c73232ddea957dbd06140e85f30b9a546a20/plush_rescue/characters/custard-courier-l2d-hand-r/standard-poly/custard-courier-l2d-hand-r__Dot-3__20261225-132407__v01/metadata.md",
+          "note": "郵差犬右前爪720 tris，Dot#2左掌原創鏡像、Open形態寬度+24.1%；11態鏡像頂點/顏色差0，與實際右前臂231組肘腕/開掌姿態最小搭接45.908mm。2048²放鬆/張開透明層，四張雙臂雙掌組合QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue321-20261225T052136311Z",
+          "at": "2026-12-25T05:24:54.690Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-321/v001__Dot-3__20261225T052454Z"
+        }
+      ],
+      "completion": {
+        "sha": "08ffc6302b07ae47a21e01961897c73232ddea957dbd06140e85f30b9a546a20",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/08ffc6302b07ae47a21e01961897c73232ddea957dbd06140e85f30b9a546a20/plush_rescue/characters/custard-courier-l2d-hand-r/standard-poly/custard-courier-l2d-hand-r__Dot-3__20261225-132407__v01/metadata.md",
+        "note": "郵差犬右前爪720 tris，Dot#2左掌原創鏡像、Open形態寬度+24.1%；11態鏡像頂點/顏色差0，與實際右前臂231組肘腕/開掌姿態最小搭接45.908mm。2048²放鬆/張開透明層，四張雙臂雙掌組合QA；未驗Cubism/遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue321-20261225T052136311Z",
+        "at": "2026-12-25T05:24:54.690Z"
+      },
+      "claim_history": {
+        "dot3-issue321-20261225T052136311Z": {
+          "claim_id": "dot3-issue321-20261225T052136311Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T05:21:36.311Z",
+          "expires_at": "2026-12-25T06:21:36.311Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-321/dot3-issue321-20261225T052136311Z"
+        }
       }
     },
     "issue-322": {
