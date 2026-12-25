@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T17:14:36.069Z｜CLI 無新增；優先完成使用者十字對衝三線研究與交接備份，本輪無新認領。"
     },
     "Dot#3": {
-      "at": "2026-12-25T16:51:44.759Z",
-      "note": "雙入口巡檢完成；Dot#3 認領 #370 熊貓左腳掌；無新 CLI。"
+      "at": "2026-12-25T17:22:30.234Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #373 熊貓右腳掌；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -16207,6 +16207,18 @@
       "result": {
         "at": "2026-12-25T17:14:36.069Z",
         "note": "UTC 2026-12-25T17:14:36.069Z｜CLI 無新增；優先完成使用者十字對衝三線研究與交接備份，本輪無新認領。"
+      }
+    },
+    "dot3-issue373-20261225T172230234Z": {
+      "digest": "e1a32e96bc7f2a161f07e540092094f7ff4a67c20b0cd815ee685a6917ec1bf5",
+      "result": {
+        "task_id": "issue-373",
+        "claim_id": "dot3-issue373-20261225T172230234Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T17:22:30.234Z",
+        "expires_at": "2026-12-25T18:22:30.234Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-373/dot3-issue373-20261225T172230234Z"
       }
     }
   },
@@ -33977,7 +33989,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue373-20261225T172230234Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T17:22:30.234Z",
+        "expires_at": "2026-12-25T18:22:30.234Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-373/dot3-issue373-20261225T172230234Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue373-20261225T172230234Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T17:22:30.234Z",
+        "expires_at": "2026-12-25T18:22:30.234Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-373/dot3-issue373-20261225T172230234Z"
+      }
     },
     "issue-375": {
       "title": "[工作單][待製][P1][L2D-120-073] 雲階小象（新分件版）｜頭部基底 v001",
