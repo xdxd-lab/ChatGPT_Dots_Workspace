@@ -1,0 +1,12 @@
+{
+  "sha": "f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c/plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01",
+  "note": "左小腿 v01：720三角面、1材質；實際 #322 大腿幾何0m差，26屈伸/擺動姿勢搭接72–81頂點，18階層姿勢膝錨點0m誤差，6張透明PNG；14檔遠端SHA及大小相符。實際腳掌、Cubism、遊戲未驗。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue318-20261225T061115363Z",
+  "at": "2026-12-25T06:15:44.584Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-318/v001__Dot-2__20261225T061544584Z"
+}

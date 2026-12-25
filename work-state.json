@@ -14426,6 +14426,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-318/dot2-issue318-20261225T061115363Z"
       }
+    },
+    "dot2-complete-318-20261225T061544584Z": {
+      "digest": "3316a0f0081a8f18073f6dae68f857dc780728c3bc5ad05f95fc257cd7de91d9",
+      "result": {
+        "task_id": "issue-318",
+        "claim_id": "dot2-issue318-20261225T061115363Z",
+        "artifact": {
+          "sha": "f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c/plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01",
+          "note": "左小腿 v01：720三角面、1材質；實際 #322 大腿幾何0m差，26屈伸/擺動姿勢搭接72–81頂點，18階層姿勢膝錨點0m誤差，6張透明PNG；14檔遠端SHA及大小相符。實際腳掌、Cubism、遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue318-20261225T061115363Z",
+          "at": "2026-12-25T06:15:44.584Z"
+        },
+        "delivery": {
+          "sha": "f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c/plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01",
+          "note": "左小腿 v01：720三角面、1材質；實際 #322 大腿幾何0m差，26屈伸/擺動姿勢搭接72–81頂點，18階層姿勢膝錨點0m誤差，6張透明PNG；14檔遠端SHA及大小相符。實際腳掌、Cubism、遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue318-20261225T061115363Z",
+          "at": "2026-12-25T06:15:44.584Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-318/v001__Dot-2__20261225T061544584Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29695,16 +29723,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-shin-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue318-20261225T061115363Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T06:11:15.363Z",
-        "expires_at": "2026-12-25T07:11:15.363Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-318/dot2-issue318-20261225T061115363Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue318-20261225T061115363Z",
         "member": "Dot#2",
@@ -29712,6 +29732,38 @@
         "expires_at": "2026-12-25T07:11:15.363Z",
         "mode": "exclusive",
         "work_branch": "work/issue-318/dot2-issue318-20261225T061115363Z"
+      },
+      "deliveries": [
+        {
+          "sha": "f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c/plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01",
+          "note": "左小腿 v01：720三角面、1材質；實際 #322 大腿幾何0m差，26屈伸/擺動姿勢搭接72–81頂點，18階層姿勢膝錨點0m誤差，6張透明PNG；14檔遠端SHA及大小相符。實際腳掌、Cubism、遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue318-20261225T061115363Z",
+          "at": "2026-12-25T06:15:44.584Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-318/v001__Dot-2__20261225T061544584Z"
+        }
+      ],
+      "completion": {
+        "sha": "f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/f11d8bbc0fa5fce125c21b099b949b3951d05012d0555af6b4f1acaea9e80f3c/plush_rescue/characters/custard-courier-l2d-shin-l/standard-poly/custard-courier-l2d-shin-l__Dot-2__20261225-141514__v01",
+        "note": "左小腿 v01：720三角面、1材質；實際 #322 大腿幾何0m差，26屈伸/擺動姿勢搭接72–81頂點，18階層姿勢膝錨點0m誤差，6張透明PNG；14檔遠端SHA及大小相符。實際腳掌、Cubism、遊戲未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue318-20261225T061115363Z",
+        "at": "2026-12-25T06:15:44.584Z"
+      },
+      "claim_history": {
+        "dot2-issue318-20261225T061115363Z": {
+          "claim_id": "dot2-issue318-20261225T061115363Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T06:11:15.363Z",
+          "expires_at": "2026-12-25T07:11:15.363Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-318/dot2-issue318-20261225T061115363Z"
+        }
       }
     },
     "issue-323": {
