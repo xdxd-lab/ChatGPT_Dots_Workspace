@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T17:44:56.258Z｜CLI 無新增；竹影熊貓24/24（Dot#3已組合驗證），雲階小象頸部查重無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T17:22:30.234Z",
-      "note": "雙入口巡檢完成；Dot#3 認領 #373 熊貓右腳掌；無新 CLI。"
+      "at": "2026-12-25T17:50:20.082Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #374 雲階小象左耳；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -16266,6 +16266,18 @@
         "expires_at": "2026-12-25T18:44:56.258Z",
         "mode": "exclusive",
         "work_branch": "work/issue-377/dot2-issue377-claim-20261225T174456258Z"
+      }
+    },
+    "dot3-issue374-20261225T175020082Z": {
+      "digest": "154e7bbc7a600131bc30a809908380ac42775c600f49663e747919e4b971df19",
+      "result": {
+        "task_id": "issue-374",
+        "claim_id": "dot3-issue374-20261225T175020082Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T17:50:20.082Z",
+        "expires_at": "2026-12-25T18:50:20.082Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-374/dot3-issue374-20261225T175020082Z"
       }
     }
   },
@@ -34208,7 +34220,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue374-20261225T175020082Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T17:50:20.082Z",
+        "expires_at": "2026-12-25T18:50:20.082Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-374/dot3-issue374-20261225T175020082Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue374-20261225T175020082Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T17:50:20.082Z",
+        "expires_at": "2026-12-25T18:50:20.082Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-374/dot3-issue374-20261225T175020082Z"
+      }
     },
     "issue-382": {
       "title": "[工作單][待製][P2][L2D-120-077] 雲階小象（新分件版）｜右耳可動層 v001",
