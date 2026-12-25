@@ -16749,6 +16749,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-391/dot2-issue391-claim-20261225T204410360Z"
       }
+    },
+    "dot2-issue391-complete-20261225T204827416Z": {
+      "digest": "5655286f880090246e0fe9a87ada0d972293cd51b9c11f4330ec05419e9b93b7",
+      "result": {
+        "task_id": "issue-391",
+        "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+        "artifact": {
+          "sha": "e9b13acb154c2d6a8f2060aafe886682e6d7719c5cd1c174b8844876055ff8c2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/e9b13acb154c2d6a8f2060aafe886682e6d7719c5cd1c174b8844876055ff8c2/beast_fighter/characters/cloud-elephant-l2d-hand-l/standard-poly/cloud-elephant-l2d-hand-l__Dot-2__20261226-044410__v01",
+          "note": "左掌720/800 tris，Open morph 寬+23.5%，BLEND/GLB 1386姿態×149截面，實際#389左前臂最低搭接54.507mm；2048²兩態、±15°及QA，共20遠端檔驗證。未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+          "at": "2026-12-25T20:48:27.416Z"
+        },
+        "delivery": {
+          "sha": "e9b13acb154c2d6a8f2060aafe886682e6d7719c5cd1c174b8844876055ff8c2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/e9b13acb154c2d6a8f2060aafe886682e6d7719c5cd1c174b8844876055ff8c2/beast_fighter/characters/cloud-elephant-l2d-hand-l/standard-poly/cloud-elephant-l2d-hand-l__Dot-2__20261226-044410__v01",
+          "note": "左掌720/800 tris，Open morph 寬+23.5%，BLEND/GLB 1386姿態×149截面，實際#389左前臂最低搭接54.507mm；2048²兩態、±15°及QA，共20遠端檔驗證。未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+          "at": "2026-12-25T20:48:27.416Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-391/v001__Dot-2__20261225T204827416Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -35350,16 +35378,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-hand-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue391-claim-20261225T204410360Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T20:44:10.360Z",
-        "expires_at": "2026-12-25T21:44:10.360Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-391/dot2-issue391-claim-20261225T204410360Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue391-claim-20261225T204410360Z",
         "member": "Dot#2",
@@ -35367,6 +35387,38 @@
         "expires_at": "2026-12-25T21:44:10.360Z",
         "mode": "exclusive",
         "work_branch": "work/issue-391/dot2-issue391-claim-20261225T204410360Z"
+      },
+      "deliveries": [
+        {
+          "sha": "e9b13acb154c2d6a8f2060aafe886682e6d7719c5cd1c174b8844876055ff8c2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/e9b13acb154c2d6a8f2060aafe886682e6d7719c5cd1c174b8844876055ff8c2/beast_fighter/characters/cloud-elephant-l2d-hand-l/standard-poly/cloud-elephant-l2d-hand-l__Dot-2__20261226-044410__v01",
+          "note": "左掌720/800 tris，Open morph 寬+23.5%，BLEND/GLB 1386姿態×149截面，實際#389左前臂最低搭接54.507mm；2048²兩態、±15°及QA，共20遠端檔驗證。未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+          "at": "2026-12-25T20:48:27.416Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-391/v001__Dot-2__20261225T204827416Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue391-claim-20261225T204410360Z": {
+          "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T20:44:10.360Z",
+          "expires_at": "2026-12-25T21:44:10.360Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-391/dot2-issue391-claim-20261225T204410360Z"
+        }
+      },
+      "completion": {
+        "sha": "e9b13acb154c2d6a8f2060aafe886682e6d7719c5cd1c174b8844876055ff8c2",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/e9b13acb154c2d6a8f2060aafe886682e6d7719c5cd1c174b8844876055ff8c2/beast_fighter/characters/cloud-elephant-l2d-hand-l/standard-poly/cloud-elephant-l2d-hand-l__Dot-2__20261226-044410__v01",
+        "note": "左掌720/800 tris，Open morph 寬+23.5%，BLEND/GLB 1386姿態×149截面，實際#389左前臂最低搭接54.507mm；2048²兩態、±15°及QA，共20遠端檔驗證。未驗Cubism/引擎。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+        "at": "2026-12-25T20:48:27.416Z"
       }
     },
     "issue-390": {
