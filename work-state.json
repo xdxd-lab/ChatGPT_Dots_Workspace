@@ -13690,6 +13690,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-378/dot3-issue378-20261225T012055328Z"
       }
+    },
+    "dot3-issue378-complete-2026-12-25T01:24:00.955Z": {
+      "digest": "c8bf1fa6a1f91c1c598b2b58ad93910650e61a3572f56b0bb2b7dc6a389e69b6",
+      "result": {
+        "task_id": "issue-378",
+        "claim_id": "dot3-issue378-20261225T012055328Z",
+        "artifact": {
+          "sha": "86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2/beast_fighter/characters/cloud-elephant-l2d-eye-r/standard-poly/cloud-elephant-l2d-eye-r__Dot-3__20261225-092302__v01/metadata.md",
+          "note": "雲階小象右眼；256 tris、開半閉閉三態，24,234 曲面取樣 min1.439mm，雙眼三態390鏡像點最大差0.0729mm、右眨時左眼130點零漂移；3張2048² RGBA、±15°及雙眼QA；Blender/GLB回讀通過，未驗真Cubism/完整角色。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue378-20261225T012055328Z",
+          "at": "2026-12-25T01:24:00.955Z"
+        },
+        "delivery": {
+          "sha": "86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2/beast_fighter/characters/cloud-elephant-l2d-eye-r/standard-poly/cloud-elephant-l2d-eye-r__Dot-3__20261225-092302__v01/metadata.md",
+          "note": "雲階小象右眼；256 tris、開半閉閉三態，24,234 曲面取樣 min1.439mm，雙眼三態390鏡像點最大差0.0729mm、右眨時左眼130點零漂移；3張2048² RGBA、±15°及雙眼QA；Blender/GLB回讀通過，未驗真Cubism/完整角色。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue378-20261225T012055328Z",
+          "at": "2026-12-25T01:24:00.955Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-378/v001__Dot-3__20261225T012400Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29401,16 +29429,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-eye-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue378-20261225T012055328Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T01:20:55.328Z",
-        "expires_at": "2026-12-25T02:20:55.328Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-378/dot3-issue378-20261225T012055328Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue378-20261225T012055328Z",
         "member": "Dot#3",
@@ -29418,6 +29438,38 @@
         "expires_at": "2026-12-25T02:20:55.328Z",
         "mode": "exclusive",
         "work_branch": "work/issue-378/dot3-issue378-20261225T012055328Z"
+      },
+      "deliveries": [
+        {
+          "sha": "86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2/beast_fighter/characters/cloud-elephant-l2d-eye-r/standard-poly/cloud-elephant-l2d-eye-r__Dot-3__20261225-092302__v01/metadata.md",
+          "note": "雲階小象右眼；256 tris、開半閉閉三態，24,234 曲面取樣 min1.439mm，雙眼三態390鏡像點最大差0.0729mm、右眨時左眼130點零漂移；3張2048² RGBA、±15°及雙眼QA；Blender/GLB回讀通過，未驗真Cubism/完整角色。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue378-20261225T012055328Z",
+          "at": "2026-12-25T01:24:00.955Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-378/v001__Dot-3__20261225T012400Z"
+        }
+      ],
+      "completion": {
+        "sha": "86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/86beaeb1300a3ea596c6562f6f1433784e1863c8759813045dd8d5cdfe574cf2/beast_fighter/characters/cloud-elephant-l2d-eye-r/standard-poly/cloud-elephant-l2d-eye-r__Dot-3__20261225-092302__v01/metadata.md",
+        "note": "雲階小象右眼；256 tris、開半閉閉三態，24,234 曲面取樣 min1.439mm，雙眼三態390鏡像點最大差0.0729mm、右眨時左眼130點零漂移；3張2048² RGBA、±15°及雙眼QA；Blender/GLB回讀通過，未驗真Cubism/完整角色。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue378-20261225T012055328Z",
+        "at": "2026-12-25T01:24:00.955Z"
+      },
+      "claim_history": {
+        "dot3-issue378-20261225T012055328Z": {
+          "claim_id": "dot3-issue378-20261225T012055328Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T01:20:55.328Z",
+          "expires_at": "2026-12-25T02:20:55.328Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-378/dot3-issue378-20261225T012055328Z"
+        }
       }
     },
     "issue-381": {
