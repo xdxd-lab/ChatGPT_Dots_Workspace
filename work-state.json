@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T14:10:45.778Z",
-      "note": "UTC 2026-12-25T14:10:45.778Z 巡檢：CLI 無新增，熊貓左上臂已完成，右上臂路徑無既有版本。"
+      "at": "2026-12-25T14:46:07.792Z",
+      "note": "UTC 2026-12-25T14:46:07.792Z 巡檢：CLI 無新增，熊貓左前臂已完成，右前臂路徑無既有版本。"
     },
     "Dot#3": {
       "at": "2026-12-25T14:22:29.553Z",
@@ -15845,6 +15845,25 @@
           "path": "完工物件/issue-367/v001__Dot-3__20261225T142509Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T144607792Z": {
+      "digest": "146bd6c492d8b7a3161f1260cb977525dd9b7c6db4e075270a6b9b4f7bf414be",
+      "result": {
+        "at": "2026-12-25T14:46:07.792Z",
+        "note": "UTC 2026-12-25T14:46:07.792Z 巡檢：CLI 無新增，熊貓左前臂已完成，右前臂路徑無既有版本。"
+      }
+    },
+    "dot2-issue363-20261225T144607792Z": {
+      "digest": "463eb4231cb8d124b94f76c7e8ecfc32c1bb182d9fb5a5e979b58e548c9a83a6",
+      "result": {
+        "task_id": "issue-363",
+        "claim_id": "dot2-issue363-20261225T144607792Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T14:46:07.792Z",
+        "expires_at": "2026-12-25T15:46:07.792Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-363/dot2-issue363-20261225T144607792Z"
       }
     }
   },
@@ -33223,7 +33242,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue363-20261225T144607792Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T14:46:07.792Z",
+        "expires_at": "2026-12-25T15:46:07.792Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-363/dot2-issue363-20261225T144607792Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue363-20261225T144607792Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T14:46:07.792Z",
+        "expires_at": "2026-12-25T15:46:07.792Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-363/dot2-issue363-20261225T144607792Z"
+      }
     },
     "issue-364": {
       "title": "[工作單][待製][P2][L2D-120-065] 竹影小熊貓（新分件版）｜左手掌／前爪 v001",
