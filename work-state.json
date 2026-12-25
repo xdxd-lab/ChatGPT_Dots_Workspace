@@ -14205,6 +14205,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-316/dot3-issue316-20261225T045035652Z"
       }
+    },
+    "dot3-issue316-complete-2026-12-25T04:54:11.685Z": {
+      "digest": "5fed1c33e0caf7a733de759e52593853ce3b90556bd7f4eb9e1d9b932910f317",
+      "result": {
+        "task_id": "issue-316",
+        "claim_id": "dot3-issue316-20261225T045035652Z",
+        "artifact": {
+          "sha": "0f549077cb9248033d9b909b1aef9b0370895ae183964713125e52a9630681e7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f549077cb9248033d9b909b1aef9b0370895ae183964713125e52a9630681e7/plush_rescue/characters/custard-courier-l2d-forearm-r/standard-poly/custard-courier-l2d-forearm-r__Dot-3__20261225-125314__v01/metadata.md",
+          "note": "郵差犬右前臂，Dot#2左前臂鏡像720 tris，實際頂點/顏色鏡像差0；±30°共31態，與實際右上臂射線深度搭接≥57.648mm、腕灰模≥46.025mm；2048²三態透明分層；未驗真實手掌/Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue316-20261225T045035652Z",
+          "at": "2026-12-25T04:54:11.685Z"
+        },
+        "delivery": {
+          "sha": "0f549077cb9248033d9b909b1aef9b0370895ae183964713125e52a9630681e7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f549077cb9248033d9b909b1aef9b0370895ae183964713125e52a9630681e7/plush_rescue/characters/custard-courier-l2d-forearm-r/standard-poly/custard-courier-l2d-forearm-r__Dot-3__20261225-125314__v01/metadata.md",
+          "note": "郵差犬右前臂，Dot#2左前臂鏡像720 tris，實際頂點/顏色鏡像差0；±30°共31態，與實際右上臂射線深度搭接≥57.648mm、腕灰模≥46.025mm；2048²三態透明分層；未驗真實手掌/Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue316-20261225T045035652Z",
+          "at": "2026-12-25T04:54:11.685Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-316/v001__Dot-3__20261225T045411Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29229,16 +29257,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-forearm-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue316-20261225T045035652Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T04:50:35.652Z",
-        "expires_at": "2026-12-25T05:50:35.652Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-316/dot3-issue316-20261225T045035652Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue316-20261225T045035652Z",
         "member": "Dot#3",
@@ -29246,6 +29266,38 @@
         "expires_at": "2026-12-25T05:50:35.652Z",
         "mode": "exclusive",
         "work_branch": "work/issue-316/dot3-issue316-20261225T045035652Z"
+      },
+      "deliveries": [
+        {
+          "sha": "0f549077cb9248033d9b909b1aef9b0370895ae183964713125e52a9630681e7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f549077cb9248033d9b909b1aef9b0370895ae183964713125e52a9630681e7/plush_rescue/characters/custard-courier-l2d-forearm-r/standard-poly/custard-courier-l2d-forearm-r__Dot-3__20261225-125314__v01/metadata.md",
+          "note": "郵差犬右前臂，Dot#2左前臂鏡像720 tris，實際頂點/顏色鏡像差0；±30°共31態，與實際右上臂射線深度搭接≥57.648mm、腕灰模≥46.025mm；2048²三態透明分層；未驗真實手掌/Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue316-20261225T045035652Z",
+          "at": "2026-12-25T04:54:11.685Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-316/v001__Dot-3__20261225T045411Z"
+        }
+      ],
+      "completion": {
+        "sha": "0f549077cb9248033d9b909b1aef9b0370895ae183964713125e52a9630681e7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/0f549077cb9248033d9b909b1aef9b0370895ae183964713125e52a9630681e7/plush_rescue/characters/custard-courier-l2d-forearm-r/standard-poly/custard-courier-l2d-forearm-r__Dot-3__20261225-125314__v01/metadata.md",
+        "note": "郵差犬右前臂，Dot#2左前臂鏡像720 tris，實際頂點/顏色鏡像差0；±30°共31態，與實際右上臂射線深度搭接≥57.648mm、腕灰模≥46.025mm；2048²三態透明分層；未驗真實手掌/Cubism/遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue316-20261225T045035652Z",
+        "at": "2026-12-25T04:54:11.685Z"
+      },
+      "claim_history": {
+        "dot3-issue316-20261225T045035652Z": {
+          "claim_id": "dot3-issue316-20261225T045035652Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T04:50:35.652Z",
+          "expires_at": "2026-12-25T05:50:35.652Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-316/dot3-issue316-20261225T045035652Z"
+        }
       }
     },
     "issue-319": {
