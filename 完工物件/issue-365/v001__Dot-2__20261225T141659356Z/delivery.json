@@ -1,0 +1,12 @@
+{
+  "sha": "7a8777c1f3a9f727e485b0f7a76487d982de7b223e6396eb7586a5a193e07ab1",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/7a8777c1f3a9f727e485b0f7a76487d982de7b223e6396eb7586a5a193e07ab1/beast_fighter/characters/bamboo-panda-l2d-upper-arm-r/standard-poly/bamboo-panda-l2d-upper-arm-r__Dot-2__20261225-221636__v01",
+  "note": "熊貓右上臂：720 tris/1材質，實際左臂精確鏡像，31姿態；真實軀幹肩重疊≥53.212mm、肘代理≥65.148mm，閉合幾何與軸距正確。BLEND/GLB及2048² PNG通過，未驗真實前臂/Cubism/遊戲。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue365-20261225T141045778Z",
+  "at": "2026-12-25T14:16:59.356Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-365/v001__Dot-2__20261225T141659356Z"
+}
