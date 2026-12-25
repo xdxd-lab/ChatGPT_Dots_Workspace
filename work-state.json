@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T05:40:56.472Z 巡檢：無進行中認領，左大腿路徑無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T05:21:36.311Z",
-      "note": "雙入口巡檢完成；L2D-120 87 張待領、32 張完成；Dot#3 認領 #321 右手掌；無新 CLI。"
+      "at": "2026-12-25T05:51:09.473Z",
+      "note": "雙入口巡檢完成；L2D-120 85 張待領、34 張完成；Dot#3 認領 #320 右大腿；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -14366,6 +14366,18 @@
           "path": "完工物件/issue-322/v001__Dot-2__20261225T054459913Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue320-20261225T055109473Z": {
+      "digest": "9ee4acf3c5d7c9770940f327d953096851425fcf87c09a7be1648ade0cc400d4",
+      "result": {
+        "task_id": "issue-320",
+        "claim_id": "dot3-issue320-20261225T055109473Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T05:51:09.473Z",
+        "expires_at": "2026-12-25T06:51:09.473Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-320/dot3-issue320-20261225T055109473Z"
       }
     }
   },
@@ -29588,7 +29600,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue320-20261225T055109473Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T05:51:09.473Z",
+        "expires_at": "2026-12-25T06:51:09.473Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-320/dot3-issue320-20261225T055109473Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue320-20261225T055109473Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T05:51:09.473Z",
+        "expires_at": "2026-12-25T06:51:09.473Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-320/dot3-issue320-20261225T055109473Z"
+      }
     },
     "issue-318": {
       "title": "[工作單][待製][P2][L2D-120-021] 奶油色垂耳郵差犬（原創）｜左小腿 v001",
