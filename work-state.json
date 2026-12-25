@@ -15430,6 +15430,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-352/dot2-issue352-20261225T121317272Z"
       }
+    },
+    "dot2-complete352-20261225T121945989Z": {
+      "digest": "97dfc8fd4987200bdea01fd26750267f941b696bcf59f63afb5ae3ac1a326c10",
+      "result": {
+        "task_id": "issue-352",
+        "claim_id": "dot2-issue352-20261225T121317272Z",
+        "artifact": {
+          "sha": "6f6fe8454fbb0e8b815471b37ea54d43116c18bc0c6d162d7e13333188d6c21d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6f6fe8454fbb0e8b815471b37ea54d43116c18bc0c6d162d7e13333188d6c21d/beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01",
+          "note": "576 tris/1 material/4 morphs; actual #351/#350 35 poses, head 290 and torso ≥145 interior vertices, 9555 union rays no gaps; 2048 RGBA and Blender/GLB verified. Cubism/game untested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue352-20261225T121317272Z",
+          "at": "2026-12-25T12:19:45.989Z"
+        },
+        "delivery": {
+          "sha": "6f6fe8454fbb0e8b815471b37ea54d43116c18bc0c6d162d7e13333188d6c21d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6f6fe8454fbb0e8b815471b37ea54d43116c18bc0c6d162d7e13333188d6c21d/beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01",
+          "note": "576 tris/1 material/4 morphs; actual #351/#350 35 poses, head 290 and torso ≥145 interior vertices, 9555 union rays no gaps; 2048 RGBA and Blender/GLB verified. Cubism/game untested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue352-20261225T121317272Z",
+          "at": "2026-12-25T12:19:45.989Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-352/v001__Dot-2__20261225T121945989Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -32169,16 +32197,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-neck-joint",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue352-20261225T121317272Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T12:13:17.272Z",
-        "expires_at": "2026-12-25T13:13:17.272Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-352/dot2-issue352-20261225T121317272Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue352-20261225T121317272Z",
         "member": "Dot#2",
@@ -32186,6 +32206,38 @@
         "expires_at": "2026-12-25T13:13:17.272Z",
         "mode": "exclusive",
         "work_branch": "work/issue-352/dot2-issue352-20261225T121317272Z"
+      },
+      "deliveries": [
+        {
+          "sha": "6f6fe8454fbb0e8b815471b37ea54d43116c18bc0c6d162d7e13333188d6c21d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6f6fe8454fbb0e8b815471b37ea54d43116c18bc0c6d162d7e13333188d6c21d/beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01",
+          "note": "576 tris/1 material/4 morphs; actual #351/#350 35 poses, head 290 and torso ≥145 interior vertices, 9555 union rays no gaps; 2048 RGBA and Blender/GLB verified. Cubism/game untested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue352-20261225T121317272Z",
+          "at": "2026-12-25T12:19:45.989Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-352/v001__Dot-2__20261225T121945989Z"
+        }
+      ],
+      "completion": {
+        "sha": "6f6fe8454fbb0e8b815471b37ea54d43116c18bc0c6d162d7e13333188d6c21d",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/6f6fe8454fbb0e8b815471b37ea54d43116c18bc0c6d162d7e13333188d6c21d/beast_fighter/characters/bamboo-panda-l2d-neck-joint/standard-poly/bamboo-panda-l2d-neck-joint__Dot-2__20261225-201920__v01",
+        "note": "576 tris/1 material/4 morphs; actual #351/#350 35 poses, head 290 and torso ≥145 interior vertices, 9555 union rays no gaps; 2048 RGBA and Blender/GLB verified. Cubism/game untested.",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue352-20261225T121317272Z",
+        "at": "2026-12-25T12:19:45.989Z"
+      },
+      "claim_history": {
+        "dot2-issue352-20261225T121317272Z": {
+          "claim_id": "dot2-issue352-20261225T121317272Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T12:13:17.272Z",
+          "expires_at": "2026-12-25T13:13:17.272Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-352/dot2-issue352-20261225T121317272Z"
+        }
       }
     },
     "issue-353": {
