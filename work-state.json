@@ -13718,6 +13718,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue387-20261225T015228440Z": {
+      "digest": "d6df39f668bc4a1d7a96d4b10386b3a0d6f9e283c63e8ba10aabba627f5eb4d5",
+      "result": {
+        "task_id": "issue-387",
+        "claim_id": "dot3-issue387-20261225T015228440Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T01:52:28.440Z",
+        "expires_at": "2026-12-25T02:52:28.440Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-387/dot3-issue387-20261225T015228440Z"
+      }
     }
   },
   "tasks": {
@@ -29506,7 +29518,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue387-20261225T015228440Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T01:52:28.440Z",
+        "expires_at": "2026-12-25T02:52:28.440Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-387/dot3-issue387-20261225T015228440Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue387-20261225T015228440Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T01:52:28.440Z",
+        "expires_at": "2026-12-25T02:52:28.440Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-387/dot3-issue387-20261225T015228440Z"
+      }
     },
     "issue-386": {
       "title": "[工作單][待製][P2][L2D-120-084] 雲階小象（新分件版）｜雙頰羞色層 v001",
