@@ -1,0 +1,12 @@
+{
+  "sha": "89a092b688f13a2b7893fcf378a36908b5f99be04098a59b5a78a606eb473899",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/89a092b688f13a2b7893fcf378a36908b5f99be04098a59b5a78a606eb473899/beast_fighter/characters/cloud-elephant-l2d-thigh-r/standard-poly/cloud-elephant-l2d-thigh-r__Dot-3__20261226-052321__v01/metadata.md",
+  "note": "右大腿 720/800 tris，BLEND/GLB 讀回，Dot#2 #388 左腿鏡射最大誤差0；31 組 ±30° ×49 射線驗實際軀幹髖最小搭接 75.816 mm、膝代理70.568 mm；2048 RGBA 與 ±15° 預覽。未驗實際小腿/Cubism/引擎。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue393-20261225T212138595Z",
+  "at": "2026-12-25T21:24:07.120Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-393/v001__Dot-3__20261225T212407Z"
+}
