@@ -13857,6 +13857,34 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue308-complete-2026-12-25T02:55:21.790Z": {
+      "digest": "8503f26d826e0a28ffbe4651caaa30ab03614db706753ae070c2921dbaabcfc2",
+      "result": {
+        "task_id": "issue-308",
+        "claim_id": "dot3-issue308-20261225T025120605Z",
+        "artifact": {
+          "sha": "088f923b3e5038e09eb14ba1c0c1c355d05eb2b713d0ed1d13eb9c9d16b74f0e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/088f923b3e5038e09eb14ba1c0c1c355d05eb2b713d0ed1d13eb9c9d16b74f0e/plush_rescue/characters/custard-courier-l2d-brow-l/standard-poly/custard-courier-l2d-brow-l__Dot-3__20261225-105442__v01/metadata.md",
+          "note": "郵差犬左眉中性/上揚/內收三態，128 tris，Blender與GLB回讀各36姿態，與實際頭殼最小間隙1.838mm、眼部最小投影距18.978mm，透明2048²三張及±15°預覽；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue308-20261225T025120605Z",
+          "at": "2026-12-25T02:55:21.790Z"
+        },
+        "delivery": {
+          "sha": "088f923b3e5038e09eb14ba1c0c1c355d05eb2b713d0ed1d13eb9c9d16b74f0e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/088f923b3e5038e09eb14ba1c0c1c355d05eb2b713d0ed1d13eb9c9d16b74f0e/plush_rescue/characters/custard-courier-l2d-brow-l/standard-poly/custard-courier-l2d-brow-l__Dot-3__20261225-105442__v01/metadata.md",
+          "note": "郵差犬左眉中性/上揚/內收三態，128 tris，Blender與GLB回讀各36姿態，與實際頭殼最小間隙1.838mm、眼部最小投影距18.978mm，透明2048²三張及±15°預覽；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue308-20261225T025120605Z",
+          "at": "2026-12-25T02:55:21.790Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-308/v001__Dot-3__20261225T025521Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28449,16 +28477,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-brow-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue308-20261225T025120605Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T02:51:20.605Z",
-        "expires_at": "2026-12-25T03:51:20.605Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-308/dot3-issue308-20261225T025120605Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue308-20261225T025120605Z",
         "member": "Dot#3",
@@ -28466,6 +28486,38 @@
         "expires_at": "2026-12-25T03:51:20.605Z",
         "mode": "exclusive",
         "work_branch": "work/issue-308/dot3-issue308-20261225T025120605Z"
+      },
+      "deliveries": [
+        {
+          "sha": "088f923b3e5038e09eb14ba1c0c1c355d05eb2b713d0ed1d13eb9c9d16b74f0e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/088f923b3e5038e09eb14ba1c0c1c355d05eb2b713d0ed1d13eb9c9d16b74f0e/plush_rescue/characters/custard-courier-l2d-brow-l/standard-poly/custard-courier-l2d-brow-l__Dot-3__20261225-105442__v01/metadata.md",
+          "note": "郵差犬左眉中性/上揚/內收三態，128 tris，Blender與GLB回讀各36姿態，與實際頭殼最小間隙1.838mm、眼部最小投影距18.978mm，透明2048²三張及±15°預覽；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue308-20261225T025120605Z",
+          "at": "2026-12-25T02:55:21.790Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-308/v001__Dot-3__20261225T025521Z"
+        }
+      ],
+      "completion": {
+        "sha": "088f923b3e5038e09eb14ba1c0c1c355d05eb2b713d0ed1d13eb9c9d16b74f0e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/088f923b3e5038e09eb14ba1c0c1c355d05eb2b713d0ed1d13eb9c9d16b74f0e/plush_rescue/characters/custard-courier-l2d-brow-l/standard-poly/custard-courier-l2d-brow-l__Dot-3__20261225-105442__v01/metadata.md",
+        "note": "郵差犬左眉中性/上揚/內收三態，128 tris，Blender與GLB回讀各36姿態，與實際頭殼最小間隙1.838mm、眼部最小投影距18.978mm，透明2048²三張及±15°預覽；未驗Cubism/遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue308-20261225T025120605Z",
+        "at": "2026-12-25T02:55:21.790Z"
+      },
+      "claim_history": {
+        "dot3-issue308-20261225T025120605Z": {
+          "claim_id": "dot3-issue308-20261225T025120605Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T02:51:20.605Z",
+          "expires_at": "2026-12-25T03:51:20.605Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-308/dot3-issue308-20261225T025120605Z"
+        }
       }
     },
     "issue-309": {
