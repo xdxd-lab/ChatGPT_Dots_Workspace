@@ -17078,6 +17078,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue398-20261225T225100524Z": {
+      "digest": "2e11efa21aaaab227c3f54d1f5b59a7e5b227200046380065fc6e90a290aa916",
+      "result": {
+        "task_id": "issue-398",
+        "claim_id": "dot3-issue398-20261225T225100524Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T22:51:00.524Z",
+        "expires_at": "2026-12-25T23:51:00.524Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-398/dot3-issue398-20261225T225100524Z"
+      }
     }
   },
   "tasks": {
@@ -36072,7 +36084,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue398-20261225T225100524Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T22:51:00.524Z",
+        "expires_at": "2026-12-25T23:51:00.524Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-398/dot3-issue398-20261225T225100524Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue398-20261225T225100524Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T22:51:00.524Z",
+        "expires_at": "2026-12-25T23:51:00.524Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-398/dot3-issue398-20261225T225100524Z"
+      }
     },
     "issue-402": {
       "title": "[工作單][待製][P2][L2D-120-098] 奶油廚房｜糖霜櫥櫃玻璃門 v001",
