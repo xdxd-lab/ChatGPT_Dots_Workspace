@@ -1,0 +1,12 @@
+{
+  "sha": "f797397b6b60fba80e1bc05a3f85727fea93e400ebc1f61ad34b3e92676d569d",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/f797397b6b60fba80e1bc05a3f85727fea93e400ebc1f61ad34b3e92676d569d/beast_fighter/characters/cloud-elephant-l2d-torso-base/standard-poly/cloud-elephant-l2d-torso-base__Dot-3__20261225-082333__v01/metadata.md",
+  "note": "雲階小象霧藍軀幹；.40×.31×.43m、1472 tris/704 quads，肩髖100代理射線最小重疊41.507/64.133mm，實際 #375 頭35垂直射線最小83.414mm；2048² RGBA、±15°及頭身QA，Blender/GLB回讀通過，未驗Cubism/真實肢體。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue376-20261225T002139418Z",
+  "at": "2026-12-25T00:24:17.643Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-376/v001__Dot-3__20261225T002417Z"
+}
