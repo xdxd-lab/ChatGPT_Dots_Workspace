@@ -1,0 +1,12 @@
+{
+  "sha": "47a34980d5b659c1d089c41babc2eeab246701ebd1cac3203f24dc40625c1437",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/47a34980d5b659c1d089c41babc2eeab246701ebd1cac3203f24dc40625c1437/beast_fighter/characters/cloud-elephant-l2d-forearm-r/standard-poly/cloud-elephant-l2d-forearm-r__Dot-3__20261226-042324__v01/metadata.md",
+  "note": "原創右前臂 720/800 tris，BLEND/GLB 讀回、與 #389 左前臂鏡射誤差 <1e-12m，31 組 ±30° ×49 射線驗 Dot#2 實際右上臂最小肘接 67.329 mm、腕代理 60.842 mm；2048 RGBA 與 ±15° 預覽。未驗實際手掌/Cubism/引擎。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue392-20261225T202147186Z",
+  "at": "2026-12-25T20:24:11.788Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-392/v001__Dot-3__20261225T202411Z"
+}
