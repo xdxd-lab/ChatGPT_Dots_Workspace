@@ -15952,6 +15952,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-366/dot2-issue366-20261225T151059762Z"
       }
+    },
+    "dot2-complete366-20261225T151731920Z": {
+      "digest": "94290c4c5782d1ffc77081dc0f7174320f29225ea12b6695f1f7d8c4ac35373d",
+      "result": {
+        "task_id": "issue-366",
+        "claim_id": "dot2-issue366-20261225T151059762Z",
+        "artifact": {
+          "sha": "71324872a26e37a3b1edb8c50974c6fd2b54ad29c81606dc8a0c51d5d3348a2f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/71324872a26e37a3b1edb8c50974c6fd2b54ad29c81606dc8a0c51d5d3348a2f/beast_fighter/characters/bamboo-panda-l2d-hand-r/standard-poly/bamboo-panda-l2d-hand-r__Dot-2__20261225-231707__v01",
+          "note": "熊貓右手掌：720 tris、Open morph寬度+23.47%、頂點色鏡射誤差0；各格式231狀態及81肩肘腕複合，真實前臂搭接≥54.494mm；BLEND/GLB及2048² PNG通過。未驗Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue366-20261225T151059762Z",
+          "at": "2026-12-25T15:17:31.920Z"
+        },
+        "delivery": {
+          "sha": "71324872a26e37a3b1edb8c50974c6fd2b54ad29c81606dc8a0c51d5d3348a2f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/71324872a26e37a3b1edb8c50974c6fd2b54ad29c81606dc8a0c51d5d3348a2f/beast_fighter/characters/bamboo-panda-l2d-hand-r/standard-poly/bamboo-panda-l2d-hand-r__Dot-2__20261225-231707__v01",
+          "note": "熊貓右手掌：720 tris、Open morph寬度+23.47%、頂點色鏡射誤差0；各格式231狀態及81肩肘腕複合，真實前臂搭接≥54.494mm；BLEND/GLB及2048² PNG通過。未驗Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue366-20261225T151059762Z",
+          "at": "2026-12-25T15:17:31.920Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-366/v001__Dot-2__20261225T151731920Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -33426,16 +33454,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-hand-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue366-20261225T151059762Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T15:10:59.762Z",
-        "expires_at": "2026-12-25T16:10:59.762Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-366/dot2-issue366-20261225T151059762Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue366-20261225T151059762Z",
         "member": "Dot#2",
@@ -33443,6 +33463,38 @@
         "expires_at": "2026-12-25T16:10:59.762Z",
         "mode": "exclusive",
         "work_branch": "work/issue-366/dot2-issue366-20261225T151059762Z"
+      },
+      "deliveries": [
+        {
+          "sha": "71324872a26e37a3b1edb8c50974c6fd2b54ad29c81606dc8a0c51d5d3348a2f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/71324872a26e37a3b1edb8c50974c6fd2b54ad29c81606dc8a0c51d5d3348a2f/beast_fighter/characters/bamboo-panda-l2d-hand-r/standard-poly/bamboo-panda-l2d-hand-r__Dot-2__20261225-231707__v01",
+          "note": "熊貓右手掌：720 tris、Open morph寬度+23.47%、頂點色鏡射誤差0；各格式231狀態及81肩肘腕複合，真實前臂搭接≥54.494mm；BLEND/GLB及2048² PNG通過。未驗Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue366-20261225T151059762Z",
+          "at": "2026-12-25T15:17:31.920Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-366/v001__Dot-2__20261225T151731920Z"
+        }
+      ],
+      "completion": {
+        "sha": "71324872a26e37a3b1edb8c50974c6fd2b54ad29c81606dc8a0c51d5d3348a2f",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/71324872a26e37a3b1edb8c50974c6fd2b54ad29c81606dc8a0c51d5d3348a2f/beast_fighter/characters/bamboo-panda-l2d-hand-r/standard-poly/bamboo-panda-l2d-hand-r__Dot-2__20261225-231707__v01",
+        "note": "熊貓右手掌：720 tris、Open morph寬度+23.47%、頂點色鏡射誤差0；各格式231狀態及81肩肘腕複合，真實前臂搭接≥54.494mm；BLEND/GLB及2048² PNG通過。未驗Cubism/遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue366-20261225T151059762Z",
+        "at": "2026-12-25T15:17:31.920Z"
+      },
+      "claim_history": {
+        "dot2-issue366-20261225T151059762Z": {
+          "claim_id": "dot2-issue366-20261225T151059762Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T15:10:59.762Z",
+          "expires_at": "2026-12-25T16:10:59.762Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-366/dot2-issue366-20261225T151059762Z"
+        }
       }
     },
     "issue-369": {
