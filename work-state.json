@@ -16039,6 +16039,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-368/dot2-issue368-20261225T154040229Z"
       }
+    },
+    "dot2-complete368-20261225T154702235Z": {
+      "digest": "eb4a490dcd52e16a828363521c1f1c63d21717cb35c7717eb0a9c66f180b5779",
+      "result": {
+        "task_id": "issue-368",
+        "claim_id": "dot2-issue368-20261225T154040229Z",
+        "artifact": {
+          "sha": "aa0f9376c913274e9e61d24d52f5624541feb857fefdc2a1ab9cca1428725b06",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/aa0f9376c913274e9e61d24d52f5624541feb857fefdc2a1ab9cca1428725b06/beast_fighter/characters/bamboo-panda-l2d-thigh-r/standard-poly/bamboo-panda-l2d-thigh-r__Dot-2__20261225-234636__v01",
+          "note": "熊貓右大腿：720 tris/1材質；31 髖角實際軀幹重疊≥75.648mm、膝代理≥70.389mm，左右精確鏡射，膝軸距120mm。BLEND/GLB及2048² PNG通過；未驗真實小腿/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue368-20261225T154040229Z",
+          "at": "2026-12-25T15:47:02.235Z"
+        },
+        "delivery": {
+          "sha": "aa0f9376c913274e9e61d24d52f5624541feb857fefdc2a1ab9cca1428725b06",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/aa0f9376c913274e9e61d24d52f5624541feb857fefdc2a1ab9cca1428725b06/beast_fighter/characters/bamboo-panda-l2d-thigh-r/standard-poly/bamboo-panda-l2d-thigh-r__Dot-2__20261225-234636__v01",
+          "note": "熊貓右大腿：720 tris/1材質；31 髖角實際軀幹重疊≥75.648mm、膝代理≥70.389mm，左右精確鏡射，膝軸距120mm。BLEND/GLB及2048² PNG通過；未驗真實小腿/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue368-20261225T154040229Z",
+          "at": "2026-12-25T15:47:02.235Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-368/v001__Dot-2__20261225T154702235Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -33611,16 +33639,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-thigh-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue368-20261225T154040229Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T15:40:40.229Z",
-        "expires_at": "2026-12-25T16:40:40.229Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-368/dot2-issue368-20261225T154040229Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue368-20261225T154040229Z",
         "member": "Dot#2",
@@ -33628,6 +33648,38 @@
         "expires_at": "2026-12-25T16:40:40.229Z",
         "mode": "exclusive",
         "work_branch": "work/issue-368/dot2-issue368-20261225T154040229Z"
+      },
+      "deliveries": [
+        {
+          "sha": "aa0f9376c913274e9e61d24d52f5624541feb857fefdc2a1ab9cca1428725b06",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/aa0f9376c913274e9e61d24d52f5624541feb857fefdc2a1ab9cca1428725b06/beast_fighter/characters/bamboo-panda-l2d-thigh-r/standard-poly/bamboo-panda-l2d-thigh-r__Dot-2__20261225-234636__v01",
+          "note": "熊貓右大腿：720 tris/1材質；31 髖角實際軀幹重疊≥75.648mm、膝代理≥70.389mm，左右精確鏡射，膝軸距120mm。BLEND/GLB及2048² PNG通過；未驗真實小腿/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue368-20261225T154040229Z",
+          "at": "2026-12-25T15:47:02.235Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-368/v001__Dot-2__20261225T154702235Z"
+        }
+      ],
+      "completion": {
+        "sha": "aa0f9376c913274e9e61d24d52f5624541feb857fefdc2a1ab9cca1428725b06",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/aa0f9376c913274e9e61d24d52f5624541feb857fefdc2a1ab9cca1428725b06/beast_fighter/characters/bamboo-panda-l2d-thigh-r/standard-poly/bamboo-panda-l2d-thigh-r__Dot-2__20261225-234636__v01",
+        "note": "熊貓右大腿：720 tris/1材質；31 髖角實際軀幹重疊≥75.648mm、膝代理≥70.389mm，左右精確鏡射，膝軸距120mm。BLEND/GLB及2048² PNG通過；未驗真實小腿/Cubism/遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue368-20261225T154040229Z",
+        "at": "2026-12-25T15:47:02.235Z"
+      },
+      "claim_history": {
+        "dot2-issue368-20261225T154040229Z": {
+          "claim_id": "dot2-issue368-20261225T154040229Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T15:40:40.229Z",
+          "expires_at": "2026-12-25T16:40:40.229Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-368/dot2-issue368-20261225T154040229Z"
+        }
       }
     },
     "issue-371": {
