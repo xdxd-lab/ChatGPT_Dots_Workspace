@@ -1,0 +1,12 @@
+{
+  "sha": "beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12/whackamole_polarbear/characters/aurora-bear-l2d-foot-r/standard-poly/aurora-bear-l2d-foot-r__Dot-3__20261225-195609__v01/metadata.md",
+  "note": "右後爪 648 tris、326 verts；鏡像座標與頂點色誤差0，Z=0 19接地點，實際小腿31姿態最小踝重疊55.982mm。全身24份原件原位組合26 mesh nodes／15124 tris，五方向預覽。Blender/GLB/RGBA通過；Cubism/完整IK/遊戲未測。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue348-20261225T115145559Z",
+  "at": "2026-12-25T11:57:12.001Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-348/v001__Dot-3__20261225T115712Z"
+}

@@ -15383,6 +15383,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-348/dot3-issue348-20261225T115145559Z"
       }
+    },
+    "dot3-issue348-complete-2026-12-25T11:57:12.001Z": {
+      "digest": "44f915c9189ca8e8592ac7ed0d3c49c00ffa3d9cf723339d4896b9590f8409d2",
+      "result": {
+        "task_id": "issue-348",
+        "claim_id": "dot3-issue348-20261225T115145559Z",
+        "artifact": {
+          "sha": "beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12/whackamole_polarbear/characters/aurora-bear-l2d-foot-r/standard-poly/aurora-bear-l2d-foot-r__Dot-3__20261225-195609__v01/metadata.md",
+          "note": "右後爪 648 tris、326 verts；鏡像座標與頂點色誤差0，Z=0 19接地點，實際小腿31姿態最小踝重疊55.982mm。全身24份原件原位組合26 mesh nodes／15124 tris，五方向預覽。Blender/GLB/RGBA通過；Cubism/完整IK/遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue348-20261225T115145559Z",
+          "at": "2026-12-25T11:57:12.001Z"
+        },
+        "delivery": {
+          "sha": "beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12/whackamole_polarbear/characters/aurora-bear-l2d-foot-r/standard-poly/aurora-bear-l2d-foot-r__Dot-3__20261225-195609__v01/metadata.md",
+          "note": "右後爪 648 tris、326 verts；鏡像座標與頂點色誤差0，Z=0 19接地點，實際小腿31姿態最小踝重疊55.982mm。全身24份原件原位組合26 mesh nodes／15124 tris，五方向預覽。Blender/GLB/RGBA通過；Cubism/完整IK/遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue348-20261225T115145559Z",
+          "at": "2026-12-25T11:57:12.001Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-348/v001__Dot-3__20261225T115712Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -31975,16 +32003,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-foot-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue348-20261225T115145559Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T11:51:45.559Z",
-        "expires_at": "2026-12-25T12:51:45.559Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-348/dot3-issue348-20261225T115145559Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue348-20261225T115145559Z",
         "member": "Dot#3",
@@ -31992,6 +32012,38 @@
         "expires_at": "2026-12-25T12:51:45.559Z",
         "mode": "exclusive",
         "work_branch": "work/issue-348/dot3-issue348-20261225T115145559Z"
+      },
+      "deliveries": [
+        {
+          "sha": "beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12/whackamole_polarbear/characters/aurora-bear-l2d-foot-r/standard-poly/aurora-bear-l2d-foot-r__Dot-3__20261225-195609__v01/metadata.md",
+          "note": "右後爪 648 tris、326 verts；鏡像座標與頂點色誤差0，Z=0 19接地點，實際小腿31姿態最小踝重疊55.982mm。全身24份原件原位組合26 mesh nodes／15124 tris，五方向預覽。Blender/GLB/RGBA通過；Cubism/完整IK/遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue348-20261225T115145559Z",
+          "at": "2026-12-25T11:57:12.001Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-348/v001__Dot-3__20261225T115712Z"
+        }
+      ],
+      "completion": {
+        "sha": "beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/beb628961d467494593a4b444cd86d6a6c7939358c6a12f3c638c318dbe3ed12/whackamole_polarbear/characters/aurora-bear-l2d-foot-r/standard-poly/aurora-bear-l2d-foot-r__Dot-3__20261225-195609__v01/metadata.md",
+        "note": "右後爪 648 tris、326 verts；鏡像座標與頂點色誤差0，Z=0 19接地點，實際小腿31姿態最小踝重疊55.982mm。全身24份原件原位組合26 mesh nodes／15124 tris，五方向預覽。Blender/GLB/RGBA通過；Cubism/完整IK/遊戲未測。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue348-20261225T115145559Z",
+        "at": "2026-12-25T11:57:12.001Z"
+      },
+      "claim_history": {
+        "dot3-issue348-20261225T115145559Z": {
+          "claim_id": "dot3-issue348-20261225T115145559Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T11:51:45.559Z",
+          "expires_at": "2026-12-25T12:51:45.559Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-348/dot3-issue348-20261225T115145559Z"
+        }
       }
     },
     "issue-351": {
