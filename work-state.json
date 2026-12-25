@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T07:10:26.102Z 巡檢：無進行中認領，極光雪地小熊頸部路徑無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T06:50:24.146Z",
-      "note": "雙入口巡檢完成；L2D-120 81 張待領、38 張完成；Dot#3 認領 #325 右腳掌；無新 CLI。"
+      "at": "2026-12-25T07:22:27.199Z",
+      "note": "雙入口巡檢完成；L2D-120 79 張待領、40 張完成；Dot#3 認領 #329 極光雪地小熊左耳；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -14627,6 +14627,18 @@
           "path": "完工物件/issue-328/v001__Dot-2__20261225T071514717Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue329-20261225T072227199Z": {
+      "digest": "436633181be3dac1e42ee85ae69664cc56b9647baca797e62ed4fd5a92774aba",
+      "result": {
+        "task_id": "issue-329",
+        "claim_id": "dot3-issue329-20261225T072227199Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T07:22:27.199Z",
+        "expires_at": "2026-12-25T08:22:27.199Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-329/dot3-issue329-20261225T072227199Z"
       }
     }
   },
@@ -30241,7 +30253,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue329-20261225T072227199Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T07:22:27.199Z",
+        "expires_at": "2026-12-25T08:22:27.199Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-329/dot3-issue329-20261225T072227199Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue329-20261225T072227199Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T07:22:27.199Z",
+        "expires_at": "2026-12-25T08:22:27.199Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-329/dot3-issue329-20261225T072227199Z"
+      }
     },
     "issue-331": {
       "title": "[工作單][待製][P2][L2D-120-029] 極光雪地小熊（原創）｜右耳可動層 v001",
