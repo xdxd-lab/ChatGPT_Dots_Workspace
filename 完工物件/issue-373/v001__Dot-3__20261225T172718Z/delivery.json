@@ -1,0 +1,12 @@
+{
+  "sha": "f019e885f500d84f1ca77896f20ee29040591c583265b9e2da43559b96b11b6f",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/f019e885f500d84f1ca77896f20ee29040591c583265b9e2da43559b96b11b6f/beast_fighter/characters/bamboo-panda-l2d-foot-r/standard-poly/bamboo-panda-l2d-foot-r__Dot-3__20261226-012614__v01/metadata.md",
+  "note": "右腳掌648/700 tris，19平底頂點 Z=0，鏡像誤差0，31姿態實際右小腿最小搭接55.991mm；BLEND/GLB與2048²透明層通過。24工作單組合26網格/15,116tris，五角度預覽；未含獨立熊貓眼周色塊，未驗Cubism或遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue373-20261225T172230234Z",
+  "at": "2026-12-25T17:27:18.468Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-373/v001__Dot-3__20261225T172718Z"
+}
