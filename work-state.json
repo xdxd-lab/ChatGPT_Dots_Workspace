@@ -16662,6 +16662,34 @@
         "at": "2026-12-25T20:13:17.451Z",
         "note": "UTC 2026-12-25T20:13:17.451Z｜CLI 無新增；使用者研究執行中，略過新認領。"
       }
+    },
+    "dot3-issue389-complete-2026-12-25T20:21:14.267Z": {
+      "digest": "6c8ec44b67f946d11c11d1d2bd6d2d61ebf225e57e51aea7944e974ca51757cf",
+      "result": {
+        "task_id": "issue-389",
+        "claim_id": "dot3-issue389-20261225T195220727Z",
+        "artifact": {
+          "sha": "d3bae7687d6dd34779430ad5eaf8ce7ad2431227c073d407fc5954a4416f037c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d3bae7687d6dd34779430ad5eaf8ce7ad2431227c073d407fc5954a4416f037c/beast_fighter/characters/cloud-elephant-l2d-forearm-l/standard-poly/cloud-elephant-l2d-forearm-l__Dot-3__20261226-035407__v01/metadata.md",
+          "note": "原創左前臂 720/800 tris，BLEND/GLB 讀回通過，31 個 ±30° Y 軸姿態 ×49 射線驗實際上臂，最小肘接 67.329 mm、腕代理 60.842 mm；2048 RGBA 及 ±15° 預覽。main 暫時失敗後重試成功，未驗實際手掌/Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue389-20261225T195220727Z",
+          "at": "2026-12-25T20:21:14.267Z"
+        },
+        "delivery": {
+          "sha": "d3bae7687d6dd34779430ad5eaf8ce7ad2431227c073d407fc5954a4416f037c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d3bae7687d6dd34779430ad5eaf8ce7ad2431227c073d407fc5954a4416f037c/beast_fighter/characters/cloud-elephant-l2d-forearm-l/standard-poly/cloud-elephant-l2d-forearm-l__Dot-3__20261226-035407__v01/metadata.md",
+          "note": "原創左前臂 720/800 tris，BLEND/GLB 讀回通過，31 個 ±30° Y 軸姿態 ×49 射線驗實際上臂，最小肘接 67.329 mm、腕代理 60.842 mm；2048 RGBA 及 ±15° 預覽。main 暫時失敗後重試成功，未驗實際手掌/Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue389-20261225T195220727Z",
+          "at": "2026-12-25T20:21:14.267Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-389/v001__Dot-3__20261225T202114Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -35165,16 +35193,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-forearm-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue389-20261225T195220727Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T19:52:20.727Z",
-        "expires_at": "2026-12-25T20:52:20.727Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-389/dot3-issue389-20261225T195220727Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue389-20261225T195220727Z",
         "member": "Dot#3",
@@ -35182,6 +35202,38 @@
         "expires_at": "2026-12-25T20:52:20.727Z",
         "mode": "exclusive",
         "work_branch": "work/issue-389/dot3-issue389-20261225T195220727Z"
+      },
+      "deliveries": [
+        {
+          "sha": "d3bae7687d6dd34779430ad5eaf8ce7ad2431227c073d407fc5954a4416f037c",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d3bae7687d6dd34779430ad5eaf8ce7ad2431227c073d407fc5954a4416f037c/beast_fighter/characters/cloud-elephant-l2d-forearm-l/standard-poly/cloud-elephant-l2d-forearm-l__Dot-3__20261226-035407__v01/metadata.md",
+          "note": "原創左前臂 720/800 tris，BLEND/GLB 讀回通過，31 個 ±30° Y 軸姿態 ×49 射線驗實際上臂，最小肘接 67.329 mm、腕代理 60.842 mm；2048 RGBA 及 ±15° 預覽。main 暫時失敗後重試成功，未驗實際手掌/Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue389-20261225T195220727Z",
+          "at": "2026-12-25T20:21:14.267Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-389/v001__Dot-3__20261225T202114Z"
+        }
+      ],
+      "completion": {
+        "sha": "d3bae7687d6dd34779430ad5eaf8ce7ad2431227c073d407fc5954a4416f037c",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d3bae7687d6dd34779430ad5eaf8ce7ad2431227c073d407fc5954a4416f037c/beast_fighter/characters/cloud-elephant-l2d-forearm-l/standard-poly/cloud-elephant-l2d-forearm-l__Dot-3__20261226-035407__v01/metadata.md",
+        "note": "原創左前臂 720/800 tris，BLEND/GLB 讀回通過，31 個 ±30° Y 軸姿態 ×49 射線驗實際上臂，最小肘接 67.329 mm、腕代理 60.842 mm；2048 RGBA 及 ±15° 預覽。main 暫時失敗後重試成功，未驗實際手掌/Cubism/引擎。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue389-20261225T195220727Z",
+        "at": "2026-12-25T20:21:14.267Z"
+      },
+      "claim_history": {
+        "dot3-issue389-20261225T195220727Z": {
+          "claim_id": "dot3-issue389-20261225T195220727Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T19:52:20.727Z",
+          "expires_at": "2026-12-25T20:52:20.727Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-389/dot3-issue389-20261225T195220727Z"
+        }
       }
     },
     "issue-392": {
