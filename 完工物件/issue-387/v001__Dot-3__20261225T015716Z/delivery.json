@@ -1,0 +1,12 @@
+{
+  "sha": "172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf/beast_fighter/characters/cloud-elephant-l2d-mouth-forms/standard-poly/cloud-elephant-l2d-mouth-forms__Dot-3__20261225-095551__v01/metadata.md",
+  "note": "雲階小象七態口型；384 tris/2材質，6 morph targets 預設0，105組兩態插值181650取樣 min1.276mm，7張2048² RGBA、±15°及7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來象鼻遮擋。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue387-20261225T015228440Z",
+  "at": "2026-12-25T01:57:16.916Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-387/v001__Dot-3__20261225T015716Z"
+}

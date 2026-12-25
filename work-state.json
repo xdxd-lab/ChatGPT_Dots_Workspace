@@ -13730,6 +13730,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-387/dot3-issue387-20261225T015228440Z"
       }
+    },
+    "dot3-issue387-complete-2026-12-25T01:57:16.916Z": {
+      "digest": "c04f3ec9197647523a83a1096a0d4f23aac68f9d848cf52807385aa3cd6b972e",
+      "result": {
+        "task_id": "issue-387",
+        "claim_id": "dot3-issue387-20261225T015228440Z",
+        "artifact": {
+          "sha": "172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf/beast_fighter/characters/cloud-elephant-l2d-mouth-forms/standard-poly/cloud-elephant-l2d-mouth-forms__Dot-3__20261225-095551__v01/metadata.md",
+          "note": "雲階小象七態口型；384 tris/2材質，6 morph targets 預設0，105組兩態插值181650取樣 min1.276mm，7張2048² RGBA、±15°及7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來象鼻遮擋。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue387-20261225T015228440Z",
+          "at": "2026-12-25T01:57:16.916Z"
+        },
+        "delivery": {
+          "sha": "172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf/beast_fighter/characters/cloud-elephant-l2d-mouth-forms/standard-poly/cloud-elephant-l2d-mouth-forms__Dot-3__20261225-095551__v01/metadata.md",
+          "note": "雲階小象七態口型；384 tris/2材質，6 morph targets 預設0，105組兩態插值181650取樣 min1.276mm，7張2048² RGBA、±15°及7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來象鼻遮擋。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue387-20261225T015228440Z",
+          "at": "2026-12-25T01:57:16.916Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-387/v001__Dot-3__20261225T015716Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29517,16 +29545,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-mouth-forms",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue387-20261225T015228440Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T01:52:28.440Z",
-        "expires_at": "2026-12-25T02:52:28.440Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-387/dot3-issue387-20261225T015228440Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue387-20261225T015228440Z",
         "member": "Dot#3",
@@ -29534,6 +29554,38 @@
         "expires_at": "2026-12-25T02:52:28.440Z",
         "mode": "exclusive",
         "work_branch": "work/issue-387/dot3-issue387-20261225T015228440Z"
+      },
+      "deliveries": [
+        {
+          "sha": "172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf/beast_fighter/characters/cloud-elephant-l2d-mouth-forms/standard-poly/cloud-elephant-l2d-mouth-forms__Dot-3__20261225-095551__v01/metadata.md",
+          "note": "雲階小象七態口型；384 tris/2材質，6 morph targets 預設0，105組兩態插值181650取樣 min1.276mm，7張2048² RGBA、±15°及7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來象鼻遮擋。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue387-20261225T015228440Z",
+          "at": "2026-12-25T01:57:16.916Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-387/v001__Dot-3__20261225T015716Z"
+        }
+      ],
+      "completion": {
+        "sha": "172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/172ee0533486d2e7514ec7e872c94847d3510f561f51e02d61f5dd1a106eeedf/beast_fighter/characters/cloud-elephant-l2d-mouth-forms/standard-poly/cloud-elephant-l2d-mouth-forms__Dot-3__20261225-095551__v01/metadata.md",
+        "note": "雲階小象七態口型；384 tris/2材質，6 morph targets 預設0，105組兩態插值181650取樣 min1.276mm，7張2048² RGBA、±15°及7頭眼QA；Blender/GLB回讀通過，未驗Cubism與未來象鼻遮擋。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue387-20261225T015228440Z",
+        "at": "2026-12-25T01:57:16.916Z"
+      },
+      "claim_history": {
+        "dot3-issue387-20261225T015228440Z": {
+          "claim_id": "dot3-issue387-20261225T015228440Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T01:52:28.440Z",
+          "expires_at": "2026-12-25T02:52:28.440Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-387/dot3-issue387-20261225T015228440Z"
+        }
       }
     },
     "issue-386": {
