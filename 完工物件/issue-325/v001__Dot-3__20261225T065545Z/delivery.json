@@ -1,0 +1,12 @@
+{
+  "sha": "5e28c8b82a31e035209a7035bad9a11d50f10259702bacd955afd6520a4e2035",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/5e28c8b82a31e035209a7035bad9a11d50f10259702bacd955afd6520a4e2035/plush_rescue/characters/custard-courier-l2d-foot-r/standard-poly/custard-courier-l2d-foot-r__Dot-3__20261225-145450__v01/metadata.md",
+  "note": "右腳掌648 tris、326 verts，鏡像左腳掌幾何與頂點色差0；中性Zmin=0、19頂點接地；31姿勢與實際右小腿最小搭接53.062mm。24張分件原始GLB拼裝完成，26 meshes/15108 tris，五視角與踝±30°QA。Blend/GLB及2048²透明圖通過；整身IK、Cubism/遊戲未驗。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue325-20261225T065024146Z",
+  "at": "2026-12-25T06:55:45.257Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-325/v001__Dot-3__20261225T065545Z"
+}
