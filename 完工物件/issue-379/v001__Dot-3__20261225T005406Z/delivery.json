@@ -1,0 +1,12 @@
+{
+  "sha": "7646b556309d67a20a988dd9dece5cd2d2c4f00157da62c5ca40c1b805f7cabb",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/7646b556309d67a20a988dd9dece5cd2d2c4f00157da62c5ca40c1b805f7cabb/beast_fighter/characters/cloud-elephant-l2d-eye-l/standard-poly/cloud-elephant-l2d-eye-l__Dot-3__20261225-085309__v01/metadata.md",
+  "note": "雲階小象深灰左眼；256 tris、開半閉閉三態，24,234 曲面取樣 min1.434mm，錨點零漂移；3張2048² RGBA、±15°及頭眼QA；Blender/GLB回讀通過，未驗Cubism/完整角色。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue379-20261225T005111243Z",
+  "at": "2026-12-25T00:54:06.609Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-379/v001__Dot-3__20261225T005406Z"
+}
