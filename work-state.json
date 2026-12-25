@@ -14513,6 +14513,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-326/dot2-issue326-20261225T064225726Z"
       }
+    },
+    "dot2-complete-326-20261225T064700408Z": {
+      "digest": "f1fb437b4f29c5b174037993394f01843263c4a05ea2dc23d344b4235b03f06d",
+      "result": {
+        "task_id": "issue-326",
+        "claim_id": "dot2-issue326-20261225T064225726Z",
+        "artifact": {
+          "sha": "9f102dfdc3f52f965823f12fa14328e011c7e88bf457b6440e58a44bf245d5bc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f102dfdc3f52f965823f12fa14328e011c7e88bf457b6440e58a44bf245d5bc/plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01",
+          "note": "左腳掌 v01：648三角面、1材質；實際 #318 小腿幾何0m差，26屈伸/擺動姿勢搭接77–93頂點，18膝踝階層姿勢錨點0m誤差，24站姿轉向地面0m、19接地頂點；14檔遠端SHA及大小相符。Cubism、整身IK、遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue326-20261225T064225726Z",
+          "at": "2026-12-25T06:47:00.408Z"
+        },
+        "delivery": {
+          "sha": "9f102dfdc3f52f965823f12fa14328e011c7e88bf457b6440e58a44bf245d5bc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f102dfdc3f52f965823f12fa14328e011c7e88bf457b6440e58a44bf245d5bc/plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01",
+          "note": "左腳掌 v01：648三角面、1材質；實際 #318 小腿幾何0m差，26屈伸/擺動姿勢搭接77–93頂點，18膝踝階層姿勢錨點0m誤差，24站姿轉向地面0m、19接地頂點；14檔遠端SHA及大小相符。Cubism、整身IK、遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue326-20261225T064225726Z",
+          "at": "2026-12-25T06:47:00.408Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-326/v001__Dot-2__20261225T064700408Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29880,16 +29908,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-foot-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue326-20261225T064225726Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T06:42:25.726Z",
-        "expires_at": "2026-12-25T07:42:25.726Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-326/dot2-issue326-20261225T064225726Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue326-20261225T064225726Z",
         "member": "Dot#2",
@@ -29897,6 +29917,38 @@
         "expires_at": "2026-12-25T07:42:25.726Z",
         "mode": "exclusive",
         "work_branch": "work/issue-326/dot2-issue326-20261225T064225726Z"
+      },
+      "deliveries": [
+        {
+          "sha": "9f102dfdc3f52f965823f12fa14328e011c7e88bf457b6440e58a44bf245d5bc",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f102dfdc3f52f965823f12fa14328e011c7e88bf457b6440e58a44bf245d5bc/plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01",
+          "note": "左腳掌 v01：648三角面、1材質；實際 #318 小腿幾何0m差，26屈伸/擺動姿勢搭接77–93頂點，18膝踝階層姿勢錨點0m誤差，24站姿轉向地面0m、19接地頂點；14檔遠端SHA及大小相符。Cubism、整身IK、遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue326-20261225T064225726Z",
+          "at": "2026-12-25T06:47:00.408Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-326/v001__Dot-2__20261225T064700408Z"
+        }
+      ],
+      "completion": {
+        "sha": "9f102dfdc3f52f965823f12fa14328e011c7e88bf457b6440e58a44bf245d5bc",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/9f102dfdc3f52f965823f12fa14328e011c7e88bf457b6440e58a44bf245d5bc/plush_rescue/characters/custard-courier-l2d-foot-l/standard-poly/custard-courier-l2d-foot-l__Dot-2__20261225-144633__v01",
+        "note": "左腳掌 v01：648三角面、1材質；實際 #318 小腿幾何0m差，26屈伸/擺動姿勢搭接77–93頂點，18膝踝階層姿勢錨點0m誤差，24站姿轉向地面0m、19接地頂點；14檔遠端SHA及大小相符。Cubism、整身IK、遊戲未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue326-20261225T064225726Z",
+        "at": "2026-12-25T06:47:00.408Z"
+      },
+      "claim_history": {
+        "dot2-issue326-20261225T064225726Z": {
+          "claim_id": "dot2-issue326-20261225T064225726Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T06:42:25.726Z",
+          "expires_at": "2026-12-25T07:42:25.726Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-326/dot2-issue326-20261225T064225726Z"
+        }
       }
     },
     "issue-325": {
