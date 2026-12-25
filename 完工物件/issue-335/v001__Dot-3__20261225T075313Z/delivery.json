@@ -1,0 +1,12 @@
+{
+  "sha": "29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d/whackamole_polarbear/characters/aurora-bear-l2d-brow-l/standard-poly/aurora-bear-l2d-brow-l__Dot-3__20261225-155226__v01/metadata.md",
+  "note": "左眉128 tris、66頂點、1材質，Neutral/Raised/Inward，兩個morph。36組混合各69120表面取樣/格式；實際頭殼最小間距1.227mm，左眼Z gap24.208mm；Blend/GLB與2048²透明圖通過。右眉可對稱X再投影；未驗Cubism/遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue335-20261225T075010338Z",
+  "at": "2026-12-25T07:53:13.713Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-335/v001__Dot-3__20261225T075313Z"
+}

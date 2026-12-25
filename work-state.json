@@ -14727,6 +14727,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-335/dot3-issue335-20261225T075010338Z"
       }
+    },
+    "dot3-issue335-complete-2026-12-25T07:53:13.713Z": {
+      "digest": "9d6c7fc8ca31f7a6bcc2c0f4850ce9c579d11320e83da0b19508766a90bc6969",
+      "result": {
+        "task_id": "issue-335",
+        "claim_id": "dot3-issue335-20261225T075010338Z",
+        "artifact": {
+          "sha": "29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d/whackamole_polarbear/characters/aurora-bear-l2d-brow-l/standard-poly/aurora-bear-l2d-brow-l__Dot-3__20261225-155226__v01/metadata.md",
+          "note": "左眉128 tris、66頂點、1材質，Neutral/Raised/Inward，兩個morph。36組混合各69120表面取樣/格式；實際頭殼最小間距1.227mm，左眼Z gap24.208mm；Blend/GLB與2048²透明圖通過。右眉可對稱X再投影；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue335-20261225T075010338Z",
+          "at": "2026-12-25T07:53:13.713Z"
+        },
+        "delivery": {
+          "sha": "29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d/whackamole_polarbear/characters/aurora-bear-l2d-brow-l/standard-poly/aurora-bear-l2d-brow-l__Dot-3__20261225-155226__v01/metadata.md",
+          "note": "左眉128 tris、66頂點、1材質，Neutral/Raised/Inward，兩個morph。36組混合各69120表面取樣/格式；實際頭殼最小間距1.227mm，左眼Z gap24.208mm；Blend/GLB與2048²透明圖通過。右眉可對稱X再投影；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue335-20261225T075010338Z",
+          "at": "2026-12-25T07:53:13.713Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-335/v001__Dot-3__20261225T075313Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -30535,16 +30563,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-brow-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue335-20261225T075010338Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T07:50:10.338Z",
-        "expires_at": "2026-12-25T08:50:10.338Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-335/dot3-issue335-20261225T075010338Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue335-20261225T075010338Z",
         "member": "Dot#3",
@@ -30552,6 +30572,38 @@
         "expires_at": "2026-12-25T08:50:10.338Z",
         "mode": "exclusive",
         "work_branch": "work/issue-335/dot3-issue335-20261225T075010338Z"
+      },
+      "deliveries": [
+        {
+          "sha": "29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d/whackamole_polarbear/characters/aurora-bear-l2d-brow-l/standard-poly/aurora-bear-l2d-brow-l__Dot-3__20261225-155226__v01/metadata.md",
+          "note": "左眉128 tris、66頂點、1材質，Neutral/Raised/Inward，兩個morph。36組混合各69120表面取樣/格式；實際頭殼最小間距1.227mm，左眼Z gap24.208mm；Blend/GLB與2048²透明圖通過。右眉可對稱X再投影；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue335-20261225T075010338Z",
+          "at": "2026-12-25T07:53:13.713Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-335/v001__Dot-3__20261225T075313Z"
+        }
+      ],
+      "completion": {
+        "sha": "29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/29711987dff76da4481b9fcd0447c8fbe2b2710a548299ff99236c98048a472d/whackamole_polarbear/characters/aurora-bear-l2d-brow-l/standard-poly/aurora-bear-l2d-brow-l__Dot-3__20261225-155226__v01/metadata.md",
+        "note": "左眉128 tris、66頂點、1材質，Neutral/Raised/Inward，兩個morph。36組混合各69120表面取樣/格式；實際頭殼最小間距1.227mm，左眼Z gap24.208mm；Blend/GLB與2048²透明圖通過。右眉可對稱X再投影；未驗Cubism/遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue335-20261225T075010338Z",
+        "at": "2026-12-25T07:53:13.713Z"
+      },
+      "claim_history": {
+        "dot3-issue335-20261225T075010338Z": {
+          "claim_id": "dot3-issue335-20261225T075010338Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T07:50:10.338Z",
+          "expires_at": "2026-12-25T08:50:10.338Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-335/dot3-issue335-20261225T075010338Z"
+        }
       }
     },
     "issue-337": {
