@@ -15703,6 +15703,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-362/dot3-issue362-20261225T135143941Z"
       }
+    },
+    "dot2-complete360-20261225T135152289Z": {
+      "digest": "48113953d19b2dd64445de81caf2e15c9054ae01b3939e5b3e970ecca8b262a4",
+      "result": {
+        "task_id": "issue-360",
+        "claim_id": "dot2-issue360-20261225T134455179Z",
+        "artifact": {
+          "sha": "3e344ba1022cc2e1f297b252c11163b36cb9f19ebc038cfc9d47f76027ba0473",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/3e344ba1022cc2e1f297b252c11163b36cb9f19ebc038cfc9d47f76027ba0473/beast_fighter/characters/bamboo-panda-l2d-cheek-overlay/standard-poly/bamboo-panda-l2d-cheek-overlay__Dot-2__20261225-215129__v01",
+          "note": "熊貓雙頰：240 tris、獨立透明柔邊 2 材質；5,040 頭面射線/最小淨距0.892mm；42組五官投影對照最小分離15.5mm，透明度獨立及頭部雜湊不變。BLEND/GLB及2048² PNG通過，未驗Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue360-20261225T134455179Z",
+          "at": "2026-12-25T13:51:52.289Z"
+        },
+        "delivery": {
+          "sha": "3e344ba1022cc2e1f297b252c11163b36cb9f19ebc038cfc9d47f76027ba0473",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/3e344ba1022cc2e1f297b252c11163b36cb9f19ebc038cfc9d47f76027ba0473/beast_fighter/characters/bamboo-panda-l2d-cheek-overlay/standard-poly/bamboo-panda-l2d-cheek-overlay__Dot-2__20261225-215129__v01",
+          "note": "熊貓雙頰：240 tris、獨立透明柔邊 2 材質；5,040 頭面射線/最小淨距0.892mm；42組五官投影對照最小分離15.5mm，透明度獨立及頭部雜湊不變。BLEND/GLB及2048² PNG通過，未驗Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue360-20261225T134455179Z",
+          "at": "2026-12-25T13:51:52.289Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-360/v001__Dot-2__20261225T135152289Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -32883,16 +32911,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-cheek-overlay",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue360-20261225T134455179Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T13:44:55.179Z",
-        "expires_at": "2026-12-25T14:44:55.179Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-360/dot2-issue360-20261225T134455179Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue360-20261225T134455179Z",
         "member": "Dot#2",
@@ -32900,6 +32920,38 @@
         "expires_at": "2026-12-25T14:44:55.179Z",
         "mode": "exclusive",
         "work_branch": "work/issue-360/dot2-issue360-20261225T134455179Z"
+      },
+      "deliveries": [
+        {
+          "sha": "3e344ba1022cc2e1f297b252c11163b36cb9f19ebc038cfc9d47f76027ba0473",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/3e344ba1022cc2e1f297b252c11163b36cb9f19ebc038cfc9d47f76027ba0473/beast_fighter/characters/bamboo-panda-l2d-cheek-overlay/standard-poly/bamboo-panda-l2d-cheek-overlay__Dot-2__20261225-215129__v01",
+          "note": "熊貓雙頰：240 tris、獨立透明柔邊 2 材質；5,040 頭面射線/最小淨距0.892mm；42組五官投影對照最小分離15.5mm，透明度獨立及頭部雜湊不變。BLEND/GLB及2048² PNG通過，未驗Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue360-20261225T134455179Z",
+          "at": "2026-12-25T13:51:52.289Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-360/v001__Dot-2__20261225T135152289Z"
+        }
+      ],
+      "completion": {
+        "sha": "3e344ba1022cc2e1f297b252c11163b36cb9f19ebc038cfc9d47f76027ba0473",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/3e344ba1022cc2e1f297b252c11163b36cb9f19ebc038cfc9d47f76027ba0473/beast_fighter/characters/bamboo-panda-l2d-cheek-overlay/standard-poly/bamboo-panda-l2d-cheek-overlay__Dot-2__20261225-215129__v01",
+        "note": "熊貓雙頰：240 tris、獨立透明柔邊 2 材質；5,040 頭面射線/最小淨距0.892mm；42組五官投影對照最小分離15.5mm，透明度獨立及頭部雜湊不變。BLEND/GLB及2048² PNG通過，未驗Cubism/遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue360-20261225T134455179Z",
+        "at": "2026-12-25T13:51:52.289Z"
+      },
+      "claim_history": {
+        "dot2-issue360-20261225T134455179Z": {
+          "claim_id": "dot2-issue360-20261225T134455179Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T13:44:55.179Z",
+          "expires_at": "2026-12-25T14:44:55.179Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-360/dot2-issue360-20261225T134455179Z"
+        }
       }
     },
     "issue-362": {
