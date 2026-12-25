@@ -14995,6 +14995,34 @@
         "at": "2026-12-25T09:44:59.397Z",
         "note": "UTC 2026-12-25T09:44:59.397Z 巡檢：#338 已製作與驗證，GitHub 寫入仍失敗；保留原認領，未新領。"
       }
+    },
+    "dot2-complete338-20261225T094551169Z": {
+      "digest": "914b6ac5a99c4651f93b458a944bef2ddc8b85b114feac24a2b937a1069630c5",
+      "result": {
+        "task_id": "issue-338",
+        "claim_id": "dot2-issue338-20261225T091011590Z",
+        "artifact": {
+          "sha": "8ecdb01fc28e29340249c3645092c9305d85ed5d31661f2db732e5e34487f48e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/8ecdb01fc28e29340249c3645092c9305d85ed5d31661f2db732e5e34487f48e/whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-r/standard-poly/aurora-bear-l2d-upper-arm-r__Dot-2__20261225-174525__v01",
+          "note": "右上臂720 tris、1材質，肩(.19,0,.57)→肘(.235,0,.40)；31組姿態實際軀幹肩搭接≥57.0586mm、灰肘代理≥65.1474mm，實際左臂中性鏡像0誤差、動態≤0.000085mm；8 RGBA、Blend/GLB、19檔主分支回讀。未驗真實前臂/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue338-20261225T091011590Z",
+          "at": "2026-12-25T09:45:51.169Z"
+        },
+        "delivery": {
+          "sha": "8ecdb01fc28e29340249c3645092c9305d85ed5d31661f2db732e5e34487f48e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/8ecdb01fc28e29340249c3645092c9305d85ed5d31661f2db732e5e34487f48e/whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-r/standard-poly/aurora-bear-l2d-upper-arm-r__Dot-2__20261225-174525__v01",
+          "note": "右上臂720 tris、1材質，肩(.19,0,.57)→肘(.235,0,.40)；31組姿態實際軀幹肩搭接≥57.0586mm、灰肘代理≥65.1474mm，實際左臂中性鏡像0誤差、動態≤0.000085mm；8 RGBA、Blend/GLB、19檔主分支回讀。未驗真實前臂/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue338-20261225T091011590Z",
+          "at": "2026-12-25T09:45:51.169Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-338/v001__Dot-2__20261225T094551169Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -31097,16 +31125,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue338-20261225T091011590Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T09:10:11.590Z",
-        "expires_at": "2026-12-25T10:10:11.590Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-338/dot2-issue338-20261225T091011590Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue338-20261225T091011590Z",
         "member": "Dot#2",
@@ -31114,6 +31134,38 @@
         "expires_at": "2026-12-25T10:10:11.590Z",
         "mode": "exclusive",
         "work_branch": "work/issue-338/dot2-issue338-20261225T091011590Z"
+      },
+      "deliveries": [
+        {
+          "sha": "8ecdb01fc28e29340249c3645092c9305d85ed5d31661f2db732e5e34487f48e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/8ecdb01fc28e29340249c3645092c9305d85ed5d31661f2db732e5e34487f48e/whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-r/standard-poly/aurora-bear-l2d-upper-arm-r__Dot-2__20261225-174525__v01",
+          "note": "右上臂720 tris、1材質，肩(.19,0,.57)→肘(.235,0,.40)；31組姿態實際軀幹肩搭接≥57.0586mm、灰肘代理≥65.1474mm，實際左臂中性鏡像0誤差、動態≤0.000085mm；8 RGBA、Blend/GLB、19檔主分支回讀。未驗真實前臂/Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue338-20261225T091011590Z",
+          "at": "2026-12-25T09:45:51.169Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-338/v001__Dot-2__20261225T094551169Z"
+        }
+      ],
+      "completion": {
+        "sha": "8ecdb01fc28e29340249c3645092c9305d85ed5d31661f2db732e5e34487f48e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/8ecdb01fc28e29340249c3645092c9305d85ed5d31661f2db732e5e34487f48e/whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-r/standard-poly/aurora-bear-l2d-upper-arm-r__Dot-2__20261225-174525__v01",
+        "note": "右上臂720 tris、1材質，肩(.19,0,.57)→肘(.235,0,.40)；31組姿態實際軀幹肩搭接≥57.0586mm、灰肘代理≥65.1474mm，實際左臂中性鏡像0誤差、動態≤0.000085mm；8 RGBA、Blend/GLB、19檔主分支回讀。未驗真實前臂/Cubism/遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue338-20261225T091011590Z",
+        "at": "2026-12-25T09:45:51.169Z"
+      },
+      "claim_history": {
+        "dot2-issue338-20261225T091011590Z": {
+          "claim_id": "dot2-issue338-20261225T091011590Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T09:10:11.590Z",
+          "expires_at": "2026-12-25T10:10:11.590Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-338/dot2-issue338-20261225T091011590Z"
+        }
       }
     },
     "issue-341": {
