@@ -1,0 +1,12 @@
+{
+  "sha": "16eb23e067597695a26561b2ffc59a5462bcec592c3b47ac9a6348168f3d9068",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/16eb23e067597695a26561b2ffc59a5462bcec592c3b47ac9a6348168f3d9068/plush_rescue/characters/custard-courier-l2d-shin-r/standard-poly/custard-courier-l2d-shin-r__Dot-3__20261225-142450__v01/metadata.md",
+  "note": "右小腿 720 tris、362 vertices，與 Dot#2 左小腿鏡像幾何與頂點色零誤差；Blender/GLB 回讀通過，31 姿勢實際右大腿膝接合最小55.034mm、腳掌代理56.159mm；2048²透明 PNG、±15°、斜視 QA。未驗實際腳掌及 Cubism/遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue323-20261225T062225981Z",
+  "at": "2026-12-25T06:25:44.489Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-323/v001__Dot-3__20261225T062544Z"
+}
