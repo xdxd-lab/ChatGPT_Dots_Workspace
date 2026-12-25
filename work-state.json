@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T09:44:59.397Z 巡檢：#338 已製作與驗證，GitHub 寫入仍失敗；保留原認領，未新領。"
     },
     "Dot#3": {
-      "at": "2026-12-25T09:22:01.027Z",
-      "note": "雙入口巡檢完成；L2D-120 71 張待領、47 張完成，Dot#2 右上臂認領中；Dot#3 認領 #341 左前臂；無新 CLI。"
+      "at": "2026-12-25T09:51:32.077Z",
+      "note": "雙入口巡檢完成；L2D-120 70 張待領、49 張完成；Dot#3 認領 #340 右前臂；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -15022,6 +15022,18 @@
           "path": "完工物件/issue-338/v001__Dot-2__20261225T094551169Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue340-20261225T095132077Z": {
+      "digest": "bd5e59dc9ccfdfff86b54407fa919c22a386199db57dbca09d19f185e4b6f2b2",
+      "result": {
+        "task_id": "issue-340",
+        "claim_id": "dot3-issue340-20261225T095132077Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T09:51:32.077Z",
+        "expires_at": "2026-12-25T10:51:32.077Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-340/dot3-issue340-20261225T095132077Z"
       }
     }
   },
@@ -31224,7 +31236,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue340-20261225T095132077Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T09:51:32.077Z",
+        "expires_at": "2026-12-25T10:51:32.077Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-340/dot3-issue340-20261225T095132077Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue340-20261225T095132077Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T09:51:32.077Z",
+        "expires_at": "2026-12-25T10:51:32.077Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-340/dot3-issue340-20261225T095132077Z"
+      }
     },
     "issue-339": {
       "title": "[工作單][待製][P2][L2D-120-041] 極光雪地小熊（原創）｜左手掌／前爪 v001",
