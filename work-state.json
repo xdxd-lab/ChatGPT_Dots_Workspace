@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T16:41:56.322Z｜CLI 無新增，因帳戶可能截止，優先完成使用者多專案交接備份與研究收尾；本輪無新認領。"
     },
     "Dot#3": {
-      "at": "2026-12-25T16:21:31.362Z",
-      "note": "雙入口巡檢完成；Dot#3 認領 #372 熊貓右小腿；無新 CLI。"
+      "at": "2026-12-25T16:51:44.759Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #370 熊貓左腳掌；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -16160,6 +16160,18 @@
       "result": {
         "at": "2026-12-25T16:41:56.322Z",
         "note": "UTC 2026-12-25T16:41:56.322Z｜CLI 無新增，因帳戶可能截止，優先完成使用者多專案交接備份與研究收尾；本輪無新認領。"
+      }
+    },
+    "dot3-issue370-20261225T165144759Z": {
+      "digest": "27dea0fd2cdee1c60e95c300177860a121a6a369a19dcee81b882dc8eb1d4ab0",
+      "result": {
+        "task_id": "issue-370",
+        "claim_id": "dot3-issue370-20261225T165144759Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T16:51:44.759Z",
+        "expires_at": "2026-12-25T17:51:44.759Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-370/dot3-issue370-20261225T165144759Z"
       }
     }
   },
@@ -33881,7 +33893,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue370-20261225T165144759Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T16:51:44.759Z",
+        "expires_at": "2026-12-25T17:51:44.759Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-370/dot3-issue370-20261225T165144759Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue370-20261225T165144759Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T16:51:44.759Z",
+        "expires_at": "2026-12-25T17:51:44.759Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-370/dot3-issue370-20261225T165144759Z"
+      }
     },
     "issue-373": {
       "title": "[工作單][待製][P2][L2D-120-072] 竹影小熊貓（新分件版）｜右腳掌／後爪 v001",
