@@ -16126,6 +16126,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-372/dot3-issue372-20261225T162131362Z"
       }
+    },
+    "dot3-issue372-complete-2026-12-25T16:24:27.034Z": {
+      "digest": "f18e77bfeb558ceeb8e6bc5e5669ddfe74099db11c15dc3e734f339262f6c74a",
+      "result": {
+        "task_id": "issue-372",
+        "claim_id": "dot3-issue372-20261225T162131362Z",
+        "artifact": {
+          "sha": "af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de/beast_fighter/characters/bamboo-panda-l2d-shin-r/standard-poly/bamboo-panda-l2d-shin-r__Dot-3__20261226-002337__v01/metadata.md",
+          "note": "右小腿 720/750 tris；鏡像幾何/色彩誤差0，BLEND/GLB 回讀，X/Y±30° 62姿態，實際右大腿/足代理最小重疊63.537/58.827mm，2048²透明層通過；未驗實際腳掌、Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue372-20261225T162131362Z",
+          "at": "2026-12-25T16:24:27.034Z"
+        },
+        "delivery": {
+          "sha": "af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de/beast_fighter/characters/bamboo-panda-l2d-shin-r/standard-poly/bamboo-panda-l2d-shin-r__Dot-3__20261226-002337__v01/metadata.md",
+          "note": "右小腿 720/750 tris；鏡像幾何/色彩誤差0，BLEND/GLB 回讀，X/Y±30° 62姿態，實際右大腿/足代理最小重疊63.537/58.827mm，2048²透明層通過；未驗實際腳掌、Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue372-20261225T162131362Z",
+          "at": "2026-12-25T16:24:27.034Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-372/v001__Dot-3__20261225T162427Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -33796,16 +33824,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-shin-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue372-20261225T162131362Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T16:21:31.362Z",
-        "expires_at": "2026-12-25T17:21:31.362Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-372/dot3-issue372-20261225T162131362Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue372-20261225T162131362Z",
         "member": "Dot#3",
@@ -33813,6 +33833,38 @@
         "expires_at": "2026-12-25T17:21:31.362Z",
         "mode": "exclusive",
         "work_branch": "work/issue-372/dot3-issue372-20261225T162131362Z"
+      },
+      "deliveries": [
+        {
+          "sha": "af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de/beast_fighter/characters/bamboo-panda-l2d-shin-r/standard-poly/bamboo-panda-l2d-shin-r__Dot-3__20261226-002337__v01/metadata.md",
+          "note": "右小腿 720/750 tris；鏡像幾何/色彩誤差0，BLEND/GLB 回讀，X/Y±30° 62姿態，實際右大腿/足代理最小重疊63.537/58.827mm，2048²透明層通過；未驗實際腳掌、Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue372-20261225T162131362Z",
+          "at": "2026-12-25T16:24:27.034Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-372/v001__Dot-3__20261225T162427Z"
+        }
+      ],
+      "completion": {
+        "sha": "af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de/beast_fighter/characters/bamboo-panda-l2d-shin-r/standard-poly/bamboo-panda-l2d-shin-r__Dot-3__20261226-002337__v01/metadata.md",
+        "note": "右小腿 720/750 tris；鏡像幾何/色彩誤差0，BLEND/GLB 回讀，X/Y±30° 62姿態，實際右大腿/足代理最小重疊63.537/58.827mm，2048²透明層通過；未驗實際腳掌、Cubism 或遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue372-20261225T162131362Z",
+        "at": "2026-12-25T16:24:27.034Z"
+      },
+      "claim_history": {
+        "dot3-issue372-20261225T162131362Z": {
+          "claim_id": "dot3-issue372-20261225T162131362Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T16:21:31.362Z",
+          "expires_at": "2026-12-25T17:21:31.362Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-372/dot3-issue372-20261225T162131362Z"
+        }
       }
     },
     "issue-370": {

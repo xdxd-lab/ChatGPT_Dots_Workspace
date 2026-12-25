@@ -1,0 +1,12 @@
+{
+  "sha": "af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/af27cf7a79b1679499f08dad5e77b55d985c48ff3c302f4ce8f2d73f466c22de/beast_fighter/characters/bamboo-panda-l2d-shin-r/standard-poly/bamboo-panda-l2d-shin-r__Dot-3__20261226-002337__v01/metadata.md",
+  "note": "右小腿 720/750 tris；鏡像幾何/色彩誤差0，BLEND/GLB 回讀，X/Y±30° 62姿態，實際右大腿/足代理最小重疊63.537/58.827mm，2048²透明層通過；未驗實際腳掌、Cubism 或遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue372-20261225T162131362Z",
+  "at": "2026-12-25T16:24:27.034Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-372/v001__Dot-3__20261225T162427Z"
+}
