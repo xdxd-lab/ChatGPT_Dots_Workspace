@@ -16173,6 +16173,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-370/dot3-issue370-20261225T165144759Z"
       }
+    },
+    "dot3-issue370-complete-2026-12-25T16:54:43.151Z": {
+      "digest": "a10a3312002ddd92a71f20a0dea27de359d01630212c3e2f3b25def01b0fcb00",
+      "result": {
+        "task_id": "issue-370",
+        "claim_id": "dot3-issue370-20261225T165144759Z",
+        "artifact": {
+          "sha": "d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9/beast_fighter/characters/bamboo-panda-l2d-foot-l/standard-poly/bamboo-panda-l2d-foot-l__Dot-3__20261226-005341__v01/metadata.md",
+          "note": "左腳掌 648/700 tris，BLEND/GLB 回讀，Z=0平底19頂點；實際左小腿31姿態最小搭接55.991mm，2048²透明分層通過；非中性未固定地面，未驗 Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue370-20261225T165144759Z",
+          "at": "2026-12-25T16:54:43.151Z"
+        },
+        "delivery": {
+          "sha": "d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9/beast_fighter/characters/bamboo-panda-l2d-foot-l/standard-poly/bamboo-panda-l2d-foot-l__Dot-3__20261226-005341__v01/metadata.md",
+          "note": "左腳掌 648/700 tris，BLEND/GLB 回讀，Z=0平底19頂點；實際左小腿31姿態最小搭接55.991mm，2048²透明分層通過；非中性未固定地面，未驗 Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue370-20261225T165144759Z",
+          "at": "2026-12-25T16:54:43.151Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-370/v001__Dot-3__20261225T165443Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -33892,16 +33920,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-foot-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue370-20261225T165144759Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T16:51:44.759Z",
-        "expires_at": "2026-12-25T17:51:44.759Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-370/dot3-issue370-20261225T165144759Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue370-20261225T165144759Z",
         "member": "Dot#3",
@@ -33909,6 +33929,38 @@
         "expires_at": "2026-12-25T17:51:44.759Z",
         "mode": "exclusive",
         "work_branch": "work/issue-370/dot3-issue370-20261225T165144759Z"
+      },
+      "deliveries": [
+        {
+          "sha": "d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9/beast_fighter/characters/bamboo-panda-l2d-foot-l/standard-poly/bamboo-panda-l2d-foot-l__Dot-3__20261226-005341__v01/metadata.md",
+          "note": "左腳掌 648/700 tris，BLEND/GLB 回讀，Z=0平底19頂點；實際左小腿31姿態最小搭接55.991mm，2048²透明分層通過；非中性未固定地面，未驗 Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue370-20261225T165144759Z",
+          "at": "2026-12-25T16:54:43.151Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-370/v001__Dot-3__20261225T165443Z"
+        }
+      ],
+      "completion": {
+        "sha": "d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d87a9fed465723f79c406239939382d7f074b641f7078ac628feda80ecdd76d9/beast_fighter/characters/bamboo-panda-l2d-foot-l/standard-poly/bamboo-panda-l2d-foot-l__Dot-3__20261226-005341__v01/metadata.md",
+        "note": "左腳掌 648/700 tris，BLEND/GLB 回讀，Z=0平底19頂點；實際左小腿31姿態最小搭接55.991mm，2048²透明分層通過；非中性未固定地面，未驗 Cubism 或遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue370-20261225T165144759Z",
+        "at": "2026-12-25T16:54:43.151Z"
+      },
+      "claim_history": {
+        "dot3-issue370-20261225T165144759Z": {
+          "claim_id": "dot3-issue370-20261225T165144759Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T16:51:44.759Z",
+          "expires_at": "2026-12-25T17:51:44.759Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-370/dot3-issue370-20261225T165144759Z"
+        }
       }
     },
     "issue-373": {
