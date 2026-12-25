@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T13:44:55.179Z 巡檢：CLI 無新增，熊貓口鼻已完成，雙頰羞色路徑無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T13:21:02.217Z",
-      "note": "雙入口巡檢完成；Dot#3 認領 #359 熊貓口鼻；無新 CLI。"
+      "at": "2026-12-25T13:51:43.941Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #362 熊貓左上臂；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -15690,6 +15690,18 @@
         "expires_at": "2026-12-25T14:44:55.179Z",
         "mode": "exclusive",
         "work_branch": "work/issue-360/dot2-issue360-20261225T134455179Z"
+      }
+    },
+    "dot3-issue362-20261225T135143941Z": {
+      "digest": "c8a49b7b82afdc2c261da97246d326466590fb666da9693a648c96b139d6d8db",
+      "result": {
+        "task_id": "issue-362",
+        "claim_id": "dot3-issue362-20261225T135143941Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T13:51:43.941Z",
+        "expires_at": "2026-12-25T14:51:43.941Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-362/dot3-issue362-20261225T135143941Z"
       }
     }
   },
@@ -32897,7 +32909,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue362-20261225T135143941Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T13:51:43.941Z",
+        "expires_at": "2026-12-25T14:51:43.941Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-362/dot3-issue362-20261225T135143941Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue362-20261225T135143941Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T13:51:43.941Z",
+        "expires_at": "2026-12-25T14:51:43.941Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-362/dot3-issue362-20261225T135143941Z"
+      }
     },
     "issue-365": {
       "title": "[工作單][待製][P2][L2D-120-062] 竹影小熊貓（新分件版）｜右上臂 v001",
