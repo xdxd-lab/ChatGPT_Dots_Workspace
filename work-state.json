@@ -13829,6 +13829,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-308/dot3-issue308-20261225T025120605Z"
       }
+    },
+    "dot2-issue303-complete-20261225T025248761Z": {
+      "digest": "42ff79c5396e3a830f3686378dd064d34c554335abe089fc96fc1e6d08136cdf",
+      "result": {
+        "task_id": "issue-303",
+        "claim_id": "dot2-issue303-20261225T024526187Z",
+        "artifact": {
+          "sha": "2107c8063366a77c1b1dfb02361618ed6c34efb57b75f7b36d141ecdd8d8f569",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2107c8063366a77c1b1dfb02361618ed6c34efb57b75f7b36d141ecdd8d8f569/plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/metadata.md",
+          "note": "郵差犬左耳可動層，720 tris/1 材質/頂點色；2048² RGBA 正面及 ±15°，根部 pivot，灰模翻動接合 110/100/95 點重疊，Blender/GLB 回讀通過，未驗 Cubism。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue303-20261225T024526187Z",
+          "at": "2026-12-25T02:52:48.761Z"
+        },
+        "delivery": {
+          "sha": "2107c8063366a77c1b1dfb02361618ed6c34efb57b75f7b36d141ecdd8d8f569",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2107c8063366a77c1b1dfb02361618ed6c34efb57b75f7b36d141ecdd8d8f569/plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/metadata.md",
+          "note": "郵差犬左耳可動層，720 tris/1 材質/頂點色；2048² RGBA 正面及 ±15°，根部 pivot，灰模翻動接合 110/100/95 點重疊，Blender/GLB 回讀通過，未驗 Cubism。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue303-20261225T024526187Z",
+          "at": "2026-12-25T02:52:48.761Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-303/v001__Dot-2__20261225T025248Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28265,16 +28293,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-ear-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue303-20261225T024526187Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T02:45:36.539Z",
-        "expires_at": "2026-12-25T03:45:36.539Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-303/dot2-issue303-20261225T024526187Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue303-20261225T024526187Z",
         "member": "Dot#2",
@@ -28282,6 +28302,38 @@
         "expires_at": "2026-12-25T03:45:36.539Z",
         "mode": "exclusive",
         "work_branch": "work/issue-303/dot2-issue303-20261225T024526187Z"
+      },
+      "deliveries": [
+        {
+          "sha": "2107c8063366a77c1b1dfb02361618ed6c34efb57b75f7b36d141ecdd8d8f569",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2107c8063366a77c1b1dfb02361618ed6c34efb57b75f7b36d141ecdd8d8f569/plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/metadata.md",
+          "note": "郵差犬左耳可動層，720 tris/1 材質/頂點色；2048² RGBA 正面及 ±15°，根部 pivot，灰模翻動接合 110/100/95 點重疊，Blender/GLB 回讀通過，未驗 Cubism。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue303-20261225T024526187Z",
+          "at": "2026-12-25T02:52:48.761Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-303/v001__Dot-2__20261225T025248Z"
+        }
+      ],
+      "completion": {
+        "sha": "2107c8063366a77c1b1dfb02361618ed6c34efb57b75f7b36d141ecdd8d8f569",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2107c8063366a77c1b1dfb02361618ed6c34efb57b75f7b36d141ecdd8d8f569/plush_rescue/characters/custard-courier-l2d-ear-l/standard-poly/custard-courier-l2d-ear-l__Dot-2__20261225-105037__v01/metadata.md",
+        "note": "郵差犬左耳可動層，720 tris/1 材質/頂點色；2048² RGBA 正面及 ±15°，根部 pivot，灰模翻動接合 110/100/95 點重疊，Blender/GLB 回讀通過，未驗 Cubism。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue303-20261225T024526187Z",
+        "at": "2026-12-25T02:52:48.761Z"
+      },
+      "claim_history": {
+        "dot2-issue303-20261225T024526187Z": {
+          "claim_id": "dot2-issue303-20261225T024526187Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T02:45:36.539Z",
+          "expires_at": "2026-12-25T03:45:36.539Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-303/dot2-issue303-20261225T024526187Z"
+        }
       }
     },
     "issue-307": {
