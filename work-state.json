@@ -14640,6 +14640,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-329/dot3-issue329-20261225T072227199Z"
       }
+    },
+    "dot3-issue329-complete-2026-12-25T07:28:10.282Z": {
+      "digest": "4a93b69eb0f15453cad89a8e66a66d1de1f6ca5c339e18b771c2d2a71cdba042",
+      "result": {
+        "task_id": "issue-329",
+        "claim_id": "dot3-issue329-20261225T072227199Z",
+        "artifact": {
+          "sha": "232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e/whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/metadata.md",
+          "note": "左圓耳110×59×110mm、704 tris、2材質；獨立根 pivot(-.18,0,.87)，內耳冷灰藍凹面。25組翻動±35°及傾斜±25°，實際頭殼最小搭接30.968mm（1225射線/格式）；Blend/GLB與2048²透明圖通過。右耳可鏡像固定本版；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue329-20261225T072227199Z",
+          "at": "2026-12-25T07:28:10.282Z"
+        },
+        "delivery": {
+          "sha": "232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e/whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/metadata.md",
+          "note": "左圓耳110×59×110mm、704 tris、2材質；獨立根 pivot(-.18,0,.87)，內耳冷灰藍凹面。25組翻動±35°及傾斜±25°，實際頭殼最小搭接30.968mm（1225射線/格式）；Blend/GLB與2048²透明圖通過。右耳可鏡像固定本版；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue329-20261225T072227199Z",
+          "at": "2026-12-25T07:28:10.282Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-329/v001__Dot-3__20261225T072810Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -30252,16 +30280,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-ear-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue329-20261225T072227199Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T07:22:27.199Z",
-        "expires_at": "2026-12-25T08:22:27.199Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-329/dot3-issue329-20261225T072227199Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue329-20261225T072227199Z",
         "member": "Dot#3",
@@ -30269,6 +30289,38 @@
         "expires_at": "2026-12-25T08:22:27.199Z",
         "mode": "exclusive",
         "work_branch": "work/issue-329/dot3-issue329-20261225T072227199Z"
+      },
+      "deliveries": [
+        {
+          "sha": "232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e/whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/metadata.md",
+          "note": "左圓耳110×59×110mm、704 tris、2材質；獨立根 pivot(-.18,0,.87)，內耳冷灰藍凹面。25組翻動±35°及傾斜±25°，實際頭殼最小搭接30.968mm（1225射線/格式）；Blend/GLB與2048²透明圖通過。右耳可鏡像固定本版；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue329-20261225T072227199Z",
+          "at": "2026-12-25T07:28:10.282Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-329/v001__Dot-3__20261225T072810Z"
+        }
+      ],
+      "completion": {
+        "sha": "232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e/whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/metadata.md",
+        "note": "左圓耳110×59×110mm、704 tris、2材質；獨立根 pivot(-.18,0,.87)，內耳冷灰藍凹面。25組翻動±35°及傾斜±25°，實際頭殼最小搭接30.968mm（1225射線/格式）；Blend/GLB與2048²透明圖通過。右耳可鏡像固定本版；未驗Cubism/遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue329-20261225T072227199Z",
+        "at": "2026-12-25T07:28:10.282Z"
+      },
+      "claim_history": {
+        "dot3-issue329-20261225T072227199Z": {
+          "claim_id": "dot3-issue329-20261225T072227199Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T07:22:27.199Z",
+          "expires_at": "2026-12-25T08:22:27.199Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-329/dot3-issue329-20261225T072227199Z"
+        }
       }
     },
     "issue-331": {

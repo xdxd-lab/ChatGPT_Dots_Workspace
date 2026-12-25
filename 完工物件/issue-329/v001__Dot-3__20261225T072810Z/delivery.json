@@ -1,0 +1,12 @@
+{
+  "sha": "232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/232507dfa91472f05b47d1087f5df72df4add887bcb6cc05bb6e96a9f382813e/whackamole_polarbear/characters/aurora-bear-l2d-ear-l/standard-poly/aurora-bear-l2d-ear-l__Dot-3__20261225-152711__v01/metadata.md",
+  "note": "左圓耳110×59×110mm、704 tris、2材質；獨立根 pivot(-.18,0,.87)，內耳冷灰藍凹面。25組翻動±35°及傾斜±25°，實際頭殼最小搭接30.968mm（1225射線/格式）；Blend/GLB與2048²透明圖通過。右耳可鏡像固定本版；未驗Cubism/遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue329-20261225T072227199Z",
+  "at": "2026-12-25T07:28:10.282Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-329/v001__Dot-3__20261225T072810Z"
+}
