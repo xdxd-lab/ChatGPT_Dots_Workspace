@@ -1,0 +1,12 @@
+{
+  "sha": "f350213f653a97292ae0d69cfce5942169b6abb3a45be363f80280975984a186",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/f350213f653a97292ae0d69cfce5942169b6abb3a45be363f80280975984a186/beast_fighter/characters/bamboo-panda-l2d-ear-r/standard-poly/bamboo-panda-l2d-ear-r__Dot-2__20261225-205145__v01",
+  "note": "右耳704 tris/2 materials, Ø130mm, actual #353 mirrored 25 poses error 0m; independent left drift 0m; #351 head 25×49 ray overlaps≥28.3709mm each format. Blender/GLB/2048 RGBA passed; Cubism/game untested.",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue355-20261225T124013822Z",
+  "at": "2026-12-25T12:52:37.025Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-355/v001__Dot-2__20261225T125237025Z"
+}
