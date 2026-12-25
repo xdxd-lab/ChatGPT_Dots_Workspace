@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T22:13:33.364Z",
-      "note": "UTC 2026-12-25T22:13:33.364Z｜CLI 無新增；依核准時段認領 #397。"
+      "at": "2026-12-25T23:41:48.510Z",
+      "note": "UTC 2026-12-25T23:41:48.510Z｜CLI 無新增；依核准時段認領 #401。"
     },
     "Dot#3": {
       "at": "2026-12-25T23:21:59.060Z",
@@ -17157,6 +17157,25 @@
           "path": "完工物件/issue-402/v001__Dot-3__20261225T232759Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T234148510Z": {
+      "digest": "718bb097fcd1ed5df9c50d0eef21abb9844f54dee1d9c41c236b4e8237b0d43b",
+      "result": {
+        "at": "2026-12-25T23:41:48.510Z",
+        "note": "UTC 2026-12-25T23:41:48.510Z｜CLI 無新增；依核准時段認領 #401。"
+      }
+    },
+    "dot2-issue401-claim-20261225T234148510Z": {
+      "digest": "b71db8317d322ec379081382b61e415b3597d0827beac959b9f343cba0f30632",
+      "result": {
+        "task_id": "issue-401",
+        "claim_id": "dot2-issue401-claim-20261225T234148510Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T23:41:48.510Z",
+        "expires_at": "2026-12-26T00:41:48.510Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-401/dot2-issue401-claim-20261225T234148510Z"
       }
     }
   },
@@ -36250,7 +36269,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue401-claim-20261225T234148510Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T23:41:48.510Z",
+        "expires_at": "2026-12-26T00:41:48.510Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-401/dot2-issue401-claim-20261225T234148510Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue401-claim-20261225T234148510Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T23:41:48.510Z",
+        "expires_at": "2026-12-26T00:41:48.510Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-401/dot2-issue401-claim-20261225T234148510Z"
+      }
     },
     "issue-399": {
       "title": "[工作單][待製][P2][L2D-120-100] 奶油廚房｜奶茶雙杯托盤 v001",
