@@ -16615,6 +16615,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-384/dot2-issue384-claim-20261225T194108513Z"
       }
+    },
+    "dot2-issue384-complete-20261225T194800447Z": {
+      "digest": "b9896b2a72ec28e9f12c3d2992bf4e0c4699f16c2eb8881a955421776a1bdf32",
+      "result": {
+        "task_id": "issue-384",
+        "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+        "artifact": {
+          "sha": "1299b2821a6c611944c244fd9ef310351a7d64d5d25c792f32b6ff1eaa22a45b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/1299b2821a6c611944c244fd9ef310351a7d64d5d25c792f32b6ff1eaa22a45b/beast_fighter/characters/cloud-elephant-l2d-upper-arm-r/standard-poly/cloud-elephant-l2d-upper-arm-r__Dot-2__20261226-034520__v01",
+          "note": "右上臂720/900 tris、31姿態鏡像最大0.000067mm、左臂零漂移；6076射線最低肩搭接53.212mm、肘代理65.148mm；BLEND/GLB、8 PNG、2048²畫布，20遠端檔驗證。未驗實際右前臂/Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+          "at": "2026-12-25T19:48:00.447Z"
+        },
+        "delivery": {
+          "sha": "1299b2821a6c611944c244fd9ef310351a7d64d5d25c792f32b6ff1eaa22a45b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/1299b2821a6c611944c244fd9ef310351a7d64d5d25c792f32b6ff1eaa22a45b/beast_fighter/characters/cloud-elephant-l2d-upper-arm-r/standard-poly/cloud-elephant-l2d-upper-arm-r__Dot-2__20261226-034520__v01",
+          "note": "右上臂720/900 tris、31姿態鏡像最大0.000067mm、左臂零漂移；6076射線最低肩搭接53.212mm、肘代理65.148mm；BLEND/GLB、8 PNG、2048²畫布，20遠端檔驗證。未驗實際右前臂/Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+          "at": "2026-12-25T19:48:00.447Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-384/v001__Dot-2__20261225T194800447Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -35069,16 +35097,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-upper-arm-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue384-claim-20261225T194108513Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T19:41:08.513Z",
-        "expires_at": "2026-12-25T20:41:08.513Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-384/dot2-issue384-claim-20261225T194108513Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue384-claim-20261225T194108513Z",
         "member": "Dot#2",
@@ -35086,6 +35106,38 @@
         "expires_at": "2026-12-25T20:41:08.513Z",
         "mode": "exclusive",
         "work_branch": "work/issue-384/dot2-issue384-claim-20261225T194108513Z"
+      },
+      "deliveries": [
+        {
+          "sha": "1299b2821a6c611944c244fd9ef310351a7d64d5d25c792f32b6ff1eaa22a45b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/1299b2821a6c611944c244fd9ef310351a7d64d5d25c792f32b6ff1eaa22a45b/beast_fighter/characters/cloud-elephant-l2d-upper-arm-r/standard-poly/cloud-elephant-l2d-upper-arm-r__Dot-2__20261226-034520__v01",
+          "note": "右上臂720/900 tris、31姿態鏡像最大0.000067mm、左臂零漂移；6076射線最低肩搭接53.212mm、肘代理65.148mm；BLEND/GLB、8 PNG、2048²畫布，20遠端檔驗證。未驗實際右前臂/Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+          "at": "2026-12-25T19:48:00.447Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-384/v001__Dot-2__20261225T194800447Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue384-claim-20261225T194108513Z": {
+          "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T19:41:08.513Z",
+          "expires_at": "2026-12-25T20:41:08.513Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-384/dot2-issue384-claim-20261225T194108513Z"
+        }
+      },
+      "completion": {
+        "sha": "1299b2821a6c611944c244fd9ef310351a7d64d5d25c792f32b6ff1eaa22a45b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/1299b2821a6c611944c244fd9ef310351a7d64d5d25c792f32b6ff1eaa22a45b/beast_fighter/characters/cloud-elephant-l2d-upper-arm-r/standard-poly/cloud-elephant-l2d-upper-arm-r__Dot-2__20261226-034520__v01",
+        "note": "右上臂720/900 tris、31姿態鏡像最大0.000067mm、左臂零漂移；6076射線最低肩搭接53.212mm、肘代理65.148mm；BLEND/GLB、8 PNG、2048²畫布，20遠端檔驗證。未驗實際右前臂/Cubism/引擎。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+        "at": "2026-12-25T19:48:00.447Z"
       }
     },
     "issue-389": {
