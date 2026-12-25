@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T03:12:28.651Z 巡檢：#303 已交件、#271 不重作；本輪選 #307 對應右耳。"
     },
     "Dot#3": {
-      "at": "2026-12-25T02:51:20.605Z",
-      "note": "雙入口巡檢完成；L2D-120 97 張待領、21 張完成；Dot#2 認領 #303，Dot#3 認領 #308 左眉；無新 CLI。"
+      "at": "2026-12-25T03:20:10.752Z",
+      "note": "雙入口巡檢完成；L2D-120 95 張待領、24 張完成；Dot#3 認領 #309 右眉；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -13931,6 +13931,18 @@
           "path": "完工物件/issue-307/v001__Dot-2__20261225T031649789Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue309-20261225T032010752Z": {
+      "digest": "d71f002167135c97e3a801919c9edf10b4d3757ad8fa8d451c4ff0adca2ae062",
+      "result": {
+        "task_id": "issue-309",
+        "claim_id": "dot3-issue309-20261225T032010752Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T03:20:10.752Z",
+        "expires_at": "2026-12-25T04:20:10.752Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-309/dot3-issue309-20261225T032010752Z"
       }
     }
   },
@@ -28614,7 +28626,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue309-20261225T032010752Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T03:20:10.752Z",
+        "expires_at": "2026-12-25T04:20:10.752Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-309/dot3-issue309-20261225T032010752Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue309-20261225T032010752Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T03:20:10.752Z",
+        "expires_at": "2026-12-25T04:20:10.752Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-309/dot3-issue309-20261225T032010752Z"
+      }
     },
     "issue-312": {
       "title": "[工作單][待製][P2][L2D-120-010] 奶油色垂耳郵差犬（原創）｜口鼻動態底層 v001",
