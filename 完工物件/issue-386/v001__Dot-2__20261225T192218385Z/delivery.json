@@ -1,0 +1,12 @@
+{
+  "sha": "d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285/beast_fighter/characters/cloud-elephant-l2d-cheek-overlay/standard-poly/cloud-elephant-l2d-cheek-overlay__Dot-2__20261226-031942__v01",
+  "note": "雙頰240/300 tris、各自柔邊 alpha；5040實際頭曲面取樣 min1.768mm，144組面部投影測試362880射線，5258重合點均臉部構件在前，獨立調透明度不改頭部；BLEND/GLB、11 PNG與2048²畫布通過，25個遠端檔驗證，未驗Cubism/引擎。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue386-claim-20261225T191517634Z",
+  "at": "2026-12-25T19:22:18.385Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-386/v001__Dot-2__20261225T192218385Z"
+}

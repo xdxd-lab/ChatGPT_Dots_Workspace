@@ -16540,6 +16540,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-385/dot3-issue385-20261225T192025095Z"
       }
+    },
+    "dot2-issue386-complete-20261225T192218385Z": {
+      "digest": "72e62a0d7d70e00c908c4e650edfb4906cd94e63c3472328466302feb721bd8d",
+      "result": {
+        "task_id": "issue-386",
+        "claim_id": "dot2-issue386-claim-20261225T191517634Z",
+        "artifact": {
+          "sha": "d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285/beast_fighter/characters/cloud-elephant-l2d-cheek-overlay/standard-poly/cloud-elephant-l2d-cheek-overlay__Dot-2__20261226-031942__v01",
+          "note": "雙頰240/300 tris、各自柔邊 alpha；5040實際頭曲面取樣 min1.768mm，144組面部投影測試362880射線，5258重合點均臉部構件在前，獨立調透明度不改頭部；BLEND/GLB、11 PNG與2048²畫布通過，25個遠端檔驗證，未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue386-claim-20261225T191517634Z",
+          "at": "2026-12-25T19:22:18.385Z"
+        },
+        "delivery": {
+          "sha": "d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285/beast_fighter/characters/cloud-elephant-l2d-cheek-overlay/standard-poly/cloud-elephant-l2d-cheek-overlay__Dot-2__20261226-031942__v01",
+          "note": "雙頰240/300 tris、各自柔邊 alpha；5040實際頭曲面取樣 min1.768mm，144組面部投影測試362880射線，5258重合點均臉部構件在前，獨立調透明度不改頭部；BLEND/GLB、11 PNG與2048²畫布通過，25個遠端檔驗證，未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue386-claim-20261225T191517634Z",
+          "at": "2026-12-25T19:22:18.385Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-386/v001__Dot-2__20261225T192218385Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -34896,16 +34924,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-cheek-overlay",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue386-claim-20261225T191517634Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T19:15:17.634Z",
-        "expires_at": "2026-12-25T20:15:17.634Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-386/dot2-issue386-claim-20261225T191517634Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue386-claim-20261225T191517634Z",
         "member": "Dot#2",
@@ -34913,6 +34933,38 @@
         "expires_at": "2026-12-25T20:15:17.634Z",
         "mode": "exclusive",
         "work_branch": "work/issue-386/dot2-issue386-claim-20261225T191517634Z"
+      },
+      "deliveries": [
+        {
+          "sha": "d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285/beast_fighter/characters/cloud-elephant-l2d-cheek-overlay/standard-poly/cloud-elephant-l2d-cheek-overlay__Dot-2__20261226-031942__v01",
+          "note": "雙頰240/300 tris、各自柔邊 alpha；5040實際頭曲面取樣 min1.768mm，144組面部投影測試362880射線，5258重合點均臉部構件在前，獨立調透明度不改頭部；BLEND/GLB、11 PNG與2048²畫布通過，25個遠端檔驗證，未驗Cubism/引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue386-claim-20261225T191517634Z",
+          "at": "2026-12-25T19:22:18.385Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-386/v001__Dot-2__20261225T192218385Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue386-claim-20261225T191517634Z": {
+          "claim_id": "dot2-issue386-claim-20261225T191517634Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T19:15:17.634Z",
+          "expires_at": "2026-12-25T20:15:17.634Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-386/dot2-issue386-claim-20261225T191517634Z"
+        }
+      },
+      "completion": {
+        "sha": "d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/d5e108e6a7ec312f56d725fa6e03c346e021420cd543ecfd3d120ca5134ce285/beast_fighter/characters/cloud-elephant-l2d-cheek-overlay/standard-poly/cloud-elephant-l2d-cheek-overlay__Dot-2__20261226-031942__v01",
+        "note": "雙頰240/300 tris、各自柔邊 alpha；5040實際頭曲面取樣 min1.768mm，144組面部投影測試362880射線，5258重合點均臉部構件在前，獨立調透明度不改頭部；BLEND/GLB、11 PNG與2048²畫布通過，25個遠端檔驗證，未驗Cubism/引擎。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue386-claim-20261225T191517634Z",
+        "at": "2026-12-25T19:22:18.385Z"
       }
     },
     "issue-385": {
