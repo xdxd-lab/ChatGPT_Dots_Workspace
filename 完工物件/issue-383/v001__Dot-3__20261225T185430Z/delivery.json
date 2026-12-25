@@ -1,0 +1,12 @@
+{
+  "sha": "2a42f48b3a0de789c7f9e1fe1bddfdbb7b3a7332ec4af234fbbfa9e2d5f7d554",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/2a42f48b3a0de789c7f9e1fe1bddfdbb7b3a7332ec4af234fbbfa9e2d5f7d554/beast_fighter/characters/cloud-elephant-l2d-muzzle/standard-poly/cloud-elephant-l2d-muzzle__Dot-3__20261226-025339__v01/metadata.md",
+  "note": "原創小象柔性三段鼻幹及獨立口基，756/850 tris，BLEND/GLB 回讀通過；每格式 27 組鼻形 × 258,048 實際嘴面射線樣本無正面遮嘴，口基間距 .956 mm、根部埋入頭，2048 RGBA 各層與 ±15° 預覽，未驗 Cubism/引擎。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue383-20261225T185031304Z",
+  "at": "2026-12-25T18:54:30.465Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-383/v001__Dot-3__20261225T185430Z"
+}
