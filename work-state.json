@@ -15616,6 +15616,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-359/dot3-issue359-20261225T132102217Z"
       }
+    },
+    "dot2-complete358-20261225T132226391Z": {
+      "digest": "c5a17820dca220275dfa98b104e24e3b6b2496f1af69cac8686c6ccbe97cc2fd",
+      "result": {
+        "task_id": "issue-358",
+        "claim_id": "dot2-issue358-20261225T131401441Z",
+        "artifact": {
+          "sha": "cb85aab1b405d0d9a68de305f404a046681c484b865a83d6968fa21686699a3b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/cb85aab1b405d0d9a68de305f404a046681c484b865a83d6968fa21686699a3b/beast_fighter/characters/bamboo-panda-l2d-brow-r/standard-poly/bamboo-panda-l2d-brow-r__Dot-2__20261225-212202__v01",
+          "note": "熊貓右眉：128 tris、2 morph，36姿態各格式69,120射線；頭面淨距≥0.928mm、與眼間距≥30.708mm，六組精確鏡射誤差0；BLEND/GLB及2048² PNG驗證；未測Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue358-20261225T131401441Z",
+          "at": "2026-12-25T13:22:26.391Z"
+        },
+        "delivery": {
+          "sha": "cb85aab1b405d0d9a68de305f404a046681c484b865a83d6968fa21686699a3b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/cb85aab1b405d0d9a68de305f404a046681c484b865a83d6968fa21686699a3b/beast_fighter/characters/bamboo-panda-l2d-brow-r/standard-poly/bamboo-panda-l2d-brow-r__Dot-2__20261225-212202__v01",
+          "note": "熊貓右眉：128 tris、2 morph，36姿態各格式69,120射線；頭面淨距≥0.928mm、與眼間距≥30.708mm，六組精確鏡射誤差0；BLEND/GLB及2048² PNG驗證；未測Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue358-20261225T131401441Z",
+          "at": "2026-12-25T13:22:26.391Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-358/v001__Dot-2__20261225T132226391Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -32649,16 +32677,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-brow-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue358-20261225T131401441Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T13:14:01.441Z",
-        "expires_at": "2026-12-25T14:14:01.441Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-358/dot2-issue358-20261225T131401441Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue358-20261225T131401441Z",
         "member": "Dot#2",
@@ -32666,6 +32686,38 @@
         "expires_at": "2026-12-25T14:14:01.441Z",
         "mode": "exclusive",
         "work_branch": "work/issue-358/dot2-issue358-20261225T131401441Z"
+      },
+      "deliveries": [
+        {
+          "sha": "cb85aab1b405d0d9a68de305f404a046681c484b865a83d6968fa21686699a3b",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/cb85aab1b405d0d9a68de305f404a046681c484b865a83d6968fa21686699a3b/beast_fighter/characters/bamboo-panda-l2d-brow-r/standard-poly/bamboo-panda-l2d-brow-r__Dot-2__20261225-212202__v01",
+          "note": "熊貓右眉：128 tris、2 morph，36姿態各格式69,120射線；頭面淨距≥0.928mm、與眼間距≥30.708mm，六組精確鏡射誤差0；BLEND/GLB及2048² PNG驗證；未測Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue358-20261225T131401441Z",
+          "at": "2026-12-25T13:22:26.391Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-358/v001__Dot-2__20261225T132226391Z"
+        }
+      ],
+      "completion": {
+        "sha": "cb85aab1b405d0d9a68de305f404a046681c484b865a83d6968fa21686699a3b",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/cb85aab1b405d0d9a68de305f404a046681c484b865a83d6968fa21686699a3b/beast_fighter/characters/bamboo-panda-l2d-brow-r/standard-poly/bamboo-panda-l2d-brow-r__Dot-2__20261225-212202__v01",
+        "note": "熊貓右眉：128 tris、2 morph，36姿態各格式69,120射線；頭面淨距≥0.928mm、與眼間距≥30.708mm，六組精確鏡射誤差0；BLEND/GLB及2048² PNG驗證；未測Cubism/遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue358-20261225T131401441Z",
+        "at": "2026-12-25T13:22:26.391Z"
+      },
+      "claim_history": {
+        "dot2-issue358-20261225T131401441Z": {
+          "claim_id": "dot2-issue358-20261225T131401441Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T13:14:01.441Z",
+          "expires_at": "2026-12-25T14:14:01.441Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-358/dot2-issue358-20261225T131401441Z"
+        }
       }
     },
     "issue-359": {
