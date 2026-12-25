@@ -1,0 +1,12 @@
+{
+  "sha": "dd52d9186b062f12cc48047fa923df1a8586065a9d6b5f8c22b204ffc2c14acc",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/dd52d9186b062f12cc48047fa923df1a8586065a9d6b5f8c22b204ffc2c14acc/beast_fighter/characters/cloud-elephant-l2d-brow-l/standard-poly/cloud-elephant-l2d-brow-l__Dot-3__20261226-022305__v01/metadata.md",
+  "note": "原創小象左眉三種姿態，128 tris/260，BLEND/GLB 回讀通過，36 組姿態、每格式 69,120 點實際頭表面測試，最小間距 1.226 mm；眉眼 32.208 mm，2048 RGBA 完整畫布及 ±15° 預覽。未驗 Cubism/引擎。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue381-20261225T182128236Z",
+  "at": "2026-12-25T18:23:46.540Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-381/v001__Dot-3__20261225T182346Z"
+}
