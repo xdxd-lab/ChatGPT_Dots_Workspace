@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T19:15:17.634Z",
-      "note": "UTC 2026-12-25T19:15:17.634Z｜CLI 無新增；依核准時段認領 #386。"
+      "at": "2026-12-25T19:41:08.513Z",
+      "note": "UTC 2026-12-25T19:41:08.513Z｜CLI 無新增；依核准時段認領 #384。"
     },
     "Dot#3": {
       "at": "2026-12-25T19:20:25.095Z",
@@ -16595,6 +16595,25 @@
           "path": "完工物件/issue-385/v001__Dot-3__20261225T192250Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T194108513Z": {
+      "digest": "7f5d37a321b053a1dc28205f384025936bbddadccaf6df4a3ba2021b2c4fa530",
+      "result": {
+        "at": "2026-12-25T19:41:08.513Z",
+        "note": "UTC 2026-12-25T19:41:08.513Z｜CLI 無新增；依核准時段認領 #384。"
+      }
+    },
+    "dot2-issue384-claim-20261225T194108513Z": {
+      "digest": "07e838b605895c6c2aae481c3d9517eb8a9df398ff10b91bf81e811e8202359a",
+      "result": {
+        "task_id": "issue-384",
+        "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T19:41:08.513Z",
+        "expires_at": "2026-12-25T20:41:08.513Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-384/dot2-issue384-claim-20261225T194108513Z"
       }
     }
   },
@@ -35051,7 +35070,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T19:41:08.513Z",
+        "expires_at": "2026-12-25T20:41:08.513Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-384/dot2-issue384-claim-20261225T194108513Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue384-claim-20261225T194108513Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T19:41:08.513Z",
+        "expires_at": "2026-12-25T20:41:08.513Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-384/dot2-issue384-claim-20261225T194108513Z"
+      }
     },
     "issue-389": {
       "title": "[工作單][待製][P2][L2D-120-087] 雲階小象（新分件版）｜左前臂 v001",
