@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T05:13:46.456Z",
-      "note": "UTC 2026-12-25T05:13:46.456Z 巡檢：#317 已交件；#316 Dot#3 已領；#271 不重作；本輪選 #319 左手掌。"
+      "at": "2026-12-25T05:40:56.472Z",
+      "note": "UTC 2026-12-25T05:40:56.472Z 巡檢：無進行中認領，左大腿路徑無既有版本。"
     },
     "Dot#3": {
       "at": "2026-12-25T05:21:36.311Z",
@@ -14319,6 +14319,25 @@
           "path": "完工物件/issue-321/v001__Dot-3__20261225T052454Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T054056472Z": {
+      "digest": "3baabededfc4ec14ecf3375d4d905bdc6dabd214c6eb7db3747aa412b1c20932",
+      "result": {
+        "at": "2026-12-25T05:40:56.472Z",
+        "note": "UTC 2026-12-25T05:40:56.472Z 巡檢：無進行中認領，左大腿路徑無既有版本。"
+      }
+    },
+    "dot2-issue322-20261225T054056472Z": {
+      "digest": "7848d795e4c154d709fc76ad5bba8ce339e2137a34320fb11a4dca75399d7d50",
+      "result": {
+        "task_id": "issue-322",
+        "claim_id": "dot2-issue322-20261225T054056472Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T05:40:56.472Z",
+        "expires_at": "2026-12-25T06:40:56.472Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-322/dot2-issue322-20261225T054056472Z"
       }
     }
   },
@@ -29492,7 +29511,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue322-20261225T054056472Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T05:40:56.472Z",
+        "expires_at": "2026-12-25T06:40:56.472Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-322/dot2-issue322-20261225T054056472Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue322-20261225T054056472Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T05:40:56.472Z",
+        "expires_at": "2026-12-25T06:40:56.472Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-322/dot2-issue322-20261225T054056472Z"
+      }
     },
     "issue-320": {
       "title": "[工作單][待製][P2][L2D-120-020] 奶油色垂耳郵差犬（原創）｜右大腿 v001",
