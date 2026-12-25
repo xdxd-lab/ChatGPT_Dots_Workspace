@@ -14252,6 +14252,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-319/dot2-issue319-20261225T051346456Z"
       }
+    },
+    "dot2-complete-319-20261225T051843781Z": {
+      "digest": "5d03fa2a8abd1b40caa8a0b99edb4abe4b0cad388b0cdac7ea31d975eae6283f",
+      "result": {
+        "task_id": "issue-319",
+        "claim_id": "dot2-issue319-20261225T051346456Z",
+        "artifact": {
+          "sha": "f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01",
+          "note": "720三角面、1材質、Open morph 放鬆/張開；實際 #317 前臂11插值姿態與18肩肘腕親子幾何對照，118頂點接合不變；4張2048²透明層、2張QA、Blender/GLB回讀、14檔核對通過；整組/Cubism未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue319-20261225T051346456Z",
+          "at": "2026-12-25T05:18:43.781Z"
+        },
+        "delivery": {
+          "sha": "f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01",
+          "note": "720三角面、1材質、Open morph 放鬆/張開；實際 #317 前臂11插值姿態與18肩肘腕親子幾何對照，118頂點接合不變；4張2048²透明層、2張QA、Blender/GLB回讀、14檔核對通過；整組/Cubism未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue319-20261225T051346456Z",
+          "at": "2026-12-25T05:18:43.781Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-319/v001__Dot-2__20261225T051843781Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29325,16 +29353,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-hand-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue319-20261225T051346456Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T05:13:46.456Z",
-        "expires_at": "2026-12-25T06:13:46.456Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-319/dot2-issue319-20261225T051346456Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue319-20261225T051346456Z",
         "member": "Dot#2",
@@ -29342,6 +29362,38 @@
         "expires_at": "2026-12-25T06:13:46.456Z",
         "mode": "exclusive",
         "work_branch": "work/issue-319/dot2-issue319-20261225T051346456Z"
+      },
+      "deliveries": [
+        {
+          "sha": "f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01",
+          "note": "720三角面、1材質、Open morph 放鬆/張開；實際 #317 前臂11插值姿態與18肩肘腕親子幾何對照，118頂點接合不變；4張2048²透明層、2張QA、Blender/GLB回讀、14檔核對通過；整組/Cubism未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue319-20261225T051346456Z",
+          "at": "2026-12-25T05:18:43.781Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-319/v001__Dot-2__20261225T051843781Z"
+        }
+      ],
+      "completion": {
+        "sha": "f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/f50b1cea8d2505f5bfbd5e5c47a6262b937c6faad990a12b21d4ba294746f777/plush_rescue/characters/custard-courier-l2d-hand-l/standard-poly/custard-courier-l2d-hand-l__Dot-2__20261225-131809__v01",
+        "note": "720三角面、1材質、Open morph 放鬆/張開；實際 #317 前臂11插值姿態與18肩肘腕親子幾何對照，118頂點接合不變；4張2048²透明層、2張QA、Blender/GLB回讀、14檔核對通過；整組/Cubism未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue319-20261225T051346456Z",
+        "at": "2026-12-25T05:18:43.781Z"
+      },
+      "claim_history": {
+        "dot2-issue319-20261225T051346456Z": {
+          "claim_id": "dot2-issue319-20261225T051346456Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T05:13:46.456Z",
+          "expires_at": "2026-12-25T06:13:46.456Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-319/dot2-issue319-20261225T051346456Z"
+        }
       }
     },
     "issue-321": {
