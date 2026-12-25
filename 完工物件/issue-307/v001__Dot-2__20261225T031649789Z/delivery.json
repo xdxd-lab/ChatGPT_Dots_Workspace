@@ -1,0 +1,12 @@
+{
+  "sha": "b563c0d7e2fcb42174c533558af66428b25db21660b930cf8c6c4a791663577a",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/b563c0d7e2fcb42174c533558af66428b25db21660b930cf8c6c4a791663577a/plush_rescue/characters/custard-courier-l2d-ear-r/standard-poly/custard-courier-l2d-ear-r__Dot-2__20261225-111621__v01",
+  "note": "720 triangles、1 材質；與 #303 逐頂點鏡像誤差0 m；獨立 pivot，3 張2048²透明層、3張 QA；Blender/GLB重開與13檔遠端核對通過，Cubism未驗。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue307-20261225T031228651Z",
+  "at": "2026-12-25T03:16:49.789Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-307/v001__Dot-2__20261225T031649789Z"
+}
