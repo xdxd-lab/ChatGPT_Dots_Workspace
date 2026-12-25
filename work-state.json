@@ -16963,6 +16963,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-396/dot3-issue396-20261225T215058322Z"
       }
+    },
+    "dot3-issue396-complete-2026-12-25T21:54:22.735Z": {
+      "digest": "59390843748d823eadbff24675fb02c1f7b875051b17a1479701b456c125b8b3",
+      "result": {
+        "task_id": "issue-396",
+        "claim_id": "dot3-issue396-20261225T215058322Z",
+        "artifact": {
+          "sha": "8787cae1e65fe3bf07ae3d307e53d38cba37adfa26e94d8dae649617b588b7d7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8787cae1e65fe3bf07ae3d307e53d38cba37adfa26e94d8dae649617b588b7d7/beast_fighter/characters/cloud-elephant-l2d-shin-r/standard-poly/cloud-elephant-l2d-shin-r__Dot-3__20261226-055321__v01/metadata.md",
+          "note": "右小腿 720/750 tris，BLEND/GLB 回讀，與 Dot#2 #395 左腿鏡射幾何/色值零誤差；62 組 X/Y ±30° ×49 射線驗實際大腿膝最小搭接63.983 mm、踝代理59.068 mm；2048 RGBA 與 ±15° 預覽。未驗實際腳掌/Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue396-20261225T215058322Z",
+          "at": "2026-12-25T21:54:22.735Z"
+        },
+        "delivery": {
+          "sha": "8787cae1e65fe3bf07ae3d307e53d38cba37adfa26e94d8dae649617b588b7d7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8787cae1e65fe3bf07ae3d307e53d38cba37adfa26e94d8dae649617b588b7d7/beast_fighter/characters/cloud-elephant-l2d-shin-r/standard-poly/cloud-elephant-l2d-shin-r__Dot-3__20261226-055321__v01/metadata.md",
+          "note": "右小腿 720/750 tris，BLEND/GLB 回讀，與 Dot#2 #395 左腿鏡射幾何/色值零誤差；62 組 X/Y ±30° ×49 射線驗實際大腿膝最小搭接63.983 mm、踝代理59.068 mm；2048 RGBA 與 ±15° 預覽。未驗實際腳掌/Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue396-20261225T215058322Z",
+          "at": "2026-12-25T21:54:22.735Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-396/v001__Dot-3__20261225T215422Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -35809,16 +35837,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-shin-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue396-20261225T215058322Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T21:50:58.322Z",
-        "expires_at": "2026-12-25T22:50:58.322Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-396/dot3-issue396-20261225T215058322Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue396-20261225T215058322Z",
         "member": "Dot#3",
@@ -35826,6 +35846,38 @@
         "expires_at": "2026-12-25T22:50:58.322Z",
         "mode": "exclusive",
         "work_branch": "work/issue-396/dot3-issue396-20261225T215058322Z"
+      },
+      "deliveries": [
+        {
+          "sha": "8787cae1e65fe3bf07ae3d307e53d38cba37adfa26e94d8dae649617b588b7d7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/8787cae1e65fe3bf07ae3d307e53d38cba37adfa26e94d8dae649617b588b7d7/beast_fighter/characters/cloud-elephant-l2d-shin-r/standard-poly/cloud-elephant-l2d-shin-r__Dot-3__20261226-055321__v01/metadata.md",
+          "note": "右小腿 720/750 tris，BLEND/GLB 回讀，與 Dot#2 #395 左腿鏡射幾何/色值零誤差；62 組 X/Y ±30° ×49 射線驗實際大腿膝最小搭接63.983 mm、踝代理59.068 mm；2048 RGBA 與 ±15° 預覽。未驗實際腳掌/Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue396-20261225T215058322Z",
+          "at": "2026-12-25T21:54:22.735Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-396/v001__Dot-3__20261225T215422Z"
+        }
+      ],
+      "completion": {
+        "sha": "8787cae1e65fe3bf07ae3d307e53d38cba37adfa26e94d8dae649617b588b7d7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/8787cae1e65fe3bf07ae3d307e53d38cba37adfa26e94d8dae649617b588b7d7/beast_fighter/characters/cloud-elephant-l2d-shin-r/standard-poly/cloud-elephant-l2d-shin-r__Dot-3__20261226-055321__v01/metadata.md",
+        "note": "右小腿 720/750 tris，BLEND/GLB 回讀，與 Dot#2 #395 左腿鏡射幾何/色值零誤差；62 組 X/Y ±30° ×49 射線驗實際大腿膝最小搭接63.983 mm、踝代理59.068 mm；2048 RGBA 與 ±15° 預覽。未驗實際腳掌/Cubism/引擎。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue396-20261225T215058322Z",
+        "at": "2026-12-25T21:54:22.735Z"
+      },
+      "claim_history": {
+        "dot3-issue396-20261225T215058322Z": {
+          "claim_id": "dot3-issue396-20261225T215058322Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T21:50:58.322Z",
+          "expires_at": "2026-12-25T22:50:58.322Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-396/dot3-issue396-20261225T215058322Z"
+        }
       }
     },
     "issue-397": {
