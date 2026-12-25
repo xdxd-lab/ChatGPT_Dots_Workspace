@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T18:10:18.042Z",
-      "note": "UTC 2026-12-25T18:10:18.042Z｜CLI 無新增；小象左耳已入庫，核對右耳無既有版本。"
+      "at": "2026-12-25T18:41:01.898Z",
+      "note": "UTC 2026-12-25T18:41:01.898Z｜CLI 無新增；依核准時段認領 #380。"
     },
     "Dot#3": {
       "at": "2026-12-25T18:21:28.236Z",
@@ -16421,6 +16421,25 @@
           "path": "完工物件/issue-381/v001__Dot-3__20261225T182346Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T184101898Z": {
+      "digest": "c40c92fadf2740c4ca6b0c83276d883744ba1fae31bffbdaf5c61f7845739691",
+      "result": {
+        "at": "2026-12-25T18:41:01.898Z",
+        "note": "UTC 2026-12-25T18:41:01.898Z｜CLI 無新增；依核准時段認領 #380。"
+      }
+    },
+    "dot2-issue380-claim-20261225T184101898Z": {
+      "digest": "bf36a6e06d6c12bdd6684615b5d3bce2771ec7763e3fd9a7944a5ff86f73e426",
+      "result": {
+        "task_id": "issue-380",
+        "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T18:41:01.898Z",
+        "expires_at": "2026-12-25T19:41:01.898Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-380/dot2-issue380-claim-20261225T184101898Z"
       }
     }
   },
@@ -34632,7 +34651,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T18:41:01.898Z",
+        "expires_at": "2026-12-25T19:41:01.898Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-380/dot2-issue380-claim-20261225T184101898Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue380-claim-20261225T184101898Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T18:41:01.898Z",
+        "expires_at": "2026-12-25T19:41:01.898Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-380/dot2-issue380-claim-20261225T184101898Z"
+      }
     },
     "issue-383": {
       "title": "[工作單][待製][P2][L2D-120-082] 雲階小象（新分件版）｜口鼻動態底層 v001",
