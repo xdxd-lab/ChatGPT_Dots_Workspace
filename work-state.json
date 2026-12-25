@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T17:14:36.069Z",
-      "note": "UTC 2026-12-25T17:14:36.069Z｜CLI 無新增；優先完成使用者十字對衝三線研究與交接備份，本輪無新認領。"
+      "at": "2026-12-25T17:44:56.258Z",
+      "note": "UTC 2026-12-25T17:44:56.258Z｜CLI 無新增；竹影熊貓24/24（Dot#3已組合驗證），雲階小象頸部查重無既有版本。"
     },
     "Dot#3": {
       "at": "2026-12-25T17:22:30.234Z",
@@ -16247,6 +16247,25 @@
           "path": "完工物件/issue-373/v001__Dot-3__20261225T172718Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T174456258Z": {
+      "digest": "009618cec3c85ddec3ab0dada2fe92adad62e41dc7339299eff54a7365b7d40e",
+      "result": {
+        "at": "2026-12-25T17:44:56.258Z",
+        "note": "UTC 2026-12-25T17:44:56.258Z｜CLI 無新增；竹影熊貓24/24（Dot#3已組合驗證），雲階小象頸部查重無既有版本。"
+      }
+    },
+    "dot2-issue377-claim-20261225T174456258Z": {
+      "digest": "060a8129fa15fa792517277878b38218a0fa0a8681b5b758514e18b1787051d3",
+      "result": {
+        "task_id": "issue-377",
+        "claim_id": "dot2-issue377-claim-20261225T174456258Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T17:44:56.258Z",
+        "expires_at": "2026-12-25T18:44:56.258Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-377/dot2-issue377-claim-20261225T174456258Z"
       }
     }
   },
@@ -34164,7 +34183,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue377-claim-20261225T174456258Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T17:44:56.258Z",
+        "expires_at": "2026-12-25T18:44:56.258Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-377/dot2-issue377-claim-20261225T174456258Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue377-claim-20261225T174456258Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T17:44:56.258Z",
+        "expires_at": "2026-12-25T18:44:56.258Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-377/dot2-issue377-claim-20261225T174456258Z"
+      }
     },
     "issue-374": {
       "title": "[工作單][待製][P2][L2D-120-076] 雲階小象（新分件版）｜左耳可動層 v001",
