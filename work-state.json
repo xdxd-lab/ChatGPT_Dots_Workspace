@@ -15992,6 +15992,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-369/dot3-issue369-20261225T152101707Z"
       }
+    },
+    "dot3-issue369-complete-2026-12-25T15:23:57.007Z": {
+      "digest": "5fda7434f9e7cb2f49bd055edc617c60200930d00b1cf6e98cfa1e7046b9cf0f",
+      "result": {
+        "task_id": "issue-369",
+        "claim_id": "dot3-issue369-20261225T152101707Z",
+        "artifact": {
+          "sha": "80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e/beast_fighter/characters/bamboo-panda-l2d-thigh-l/standard-poly/bamboo-panda-l2d-thigh-l__Dot-3__20261225-232308__v01/metadata.md",
+          "note": "左大腿 720/800 tris，BLEND/GLB 回讀；與實際 #350 軀幹和膝代理 ±30° 31 姿態最小重疊75.648/70.389mm；2048² 透明分件通過，未驗實際小腿、Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue369-20261225T152101707Z",
+          "at": "2026-12-25T15:23:57.007Z"
+        },
+        "delivery": {
+          "sha": "80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e/beast_fighter/characters/bamboo-panda-l2d-thigh-l/standard-poly/bamboo-panda-l2d-thigh-l__Dot-3__20261225-232308__v01/metadata.md",
+          "note": "左大腿 720/800 tris，BLEND/GLB 回讀；與實際 #350 軀幹和膝代理 ±30° 31 姿態最小重疊75.648/70.389mm；2048² 透明分件通過，未驗實際小腿、Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue369-20261225T152101707Z",
+          "at": "2026-12-25T15:23:57.007Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-369/v001__Dot-3__20261225T152357Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -33515,16 +33543,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-thigh-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue369-20261225T152101707Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T15:21:01.707Z",
-        "expires_at": "2026-12-25T16:21:01.707Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-369/dot3-issue369-20261225T152101707Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue369-20261225T152101707Z",
         "member": "Dot#3",
@@ -33532,6 +33552,38 @@
         "expires_at": "2026-12-25T16:21:01.707Z",
         "mode": "exclusive",
         "work_branch": "work/issue-369/dot3-issue369-20261225T152101707Z"
+      },
+      "deliveries": [
+        {
+          "sha": "80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e/beast_fighter/characters/bamboo-panda-l2d-thigh-l/standard-poly/bamboo-panda-l2d-thigh-l__Dot-3__20261225-232308__v01/metadata.md",
+          "note": "左大腿 720/800 tris，BLEND/GLB 回讀；與實際 #350 軀幹和膝代理 ±30° 31 姿態最小重疊75.648/70.389mm；2048² 透明分件通過，未驗實際小腿、Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue369-20261225T152101707Z",
+          "at": "2026-12-25T15:23:57.007Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-369/v001__Dot-3__20261225T152357Z"
+        }
+      ],
+      "completion": {
+        "sha": "80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e/beast_fighter/characters/bamboo-panda-l2d-thigh-l/standard-poly/bamboo-panda-l2d-thigh-l__Dot-3__20261225-232308__v01/metadata.md",
+        "note": "左大腿 720/800 tris，BLEND/GLB 回讀；與實際 #350 軀幹和膝代理 ±30° 31 姿態最小重疊75.648/70.389mm；2048² 透明分件通過，未驗實際小腿、Cubism 或遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue369-20261225T152101707Z",
+        "at": "2026-12-25T15:23:57.007Z"
+      },
+      "claim_history": {
+        "dot3-issue369-20261225T152101707Z": {
+          "claim_id": "dot3-issue369-20261225T152101707Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T15:21:01.707Z",
+          "expires_at": "2026-12-25T16:21:01.707Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-369/dot3-issue369-20261225T152101707Z"
+        }
       }
     },
     "issue-368": {

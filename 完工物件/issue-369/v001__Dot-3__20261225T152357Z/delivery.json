@@ -1,0 +1,12 @@
+{
+  "sha": "80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/80d2af36cb87fcdf012866240017a1f0bdd28802817357b562afc39fb87d775e/beast_fighter/characters/bamboo-panda-l2d-thigh-l/standard-poly/bamboo-panda-l2d-thigh-l__Dot-3__20261225-232308__v01/metadata.md",
+  "note": "左大腿 720/800 tris，BLEND/GLB 回讀；與實際 #350 軀幹和膝代理 ±30° 31 姿態最小重疊75.648/70.389mm；2048² 透明分件通過，未驗實際小腿、Cubism 或遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue369-20261225T152101707Z",
+  "at": "2026-12-25T15:23:57.007Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-369/v001__Dot-3__20261225T152357Z"
+}
