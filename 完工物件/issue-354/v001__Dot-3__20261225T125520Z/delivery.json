@@ -1,0 +1,12 @@
+{
+  "sha": "381e665e4a02a63905d69a8faa4d19bf9681c253a811d8c86fbd9c3a2d98c925",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/381e665e4a02a63905d69a8faa4d19bf9681c253a811d8c86fbd9c3a2d98c925/beast_fighter/characters/bamboo-panda-l2d-brow-l/standard-poly/bamboo-panda-l2d-brow-l__Dot-3__20261225-205432__v01/metadata.md",
+  "note": "熊貓左眉 128 tris、2 morph（中性/上揚/內收），36姿態、69,120頭面射線/格式，最小頭面間距0.928mm、真實左眼Z間距30.708mm；Blender/GLB/2048² RGBA通過，眼周色塊/Cubism/遊戲未測。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue354-20261225T125209569Z",
+  "at": "2026-12-25T12:55:20.485Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-354/v001__Dot-3__20261225T125520Z"
+}
