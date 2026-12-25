@@ -1,0 +1,12 @@
+{
+  "sha": "60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e/plush_rescue/characters/custard-courier-l2d-brow-r/standard-poly/custard-courier-l2d-brow-r__Dot-3__20261225-112220__v01/metadata.md",
+  "note": "郵差犬右眉128 tris，三態與左眉實際鏡像最大誤差0.000238mm，Blender/GLB各36態驗證，頭部最小間隙1.838mm、眼部投影距18.978mm；2048²三態透明層及雙眉雙眼合成QA；未驗Cubism/遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue309-20261225T032010752Z",
+  "at": "2026-12-25T03:23:00.287Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-309/v001__Dot-3__20261225T032300Z"
+}

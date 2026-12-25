@@ -13944,6 +13944,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-309/dot3-issue309-20261225T032010752Z"
       }
+    },
+    "dot3-issue309-complete-2026-12-25T03:23:00.287Z": {
+      "digest": "fa979e569319d90cee6949ee1b750a708771e2a7beb96ec0abd51757737d75a3",
+      "result": {
+        "task_id": "issue-309",
+        "claim_id": "dot3-issue309-20261225T032010752Z",
+        "artifact": {
+          "sha": "60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e/plush_rescue/characters/custard-courier-l2d-brow-r/standard-poly/custard-courier-l2d-brow-r__Dot-3__20261225-112220__v01/metadata.md",
+          "note": "郵差犬右眉128 tris，三態與左眉實際鏡像最大誤差0.000238mm，Blender/GLB各36態驗證，頭部最小間隙1.838mm、眼部投影距18.978mm；2048²三態透明層及雙眉雙眼合成QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue309-20261225T032010752Z",
+          "at": "2026-12-25T03:23:00.287Z"
+        },
+        "delivery": {
+          "sha": "60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e/plush_rescue/characters/custard-courier-l2d-brow-r/standard-poly/custard-courier-l2d-brow-r__Dot-3__20261225-112220__v01/metadata.md",
+          "note": "郵差犬右眉128 tris，三態與左眉實際鏡像最大誤差0.000238mm，Blender/GLB各36態驗證，頭部最小間隙1.838mm、眼部投影距18.978mm；2048²三態透明層及雙眉雙眼合成QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue309-20261225T032010752Z",
+          "at": "2026-12-25T03:23:00.287Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-309/v001__Dot-3__20261225T032300Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28625,16 +28653,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-brow-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue309-20261225T032010752Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T03:20:10.752Z",
-        "expires_at": "2026-12-25T04:20:10.752Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-309/dot3-issue309-20261225T032010752Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue309-20261225T032010752Z",
         "member": "Dot#3",
@@ -28642,6 +28662,38 @@
         "expires_at": "2026-12-25T04:20:10.752Z",
         "mode": "exclusive",
         "work_branch": "work/issue-309/dot3-issue309-20261225T032010752Z"
+      },
+      "deliveries": [
+        {
+          "sha": "60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e/plush_rescue/characters/custard-courier-l2d-brow-r/standard-poly/custard-courier-l2d-brow-r__Dot-3__20261225-112220__v01/metadata.md",
+          "note": "郵差犬右眉128 tris，三態與左眉實際鏡像最大誤差0.000238mm，Blender/GLB各36態驗證，頭部最小間隙1.838mm、眼部投影距18.978mm；2048²三態透明層及雙眉雙眼合成QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue309-20261225T032010752Z",
+          "at": "2026-12-25T03:23:00.287Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-309/v001__Dot-3__20261225T032300Z"
+        }
+      ],
+      "completion": {
+        "sha": "60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/60047ce37cad33e17e9a6de176221d6f739a24d655be2a313fb5bae010fab30e/plush_rescue/characters/custard-courier-l2d-brow-r/standard-poly/custard-courier-l2d-brow-r__Dot-3__20261225-112220__v01/metadata.md",
+        "note": "郵差犬右眉128 tris，三態與左眉實際鏡像最大誤差0.000238mm，Blender/GLB各36態驗證，頭部最小間隙1.838mm、眼部投影距18.978mm；2048²三態透明層及雙眉雙眼合成QA；未驗Cubism/遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue309-20261225T032010752Z",
+        "at": "2026-12-25T03:23:00.287Z"
+      },
+      "claim_history": {
+        "dot3-issue309-20261225T032010752Z": {
+          "claim_id": "dot3-issue309-20261225T032010752Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T03:20:10.752Z",
+          "expires_at": "2026-12-25T04:20:10.752Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-309/dot3-issue309-20261225T032010752Z"
+        }
       }
     },
     "issue-312": {
