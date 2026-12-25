@@ -1,0 +1,12 @@
+{
+  "sha": "14edfedde7ab9f145ac3e1afb3570b54cc1a93c43f8f4faa095951dc3b14509b",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/14edfedde7ab9f145ac3e1afb3570b54cc1a93c43f8f4faa095951dc3b14509b/beast_fighter/characters/cloud-elephant-l2d-thigh-l/standard-poly/cloud-elephant-l2d-thigh-l__Dot-2__20261226-051051__v01",
+  "note": "左大腿720/800 tris，BLEND/GLB 31姿態×髖膝各49截面共6076，實際#376軀幹最低髖搭接75.612mm、膝代理69.432mm；2048²三態、±15°及QA，共19遠端檔驗證。未驗實際小腿/Cubism/引擎。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue388-claim-20261225T211051251Z",
+  "at": "2026-12-25T21:15:45.519Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-388/v001__Dot-2__20261225T211545519Z"
+}
