@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T15:10:59.762Z 巡檢：CLI 無新增，熊貓左掌已完成，右掌路徑無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T14:50:05.604Z",
-      "note": "雙入口巡檢完成；Dot#3 認領 #364 熊貓左手掌；無新 CLI。"
+      "at": "2026-12-25T15:21:01.707Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #369 熊貓左大腿；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -15979,6 +15979,18 @@
           "path": "完工物件/issue-366/v001__Dot-2__20261225T151731920Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue369-20261225T152101707Z": {
+      "digest": "474bf7152b8758c0351c93a0afe8dbe9434d5017fbd4c8c0a33350b4db073b3d",
+      "result": {
+        "task_id": "issue-369",
+        "claim_id": "dot3-issue369-20261225T152101707Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T15:21:01.707Z",
+        "expires_at": "2026-12-25T16:21:01.707Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-369/dot3-issue369-20261225T152101707Z"
       }
     }
   },
@@ -33504,7 +33516,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue369-20261225T152101707Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T15:21:01.707Z",
+        "expires_at": "2026-12-25T16:21:01.707Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-369/dot3-issue369-20261225T152101707Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue369-20261225T152101707Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T15:21:01.707Z",
+        "expires_at": "2026-12-25T16:21:01.707Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-369/dot3-issue369-20261225T152101707Z"
+      }
     },
     "issue-368": {
       "title": "[工作單][待製][P2][L2D-120-068] 竹影小熊貓（新分件版）｜右大腿 v001",
