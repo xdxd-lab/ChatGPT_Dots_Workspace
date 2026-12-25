@@ -17118,6 +17118,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue402-20261225T232152784Z": {
+      "digest": "56c5b9247c4f484c0bf2d02fec2c3a01d471a4b7be60f66a31301d4325835e09",
+      "result": {
+        "task_id": "issue-402",
+        "claim_id": "dot3-issue402-20261225T232152784Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T23:21:52.784Z",
+        "expires_at": "2026-12-26T00:21:52.784Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-402/dot3-issue402-20261225T232152784Z"
+      }
     }
   },
   "tasks": {
@@ -36161,7 +36173,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue402-20261225T232152784Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T23:21:52.784Z",
+        "expires_at": "2026-12-26T00:21:52.784Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-402/dot3-issue402-20261225T232152784Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue402-20261225T232152784Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T23:21:52.784Z",
+        "expires_at": "2026-12-26T00:21:52.784Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-402/dot3-issue402-20261225T232152784Z"
+      }
     },
     "issue-401": {
       "title": "[工作單][待製][P2][L2D-120-099] 奶油廚房｜擀麵棍掛架 v001",
