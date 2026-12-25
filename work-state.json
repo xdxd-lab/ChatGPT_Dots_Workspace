@@ -15343,6 +15343,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-349/dot2-issue349-20261225T114440240Z"
       }
+    },
+    "dot2-complete349-20261225T114846764Z": {
+      "digest": "3138bf5a03c7bb1d5452fe1411660d5a7308377e3656be53ae3bfcb24cfad7b5",
+      "result": {
+        "task_id": "issue-349",
+        "claim_id": "dot2-issue349-20261225T114440240Z",
+        "artifact": {
+          "sha": "6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5/whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01",
+          "note": "648 tris/1 material; Blender+GLB+2048 RGBA; 24 yaw poses Z=0, 26 ankle/18 parent poses actual #346 shin overlap≥83, no Cubism/IK/game integration.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue349-20261225T114440240Z",
+          "at": "2026-12-25T11:48:46.764Z"
+        },
+        "delivery": {
+          "sha": "6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5/whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01",
+          "note": "648 tris/1 material; Blender+GLB+2048 RGBA; 24 yaw poses Z=0, 26 ankle/18 parent poses actual #346 shin overlap≥83, no Cubism/IK/game integration.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue349-20261225T114440240Z",
+          "at": "2026-12-25T11:48:46.764Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-349/v001__Dot-2__20261225T114846764Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -31886,16 +31914,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-foot-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue349-20261225T114440240Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T11:44:40.240Z",
-        "expires_at": "2026-12-25T12:44:40.240Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-349/dot2-issue349-20261225T114440240Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue349-20261225T114440240Z",
         "member": "Dot#2",
@@ -31903,6 +31923,38 @@
         "expires_at": "2026-12-25T12:44:40.240Z",
         "mode": "exclusive",
         "work_branch": "work/issue-349/dot2-issue349-20261225T114440240Z"
+      },
+      "deliveries": [
+        {
+          "sha": "6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5/whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01",
+          "note": "648 tris/1 material; Blender+GLB+2048 RGBA; 24 yaw poses Z=0, 26 ankle/18 parent poses actual #346 shin overlap≥83, no Cubism/IK/game integration.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue349-20261225T114440240Z",
+          "at": "2026-12-25T11:48:46.764Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-349/v001__Dot-2__20261225T114846764Z"
+        }
+      ],
+      "completion": {
+        "sha": "6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/6f5f6a35a6ab7ec2c5832048525132b124e7655f910403da37ae14eb7d06f8a5/whackamole_polarbear/characters/aurora-bear-l2d-foot-l/standard-poly/aurora-bear-l2d-foot-l__Dot-2__20261225-194823__v01",
+        "note": "648 tris/1 material; Blender+GLB+2048 RGBA; 24 yaw poses Z=0, 26 ankle/18 parent poses actual #346 shin overlap≥83, no Cubism/IK/game integration.",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue349-20261225T114440240Z",
+        "at": "2026-12-25T11:48:46.764Z"
+      },
+      "claim_history": {
+        "dot2-issue349-20261225T114440240Z": {
+          "claim_id": "dot2-issue349-20261225T114440240Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T11:44:40.240Z",
+          "expires_at": "2026-12-25T12:44:40.240Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-349/dot2-issue349-20261225T114440240Z"
+        }
       }
     },
     "issue-348": {
