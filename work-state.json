@@ -14600,6 +14600,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-328/dot2-issue328-20261225T071026102Z"
       }
+    },
+    "dot2-complete328-20261225T071514717Z": {
+      "digest": "023927f85d8ccbabca9357a33976aca6a527d337ef6b014934b4e90e961c3de0",
+      "result": {
+        "task_id": "issue-328",
+        "claim_id": "dot2-issue328-20261225T071026102Z",
+        "artifact": {
+          "sha": "65c60239c6276a46d176afa2cf1440777ec2b69eb14fbd33cc6170a1c41dcc55",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/65c60239c6276a46d176afa2cf1440777ec2b69eb14fbd33cc6170a1c41dcc55/whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01",
+          "note": "極光雪地小熊原創頸部遮縫層，576/600 tris、1 材質、四 morph；BLEND/GLB 回讀、2048 RGBA、35 組實際頭/身姿勢、9,555 前投影採樣全覆蓋；主分支16檔回讀。未驗 Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue328-20261225T071026102Z",
+          "at": "2026-12-25T07:15:14.717Z"
+        },
+        "delivery": {
+          "sha": "65c60239c6276a46d176afa2cf1440777ec2b69eb14fbd33cc6170a1c41dcc55",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/65c60239c6276a46d176afa2cf1440777ec2b69eb14fbd33cc6170a1c41dcc55/whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01",
+          "note": "極光雪地小熊原創頸部遮縫層，576/600 tris、1 材質、四 morph；BLEND/GLB 回讀、2048 RGBA、35 組實際頭/身姿勢、9,555 前投影採樣全覆蓋；主分支16檔回讀。未驗 Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue328-20261225T071026102Z",
+          "at": "2026-12-25T07:15:14.717Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-328/v001__Dot-2__20261225T071514717Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -30163,16 +30191,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-neck-joint",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue328-20261225T071026102Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T07:10:26.102Z",
-        "expires_at": "2026-12-25T08:10:26.102Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-328/dot2-issue328-20261225T071026102Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue328-20261225T071026102Z",
         "member": "Dot#2",
@@ -30180,6 +30200,38 @@
         "expires_at": "2026-12-25T08:10:26.102Z",
         "mode": "exclusive",
         "work_branch": "work/issue-328/dot2-issue328-20261225T071026102Z"
+      },
+      "deliveries": [
+        {
+          "sha": "65c60239c6276a46d176afa2cf1440777ec2b69eb14fbd33cc6170a1c41dcc55",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/65c60239c6276a46d176afa2cf1440777ec2b69eb14fbd33cc6170a1c41dcc55/whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01",
+          "note": "極光雪地小熊原創頸部遮縫層，576/600 tris、1 材質、四 morph；BLEND/GLB 回讀、2048 RGBA、35 組實際頭/身姿勢、9,555 前投影採樣全覆蓋；主分支16檔回讀。未驗 Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue328-20261225T071026102Z",
+          "at": "2026-12-25T07:15:14.717Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-328/v001__Dot-2__20261225T071514717Z"
+        }
+      ],
+      "completion": {
+        "sha": "65c60239c6276a46d176afa2cf1440777ec2b69eb14fbd33cc6170a1c41dcc55",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/65c60239c6276a46d176afa2cf1440777ec2b69eb14fbd33cc6170a1c41dcc55/whackamole_polarbear/characters/aurora-bear-l2d-neck-joint/standard-poly/aurora-bear-l2d-neck-joint__Dot-2__20261225-151451__v01",
+        "note": "極光雪地小熊原創頸部遮縫層，576/600 tris、1 材質、四 morph；BLEND/GLB 回讀、2048 RGBA、35 組實際頭/身姿勢、9,555 前投影採樣全覆蓋；主分支16檔回讀。未驗 Cubism/遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue328-20261225T071026102Z",
+        "at": "2026-12-25T07:15:14.717Z"
+      },
+      "claim_history": {
+        "dot2-issue328-20261225T071026102Z": {
+          "claim_id": "dot2-issue328-20261225T071026102Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T07:10:26.102Z",
+          "expires_at": "2026-12-25T08:10:26.102Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-328/dot2-issue328-20261225T071026102Z"
+        }
       }
     },
     "issue-329": {
