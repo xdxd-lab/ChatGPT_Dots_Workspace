@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T09:10:11.590Z 巡檢：無進行中認領，極光雪地小熊右上臂路徑無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T08:52:48.834Z",
-      "note": "雙入口巡檢完成；L2D-120 73 張待領、46 張完成；Dot#3 認領 #342 極光雪地小熊左上臂；無新 CLI。"
+      "at": "2026-12-25T09:22:01.027Z",
+      "note": "雙入口巡檢完成；L2D-120 71 張待領、47 張完成，Dot#2 右上臂認領中；Dot#3 認領 #341 左前臂；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -14947,6 +14947,18 @@
         "expires_at": "2026-12-25T10:10:11.590Z",
         "mode": "exclusive",
         "work_branch": "work/issue-338/dot2-issue338-20261225T091011590Z"
+      }
+    },
+    "dot3-issue341-20261225T092201027Z": {
+      "digest": "e93381e9b7826cf8be282db60a791e29de8673af4f491a23e295f246d243a8ed",
+      "result": {
+        "task_id": "issue-341",
+        "claim_id": "dot3-issue341-20261225T092201027Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T09:22:01.027Z",
+        "expires_at": "2026-12-25T10:22:01.027Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-341/dot3-issue341-20261225T092201027Z"
       }
     }
   },
@@ -31076,7 +31088,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue341-20261225T092201027Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T09:22:01.027Z",
+        "expires_at": "2026-12-25T10:22:01.027Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-341/dot3-issue341-20261225T092201027Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue341-20261225T092201027Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T09:22:01.027Z",
+        "expires_at": "2026-12-25T10:22:01.027Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-341/dot3-issue341-20261225T092201027Z"
+      }
     },
     "issue-340": {
       "title": "[工作單][待製][P2][L2D-120-040] 極光雪地小熊（原創）｜右前臂 v001",
