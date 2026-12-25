@@ -17038,6 +17038,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue394-20261225T222157228Z": {
+      "digest": "d37a6fa390188edb20020abe2560264f3803e2fa541f312c3e093d653a69c795",
+      "result": {
+        "task_id": "issue-394",
+        "claim_id": "dot3-issue394-20261225T222157228Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T22:21:57.228Z",
+        "expires_at": "2026-12-25T23:21:57.228Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-394/dot3-issue394-20261225T222157228Z"
+      }
     }
   },
   "tasks": {
@@ -35983,7 +35995,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue394-20261225T222157228Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T22:21:57.228Z",
+        "expires_at": "2026-12-25T23:21:57.228Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-394/dot3-issue394-20261225T222157228Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue394-20261225T222157228Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T22:21:57.228Z",
+        "expires_at": "2026-12-25T23:21:57.228Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-394/dot3-issue394-20261225T222157228Z"
+      }
     },
     "issue-398": {
       "title": "[工作單][待製][P2][L2D-120-097] 奶油廚房｜雲朵抽屜活動面板 v001",
