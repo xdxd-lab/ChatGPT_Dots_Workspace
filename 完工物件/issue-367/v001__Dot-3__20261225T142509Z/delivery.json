@@ -1,0 +1,12 @@
+{
+  "sha": "85a2a2d2947087f76f9ba3b50dc4ddf1ab536ed5ce50de9bdc9a1667199d247f",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/85a2a2d2947087f76f9ba3b50dc4ddf1ab536ed5ce50de9bdc9a1667199d247f/beast_fighter/characters/bamboo-panda-l2d-forearm-l/standard-poly/bamboo-panda-l2d-forearm-l__Dot-3__20261225-222421__v01/metadata.md",
+  "note": "左前臂 720/800 tris，單材質；BLEND/GLB 回讀；實際上臂與腕代理 ±30° 31 姿態、最小搭接 67.329/60.842 mm，透明 2048² 分層及 ±15° 預覽通過；未驗 Cubism 或實機。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue367-20261225T142229553Z",
+  "at": "2026-12-25T14:25:09.246Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-367/v001__Dot-3__20261225T142509Z"
+}
