@@ -1,0 +1,12 @@
+{
+  "sha": "56bcf6415a8b407edb9a39bae534ae497becc1c7401b25d7563e84629004c6c8",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/56bcf6415a8b407edb9a39bae534ae497becc1c7401b25d7563e84629004c6c8/whackamole_polarbear/characters/aurora-bear-l2d-muzzle/standard-poly/aurora-bear-l2d-muzzle__Dot-3__20261225-162438__v01/metadata.md",
+  "note": "口鼻564 tris、2獨立網格材質，基底前向0.320mm、Sniff鼻尖+3mm；105組真實七嘴形混合，每格式403200樣本全覆蓋且嘴形前向最小間隔0.647mm，鼻嘴Z間隔19mm。Blend/GLB及2048²獨立透明層通過，未驗Cubism/遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue334-20261225T082112228Z",
+  "at": "2026-12-25T08:25:50.909Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-334/v001__Dot-3__20261225T082550Z"
+}
