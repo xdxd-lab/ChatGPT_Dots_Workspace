@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T11:44:40.240Z",
-      "note": "UTC 2026-12-25T11:44:40.240Z 巡檢：無進行中認領，極光雪地小熊左腳掌路徑無既有版本。"
+      "at": "2026-12-25T12:13:17.272Z",
+      "note": "UTC 2026-12-25T12:13:17.272Z 巡檢：雪熊24件完成，無進行中認領，竹影小熊貓頸部路徑無既有版本。"
     },
     "Dot#3": {
       "at": "2026-12-25T11:51:45.559Z",
@@ -15410,6 +15410,25 @@
           "path": "完工物件/issue-348/v001__Dot-3__20261225T115712Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T121317272Z": {
+      "digest": "983dcb4fa3198a09daefb933375fbb4e9c1b25be2969c5abbd4ed5a64a59119d",
+      "result": {
+        "at": "2026-12-25T12:13:17.272Z",
+        "note": "UTC 2026-12-25T12:13:17.272Z 巡檢：雪熊24件完成，無進行中認領，竹影小熊貓頸部路徑無既有版本。"
+      }
+    },
+    "dot2-issue352-20261225T121317272Z": {
+      "digest": "be1df2eb5c7e08db992f59e000030fdd5cd9aa433f803b441dee79379501fdb0",
+      "result": {
+        "task_id": "issue-352",
+        "claim_id": "dot2-issue352-20261225T121317272Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T12:13:17.272Z",
+        "expires_at": "2026-12-25T13:13:17.272Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-352/dot2-issue352-20261225T121317272Z"
       }
     }
   },
@@ -32151,7 +32170,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue352-20261225T121317272Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T12:13:17.272Z",
+        "expires_at": "2026-12-25T13:13:17.272Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-352/dot2-issue352-20261225T121317272Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue352-20261225T121317272Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T12:13:17.272Z",
+        "expires_at": "2026-12-25T13:13:17.272Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-352/dot2-issue352-20261225T121317272Z"
+      }
     },
     "issue-353": {
       "title": "[工作單][待製][P2][L2D-120-052] 竹影小熊貓（新分件版）｜左耳可動層 v001",
