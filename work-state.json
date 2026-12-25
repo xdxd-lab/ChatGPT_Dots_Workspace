@@ -16366,6 +16366,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-381/dot3-issue381-20261225T182128236Z"
       }
+    },
+    "dot2-issue382-complete-20261225T182155780Z": {
+      "digest": "66c5682e4592ef59a8d4792bda57233c8bdd5810b469b2e929d188cfe43d50b0",
+      "result": {
+        "task_id": "issue-382",
+        "claim_id": "dot2-issue382-claim-20261225T181018042Z",
+        "artifact": {
+          "sha": "6fb3947a3b7f03718d82ca938396bb7162d411e3ee81341a5dfaad90814cf095",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6fb3947a3b7f03718d82ca938396bb7162d411e3ee81341a5dfaad90814cf095/beast_fighter/characters/cloud-elephant-l2d-ear-r/standard-poly/cloud-elephant-l2d-ear-r__Dot-2__20261226-022019__v01",
+          "note": "雲階小象右扇耳：704/900 tris，280mm高，雙材質，固定左耳世界座標鏡像差0，25姿態實際頭部最小搭接47.941mm，BLEND/GLB及五張2048²透明動作層、兩張768²預覽通過；未驗Cubism或遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue382-claim-20261225T181018042Z",
+          "at": "2026-12-25T18:21:55.780Z"
+        },
+        "delivery": {
+          "sha": "6fb3947a3b7f03718d82ca938396bb7162d411e3ee81341a5dfaad90814cf095",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6fb3947a3b7f03718d82ca938396bb7162d411e3ee81341a5dfaad90814cf095/beast_fighter/characters/cloud-elephant-l2d-ear-r/standard-poly/cloud-elephant-l2d-ear-r__Dot-2__20261226-022019__v01",
+          "note": "雲階小象右扇耳：704/900 tris，280mm高，雙材質，固定左耳世界座標鏡像差0，25姿態實際頭部最小搭接47.941mm，BLEND/GLB及五張2048²透明動作層、兩張768²預覽通過；未驗Cubism或遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue382-claim-20261225T181018042Z",
+          "at": "2026-12-25T18:21:55.780Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-382/v001__Dot-2__20261225T182155780Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -34379,16 +34407,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-ear-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue382-claim-20261225T181018042Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T18:10:18.042Z",
-        "expires_at": "2026-12-25T19:10:18.042Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-382/dot2-issue382-claim-20261225T181018042Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue382-claim-20261225T181018042Z",
         "member": "Dot#2",
@@ -34396,6 +34416,38 @@
         "expires_at": "2026-12-25T19:10:18.042Z",
         "mode": "exclusive",
         "work_branch": "work/issue-382/dot2-issue382-claim-20261225T181018042Z"
+      },
+      "deliveries": [
+        {
+          "sha": "6fb3947a3b7f03718d82ca938396bb7162d411e3ee81341a5dfaad90814cf095",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/6fb3947a3b7f03718d82ca938396bb7162d411e3ee81341a5dfaad90814cf095/beast_fighter/characters/cloud-elephant-l2d-ear-r/standard-poly/cloud-elephant-l2d-ear-r__Dot-2__20261226-022019__v01",
+          "note": "雲階小象右扇耳：704/900 tris，280mm高，雙材質，固定左耳世界座標鏡像差0，25姿態實際頭部最小搭接47.941mm，BLEND/GLB及五張2048²透明動作層、兩張768²預覽通過；未驗Cubism或遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue382-claim-20261225T181018042Z",
+          "at": "2026-12-25T18:21:55.780Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-382/v001__Dot-2__20261225T182155780Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue382-claim-20261225T181018042Z": {
+          "claim_id": "dot2-issue382-claim-20261225T181018042Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T18:10:18.042Z",
+          "expires_at": "2026-12-25T19:10:18.042Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-382/dot2-issue382-claim-20261225T181018042Z"
+        }
+      },
+      "completion": {
+        "sha": "6fb3947a3b7f03718d82ca938396bb7162d411e3ee81341a5dfaad90814cf095",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/6fb3947a3b7f03718d82ca938396bb7162d411e3ee81341a5dfaad90814cf095/beast_fighter/characters/cloud-elephant-l2d-ear-r/standard-poly/cloud-elephant-l2d-ear-r__Dot-2__20261226-022019__v01",
+        "note": "雲階小象右扇耳：704/900 tris，280mm高，雙材質，固定左耳世界座標鏡像差0，25姿態實際頭部最小搭接47.941mm，BLEND/GLB及五張2048²透明動作層、兩張768²預覽通過；未驗Cubism或遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue382-claim-20261225T181018042Z",
+        "at": "2026-12-25T18:21:55.780Z"
       }
     },
     "issue-379": {
