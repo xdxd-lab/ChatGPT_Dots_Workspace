@@ -1,0 +1,12 @@
+{
+  "sha": "14450d3f244a0efa2e193e1c63b6618153ba1cbd6ad8cb59c84b43973b0c3b59",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/14450d3f244a0efa2e193e1c63b6618153ba1cbd6ad8cb59c84b43973b0c3b59/beast_fighter/characters/bamboo-panda-l2d-upper-arm-l/standard-poly/bamboo-panda-l2d-upper-arm-l__Dot-3__20261225-215413__v01/metadata.md",
+  "note": "熊貓左上臂720 tris、炭灰材質，肩肘錨點正確；實際軀幹/肘代理31姿態，最小重疊53.212/65.147mm；Blender/GLB/2048² RGBA通過，真實前臂/Cubism/遊戲未測。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue362-20261225T135143941Z",
+  "at": "2026-12-25T13:55:05.262Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-362/v001__Dot-3__20261225T135505Z"
+}
