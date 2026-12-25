@@ -1,0 +1,12 @@
+{
+  "sha": "b1d0ba267c77590210658e06f45757268c72b464563b7f573e800f9344184e7f",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/b1d0ba267c77590210658e06f45757268c72b464563b7f573e800f9344184e7f/plush_rescue/characters/custard-courier-l2d-neck-joint/standard-poly/custard-courier-l2d-neck-joint__Dot-3__20261225-102558__v01/metadata.md",
+  "note": "郵差犬頸部遮縫；480 tris/216 quads、4 morph targets。實際頭身25組±15° yaw/±10° tilt，1125 接頭射線組 min128.409/107.620mm；21921頸正視射線皆遮蔽、無透底。2048² RGBA及4角度、9組裝QA；Blender/GLB九態回讀通過，未驗Cubism/完整角色。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue305-20261225T022235367Z",
+  "at": "2026-12-25T02:27:08.884Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-305/v001__Dot-3__20261225T022708Z"
+}
