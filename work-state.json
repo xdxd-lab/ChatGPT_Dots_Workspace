@@ -14339,6 +14339,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-322/dot2-issue322-20261225T054056472Z"
       }
+    },
+    "dot2-complete-322-20261225T054459913Z": {
+      "digest": "c647471e825e2722d7821b13e9e70fec2f272141a708354ae5d8f5f932bdf2fa",
+      "result": {
+        "task_id": "issue-322",
+        "claim_id": "dot2-issue322-20261225T054056472Z",
+        "artifact": {
+          "sha": "fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7/plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01",
+          "note": "左大腿 v01：720三角面、1材質；固定來源 #304 軀幹逐頂點0m差，13個髖角度±30°，實際軀幹搭接101–109頂點、小腿代理81，6張透明PNG驗證；13檔遠端SHA及大小相符。Cubism、實際小腿與遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue322-20261225T054056472Z",
+          "at": "2026-12-25T05:44:59.913Z"
+        },
+        "delivery": {
+          "sha": "fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7/plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01",
+          "note": "左大腿 v01：720三角面、1材質；固定來源 #304 軀幹逐頂點0m差，13個髖角度±30°，實際軀幹搭接101–109頂點、小腿代理81，6張透明PNG驗證；13檔遠端SHA及大小相符。Cubism、實際小腿與遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue322-20261225T054056472Z",
+          "at": "2026-12-25T05:44:59.913Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-322/v001__Dot-2__20261225T054459913Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -29510,16 +29538,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-thigh-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue322-20261225T054056472Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T05:40:56.472Z",
-        "expires_at": "2026-12-25T06:40:56.472Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-322/dot2-issue322-20261225T054056472Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue322-20261225T054056472Z",
         "member": "Dot#2",
@@ -29527,6 +29547,38 @@
         "expires_at": "2026-12-25T06:40:56.472Z",
         "mode": "exclusive",
         "work_branch": "work/issue-322/dot2-issue322-20261225T054056472Z"
+      },
+      "deliveries": [
+        {
+          "sha": "fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7/plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01",
+          "note": "左大腿 v01：720三角面、1材質；固定來源 #304 軀幹逐頂點0m差，13個髖角度±30°，實際軀幹搭接101–109頂點、小腿代理81，6張透明PNG驗證；13檔遠端SHA及大小相符。Cubism、實際小腿與遊戲未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue322-20261225T054056472Z",
+          "at": "2026-12-25T05:44:59.913Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-322/v001__Dot-2__20261225T054459913Z"
+        }
+      ],
+      "completion": {
+        "sha": "fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7/plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01",
+        "note": "左大腿 v01：720三角面、1材質；固定來源 #304 軀幹逐頂點0m差，13個髖角度±30°，實際軀幹搭接101–109頂點、小腿代理81，6張透明PNG驗證；13檔遠端SHA及大小相符。Cubism、實際小腿與遊戲未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue322-20261225T054056472Z",
+        "at": "2026-12-25T05:44:59.913Z"
+      },
+      "claim_history": {
+        "dot2-issue322-20261225T054056472Z": {
+          "claim_id": "dot2-issue322-20261225T054056472Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T05:40:56.472Z",
+          "expires_at": "2026-12-25T06:40:56.472Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-322/dot2-issue322-20261225T054056472Z"
+        }
       }
     },
     "issue-320": {

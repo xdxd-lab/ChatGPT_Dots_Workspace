@@ -1,0 +1,12 @@
+{
+  "sha": "fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/fc2843721d39773215c9d626423782210153421ba159031ee49c1e868376ade7/plush_rescue/characters/custard-courier-l2d-thigh-l/standard-poly/custard-courier-l2d-thigh-l__Dot-2__20261225-134429__v01",
+  "note": "左大腿 v01：720三角面、1材質；固定來源 #304 軀幹逐頂點0m差，13個髖角度±30°，實際軀幹搭接101–109頂點、小腿代理81，6張透明PNG驗證；13檔遠端SHA及大小相符。Cubism、實際小腿與遊戲未驗。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue322-20261225T054056472Z",
+  "at": "2026-12-25T05:44:59.913Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-322/v001__Dot-2__20261225T054459913Z"
+}
