@@ -1,0 +1,12 @@
+{
+  "sha": "2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3/plush_rescue/characters/custard-courier-l2d-cheek-overlay/standard-poly/custard-courier-l2d-cheek-overlay__Dot-3__20261225-122300__v01/metadata.md",
+  "note": "郵差犬左右羞色透明柔邊分層，280 tris、GLB BLEND及RGBA頂點色；每頰6300射線樣本、最小頭殼間隙2.980mm；單側及雙側半/滿透明度獨立驗證，頭部alpha差0；2048²各獨立/合併PNG及五態臉部QA；未驗Cubism/遊戲。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue314-20261225T042013624Z",
+  "at": "2026-12-25T04:23:45.777Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-314/v001__Dot-3__20261225T042345Z"
+}

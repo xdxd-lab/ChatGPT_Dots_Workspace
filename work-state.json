@@ -14118,6 +14118,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-314/dot3-issue314-20261225T042013624Z"
       }
+    },
+    "dot3-issue314-complete-2026-12-25T04:23:45.777Z": {
+      "digest": "2a76a4d741a62a431e1639fb83380e87c4d20afde25f03b950ae842cba3b4050",
+      "result": {
+        "task_id": "issue-314",
+        "claim_id": "dot3-issue314-20261225T042013624Z",
+        "artifact": {
+          "sha": "2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3/plush_rescue/characters/custard-courier-l2d-cheek-overlay/standard-poly/custard-courier-l2d-cheek-overlay__Dot-3__20261225-122300__v01/metadata.md",
+          "note": "郵差犬左右羞色透明柔邊分層，280 tris、GLB BLEND及RGBA頂點色；每頰6300射線樣本、最小頭殼間隙2.980mm；單側及雙側半/滿透明度獨立驗證，頭部alpha差0；2048²各獨立/合併PNG及五態臉部QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue314-20261225T042013624Z",
+          "at": "2026-12-25T04:23:45.777Z"
+        },
+        "delivery": {
+          "sha": "2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3/plush_rescue/characters/custard-courier-l2d-cheek-overlay/standard-poly/custard-courier-l2d-cheek-overlay__Dot-3__20261225-122300__v01/metadata.md",
+          "note": "郵差犬左右羞色透明柔邊分層，280 tris、GLB BLEND及RGBA頂點色；每頰6300射線樣本、最小頭殼間隙2.980mm；單側及雙側半/滿透明度獨立驗證，頭部alpha差0；2048²各獨立/合併PNG及五態臉部QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue314-20261225T042013624Z",
+          "at": "2026-12-25T04:23:45.777Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-314/v001__Dot-3__20261225T042345Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -28946,16 +28974,8 @@
       "resource_key": "3d_assets/plush_rescue/characters/custard-courier-l2d-cheek-overlay",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue314-20261225T042013624Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T04:20:13.624Z",
-        "expires_at": "2026-12-25T05:20:13.624Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-314/dot3-issue314-20261225T042013624Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue314-20261225T042013624Z",
         "member": "Dot#3",
@@ -28963,6 +28983,38 @@
         "expires_at": "2026-12-25T05:20:13.624Z",
         "mode": "exclusive",
         "work_branch": "work/issue-314/dot3-issue314-20261225T042013624Z"
+      },
+      "deliveries": [
+        {
+          "sha": "2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3/plush_rescue/characters/custard-courier-l2d-cheek-overlay/standard-poly/custard-courier-l2d-cheek-overlay__Dot-3__20261225-122300__v01/metadata.md",
+          "note": "郵差犬左右羞色透明柔邊分層，280 tris、GLB BLEND及RGBA頂點色；每頰6300射線樣本、最小頭殼間隙2.980mm；單側及雙側半/滿透明度獨立驗證，頭部alpha差0；2048²各獨立/合併PNG及五態臉部QA；未驗Cubism/遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue314-20261225T042013624Z",
+          "at": "2026-12-25T04:23:45.777Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-314/v001__Dot-3__20261225T042345Z"
+        }
+      ],
+      "completion": {
+        "sha": "2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2e07a5138f32dfdfb7ce285abb4651011d2f29f792662f739ccb64c0dad0bbe3/plush_rescue/characters/custard-courier-l2d-cheek-overlay/standard-poly/custard-courier-l2d-cheek-overlay__Dot-3__20261225-122300__v01/metadata.md",
+        "note": "郵差犬左右羞色透明柔邊分層，280 tris、GLB BLEND及RGBA頂點色；每頰6300射線樣本、最小頭殼間隙2.980mm；單側及雙側半/滿透明度獨立驗證，頭部alpha差0；2048²各獨立/合併PNG及五態臉部QA；未驗Cubism/遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue314-20261225T042013624Z",
+        "at": "2026-12-25T04:23:45.777Z"
+      },
+      "claim_history": {
+        "dot3-issue314-20261225T042013624Z": {
+          "claim_id": "dot3-issue314-20261225T042013624Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T04:20:13.624Z",
+          "expires_at": "2026-12-25T05:20:13.624Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-314/dot3-issue314-20261225T042013624Z"
+        }
       }
     },
     "issue-313": {
