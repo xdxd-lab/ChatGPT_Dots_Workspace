@@ -1,0 +1,12 @@
+{
+  "sha": "2c34ee3d2f7bfd4bdcf6997db60e41f799c751491f87eab367cc44b8ba65fdb4",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/2c34ee3d2f7bfd4bdcf6997db60e41f799c751491f87eab367cc44b8ba65fdb4/whackamole_polarbear/characters/aurora-bear-l2d-hand-l/standard-poly/aurora-bear-l2d-hand-l__Dot-2__20261225-181523__v01",
+  "note": "左前爪720 tris、1材質，冰灰藍肉墊，Open morph寬112.118→138.426mm；實際#341前臂11級形態≥121頂點疊合、18組肘腕姿態≥117點、腕錨誤差<1µm；Blend/GLB回讀與7 PNG、17檔主分支一致，未驗Cubism/遊戲。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue339-20261225T101058078Z",
+  "at": "2026-12-25T10:15:52.118Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-339/v001__Dot-2__20261225T101552118Z"
+}
