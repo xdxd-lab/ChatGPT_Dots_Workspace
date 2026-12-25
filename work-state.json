@@ -13638,6 +13638,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue379-20261225T005111243Z": {
+      "digest": "38d3e572fa9e2bffbcb45b39e5cae4be50ed38df5b6a7bb99e061c0d8147c020",
+      "result": {
+        "task_id": "issue-379",
+        "claim_id": "dot3-issue379-20261225T005111243Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T00:51:11.243Z",
+        "expires_at": "2026-12-25T01:51:11.243Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-379/dot3-issue379-20261225T005111243Z"
+      }
     }
   },
   "tasks": {
@@ -29301,7 +29313,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue379-20261225T005111243Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T00:51:11.243Z",
+        "expires_at": "2026-12-25T01:51:11.243Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-379/dot3-issue379-20261225T005111243Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue379-20261225T005111243Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T00:51:11.243Z",
+        "expires_at": "2026-12-25T01:51:11.243Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-379/dot3-issue379-20261225T005111243Z"
+      }
     },
     "issue-378": {
       "title": "[工作單][待製][P1][L2D-120-079] 雲階小象（新分件版）｜右眼眨眼層 v001",
