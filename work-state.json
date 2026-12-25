@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T02:45:36.539Z 巡檢：100 張開放單；#271 已交件不重作；CLI 無新增；本輪選 #303。"
     },
     "Dot#3": {
-      "at": "2026-12-25T02:22:50.829Z",
-      "note": "UTC 2026-12-25T02:22:50.829Z 雙入口巡檢完成；L2D-120 99 張待領、20 張完成、已認領 #305 郵差犬頸部；無新 CLI。"
+      "at": "2026-12-25T02:51:20.605Z",
+      "note": "雙入口巡檢完成；L2D-120 97 張待領、21 張完成；Dot#2 認領 #303，Dot#3 認領 #308 左眉；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -13816,6 +13816,18 @@
         "expires_at": "2026-12-25T03:45:36.539Z",
         "mode": "exclusive",
         "work_branch": "work/issue-303/dot2-issue303-20261225T024526187Z"
+      }
+    },
+    "dot3-issue308-20261225T025120605Z": {
+      "digest": "688f5fdf1ac9ecca4c99ec838eeb86bc6d7e33ee4d02bb7d2f1cab3cec091f4f",
+      "result": {
+        "task_id": "issue-308",
+        "claim_id": "dot3-issue308-20261225T025120605Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T02:51:20.605Z",
+        "expires_at": "2026-12-25T03:51:20.605Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-308/dot3-issue308-20261225T025120605Z"
       }
     }
   },
@@ -28386,7 +28398,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue308-20261225T025120605Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T02:51:20.605Z",
+        "expires_at": "2026-12-25T03:51:20.605Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-308/dot3-issue308-20261225T025120605Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue308-20261225T025120605Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T02:51:20.605Z",
+        "expires_at": "2026-12-25T03:51:20.605Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-308/dot3-issue308-20261225T025120605Z"
+      }
     },
     "issue-309": {
       "title": "[工作單][待製][P2][L2D-120-009] 奶油色垂耳郵差犬（原創）｜右眉情緒層 v001",
