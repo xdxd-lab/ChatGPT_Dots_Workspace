@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T20:13:17.451Z",
-      "note": "UTC 2026-12-25T20:13:17.451Z｜CLI 無新增；使用者研究執行中，略過新認領。"
+      "at": "2026-12-25T20:44:10.360Z",
+      "note": "UTC 2026-12-25T20:44:10.360Z｜CLI 無新增；依核准時段認領 #391。"
     },
     "Dot#3": {
       "at": "2026-12-25T20:21:47.186Z",
@@ -16729,6 +16729,25 @@
           "path": "完工物件/issue-392/v001__Dot-3__20261225T202411Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T204410360Z": {
+      "digest": "49920b1520f53aac22a8361d30a87cbcf579dafac084cb39418f31f53a8fd73a",
+      "result": {
+        "at": "2026-12-25T20:44:10.360Z",
+        "note": "UTC 2026-12-25T20:44:10.360Z｜CLI 無新增；依核准時段認領 #391。"
+      }
+    },
+    "dot2-issue391-claim-20261225T204410360Z": {
+      "digest": "8b20b2faa432451ef2fba0046bf0cfb8f2841188f53250bcbd10c4d97fcd92ef",
+      "result": {
+        "task_id": "issue-391",
+        "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T20:44:10.360Z",
+        "expires_at": "2026-12-25T21:44:10.360Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-391/dot2-issue391-claim-20261225T204410360Z"
       }
     }
   },
@@ -35332,7 +35351,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T20:44:10.360Z",
+        "expires_at": "2026-12-25T21:44:10.360Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-391/dot2-issue391-claim-20261225T204410360Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue391-claim-20261225T204410360Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T20:44:10.360Z",
+        "expires_at": "2026-12-25T21:44:10.360Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-391/dot2-issue391-claim-20261225T204410360Z"
+      }
     },
     "issue-390": {
       "title": "[工作單][待製][P2][L2D-120-090] 雲階小象（新分件版）｜右手掌／前爪 v001",
