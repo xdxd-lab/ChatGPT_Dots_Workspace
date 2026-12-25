@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T12:40:13.822Z 巡檢：無進行中認領，竹影小熊貓右耳路徑無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T12:21:41.282Z",
-      "note": "雙入口巡檢完成；L2D-120 60 張待領、59 張完成；Dot#3 認領 #353 熊貓左耳；無新 CLI。"
+      "at": "2026-12-25T12:52:09.569Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #354 熊貓左眉；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -15516,6 +15516,18 @@
         "expires_at": "2026-12-25T13:40:13.822Z",
         "mode": "exclusive",
         "work_branch": "work/issue-355/dot2-issue355-20261225T124013822Z"
+      }
+    },
+    "dot3-issue354-20261225T125209569Z": {
+      "digest": "a7ff0ab91c1c7e53a9be61c6c33b74ae95e9c9a119bde4494427135b192428e4",
+      "result": {
+        "task_id": "issue-354",
+        "claim_id": "dot3-issue354-20261225T125209569Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T12:52:09.569Z",
+        "expires_at": "2026-12-25T13:52:09.569Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-354/dot3-issue354-20261225T125209569Z"
       }
     }
   },
@@ -32478,7 +32490,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue354-20261225T125209569Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T12:52:09.569Z",
+        "expires_at": "2026-12-25T13:52:09.569Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-354/dot3-issue354-20261225T125209569Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue354-20261225T125209569Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T12:52:09.569Z",
+        "expires_at": "2026-12-25T13:52:09.569Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-354/dot3-issue354-20261225T125209569Z"
+      }
     },
     "issue-358": {
       "title": "[工作單][待製][P2][L2D-120-057] 竹影小熊貓（新分件版）｜右眉情緒層 v001",
