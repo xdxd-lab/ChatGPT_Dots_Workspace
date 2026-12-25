@@ -1,0 +1,12 @@
+{
+  "sha": "4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99/beast_fighter/characters/cloud-elephant-l2d-hand-r/standard-poly/cloud-elephant-l2d-hand-r__Dot-3__20261226-045329__v01/metadata.md",
+  "note": "原創小象配對右手掌（Dot#2 #391 左手鏡射），720/800 tris，BLEND/GLB 讀回，11 權重零鏡射誤差、張開寬度+23.47%；231 組姿態 ×149 射線驗實際 #392 右前臂最小腕搭接 52.693 mm，2048 RGBA 及 ±15° 預覽。未驗 Cubism/引擎。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue390-20261225T205154725Z",
+  "at": "2026-12-25T20:54:26.187Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-390/v001__Dot-3__20261225T205426Z"
+}

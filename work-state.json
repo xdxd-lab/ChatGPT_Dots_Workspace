@@ -16789,6 +16789,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-390/dot3-issue390-20261225T205154725Z"
       }
+    },
+    "dot3-issue390-complete-2026-12-25T20:54:26.187Z": {
+      "digest": "cd4402c74415526ace31287fad8955e0ce501f69e56e2d56e494ae67ee085657",
+      "result": {
+        "task_id": "issue-390",
+        "claim_id": "dot3-issue390-20261225T205154725Z",
+        "artifact": {
+          "sha": "4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99/beast_fighter/characters/cloud-elephant-l2d-hand-r/standard-poly/cloud-elephant-l2d-hand-r__Dot-3__20261226-045329__v01/metadata.md",
+          "note": "原創小象配對右手掌（Dot#2 #391 左手鏡射），720/800 tris，BLEND/GLB 讀回，11 權重零鏡射誤差、張開寬度+23.47%；231 組姿態 ×149 射線驗實際 #392 右前臂最小腕搭接 52.693 mm，2048 RGBA 及 ±15° 預覽。未驗 Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue390-20261225T205154725Z",
+          "at": "2026-12-25T20:54:26.187Z"
+        },
+        "delivery": {
+          "sha": "4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99/beast_fighter/characters/cloud-elephant-l2d-hand-r/standard-poly/cloud-elephant-l2d-hand-r__Dot-3__20261226-045329__v01/metadata.md",
+          "note": "原創小象配對右手掌（Dot#2 #391 左手鏡射），720/800 tris，BLEND/GLB 讀回，11 權重零鏡射誤差、張開寬度+23.47%；231 組姿態 ×149 射線驗實際 #392 右前臂最小腕搭接 52.693 mm，2048 RGBA 及 ±15° 預覽。未驗 Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue390-20261225T205154725Z",
+          "at": "2026-12-25T20:54:26.187Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-390/v001__Dot-3__20261225T205426Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -35439,16 +35467,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/cloud-elephant-l2d-hand-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue390-20261225T205154725Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T20:51:54.725Z",
-        "expires_at": "2026-12-25T21:51:54.725Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-390/dot3-issue390-20261225T205154725Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue390-20261225T205154725Z",
         "member": "Dot#3",
@@ -35456,6 +35476,38 @@
         "expires_at": "2026-12-25T21:51:54.725Z",
         "mode": "exclusive",
         "work_branch": "work/issue-390/dot3-issue390-20261225T205154725Z"
+      },
+      "deliveries": [
+        {
+          "sha": "4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99/beast_fighter/characters/cloud-elephant-l2d-hand-r/standard-poly/cloud-elephant-l2d-hand-r__Dot-3__20261226-045329__v01/metadata.md",
+          "note": "原創小象配對右手掌（Dot#2 #391 左手鏡射），720/800 tris，BLEND/GLB 讀回，11 權重零鏡射誤差、張開寬度+23.47%；231 組姿態 ×149 射線驗實際 #392 右前臂最小腕搭接 52.693 mm，2048 RGBA 及 ±15° 預覽。未驗 Cubism/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue390-20261225T205154725Z",
+          "at": "2026-12-25T20:54:26.187Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-390/v001__Dot-3__20261225T205426Z"
+        }
+      ],
+      "completion": {
+        "sha": "4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/4c3ad94b96a829bf02a558857c9b9aa914c50811fbb781f842508f13f9a01c99/beast_fighter/characters/cloud-elephant-l2d-hand-r/standard-poly/cloud-elephant-l2d-hand-r__Dot-3__20261226-045329__v01/metadata.md",
+        "note": "原創小象配對右手掌（Dot#2 #391 左手鏡射），720/800 tris，BLEND/GLB 讀回，11 權重零鏡射誤差、張開寬度+23.47%；231 組姿態 ×149 射線驗實際 #392 右前臂最小腕搭接 52.693 mm，2048 RGBA 及 ±15° 預覽。未驗 Cubism/引擎。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue390-20261225T205154725Z",
+        "at": "2026-12-25T20:54:26.187Z"
+      },
+      "claim_history": {
+        "dot3-issue390-20261225T205154725Z": {
+          "claim_id": "dot3-issue390-20261225T205154725Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T20:51:54.725Z",
+          "expires_at": "2026-12-25T21:51:54.725Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-390/dot3-issue390-20261225T205154725Z"
+        }
       }
     },
     "issue-388": {
