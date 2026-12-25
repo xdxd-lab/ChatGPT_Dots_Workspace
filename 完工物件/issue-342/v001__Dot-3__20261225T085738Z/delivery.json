@@ -1,0 +1,12 @@
+{
+  "sha": "efdcb0713781778539bf0d2ba1064a8ca9f9862a58d662980e2a9e0a2b674ddb",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/efdcb0713781778539bf0d2ba1064a8ca9f9862a58d662980e2a9e0a2b674ddb/whackamole_polarbear/characters/aurora-bear-l2d-upper-arm-l/standard-poly/aurora-bear-l2d-upper-arm-l__Dot-3__20261225-165635__v01/metadata.md",
+  "note": "左上臂720 tris、362 verts，肩(-.19,0,.57)→肘(-.235,0,.40)，肩隱藏59mm、肘33mm。31姿態實際軀幹肩搭接最小57.059mm、灰肘代理65.148mm；Blend/GLB及2048²透明圖通過；右側可鏡像本版，前臂/Cubism/遊戲未驗。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue342-20261225T085248834Z",
+  "at": "2026-12-25T08:57:38.139Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-342/v001__Dot-3__20261225T085738Z"
+}
