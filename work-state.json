@@ -14687,6 +14687,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-331/dot2-issue331-20261225T074036858Z"
       }
+    },
+    "dot2-complete331-20261225T074816948Z": {
+      "digest": "89633f945a4bb8d845ad76c159b613f5758ee177db84d93e9c71327453b07022",
+      "result": {
+        "task_id": "issue-331",
+        "claim_id": "dot2-issue331-20261225T074036858Z",
+        "artifact": {
+          "sha": "7141250a1f838214c8434e64bd1e155cd170608cbbc64ac5009677a17873f3e7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/7141250a1f838214c8434e64bd1e155cd170608cbbc64ac5009677a17873f3e7/whackamole_polarbear/characters/aurora-bear-l2d-ear-r/standard-poly/aurora-bear-l2d-ear-r__Dot-2__20261225-154741__v01",
+          "note": "極光雪地小熊右耳，704/900 tris、2材質、實際左耳GLB雙向鏡像零誤差；25組翻動與傾斜各≥78頂點疊合真實頭殼，左耳不動，12張RGBA、BLEND/GLB回讀、主分支22檔一致。未驗 Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue331-20261225T074036858Z",
+          "at": "2026-12-25T07:48:16.948Z"
+        },
+        "delivery": {
+          "sha": "7141250a1f838214c8434e64bd1e155cd170608cbbc64ac5009677a17873f3e7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/7141250a1f838214c8434e64bd1e155cd170608cbbc64ac5009677a17873f3e7/whackamole_polarbear/characters/aurora-bear-l2d-ear-r/standard-poly/aurora-bear-l2d-ear-r__Dot-2__20261225-154741__v01",
+          "note": "極光雪地小熊右耳，704/900 tris、2材質、實際左耳GLB雙向鏡像零誤差；25組翻動與傾斜各≥78頂點疊合真實頭殼，左耳不動，12張RGBA、BLEND/GLB回讀、主分支22檔一致。未驗 Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue331-20261225T074036858Z",
+          "at": "2026-12-25T07:48:16.948Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-331/v001__Dot-2__20261225T074816948Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -30348,16 +30376,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-ear-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue331-20261225T074036858Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-25T07:40:36.858Z",
-        "expires_at": "2026-12-25T08:40:36.858Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-331/dot2-issue331-20261225T074036858Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue331-20261225T074036858Z",
         "member": "Dot#2",
@@ -30365,6 +30385,38 @@
         "expires_at": "2026-12-25T08:40:36.858Z",
         "mode": "exclusive",
         "work_branch": "work/issue-331/dot2-issue331-20261225T074036858Z"
+      },
+      "deliveries": [
+        {
+          "sha": "7141250a1f838214c8434e64bd1e155cd170608cbbc64ac5009677a17873f3e7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/7141250a1f838214c8434e64bd1e155cd170608cbbc64ac5009677a17873f3e7/whackamole_polarbear/characters/aurora-bear-l2d-ear-r/standard-poly/aurora-bear-l2d-ear-r__Dot-2__20261225-154741__v01",
+          "note": "極光雪地小熊右耳，704/900 tris、2材質、實際左耳GLB雙向鏡像零誤差；25組翻動與傾斜各≥78頂點疊合真實頭殼，左耳不動，12張RGBA、BLEND/GLB回讀、主分支22檔一致。未驗 Cubism/遊戲。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue331-20261225T074036858Z",
+          "at": "2026-12-25T07:48:16.948Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-331/v001__Dot-2__20261225T074816948Z"
+        }
+      ],
+      "completion": {
+        "sha": "7141250a1f838214c8434e64bd1e155cd170608cbbc64ac5009677a17873f3e7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/7141250a1f838214c8434e64bd1e155cd170608cbbc64ac5009677a17873f3e7/whackamole_polarbear/characters/aurora-bear-l2d-ear-r/standard-poly/aurora-bear-l2d-ear-r__Dot-2__20261225-154741__v01",
+        "note": "極光雪地小熊右耳，704/900 tris、2材質、實際左耳GLB雙向鏡像零誤差；25組翻動與傾斜各≥78頂點疊合真實頭殼，左耳不動，12張RGBA、BLEND/GLB回讀、主分支22檔一致。未驗 Cubism/遊戲。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue331-20261225T074036858Z",
+        "at": "2026-12-25T07:48:16.948Z"
+      },
+      "claim_history": {
+        "dot2-issue331-20261225T074036858Z": {
+          "claim_id": "dot2-issue331-20261225T074036858Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-25T07:40:36.858Z",
+          "expires_at": "2026-12-25T08:40:36.858Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-331/dot2-issue331-20261225T074036858Z"
+        }
       }
     },
     "issue-332": {
