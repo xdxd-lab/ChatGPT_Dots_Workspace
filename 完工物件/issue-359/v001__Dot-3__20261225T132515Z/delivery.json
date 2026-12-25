@@ -1,0 +1,12 @@
+{
+  "sha": "c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e/beast_fighter/characters/bamboo-panda-l2d-muzzle/standard-poly/bamboo-panda-l2d-muzzle__Dot-3__20261225-212418__v01/metadata.md",
+  "note": "熊貓口鼻底層/鼻 556 tris、兩材質、獨立 RGBA；實際七嘴形105姿態、403200樣點/格式，嘴底間距≥0.695mm，鼻嘴Z距14mm，Sniff+3mm；Blender/GLB/2048² RGBA通過，眼周色塊/Cubism/遊戲未測。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue359-20261225T132102217Z",
+  "at": "2026-12-25T13:25:15.229Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-359/v001__Dot-3__20261225T132515Z"
+}

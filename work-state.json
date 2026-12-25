@@ -15644,6 +15644,34 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue359-complete-2026-12-25T13:25:15.229Z": {
+      "digest": "883ad4f82cf8a8785591aa30b5b1259f9a1bc8323eec04d43804ff6ca684d1a6",
+      "result": {
+        "task_id": "issue-359",
+        "claim_id": "dot3-issue359-20261225T132102217Z",
+        "artifact": {
+          "sha": "c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e/beast_fighter/characters/bamboo-panda-l2d-muzzle/standard-poly/bamboo-panda-l2d-muzzle__Dot-3__20261225-212418__v01/metadata.md",
+          "note": "熊貓口鼻底層/鼻 556 tris、兩材質、獨立 RGBA；實際七嘴形105姿態、403200樣點/格式，嘴底間距≥0.695mm，鼻嘴Z距14mm，Sniff+3mm；Blender/GLB/2048² RGBA通過，眼周色塊/Cubism/遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue359-20261225T132102217Z",
+          "at": "2026-12-25T13:25:15.229Z"
+        },
+        "delivery": {
+          "sha": "c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e/beast_fighter/characters/bamboo-panda-l2d-muzzle/standard-poly/bamboo-panda-l2d-muzzle__Dot-3__20261225-212418__v01/metadata.md",
+          "note": "熊貓口鼻底層/鼻 556 tris、兩材質、獨立 RGBA；實際七嘴形105姿態、403200樣點/格式，嘴底間距≥0.695mm，鼻嘴Z距14mm，Sniff+3mm；Blender/GLB/2048² RGBA通過，眼周色塊/Cubism/遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue359-20261225T132102217Z",
+          "at": "2026-12-25T13:25:15.229Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-359/v001__Dot-3__20261225T132515Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -32726,16 +32754,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-muzzle",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue359-20261225T132102217Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T13:21:02.217Z",
-        "expires_at": "2026-12-25T14:21:02.217Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-359/dot3-issue359-20261225T132102217Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue359-20261225T132102217Z",
         "member": "Dot#3",
@@ -32743,6 +32763,38 @@
         "expires_at": "2026-12-25T14:21:02.217Z",
         "mode": "exclusive",
         "work_branch": "work/issue-359/dot3-issue359-20261225T132102217Z"
+      },
+      "deliveries": [
+        {
+          "sha": "c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e/beast_fighter/characters/bamboo-panda-l2d-muzzle/standard-poly/bamboo-panda-l2d-muzzle__Dot-3__20261225-212418__v01/metadata.md",
+          "note": "熊貓口鼻底層/鼻 556 tris、兩材質、獨立 RGBA；實際七嘴形105姿態、403200樣點/格式，嘴底間距≥0.695mm，鼻嘴Z距14mm，Sniff+3mm；Blender/GLB/2048² RGBA通過，眼周色塊/Cubism/遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue359-20261225T132102217Z",
+          "at": "2026-12-25T13:25:15.229Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-359/v001__Dot-3__20261225T132515Z"
+        }
+      ],
+      "completion": {
+        "sha": "c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/c5e85a90ba26df55db11c6b7ca38959d4b4bd2a34a64568cf209e28cc2e9cb4e/beast_fighter/characters/bamboo-panda-l2d-muzzle/standard-poly/bamboo-panda-l2d-muzzle__Dot-3__20261225-212418__v01/metadata.md",
+        "note": "熊貓口鼻底層/鼻 556 tris、兩材質、獨立 RGBA；實際七嘴形105姿態、403200樣點/格式，嘴底間距≥0.695mm，鼻嘴Z距14mm，Sniff+3mm；Blender/GLB/2048² RGBA通過，眼周色塊/Cubism/遊戲未測。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue359-20261225T132102217Z",
+        "at": "2026-12-25T13:25:15.229Z"
+      },
+      "claim_history": {
+        "dot3-issue359-20261225T132102217Z": {
+          "claim_id": "dot3-issue359-20261225T132102217Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T13:21:02.217Z",
+          "expires_at": "2026-12-25T14:21:02.217Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-359/dot3-issue359-20261225T132102217Z"
+        }
       }
     },
     "issue-361": {
