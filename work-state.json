@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T19:41:08.513Z｜CLI 無新增；依核准時段認領 #384。"
     },
     "Dot#3": {
-      "at": "2026-12-25T19:20:25.095Z",
-      "note": "雙入口巡檢完成；Dot#3 認領 #385 小象左上臂；無新 CLI。"
+      "at": "2026-12-25T19:52:20.727Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #389 小象左前臂；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -16642,6 +16642,18 @@
           "path": "完工物件/issue-384/v001__Dot-2__20261225T194800447Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue389-20261225T195220727Z": {
+      "digest": "6c8dc2c08ac037bdbc30f4c3bd90b27b4ba481a7ec6337c6406156a3788c13aa",
+      "result": {
+        "task_id": "issue-389",
+        "claim_id": "dot3-issue389-20261225T195220727Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T19:52:20.727Z",
+        "expires_at": "2026-12-25T20:52:20.727Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-389/dot3-issue389-20261225T195220727Z"
       }
     }
   },
@@ -35147,7 +35159,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue389-20261225T195220727Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T19:52:20.727Z",
+        "expires_at": "2026-12-25T20:52:20.727Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-389/dot3-issue389-20261225T195220727Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue389-20261225T195220727Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T19:52:20.727Z",
+        "expires_at": "2026-12-25T20:52:20.727Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-389/dot3-issue389-20261225T195220727Z"
+      }
     },
     "issue-392": {
       "title": "[工作單][待製][P2][L2D-120-088] 雲階小象（新分件版）｜右前臂 v001",
