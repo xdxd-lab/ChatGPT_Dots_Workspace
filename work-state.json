@@ -15296,6 +15296,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-345/dot3-issue345-20261225T112213191Z"
       }
+    },
+    "dot3-issue345-complete-2026-12-25T11:25:19.773Z": {
+      "digest": "0dbbca128c9856e865f068725a16da68bfcc544b69b9e89ab9c4994d85395b98",
+      "result": {
+        "task_id": "issue-345",
+        "claim_id": "dot3-issue345-20261225T112213191Z",
+        "artifact": {
+          "sha": "af178850fa1f9cb444e4df03ec39bdc78d03448e76edc830ca6d00cbd9f59e8a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af178850fa1f9cb444e4df03ec39bdc78d03448e76edc830ca6d00cbd9f59e8a/whackamole_polarbear/characters/aurora-bear-l2d-shin-r/standard-poly/aurora-bear-l2d-shin-r__Dot-3__20261225-192418__v01/metadata.md",
+          "note": "右小腿 720 tris、362 verts；左腿鏡像誤差 0，實際右大腿／踝代理 X/Y 62 姿態最小重疊 63.629／58.782 mm；Blender/GLB/2048² RGBA 通過；實際足掌、Cubism、遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue345-20261225T112213191Z",
+          "at": "2026-12-25T11:25:19.773Z"
+        },
+        "delivery": {
+          "sha": "af178850fa1f9cb444e4df03ec39bdc78d03448e76edc830ca6d00cbd9f59e8a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af178850fa1f9cb444e4df03ec39bdc78d03448e76edc830ca6d00cbd9f59e8a/whackamole_polarbear/characters/aurora-bear-l2d-shin-r/standard-poly/aurora-bear-l2d-shin-r__Dot-3__20261225-192418__v01/metadata.md",
+          "note": "右小腿 720 tris、362 verts；左腿鏡像誤差 0，實際右大腿／踝代理 X/Y 62 姿態最小重疊 63.629／58.782 mm；Blender/GLB/2048² RGBA 通過；實際足掌、Cubism、遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue345-20261225T112213191Z",
+          "at": "2026-12-25T11:25:19.773Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-345/v001__Dot-3__20261225T112519Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -31790,16 +31818,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/characters/aurora-bear-l2d-shin-r",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue345-20261225T112213191Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T11:22:13.191Z",
-        "expires_at": "2026-12-25T12:22:13.191Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-345/dot3-issue345-20261225T112213191Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue345-20261225T112213191Z",
         "member": "Dot#3",
@@ -31807,6 +31827,38 @@
         "expires_at": "2026-12-25T12:22:13.191Z",
         "mode": "exclusive",
         "work_branch": "work/issue-345/dot3-issue345-20261225T112213191Z"
+      },
+      "deliveries": [
+        {
+          "sha": "af178850fa1f9cb444e4df03ec39bdc78d03448e76edc830ca6d00cbd9f59e8a",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/af178850fa1f9cb444e4df03ec39bdc78d03448e76edc830ca6d00cbd9f59e8a/whackamole_polarbear/characters/aurora-bear-l2d-shin-r/standard-poly/aurora-bear-l2d-shin-r__Dot-3__20261225-192418__v01/metadata.md",
+          "note": "右小腿 720 tris、362 verts；左腿鏡像誤差 0，實際右大腿／踝代理 X/Y 62 姿態最小重疊 63.629／58.782 mm；Blender/GLB/2048² RGBA 通過；實際足掌、Cubism、遊戲未測。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue345-20261225T112213191Z",
+          "at": "2026-12-25T11:25:19.773Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-345/v001__Dot-3__20261225T112519Z"
+        }
+      ],
+      "completion": {
+        "sha": "af178850fa1f9cb444e4df03ec39bdc78d03448e76edc830ca6d00cbd9f59e8a",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/af178850fa1f9cb444e4df03ec39bdc78d03448e76edc830ca6d00cbd9f59e8a/whackamole_polarbear/characters/aurora-bear-l2d-shin-r/standard-poly/aurora-bear-l2d-shin-r__Dot-3__20261225-192418__v01/metadata.md",
+        "note": "右小腿 720 tris、362 verts；左腿鏡像誤差 0，實際右大腿／踝代理 X/Y 62 姿態最小重疊 63.629／58.782 mm；Blender/GLB/2048² RGBA 通過；實際足掌、Cubism、遊戲未測。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue345-20261225T112213191Z",
+        "at": "2026-12-25T11:25:19.773Z"
+      },
+      "claim_history": {
+        "dot3-issue345-20261225T112213191Z": {
+          "claim_id": "dot3-issue345-20261225T112213191Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T11:22:13.191Z",
+          "expires_at": "2026-12-25T12:22:13.191Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-345/dot3-issue345-20261225T112213191Z"
+        }
       }
     },
     "issue-349": {
