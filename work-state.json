@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T09:44:59.397Z",
-      "note": "UTC 2026-12-25T09:44:59.397Z 巡檢：#338 已製作與驗證，GitHub 寫入仍失敗；保留原認領，未新領。"
+      "at": "2026-12-25T10:10:58.078Z",
+      "note": "UTC 2026-12-25T10:10:58.078Z 巡檢：無進行中認領，極光雪地小熊左前爪路徑無既有版本。"
     },
     "Dot#3": {
       "at": "2026-12-25T09:51:32.077Z",
@@ -15062,6 +15062,25 @@
           "path": "完工物件/issue-340/v001__Dot-3__20261225T095555Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261225T101058078Z": {
+      "digest": "6e83d230dcfe6688c1a406e90e354329c0d15f0ec43e433030c86efb2b22958e",
+      "result": {
+        "at": "2026-12-25T10:10:58.078Z",
+        "note": "UTC 2026-12-25T10:10:58.078Z 巡檢：無進行中認領，極光雪地小熊左前爪路徑無既有版本。"
+      }
+    },
+    "dot2-issue339-20261225T101058078Z": {
+      "digest": "33e5b8824569cacc47a78b7eefc79d8f28b632d2063c2c61914a5177aedaae8e",
+      "result": {
+        "task_id": "issue-339",
+        "claim_id": "dot2-issue339-20261225T101058078Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T10:10:58.078Z",
+        "expires_at": "2026-12-25T11:10:58.078Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-339/dot2-issue339-20261225T101058078Z"
       }
     }
   },
@@ -31313,7 +31332,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue339-20261225T101058078Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T10:10:58.078Z",
+        "expires_at": "2026-12-25T11:10:58.078Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-339/dot2-issue339-20261225T101058078Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue339-20261225T101058078Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-25T10:10:58.078Z",
+        "expires_at": "2026-12-25T11:10:58.078Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-339/dot2-issue339-20261225T101058078Z"
+      }
     },
     "issue-343": {
       "title": "[工作單][待製][P2][L2D-120-042] 極光雪地小熊（原創）｜右手掌／前爪 v001",
