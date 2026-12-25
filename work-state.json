@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T18:10:18.042Z｜CLI 無新增；小象左耳已入庫，核對右耳無既有版本。"
     },
     "Dot#3": {
-      "at": "2026-12-25T17:50:20.082Z",
-      "note": "雙入口巡檢完成；Dot#3 認領 #374 雲階小象左耳；無新 CLI。"
+      "at": "2026-12-25T18:21:28.236Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #381 小象左眉；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -16353,6 +16353,18 @@
         "expires_at": "2026-12-25T19:10:18.042Z",
         "mode": "exclusive",
         "work_branch": "work/issue-382/dot2-issue382-claim-20261225T181018042Z"
+      }
+    },
+    "dot3-issue381-20261225T182128236Z": {
+      "digest": "3e3e341178559bdcbbe87be77728dcf7d82b8f3afc423c172880c85b0cc54a2f",
+      "result": {
+        "task_id": "issue-381",
+        "claim_id": "dot3-issue381-20261225T182128236Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T18:21:28.236Z",
+        "expires_at": "2026-12-25T19:21:28.236Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-381/dot3-issue381-20261225T182128236Z"
       }
     }
   },
@@ -34491,7 +34503,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue381-20261225T182128236Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T18:21:28.236Z",
+        "expires_at": "2026-12-25T19:21:28.236Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-381/dot3-issue381-20261225T182128236Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue381-20261225T182128236Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T18:21:28.236Z",
+        "expires_at": "2026-12-25T19:21:28.236Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-381/dot3-issue381-20261225T182128236Z"
+      }
     },
     "issue-380": {
       "title": "[工作單][待製][P2][L2D-120-081] 雲階小象（新分件版）｜右眉情緒層 v001",
