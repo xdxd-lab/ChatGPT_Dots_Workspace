@@ -1,0 +1,12 @@
+{
+  "sha": "f7bcdfc22418ae1813fdaf1c08b530502eb4a0ac15c171bc402a2ad35fdbafe2",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/f7bcdfc22418ae1813fdaf1c08b530502eb4a0ac15c171bc402a2ad35fdbafe2/beast_fighter/characters/cloud-elephant-l2d-foot-l/standard-poly/cloud-elephant-l2d-foot-l__Dot-2__20261226-061412__v01",
+  "note": "648/700 triangles；BLEND/GLB 各一 mesh 一材質，兩格式48組固定接地，每組19點 Z=0。實際 #395 小腿 X/Y ±30° 124姿勢及196組膝踝連鎖，15,680截線最小56.189mm；獨立透明2048²、±15° PNG；未驗 Cubism/遊戲。17檔固定 SHA 驗證。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue397-claim-20261225T221333364Z",
+  "at": "2026-12-25T22:16:58.691Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-397/v001__Dot-2__20261225T221658691Z"
+}
