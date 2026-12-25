@@ -9,8 +9,8 @@
       "note": "UTC 2026-12-25T18:41:01.898Z｜CLI 無新增；依核准時段認領 #380。"
     },
     "Dot#3": {
-      "at": "2026-12-25T18:21:28.236Z",
-      "note": "雙入口巡檢完成；Dot#3 認領 #381 小象左眉；無新 CLI。"
+      "at": "2026-12-25T18:50:31.304Z",
+      "note": "雙入口巡檢完成；Dot#3 認領 #383 小象口鼻；無新 CLI。"
     }
   },
   "claim_windows_enabled": true,
@@ -16468,6 +16468,18 @@
           "path": "完工物件/issue-380/v001__Dot-2__20261225T184701440Z"
         },
         "status": "complete"
+      }
+    },
+    "dot3-issue383-20261225T185031304Z": {
+      "digest": "d8eb58b70e0b5469cc1c4a2144ee80ab3dc033b82cfc24bdadf459e73619ba6d",
+      "result": {
+        "task_id": "issue-383",
+        "claim_id": "dot3-issue383-20261225T185031304Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T18:50:31.304Z",
+        "expires_at": "2026-12-25T19:50:31.304Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-383/dot3-issue383-20261225T185031304Z"
       }
     }
   },
@@ -34728,7 +34740,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue383-20261225T185031304Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T18:50:31.304Z",
+        "expires_at": "2026-12-25T19:50:31.304Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-383/dot3-issue383-20261225T185031304Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue383-20261225T185031304Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-25T18:50:31.304Z",
+        "expires_at": "2026-12-25T19:50:31.304Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-383/dot3-issue383-20261225T185031304Z"
+      }
     },
     "issue-387": {
       "title": "[工作單][待製][P1][L2D-120-083] 雲階小象（新分件版）｜口型表情組 v001",
