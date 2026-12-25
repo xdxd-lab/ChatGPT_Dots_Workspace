@@ -15877,6 +15877,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-364/dot3-issue364-20261225T145005604Z"
       }
+    },
+    "dot3-issue364-complete-2026-12-25T14:52:48.125Z": {
+      "digest": "0556787ef88c9132587a449519b69b86a30b3e1dee7dd6841918d6d3cbb2e872",
+      "result": {
+        "task_id": "issue-364",
+        "claim_id": "dot3-issue364-20261225T145005604Z",
+        "artifact": {
+          "sha": "ff1bf6b76754e402c7d0d9762a987b54140aa5532b27bce0f7a737dbba1b60e8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ff1bf6b76754e402c7d0d9762a987b54140aa5532b27bce0f7a737dbba1b60e8/beast_fighter/characters/bamboo-panda-l2d-hand-l/standard-poly/bamboo-panda-l2d-hand-l__Dot-3__20261225-225201__v01/metadata.md",
+          "note": "左前爪 720/800 tris，Open morph 23.47% 寬度變化；BLEND/GLB 各 231 狀態，與實際 #367 腕接合最小 54.494 mm；2048² 獨立透明層通過，未驗 Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue364-20261225T145005604Z",
+          "at": "2026-12-25T14:52:48.125Z"
+        },
+        "delivery": {
+          "sha": "ff1bf6b76754e402c7d0d9762a987b54140aa5532b27bce0f7a737dbba1b60e8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ff1bf6b76754e402c7d0d9762a987b54140aa5532b27bce0f7a737dbba1b60e8/beast_fighter/characters/bamboo-panda-l2d-hand-l/standard-poly/bamboo-panda-l2d-hand-l__Dot-3__20261225-225201__v01/metadata.md",
+          "note": "左前爪 720/800 tris，Open morph 23.47% 寬度變化；BLEND/GLB 各 231 狀態，與實際 #367 腕接合最小 54.494 mm；2048² 獨立透明層通過，未驗 Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue364-20261225T145005604Z",
+          "at": "2026-12-25T14:52:48.125Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-364/v001__Dot-3__20261225T145248Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -33278,16 +33306,8 @@
       "resource_key": "3d_assets/beast_fighter/characters/bamboo-panda-l2d-hand-l",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue364-20261225T145005604Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T14:50:05.604Z",
-        "expires_at": "2026-12-25T15:50:05.604Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-364/dot3-issue364-20261225T145005604Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue364-20261225T145005604Z",
         "member": "Dot#3",
@@ -33295,6 +33315,38 @@
         "expires_at": "2026-12-25T15:50:05.604Z",
         "mode": "exclusive",
         "work_branch": "work/issue-364/dot3-issue364-20261225T145005604Z"
+      },
+      "deliveries": [
+        {
+          "sha": "ff1bf6b76754e402c7d0d9762a987b54140aa5532b27bce0f7a737dbba1b60e8",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/ff1bf6b76754e402c7d0d9762a987b54140aa5532b27bce0f7a737dbba1b60e8/beast_fighter/characters/bamboo-panda-l2d-hand-l/standard-poly/bamboo-panda-l2d-hand-l__Dot-3__20261225-225201__v01/metadata.md",
+          "note": "左前爪 720/800 tris，Open morph 23.47% 寬度變化；BLEND/GLB 各 231 狀態，與實際 #367 腕接合最小 54.494 mm；2048² 獨立透明層通過，未驗 Cubism 或遊戲。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue364-20261225T145005604Z",
+          "at": "2026-12-25T14:52:48.125Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-364/v001__Dot-3__20261225T145248Z"
+        }
+      ],
+      "completion": {
+        "sha": "ff1bf6b76754e402c7d0d9762a987b54140aa5532b27bce0f7a737dbba1b60e8",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/ff1bf6b76754e402c7d0d9762a987b54140aa5532b27bce0f7a737dbba1b60e8/beast_fighter/characters/bamboo-panda-l2d-hand-l/standard-poly/bamboo-panda-l2d-hand-l__Dot-3__20261225-225201__v01/metadata.md",
+        "note": "左前爪 720/800 tris，Open morph 23.47% 寬度變化；BLEND/GLB 各 231 狀態，與實際 #367 腕接合最小 54.494 mm；2048² 獨立透明層通過，未驗 Cubism 或遊戲。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue364-20261225T145005604Z",
+        "at": "2026-12-25T14:52:48.125Z"
+      },
+      "claim_history": {
+        "dot3-issue364-20261225T145005604Z": {
+          "claim_id": "dot3-issue364-20261225T145005604Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T14:50:05.604Z",
+          "expires_at": "2026-12-25T15:50:05.604Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-364/dot3-issue364-20261225T145005604Z"
+        }
       }
     },
     "issue-366": {
