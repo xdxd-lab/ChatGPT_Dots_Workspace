@@ -1,0 +1,12 @@
+{
+  "sha": "70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/70f1deb3a7bbf31eace5b7740fb42bf09a516dc72e4a99c6edeb0c5da712b241/whackamole_polarbear/characters/aurora-bear-l2d-cheek-overlay/standard-poly/aurora-bear-l2d-cheek-overlay__Dot-2__20261225-164911__v01",
+  "note": "雙頰240 tris、2獨立網格與BLEND材質、vertex alpha柔邊0–.48，GLB回讀.47843；真實頭殼5040樣本最小前距0.796mm，左縮半右不動再右0，頭材質網格摘要不變；11 RGBA、整臉QA、22檔主分支回讀。未驗Cubism/遊戲。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue333-20261225T084256384Z",
+  "at": "2026-12-25T08:49:47.091Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-333/v001__Dot-2__20261225T084947091Z"
+}
