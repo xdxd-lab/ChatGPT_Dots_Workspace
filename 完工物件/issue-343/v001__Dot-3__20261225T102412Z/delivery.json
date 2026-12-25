@@ -1,0 +1,12 @@
+{
+  "sha": "768351d669fea2fa9282419d91c8b0899b41d4acde5fe0fc62685bf7bb9f0ce3",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/768351d669fea2fa9282419d91c8b0899b41d4acde5fe0fc62685bf7bb9f0ce3/whackamole_polarbear/characters/aurora-bear-l2d-hand-r/standard-poly/aurora-bear-l2d-hand-r__Dot-3__20261225-182328__v01/metadata.md",
+  "note": "右前爪 720 tris、362 verts，鏡像 Dot#2 左爪，Open 11 階段幾何及頂點色誤差 0；實際右前臂 231 姿勢/格式最小重疊 52.693 mm，Blender/GLB/2048² RGBA 通過；Cubism/遊戲未測。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue343-20261225T102135710Z",
+  "at": "2026-12-25T10:24:12.503Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-343/v001__Dot-3__20261225T102412Z"
+}
