@@ -1,0 +1,12 @@
+{
+  "sha": "db45f97a12510d9a2240e8610e98bd22adde054c70371ff383cb5821b9c14081",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/db45f97a12510d9a2240e8610e98bd22adde054c70371ff383cb5821b9c14081/whackamole_polarbear/characters/aurora-bear-l2d-forearm-r/standard-poly/aurora-bear-l2d-forearm-r__Dot-3__20261225-175453__v01/metadata.md",
+  "note": "右前臂720 tris、362 verts，與左側鏡像偏差5.4e-18m，肘(.235,0,.40)→腕(.25,0,.27)。31姿態實際Dot#2右上臂肘搭接最小67.329mm、灰腕代理60.842mm；Blend/GLB及2048²透明圖通過；前爪/Cubism/遊戲未驗。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue340-20261225T095132077Z",
+  "at": "2026-12-25T09:55:55.539Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-340/v001__Dot-3__20261225T095555Z"
+}
