@@ -17090,6 +17090,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-398/dot3-issue398-20261225T225100524Z"
       }
+    },
+    "dot3-issue398-complete-2026-12-25T22:54:41.290Z": {
+      "digest": "4ef4c662fc350ebdb7b2398f7fd86c2a375213949ae8e78181e1ccef9526b996",
+      "result": {
+        "task_id": "issue-398",
+        "claim_id": "dot3-issue398-20261225T225100524Z",
+        "artifact": {
+          "sha": "3cfa427401225288775f7a07d2741520f48d4efb98a1015d6e7ce28ff4525cf7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3cfa427401225288775f7a07d2741520f48d4efb98a1015d6e7ce28ff4525cf7/pudding_little_kitchen/props/cloud-drawer-front/standard-poly/cloud-drawer-front__Dot-3__20261226-065359__v01/metadata.md",
+          "note": "雲浮雕奶油面板 450×40×220 mm；756 tris/3 材質、3 個封閉網格；BLEND 重開/GLB 回讀、49 姿態/格式，+Y 180 mm 開合、最小 2 mm 開口餘隙；840² 透明 PNG 與抽屜關閉/拉出驗證；不含代理，不改遊戲，未測引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue398-20261225T225100524Z",
+          "at": "2026-12-25T22:54:41.290Z"
+        },
+        "delivery": {
+          "sha": "3cfa427401225288775f7a07d2741520f48d4efb98a1015d6e7ce28ff4525cf7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3cfa427401225288775f7a07d2741520f48d4efb98a1015d6e7ce28ff4525cf7/pudding_little_kitchen/props/cloud-drawer-front/standard-poly/cloud-drawer-front__Dot-3__20261226-065359__v01/metadata.md",
+          "note": "雲浮雕奶油面板 450×40×220 mm；756 tris/3 材質、3 個封閉網格；BLEND 重開/GLB 回讀、49 姿態/格式，+Y 180 mm 開合、最小 2 mm 開口餘隙；840² 透明 PNG 與抽屜關閉/拉出驗證；不含代理，不改遊戲，未測引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue398-20261225T225100524Z",
+          "at": "2026-12-25T22:54:41.290Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-398/v001__Dot-3__20261225T225441Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -36083,16 +36111,8 @@
       "resource_key": "3d_assets/pudding_little_kitchen/props/cloud-drawer-front",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue398-20261225T225100524Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-25T22:51:00.524Z",
-        "expires_at": "2026-12-25T23:51:00.524Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-398/dot3-issue398-20261225T225100524Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue398-20261225T225100524Z",
         "member": "Dot#3",
@@ -36100,6 +36120,38 @@
         "expires_at": "2026-12-25T23:51:00.524Z",
         "mode": "exclusive",
         "work_branch": "work/issue-398/dot3-issue398-20261225T225100524Z"
+      },
+      "deliveries": [
+        {
+          "sha": "3cfa427401225288775f7a07d2741520f48d4efb98a1015d6e7ce28ff4525cf7",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/3cfa427401225288775f7a07d2741520f48d4efb98a1015d6e7ce28ff4525cf7/pudding_little_kitchen/props/cloud-drawer-front/standard-poly/cloud-drawer-front__Dot-3__20261226-065359__v01/metadata.md",
+          "note": "雲浮雕奶油面板 450×40×220 mm；756 tris/3 材質、3 個封閉網格；BLEND 重開/GLB 回讀、49 姿態/格式，+Y 180 mm 開合、最小 2 mm 開口餘隙；840² 透明 PNG 與抽屜關閉/拉出驗證；不含代理，不改遊戲，未測引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue398-20261225T225100524Z",
+          "at": "2026-12-25T22:54:41.290Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-398/v001__Dot-3__20261225T225441Z"
+        }
+      ],
+      "completion": {
+        "sha": "3cfa427401225288775f7a07d2741520f48d4efb98a1015d6e7ce28ff4525cf7",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/3cfa427401225288775f7a07d2741520f48d4efb98a1015d6e7ce28ff4525cf7/pudding_little_kitchen/props/cloud-drawer-front/standard-poly/cloud-drawer-front__Dot-3__20261226-065359__v01/metadata.md",
+        "note": "雲浮雕奶油面板 450×40×220 mm；756 tris/3 材質、3 個封閉網格；BLEND 重開/GLB 回讀、49 姿態/格式，+Y 180 mm 開合、最小 2 mm 開口餘隙；840² 透明 PNG 與抽屜關閉/拉出驗證；不含代理，不改遊戲，未測引擎。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue398-20261225T225100524Z",
+        "at": "2026-12-25T22:54:41.290Z"
+      },
+      "claim_history": {
+        "dot3-issue398-20261225T225100524Z": {
+          "claim_id": "dot3-issue398-20261225T225100524Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-25T22:51:00.524Z",
+          "expires_at": "2026-12-25T23:51:00.524Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-398/dot3-issue398-20261225T225100524Z"
+        }
       }
     },
     "issue-402": {
