@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-26T00:13:14.343Z",
-      "note": "UTC 2026-12-26T00:13:14.343Z｜CLI 無新增；依核准時段認領 #400。"
+      "at": "2026-12-26T00:41:03.082Z",
+      "note": "UTC 2026-12-26T00:41:03.082Z｜CLI 無新增；依核准時段認領 #405。"
     },
     "Dot#3": {
       "at": "2026-12-26T00:21:40.076Z",
@@ -17331,6 +17331,27 @@
           "path": "完工物件/issue-403/v001__Dot-3__20261226T002432Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261226T004103082Z": {
+      "digest": "078645264045440dfd976f26a2a43f34e49692c7918fef5219b6eedaaa7e5e7e",
+      "result": {
+        "at": "2026-12-26T00:41:03.082Z",
+        "note": "UTC 2026-12-26T00:41:03.082Z｜CLI 無新增；依核准時段認領 #405。"
+      }
+    },
+    "dot2-issue405-claim-20261226T004103082Z": {
+      "digest": "72fbf5347c71dcaa89b38a4aed4346fd7439cb14ae1998f238a31ef7333a87a0",
+      "result": {
+        "task_id": "issue-405",
+        "claim": {
+          "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T00:41:03.082Z",
+          "expires_at": "2026-12-26T01:41:03.082Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-405/dot2-issue405-claim-20261226T004103082Z"
+        }
       }
     }
   },
@@ -36620,7 +36641,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T00:41:03.082Z",
+        "expires_at": "2026-12-26T01:41:03.082Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-405/dot2-issue405-claim-20261226T004103082Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T00:41:03.082Z",
+        "expires_at": "2026-12-26T01:41:03.082Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-405/dot2-issue405-claim-20261226T004103082Z"
+      }
     },
     "issue-407": {
       "title": "[工作單][待製][P2][L2D-120-104] 星潮／沙海｜星宮壁柱與柱座 v001",
