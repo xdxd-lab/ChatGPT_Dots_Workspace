@@ -18093,6 +18093,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue418-20261226T045015590Z": {
+      "digest": "7f8325a9712e8162abf543507a8d100d71cfde5201a44d20f92f2d5993ded9b4",
+      "result": {
+        "task_id": "issue-418",
+        "claim_id": "dot3-issue418-20261226T045015590Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T04:50:15.590Z",
+        "expires_at": "2026-12-26T05:50:15.590Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-418/dot3-issue418-20261226T045015590Z"
+      }
     }
   },
   "tasks": {
@@ -38223,7 +38235,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue418-20261226T045015590Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T04:50:15.590Z",
+        "expires_at": "2026-12-26T05:50:15.590Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-418/dot3-issue418-20261226T045015590Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue418-20261226T045015590Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T04:50:15.590Z",
+        "expires_at": "2026-12-26T05:50:15.590Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-418/dot3-issue418-20261226T045015590Z"
+      }
     }
   }
 }
