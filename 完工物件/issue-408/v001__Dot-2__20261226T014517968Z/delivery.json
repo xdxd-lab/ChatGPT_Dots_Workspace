@@ -1,0 +1,12 @@
+{
+  "sha": "1be7ce077584bd35e0e8fec196f0d07f55818a965fd33ce51a149342eb86763d",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/1be7ce077584bd35e0e8fec196f0d07f55818a965fd33ce51a149342eb86763d/astra_develop_studio/environment/dune-aqueduct-spandrel/standard-poly/dune-aqueduct-spandrel__Dot-2__20261226-094014__v01",
+  "note": "原創砂岩水道拱肩，1076/1400視覺三角、1 GLB網格4材質；4m淨跨、柱頂兩面各0.405m²、14段拱洞輪廓檢查無侵入；獨立16段192三角碰撞代理，64三角正向通行代理非碰撞實體。BLEND及3GLB回讀，四960 RGBA，17檔核對；未驗引擎。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue408-claim-20261226T014014165Z",
+  "at": "2026-12-26T01:45:17.968Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-408/v001__Dot-2__20261226T014517968Z"
+}
