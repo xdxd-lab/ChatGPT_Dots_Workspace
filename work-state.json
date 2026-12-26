@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-26T00:41:03.082Z",
-      "note": "UTC 2026-12-26T00:41:03.082Z｜CLI 無新增；依核准時段認領 #405。"
+      "at": "2026-12-26T01:10:08.573Z",
+      "note": "UTC 2026-12-26T01:10:08.573Z｜CLI 無新增；依核准時段認領 #404。"
     },
     "Dot#3": {
       "at": "2026-12-26T00:50:21.942Z",
@@ -17420,6 +17420,27 @@
           "path": "完工物件/issue-407/v001__Dot-3__20261226T005312Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261226T011008573Z": {
+      "digest": "0cf4a5a05fd8637b3d5a7ff55bead303788d90095655370730852be5890523a9",
+      "result": {
+        "at": "2026-12-26T01:10:08.573Z",
+        "note": "UTC 2026-12-26T01:10:08.573Z｜CLI 無新增；依核准時段認領 #404。"
+      }
+    },
+    "dot2-issue404-claim-20261226T011008573Z": {
+      "digest": "0f9d578aabf41e4a73dd01a7d00f1be05004db5e1bbb87d33b784ea793eb6904",
+      "result": {
+        "task_id": "issue-404",
+        "claim": {
+          "claim_id": "dot2-issue404-claim-20261226T011008573Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T01:10:08.573Z",
+          "expires_at": "2026-12-26T02:10:08.573Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-404/dot2-issue404-claim-20261226T011008573Z"
+        }
       }
     }
   },
@@ -36808,7 +36829,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue404-claim-20261226T011008573Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T01:10:08.573Z",
+        "expires_at": "2026-12-26T02:10:08.573Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-404/dot2-issue404-claim-20261226T011008573Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue404-claim-20261226T011008573Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T01:10:08.573Z",
+        "expires_at": "2026-12-26T02:10:08.573Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-404/dot2-issue404-claim-20261226T011008573Z"
+      }
     },
     "issue-406": {
       "title": "[工作單][待製][P2][L2D-120-106] 星潮／沙海｜沙岩道路護欄插座 v001",
