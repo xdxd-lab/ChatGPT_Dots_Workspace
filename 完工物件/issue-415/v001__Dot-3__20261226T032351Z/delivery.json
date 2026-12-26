@@ -1,0 +1,12 @@
+{
+  "sha": "eba0e9f17eb424d39d7f5fe64d20919d268067d657dd14fea0f97c053ad2ae68",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/eba0e9f17eb424d39d7f5fe64d20919d268067d657dd14fea0f97c053ad2ae68/whackamole_polarbear/playfield/lake-ice-reflection-strip/standard-poly/lake-ice-reflection-strip__Dot-3__20261226-112312__v01/metadata.md",
+  "note": "原創2×0.35m薄冰反射帶，2 tris/1材質、1024×256 RGBA alpha BLEND、Z+3mm。BLEND/GLB 回讀；每格式1001接縫點零誤差，原始與GLB紋理像素完全一致；840×840透明預覽及雙段拼接。裝飾性假反射，未整合遊戲或實機測試。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue415-20261226T032142107Z",
+  "at": "2026-12-26T03:23:51.570Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-415/v001__Dot-3__20261226T032351Z"
+}
