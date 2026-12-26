@@ -1,0 +1,12 @@
+{
+  "sha": "ef285bb3dd34c0620c946e326e4627384bb9b0f88a0ed56c2315223f7e86bdd0",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/ef285bb3dd34c0620c946e326e4627384bb9b0f88a0ed56c2315223f7e86bdd0/whackamole_polarbear/playfield/aurora-icehole-edge-chunk/standard-poly/aurora-icehole-edge-chunk__Dot-2__20261226-101016__v01",
+  "note": "原創冰洞邊緣冰塊410/850視覺三角、1網格5材質；1×0.5×0.25m，全部y<=0，左右21點YZ接縫相符、幾何縫合每邊2面。獨立12三角碰撞代理。BLEND兩GLB回讀、四960 RGBA、三件接合示意，15檔核對；未驗遊戲引擎。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue412-claim-20261226T021016501Z",
+  "at": "2026-12-26T02:14:23.376Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-412/v001__Dot-2__20261226T021423376Z"
+}
