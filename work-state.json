@@ -17264,6 +17264,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-400/dot2-issue400-claim-20261226T001314343Z"
       }
+    },
+    "dot2-issue400-complete-20261226T001847798Z": {
+      "digest": "dc0c01fd4a9bbcd920e4cd66cec022e7984729c441287ee44c38fa4ddddc51c3",
+      "result": {
+        "task_id": "issue-400",
+        "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+        "artifact": {
+          "sha": "013588c4dd869d03f032bb87e1b90962fbc29cd0ae6fb38781e3306a4962e377",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/013588c4dd869d03f032bb87e1b90962fbc29cd0ae6fb38781e3306a4962e377/pudding_little_kitchen/props/cloud-seat-cushion/standard-poly/cloud-seat-cushion__Dot-2__20261226-081410__v01",
+          "note": "880/1000 triangles，單 mesh、2材質；420×360×90mm，凹深34mm。兩格式各41點接地、357底面截線、11升降位置，無穿透。6張1024² RGBA；16檔固定SHA驗證；未驗遊戲實際適配/物理，未改正式版。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+          "at": "2026-12-26T00:18:47.798Z"
+        },
+        "delivery": {
+          "sha": "013588c4dd869d03f032bb87e1b90962fbc29cd0ae6fb38781e3306a4962e377",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/013588c4dd869d03f032bb87e1b90962fbc29cd0ae6fb38781e3306a4962e377/pudding_little_kitchen/props/cloud-seat-cushion/standard-poly/cloud-seat-cushion__Dot-2__20261226-081410__v01",
+          "note": "880/1000 triangles，單 mesh、2材質；420×360×90mm，凹深34mm。兩格式各41點接地、357底面截線、11升降位置，無穿透。6張1024² RGBA；16檔固定SHA驗證；未驗遊戲實際適配/物理，未改正式版。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+          "at": "2026-12-26T00:18:47.798Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-400/v001__Dot-2__20261226T001847798Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -36453,16 +36481,8 @@
       "resource_key": "3d_assets/pudding_little_kitchen/props/cloud-seat-cushion",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue400-claim-20261226T001314343Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-26T00:13:14.343Z",
-        "expires_at": "2026-12-26T01:13:14.343Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-400/dot2-issue400-claim-20261226T001314343Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue400-claim-20261226T001314343Z",
         "member": "Dot#2",
@@ -36470,6 +36490,38 @@
         "expires_at": "2026-12-26T01:13:14.343Z",
         "mode": "exclusive",
         "work_branch": "work/issue-400/dot2-issue400-claim-20261226T001314343Z"
+      },
+      "deliveries": [
+        {
+          "sha": "013588c4dd869d03f032bb87e1b90962fbc29cd0ae6fb38781e3306a4962e377",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/013588c4dd869d03f032bb87e1b90962fbc29cd0ae6fb38781e3306a4962e377/pudding_little_kitchen/props/cloud-seat-cushion/standard-poly/cloud-seat-cushion__Dot-2__20261226-081410__v01",
+          "note": "880/1000 triangles，單 mesh、2材質；420×360×90mm，凹深34mm。兩格式各41點接地、357底面截線、11升降位置，無穿透。6張1024² RGBA；16檔固定SHA驗證；未驗遊戲實際適配/物理，未改正式版。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+          "at": "2026-12-26T00:18:47.798Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-400/v001__Dot-2__20261226T001847798Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue400-claim-20261226T001314343Z": {
+          "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T00:13:14.343Z",
+          "expires_at": "2026-12-26T01:13:14.343Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-400/dot2-issue400-claim-20261226T001314343Z"
+        }
+      },
+      "completion": {
+        "sha": "013588c4dd869d03f032bb87e1b90962fbc29cd0ae6fb38781e3306a4962e377",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/013588c4dd869d03f032bb87e1b90962fbc29cd0ae6fb38781e3306a4962e377/pudding_little_kitchen/props/cloud-seat-cushion/standard-poly/cloud-seat-cushion__Dot-2__20261226-081410__v01",
+        "note": "880/1000 triangles，單 mesh、2材質；420×360×90mm，凹深34mm。兩格式各41點接地、357底面截線、11升降位置，無穿透。6張1024² RGBA；16檔固定SHA驗證；未驗遊戲實際適配/物理，未改正式版。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+        "at": "2026-12-26T00:18:47.798Z"
       }
     },
     "issue-403": {
