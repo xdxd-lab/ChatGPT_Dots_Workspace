@@ -17381,6 +17381,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue407-20261226T005017230Z": {
+      "digest": "85cd8fdcb7582849f0a1a5c55f5fcff7762d267d38ad63915b95e94420e05045",
+      "result": {
+        "task_id": "issue-407",
+        "claim_id": "dot3-issue407-20261226T005017230Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T00:50:17.230Z",
+        "expires_at": "2026-12-26T01:50:17.230Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-407/dot3-issue407-20261226T005017230Z"
+      }
     }
   },
   "tasks": {
@@ -36719,7 +36731,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue407-20261226T005017230Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T00:50:17.230Z",
+        "expires_at": "2026-12-26T01:50:17.230Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-407/dot3-issue407-20261226T005017230Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue407-20261226T005017230Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T00:50:17.230Z",
+        "expires_at": "2026-12-26T01:50:17.230Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-407/dot3-issue407-20261226T005017230Z"
+      }
     },
     "issue-404": {
       "title": "[工作單][待製][P2][L2D-120-105] 星潮／沙海｜金穹走廊壁燈龕 v001",
