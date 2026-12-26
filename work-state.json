@@ -17353,6 +17353,34 @@
           "work_branch": "work/issue-405/dot2-issue405-claim-20261226T004103082Z"
         }
       }
+    },
+    "dot2-issue405-complete-20261226T004610413Z": {
+      "digest": "34f9cb46bf14382f067b64ea9d32f719b0db85cd15d4a9e0217233758301b496",
+      "result": {
+        "task_id": "issue-405",
+        "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+        "artifact": {
+          "sha": "441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5/astra_develop_studio/environment/starlane-arch-bay/standard-poly/starlane-arch-bay__Dot-2__20261226-084103__v01",
+          "note": "原創淡紫金邊四柱雙拱模組；1712/1800 視覺三角、1 GLB 網格4材質；獨立252三角碰撞代理。6×5m矩形淨空、4m接縫、BLEND和兩GLB回讀、四張960 RGBA、16檔固定提交核對，未驗引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+          "at": "2026-12-26T00:46:10.413Z"
+        },
+        "delivery": {
+          "sha": "441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5/astra_develop_studio/environment/starlane-arch-bay/standard-poly/starlane-arch-bay__Dot-2__20261226-084103__v01",
+          "note": "原創淡紫金邊四柱雙拱模組；1712/1800 視覺三角、1 GLB 網格4材質；獨立252三角碰撞代理。6×5m矩形淨空、4m接縫、BLEND和兩GLB回讀、四張960 RGBA、16檔固定提交核對，未驗引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+          "at": "2026-12-26T00:46:10.413Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-405/v001__Dot-2__20261226T004610413Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -36640,16 +36668,8 @@
       "resource_key": "3d_assets/astra_develop_studio/environment/starlane-arch-bay",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue405-claim-20261226T004103082Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-26T00:41:03.082Z",
-        "expires_at": "2026-12-26T01:41:03.082Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-405/dot2-issue405-claim-20261226T004103082Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue405-claim-20261226T004103082Z",
         "member": "Dot#2",
@@ -36657,6 +36677,39 @@
         "expires_at": "2026-12-26T01:41:03.082Z",
         "mode": "exclusive",
         "work_branch": "work/issue-405/dot2-issue405-claim-20261226T004103082Z"
+      },
+      "deliveries": [
+        {
+          "sha": "441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5/astra_develop_studio/environment/starlane-arch-bay/standard-poly/starlane-arch-bay__Dot-2__20261226-084103__v01",
+          "note": "原創淡紫金邊四柱雙拱模組；1712/1800 視覺三角、1 GLB 網格4材質；獨立252三角碰撞代理。6×5m矩形淨空、4m接縫、BLEND和兩GLB回讀、四張960 RGBA、16檔固定提交核對，未驗引擎。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+          "at": "2026-12-26T00:46:10.413Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-405/v001__Dot-2__20261226T004610413Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue405-claim-20261226T004103082Z": {
+          "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T00:41:03.082Z",
+          "expires_at": "2026-12-26T01:41:03.082Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-405/dot2-issue405-claim-20261226T004103082Z",
+          "completed_at": "2026-12-26T00:46:10.413Z"
+        }
+      },
+      "completion": {
+        "sha": "441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/441e5929a234802fa901ee35eb3812f832c50e1fb6229b50c8a12601629d6ca5/astra_develop_studio/environment/starlane-arch-bay/standard-poly/starlane-arch-bay__Dot-2__20261226-084103__v01",
+        "note": "原創淡紫金邊四柱雙拱模組；1712/1800 視覺三角、1 GLB 網格4材質；獨立252三角碰撞代理。6×5m矩形淨空、4m接縫、BLEND和兩GLB回讀、四張960 RGBA、16檔固定提交核對，未驗引擎。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue405-claim-20261226T004103082Z",
+        "at": "2026-12-26T00:46:10.413Z"
       }
     },
     "issue-407": {
