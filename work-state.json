@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-26T02:41:22.929Z",
-      "note": "UTC 2026-12-26T02:41:22.929Z｜CLI 無新增；依核准時段認領 #410。"
+      "at": "2026-12-26T03:10:14.095Z",
+      "note": "UTC 2026-12-26T03:10:14.095Z｜CLI 無新增；依核准時段認領 #416。"
     },
     "Dot#3": {
       "at": "2026-12-26T02:52:00.065Z",
@@ -17776,6 +17776,27 @@
           "path": "完工物件/issue-417/v001__Dot-3__20261226T025452Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261226T031014095Z": {
+      "digest": "1c39e4c1fb441a0978af0220418843d91d2a0abe0bd4a04385d2b54d708ecb1a",
+      "result": {
+        "at": "2026-12-26T03:10:14.095Z",
+        "note": "UTC 2026-12-26T03:10:14.095Z｜CLI 無新增；依核准時段認領 #416。"
+      }
+    },
+    "dot2-issue416-claim-20261226T031014095Z": {
+      "digest": "91deb1635e8a4e46c834e95d531534c227343b3b64e696f8f779a7b912605e7d",
+      "result": {
+        "task_id": "issue-416",
+        "claim": {
+          "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T03:10:14.095Z",
+          "expires_at": "2026-12-26T04:10:14.095Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-416/dot2-issue416-claim-20261226T031014095Z"
+        }
       }
     }
   },
@@ -37560,7 +37581,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T03:10:14.095Z",
+        "expires_at": "2026-12-26T04:10:14.095Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-416/dot2-issue416-claim-20261226T031014095Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T03:10:14.095Z",
+        "expires_at": "2026-12-26T04:10:14.095Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-416/dot2-issue416-claim-20261226T031014095Z"
+      }
     },
     "issue-415": {
       "title": "[工作單][待製][P2][L2D-120-114] 雪地冰湖｜薄冰反射帶 v001",
