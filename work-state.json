@@ -17798,6 +17798,34 @@
           "work_branch": "work/issue-416/dot2-issue416-claim-20261226T031014095Z"
         }
       }
+    },
+    "dot2-issue416-complete-20261226T031605363Z": {
+      "digest": "88af5dc8885573916323dbca7659740802005d9011f92905d861eb8fcd4d70b4",
+      "result": {
+        "task_id": "issue-416",
+        "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+        "artifact": {
+          "sha": "495dc48421b946eada34c3ca02f09f187da42d3a526e1816d6927533a85f5fa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/495dc48421b946eada34c3ca02f09f187da42d3a526e1816d6927533a85f5fa9/whackamole_polarbear/playfield/snowbank-shelter-nest/standard-poly/snowbank-shelter-nest__Dot-2__20261226-111014__v01",
+          "note": "15 files verified; 836/850 visual triangles, 0.35×0.20×0.25m, 0.16m clear entrance, 278 aperture rays + 6 inside/outside boundary pairs pass Blend/GLB; two detachable curtains; separate 14 convex collider pieces/168 tris. Engine integration/FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+          "at": "2026-12-26T03:16:05.363Z"
+        },
+        "delivery": {
+          "sha": "495dc48421b946eada34c3ca02f09f187da42d3a526e1816d6927533a85f5fa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/495dc48421b946eada34c3ca02f09f187da42d3a526e1816d6927533a85f5fa9/whackamole_polarbear/playfield/snowbank-shelter-nest/standard-poly/snowbank-shelter-nest__Dot-2__20261226-111014__v01",
+          "note": "15 files verified; 836/850 visual triangles, 0.35×0.20×0.25m, 0.16m clear entrance, 278 aperture rays + 6 inside/outside boundary pairs pass Blend/GLB; two detachable curtains; separate 14 convex collider pieces/168 tris. Engine integration/FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+          "at": "2026-12-26T03:16:05.363Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-416/v001__Dot-2__20261226T031605363Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -37580,16 +37608,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/playfield/snowbank-shelter-nest",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue416-claim-20261226T031014095Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-26T03:10:14.095Z",
-        "expires_at": "2026-12-26T04:10:14.095Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-416/dot2-issue416-claim-20261226T031014095Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue416-claim-20261226T031014095Z",
         "member": "Dot#2",
@@ -37597,6 +37617,39 @@
         "expires_at": "2026-12-26T04:10:14.095Z",
         "mode": "exclusive",
         "work_branch": "work/issue-416/dot2-issue416-claim-20261226T031014095Z"
+      },
+      "deliveries": [
+        {
+          "sha": "495dc48421b946eada34c3ca02f09f187da42d3a526e1816d6927533a85f5fa9",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/495dc48421b946eada34c3ca02f09f187da42d3a526e1816d6927533a85f5fa9/whackamole_polarbear/playfield/snowbank-shelter-nest/standard-poly/snowbank-shelter-nest__Dot-2__20261226-111014__v01",
+          "note": "15 files verified; 836/850 visual triangles, 0.35×0.20×0.25m, 0.16m clear entrance, 278 aperture rays + 6 inside/outside boundary pairs pass Blend/GLB; two detachable curtains; separate 14 convex collider pieces/168 tris. Engine integration/FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+          "at": "2026-12-26T03:16:05.363Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-416/v001__Dot-2__20261226T031605363Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue416-claim-20261226T031014095Z": {
+          "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T03:10:14.095Z",
+          "expires_at": "2026-12-26T04:10:14.095Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-416/dot2-issue416-claim-20261226T031014095Z",
+          "completed_at": "2026-12-26T03:16:05.363Z"
+        }
+      },
+      "completion": {
+        "sha": "495dc48421b946eada34c3ca02f09f187da42d3a526e1816d6927533a85f5fa9",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/495dc48421b946eada34c3ca02f09f187da42d3a526e1816d6927533a85f5fa9/whackamole_polarbear/playfield/snowbank-shelter-nest/standard-poly/snowbank-shelter-nest__Dot-2__20261226-111014__v01",
+        "note": "15 files verified; 836/850 visual triangles, 0.35×0.20×0.25m, 0.16m clear entrance, 278 aperture rays + 6 inside/outside boundary pairs pass Blend/GLB; two detachable curtains; separate 14 convex collider pieces/168 tris. Engine integration/FPS not tested.",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue416-claim-20261226T031014095Z",
+        "at": "2026-12-26T03:16:05.363Z"
       }
     },
     "issue-415": {
