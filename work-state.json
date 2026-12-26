@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-26T01:40:14.165Z",
-      "note": "UTC 2026-12-26T01:40:14.165Z｜CLI 無新增；依核准時段認領 #408。"
+      "at": "2026-12-26T02:10:16.501Z",
+      "note": "UTC 2026-12-26T02:10:16.501Z｜CLI 無新增；依核准時段認領 #412。"
     },
     "Dot#3": {
       "at": "2026-12-26T01:52:38.980Z",
@@ -17598,6 +17598,27 @@
           "path": "完工物件/issue-409/v001__Dot-3__20261226T015611Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261226T021016501Z": {
+      "digest": "667e0f177419db1617ccc907299931cb770e500af1b53883029520e526125cac",
+      "result": {
+        "at": "2026-12-26T02:10:16.501Z",
+        "note": "UTC 2026-12-26T02:10:16.501Z｜CLI 無新增；依核准時段認領 #412。"
+      }
+    },
+    "dot2-issue412-claim-20261226T021016501Z": {
+      "digest": "e817598e8c11f38fcf2e41d7ff45e99aaf4643d71e7fee470ea12cfaea5c44d7",
+      "result": {
+        "task_id": "issue-412",
+        "claim": {
+          "claim_id": "dot2-issue412-claim-20261226T021016501Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T02:10:16.501Z",
+          "expires_at": "2026-12-26T03:10:16.501Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-412/dot2-issue412-claim-20261226T021016501Z"
+        }
       }
     }
   },
@@ -37184,7 +37205,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue412-claim-20261226T021016501Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T02:10:16.501Z",
+        "expires_at": "2026-12-26T03:10:16.501Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-412/dot2-issue412-claim-20261226T021016501Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue412-claim-20261226T021016501Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T02:10:16.501Z",
+        "expires_at": "2026-12-26T03:10:16.501Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-412/dot2-issue412-claim-20261226T021016501Z"
+      }
     },
     "issue-411": {
       "title": "[工作單][待製][P2][L2D-120-110] 雪地冰湖｜雪屋門前織紋踏墊 v001",
