@@ -17749,6 +17749,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-417/dot3-issue417-20261226T025152764Z"
       }
+    },
+    "dot3-issue417-complete-2026-12-26T02:54:52.280Z": {
+      "digest": "e7db2d64d92a5c4673da35637355719dcf6c934e257415c7215a9e330cda113a",
+      "result": {
+        "task_id": "issue-417",
+        "claim_id": "dot3-issue417-20261226T025152764Z",
+        "artifact": {
+          "sha": "d456f8ef3991e42301399f037b8dc55afb6210681a1988cccd5fdc1579126619",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d456f8ef3991e42301399f037b8dc55afb6210681a1988cccd5fdc1579126619/whackamole_polarbear/playfield/snowy-fir-branch-clump/standard-poly/snowy-fir-branch-clump__Dot-3__20261226-105403__v01/metadata.md",
+          "note": "原創雪松積雪枝葉段，0.9×0.55×0.4 m、900 tris、15 mesh/4材質、枝根 pivot、獨立七簇雪層。BLEND/GLB 重開回讀尺寸一致，雪層接觸驗證、840×840 RGBA 四角度/去雪對照通過。未整合遊戲或實機測試。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue417-20261226T025152764Z",
+          "at": "2026-12-26T02:54:52.280Z"
+        },
+        "delivery": {
+          "sha": "d456f8ef3991e42301399f037b8dc55afb6210681a1988cccd5fdc1579126619",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d456f8ef3991e42301399f037b8dc55afb6210681a1988cccd5fdc1579126619/whackamole_polarbear/playfield/snowy-fir-branch-clump/standard-poly/snowy-fir-branch-clump__Dot-3__20261226-105403__v01/metadata.md",
+          "note": "原創雪松積雪枝葉段，0.9×0.55×0.4 m、900 tris、15 mesh/4材質、枝根 pivot、獨立七簇雪層。BLEND/GLB 重開回讀尺寸一致，雪層接觸驗證、840×840 RGBA 四角度/去雪對照通過。未整合遊戲或實機測試。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue417-20261226T025152764Z",
+          "at": "2026-12-26T02:54:52.280Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-417/v001__Dot-3__20261226T025452Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -37482,16 +37510,8 @@
       "resource_key": "3d_assets/whackamole_polarbear/playfield/snowy-fir-branch-clump",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue417-20261226T025152764Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-26T02:51:52.764Z",
-        "expires_at": "2026-12-26T03:51:52.764Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-417/dot3-issue417-20261226T025152764Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue417-20261226T025152764Z",
         "member": "Dot#3",
@@ -37499,6 +37519,38 @@
         "expires_at": "2026-12-26T03:51:52.764Z",
         "mode": "exclusive",
         "work_branch": "work/issue-417/dot3-issue417-20261226T025152764Z"
+      },
+      "deliveries": [
+        {
+          "sha": "d456f8ef3991e42301399f037b8dc55afb6210681a1988cccd5fdc1579126619",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/d456f8ef3991e42301399f037b8dc55afb6210681a1988cccd5fdc1579126619/whackamole_polarbear/playfield/snowy-fir-branch-clump/standard-poly/snowy-fir-branch-clump__Dot-3__20261226-105403__v01/metadata.md",
+          "note": "原創雪松積雪枝葉段，0.9×0.55×0.4 m、900 tris、15 mesh/4材質、枝根 pivot、獨立七簇雪層。BLEND/GLB 重開回讀尺寸一致，雪層接觸驗證、840×840 RGBA 四角度/去雪對照通過。未整合遊戲或實機測試。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue417-20261226T025152764Z",
+          "at": "2026-12-26T02:54:52.280Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-417/v001__Dot-3__20261226T025452Z"
+        }
+      ],
+      "completion": {
+        "sha": "d456f8ef3991e42301399f037b8dc55afb6210681a1988cccd5fdc1579126619",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/d456f8ef3991e42301399f037b8dc55afb6210681a1988cccd5fdc1579126619/whackamole_polarbear/playfield/snowy-fir-branch-clump/standard-poly/snowy-fir-branch-clump__Dot-3__20261226-105403__v01/metadata.md",
+        "note": "原創雪松積雪枝葉段，0.9×0.55×0.4 m、900 tris、15 mesh/4材質、枝根 pivot、獨立七簇雪層。BLEND/GLB 重開回讀尺寸一致，雪層接觸驗證、840×840 RGBA 四角度/去雪對照通過。未整合遊戲或實機測試。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue417-20261226T025152764Z",
+        "at": "2026-12-26T02:54:52.280Z"
+      },
+      "claim_history": {
+        "dot3-issue417-20261226T025152764Z": {
+          "claim_id": "dot3-issue417-20261226T025152764Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-26T02:51:52.764Z",
+          "expires_at": "2026-12-26T03:51:52.764Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-417/dot3-issue417-20261226T025152764Z"
+        }
       }
     },
     "issue-416": {
