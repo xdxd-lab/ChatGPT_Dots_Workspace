@@ -1,0 +1,12 @@
+{
+  "sha": "16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f/beast_fighter/arenas/bamboo-slatted-side-screen/standard-poly/bamboo-slatted-side-screen__Dot-2__20261226-121209__v01",
+  "note": "14 files verified; 1264/1400 tris, 2×0.12×1.5m, 8 seam YZ points equal at ±1m; 64 crossings front/back and 98 clear gap rays; 4 low-contrast PBR materials (base color luminance ratio 1.404), no collider. Blend/GLB and 4 RGBA previews pass, including side repeat. Game integration/FPS not tested.",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue420-claim-20261226T041209009Z",
+  "at": "2026-12-26T04:16:32.306Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-420/v001__Dot-2__20261226T041632306Z"
+}

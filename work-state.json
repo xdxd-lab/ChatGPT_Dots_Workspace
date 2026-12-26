@@ -17976,6 +17976,34 @@
           "work_branch": "work/issue-420/dot2-issue420-claim-20261226T041209009Z"
         }
       }
+    },
+    "dot2-issue420-complete-20261226T041632306Z": {
+      "digest": "41d227d113eac1a35d9048dcefb6ffd15676af283458cbfe18c469eec92c1cf2",
+      "result": {
+        "task_id": "issue-420",
+        "claim_id": "dot2-issue420-claim-20261226T041209009Z",
+        "artifact": {
+          "sha": "16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f/beast_fighter/arenas/bamboo-slatted-side-screen/standard-poly/bamboo-slatted-side-screen__Dot-2__20261226-121209__v01",
+          "note": "14 files verified; 1264/1400 tris, 2×0.12×1.5m, 8 seam YZ points equal at ±1m; 64 crossings front/back and 98 clear gap rays; 4 low-contrast PBR materials (base color luminance ratio 1.404), no collider. Blend/GLB and 4 RGBA previews pass, including side repeat. Game integration/FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue420-claim-20261226T041209009Z",
+          "at": "2026-12-26T04:16:32.306Z"
+        },
+        "delivery": {
+          "sha": "16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f/beast_fighter/arenas/bamboo-slatted-side-screen/standard-poly/bamboo-slatted-side-screen__Dot-2__20261226-121209__v01",
+          "note": "14 files verified; 1264/1400 tris, 2×0.12×1.5m, 8 seam YZ points equal at ±1m; 64 crossings front/back and 98 clear gap rays; 4 low-contrast PBR materials (base color luminance ratio 1.404), no collider. Blend/GLB and 4 RGBA previews pass, including side repeat. Game integration/FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue420-claim-20261226T041209009Z",
+          "at": "2026-12-26T04:16:32.306Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-420/v001__Dot-2__20261226T041632306Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -37956,16 +37984,8 @@
       "resource_key": "3d_assets/beast_fighter/arenas/bamboo-slatted-side-screen",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue420-claim-20261226T041209009Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-26T04:12:09.009Z",
-        "expires_at": "2026-12-26T05:12:09.009Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-420/dot2-issue420-claim-20261226T041209009Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue420-claim-20261226T041209009Z",
         "member": "Dot#2",
@@ -37973,6 +37993,39 @@
         "expires_at": "2026-12-26T05:12:09.009Z",
         "mode": "exclusive",
         "work_branch": "work/issue-420/dot2-issue420-claim-20261226T041209009Z"
+      },
+      "deliveries": [
+        {
+          "sha": "16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f/beast_fighter/arenas/bamboo-slatted-side-screen/standard-poly/bamboo-slatted-side-screen__Dot-2__20261226-121209__v01",
+          "note": "14 files verified; 1264/1400 tris, 2×0.12×1.5m, 8 seam YZ points equal at ±1m; 64 crossings front/back and 98 clear gap rays; 4 low-contrast PBR materials (base color luminance ratio 1.404), no collider. Blend/GLB and 4 RGBA previews pass, including side repeat. Game integration/FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue420-claim-20261226T041209009Z",
+          "at": "2026-12-26T04:16:32.306Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-420/v001__Dot-2__20261226T041632306Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue420-claim-20261226T041209009Z": {
+          "claim_id": "dot2-issue420-claim-20261226T041209009Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T04:12:09.009Z",
+          "expires_at": "2026-12-26T05:12:09.009Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-420/dot2-issue420-claim-20261226T041209009Z",
+          "completed_at": "2026-12-26T04:16:32.306Z"
+        }
+      },
+      "completion": {
+        "sha": "16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/16eea4d9e1cc6ce68d6f0919bc68992565b2dd559fc919b6aa05d8a76d4f522f/beast_fighter/arenas/bamboo-slatted-side-screen/standard-poly/bamboo-slatted-side-screen__Dot-2__20261226-121209__v01",
+        "note": "14 files verified; 1264/1400 tris, 2×0.12×1.5m, 8 seam YZ points equal at ±1m; 64 crossings front/back and 98 clear gap rays; 4 low-contrast PBR materials (base color luminance ratio 1.404), no collider. Blend/GLB and 4 RGBA previews pass, including side repeat. Game integration/FPS not tested.",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue420-claim-20261226T041209009Z",
+        "at": "2026-12-26T04:16:32.306Z"
       }
     },
     "issue-419": {
