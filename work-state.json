@@ -18065,6 +18065,34 @@
           "work_branch": "work/issue-421/dot2-issue421-claim-20261226T044057024Z"
         }
       }
+    },
+    "dot2-issue421-complete-20261226T044440504Z": {
+      "digest": "e1dc5695e453371893c36c9a25818deeef486ea31d7063d7fd71087bf68210fd",
+      "result": {
+        "task_id": "issue-421",
+        "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+        "artifact": {
+          "sha": "c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88/beast_fighter/arenas/cloud-terrace-edge-rope/standard-poly/cloud-terrace-edge-rope__Dot-2__20261226-124057__v01",
+          "note": "940/950 面；0.70×0.35×0.35m，全部頂點 Z≤0，只有兩個固定座觸及地板。1 mesh/5 材質、4 張 960² RGBA，Blend/GLB 回讀及14檔遠端核對通過。無碰撞代理；引擎整合未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+          "at": "2026-12-26T04:44:40.504Z"
+        },
+        "delivery": {
+          "sha": "c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88/beast_fighter/arenas/cloud-terrace-edge-rope/standard-poly/cloud-terrace-edge-rope__Dot-2__20261226-124057__v01",
+          "note": "940/950 面；0.70×0.35×0.35m，全部頂點 Z≤0，只有兩個固定座觸及地板。1 mesh/5 材質、4 張 960² RGBA，Blend/GLB 回讀及14檔遠端核對通過。無碰撞代理；引擎整合未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+          "at": "2026-12-26T04:44:40.504Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-421/v001__Dot-2__20261226T044440504Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -38144,16 +38172,8 @@
       "resource_key": "3d_assets/beast_fighter/arenas/cloud-terrace-edge-rope",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue421-claim-20261226T044057024Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-26T04:40:57.024Z",
-        "expires_at": "2026-12-26T05:40:57.024Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-421/dot2-issue421-claim-20261226T044057024Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue421-claim-20261226T044057024Z",
         "member": "Dot#2",
@@ -38161,6 +38181,39 @@
         "expires_at": "2026-12-26T05:40:57.024Z",
         "mode": "exclusive",
         "work_branch": "work/issue-421/dot2-issue421-claim-20261226T044057024Z"
+      },
+      "deliveries": [
+        {
+          "sha": "c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88/beast_fighter/arenas/cloud-terrace-edge-rope/standard-poly/cloud-terrace-edge-rope__Dot-2__20261226-124057__v01",
+          "note": "940/950 面；0.70×0.35×0.35m，全部頂點 Z≤0，只有兩個固定座觸及地板。1 mesh/5 材質、4 張 960² RGBA，Blend/GLB 回讀及14檔遠端核對通過。無碰撞代理；引擎整合未驗。",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+          "at": "2026-12-26T04:44:40.504Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-421/v001__Dot-2__20261226T044440504Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue421-claim-20261226T044057024Z": {
+          "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T04:40:57.024Z",
+          "expires_at": "2026-12-26T05:40:57.024Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-421/dot2-issue421-claim-20261226T044057024Z",
+          "completed_at": "2026-12-26T04:44:40.504Z"
+        }
+      },
+      "completion": {
+        "sha": "c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88/beast_fighter/arenas/cloud-terrace-edge-rope/standard-poly/cloud-terrace-edge-rope__Dot-2__20261226-124057__v01",
+        "note": "940/950 面；0.70×0.35×0.35m，全部頂點 Z≤0，只有兩個固定座觸及地板。1 mesh/5 材質、4 張 960² RGBA，Blend/GLB 回讀及14檔遠端核對通過。無碰撞代理；引擎整合未驗。",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+        "at": "2026-12-26T04:44:40.504Z"
       }
     },
     "issue-418": {

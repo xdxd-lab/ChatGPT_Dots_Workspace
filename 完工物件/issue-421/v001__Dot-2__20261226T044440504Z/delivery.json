@@ -1,0 +1,12 @@
+{
+  "sha": "c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88",
+  "url": "https://github.com/xdxd-lab/3D_Assets/tree/c4b1b01b9aa991af923db2a12d11867c2c8c41e628b1de66f296635eae8a6d88/beast_fighter/arenas/cloud-terrace-edge-rope/standard-poly/cloud-terrace-edge-rope__Dot-2__20261226-124057__v01",
+  "note": "940/950 面；0.70×0.35×0.35m，全部頂點 Z≤0，只有兩個固定座觸及地板。1 mesh/5 材質、4 張 960² RGBA，Blend/GLB 回讀及14檔遠端核對通過。無碰撞代理；引擎整合未驗。",
+  "member": "Dot#2",
+  "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+  "at": "2026-12-26T04:44:40.504Z",
+  "version": "v001",
+  "author": "Dot-2",
+  "late": false,
+  "path": "完工物件/issue-421/v001__Dot-2__20261226T044440504Z"
+}
