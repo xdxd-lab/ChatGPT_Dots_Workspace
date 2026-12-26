@@ -17393,6 +17393,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-407/dot3-issue407-20261226T005017230Z"
       }
+    },
+    "dot3-issue407-complete-2026-12-26T00:53:12.169Z": {
+      "digest": "bccd473d7149b84988c6063feb4cf669be893a1ae78011f2fd00b544ae1a9985",
+      "result": {
+        "task_id": "issue-407",
+        "claim_id": "dot3-issue407-20261226T005017230Z",
+        "artifact": {
+          "sha": "2013e5dfd337aaaa91580e6bd03d6de08943457ca5e71bfbf13ce66e8c7a3294",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2013e5dfd337aaaa91580e6bd03d6de08943457ca5e71bfbf13ce66e8c7a3294/astra_develop_studio/environment/starlane-marble-pilaster/standard-poly/starlane-marble-pilaster__Dot-3__20261226-085228__v01/metadata.md",
+          "note": "星宮壁柱與柱座 .8×.8×4 m，Z=0；864 tris/4 材質、5 封閉件；獨立12 tris碰撞代理；BLEND 重開/GLB 回讀，三格式1,521位置/格式上下接縫零高度差，4m中心距預覽；配色與#405一致、未複製幾何；未測實際拱廊/車體/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue407-20261226T005017230Z",
+          "at": "2026-12-26T00:53:12.169Z"
+        },
+        "delivery": {
+          "sha": "2013e5dfd337aaaa91580e6bd03d6de08943457ca5e71bfbf13ce66e8c7a3294",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2013e5dfd337aaaa91580e6bd03d6de08943457ca5e71bfbf13ce66e8c7a3294/astra_develop_studio/environment/starlane-marble-pilaster/standard-poly/starlane-marble-pilaster__Dot-3__20261226-085228__v01/metadata.md",
+          "note": "星宮壁柱與柱座 .8×.8×4 m，Z=0；864 tris/4 材質、5 封閉件；獨立12 tris碰撞代理；BLEND 重開/GLB 回讀，三格式1,521位置/格式上下接縫零高度差，4m中心距預覽；配色與#405一致、未複製幾何；未測實際拱廊/車體/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue407-20261226T005017230Z",
+          "at": "2026-12-26T00:53:12.169Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-407/v001__Dot-3__20261226T005312Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -36730,16 +36758,8 @@
       "resource_key": "3d_assets/astra_develop_studio/environment/starlane-marble-pilaster",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue407-20261226T005017230Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-26T00:50:17.230Z",
-        "expires_at": "2026-12-26T01:50:17.230Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-407/dot3-issue407-20261226T005017230Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue407-20261226T005017230Z",
         "member": "Dot#3",
@@ -36747,6 +36767,38 @@
         "expires_at": "2026-12-26T01:50:17.230Z",
         "mode": "exclusive",
         "work_branch": "work/issue-407/dot3-issue407-20261226T005017230Z"
+      },
+      "deliveries": [
+        {
+          "sha": "2013e5dfd337aaaa91580e6bd03d6de08943457ca5e71bfbf13ce66e8c7a3294",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/2013e5dfd337aaaa91580e6bd03d6de08943457ca5e71bfbf13ce66e8c7a3294/astra_develop_studio/environment/starlane-marble-pilaster/standard-poly/starlane-marble-pilaster__Dot-3__20261226-085228__v01/metadata.md",
+          "note": "星宮壁柱與柱座 .8×.8×4 m，Z=0；864 tris/4 材質、5 封閉件；獨立12 tris碰撞代理；BLEND 重開/GLB 回讀，三格式1,521位置/格式上下接縫零高度差，4m中心距預覽；配色與#405一致、未複製幾何；未測實際拱廊/車體/引擎。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue407-20261226T005017230Z",
+          "at": "2026-12-26T00:53:12.169Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-407/v001__Dot-3__20261226T005312Z"
+        }
+      ],
+      "completion": {
+        "sha": "2013e5dfd337aaaa91580e6bd03d6de08943457ca5e71bfbf13ce66e8c7a3294",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/2013e5dfd337aaaa91580e6bd03d6de08943457ca5e71bfbf13ce66e8c7a3294/astra_develop_studio/environment/starlane-marble-pilaster/standard-poly/starlane-marble-pilaster__Dot-3__20261226-085228__v01/metadata.md",
+        "note": "星宮壁柱與柱座 .8×.8×4 m，Z=0；864 tris/4 材質、5 封閉件；獨立12 tris碰撞代理；BLEND 重開/GLB 回讀，三格式1,521位置/格式上下接縫零高度差，4m中心距預覽；配色與#405一致、未複製幾何；未測實際拱廊/車體/引擎。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue407-20261226T005017230Z",
+        "at": "2026-12-26T00:53:12.169Z"
+      },
+      "claim_history": {
+        "dot3-issue407-20261226T005017230Z": {
+          "claim_id": "dot3-issue407-20261226T005017230Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-26T00:50:17.230Z",
+          "expires_at": "2026-12-26T01:50:17.230Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-407/dot3-issue407-20261226T005017230Z"
+        }
       }
     },
     "issue-404": {
