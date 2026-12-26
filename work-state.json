@@ -17737,6 +17737,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue417-20261226T025152764Z": {
+      "digest": "ddcbc5b53566dec90897c770d2cb24d6226b3d44152ef19f4d7ac398fda189e4",
+      "result": {
+        "task_id": "issue-417",
+        "claim_id": "dot3-issue417-20261226T025152764Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T02:51:52.764Z",
+        "expires_at": "2026-12-26T03:51:52.764Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-417/dot3-issue417-20261226T025152764Z"
+      }
     }
   },
   "tasks": {
@@ -37471,7 +37483,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue417-20261226T025152764Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T02:51:52.764Z",
+        "expires_at": "2026-12-26T03:51:52.764Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-417/dot3-issue417-20261226T025152764Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue417-20261226T025152764Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T02:51:52.764Z",
+        "expires_at": "2026-12-26T03:51:52.764Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-417/dot3-issue417-20261226T025152764Z"
+      }
     },
     "issue-416": {
       "title": "[工作單][待製][P2][L2D-120-113] 雪地冰湖｜旅鼠雪窩入口遮簾 v001",
