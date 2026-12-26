@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-26T04:12:09.009Z",
-      "note": "UTC 2026-12-26T04:12:09.009Z｜CLI 無新增；依核准時段認領 #420。"
+      "at": "2026-12-26T04:40:57.024Z",
+      "note": "UTC 2026-12-26T04:40:57.024Z｜CLI 無新增；依核准時段認領 #421。"
     },
     "Dot#3": {
       "at": "2026-12-26T04:20:29.385Z",
@@ -18043,6 +18043,27 @@
           "path": "完工物件/issue-419/v001__Dot-3__20261226T042338Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261226T044057024Z": {
+      "digest": "f3e0a3a4654aac52b7c690728ebf7074f3d9f04f7496e63ab6d2ae223e891e47",
+      "result": {
+        "at": "2026-12-26T04:40:57.024Z",
+        "note": "UTC 2026-12-26T04:40:57.024Z｜CLI 無新增；依核准時段認領 #421。"
+      }
+    },
+    "dot2-issue421-claim-20261226T044057024Z": {
+      "digest": "013d80eb90c87979ccbf872a67d453ee2b3e3941b0ac95c1d4c57ed536d59542",
+      "result": {
+        "task_id": "issue-421",
+        "claim": {
+          "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T04:40:57.024Z",
+          "expires_at": "2026-12-26T05:40:57.024Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-421/dot2-issue421-claim-20261226T044057024Z"
+        }
       }
     }
   },
@@ -38124,7 +38145,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T04:40:57.024Z",
+        "expires_at": "2026-12-26T05:40:57.024Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-421/dot2-issue421-claim-20261226T044057024Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue421-claim-20261226T044057024Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T04:40:57.024Z",
+        "expires_at": "2026-12-26T05:40:57.024Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-421/dot2-issue421-claim-20261226T044057024Z"
+      }
     },
     "issue-418": {
       "title": "[工作單][待製][P2][L2D-120-120] 萌獸鬥技場｜雲階遠端浮島剪影 v001",
