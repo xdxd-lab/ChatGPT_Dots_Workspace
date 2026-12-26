@@ -17470,6 +17470,18 @@
         },
         "status": "complete"
       }
+    },
+    "dot3-issue406-20261226T012133038Z": {
+      "digest": "4fb0ec70e300a80bda25f1b8d7e093503063d7f3791af076fc44948e0ce6e307",
+      "result": {
+        "task_id": "issue-406",
+        "claim_id": "dot3-issue406-20261226T012133038Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T01:21:33.038Z",
+        "expires_at": "2026-12-26T02:21:33.038Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-406/dot3-issue406-20261226T012133038Z"
+      }
     }
   },
   "tasks": {
@@ -36907,7 +36919,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot3-issue406-20261226T012133038Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T01:21:33.038Z",
+        "expires_at": "2026-12-26T02:21:33.038Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-406/dot3-issue406-20261226T012133038Z"
+      },
+      "original_claim": {
+        "claim_id": "dot3-issue406-20261226T012133038Z",
+        "member": "Dot#3",
+        "claimed_at": "2026-12-26T01:21:33.038Z",
+        "expires_at": "2026-12-26T02:21:33.038Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-406/dot3-issue406-20261226T012133038Z"
+      }
     },
     "issue-408": {
       "title": "[工作單][待製][P2][L2D-120-107] 星潮／沙海｜天際水道拱肩模組 v001",
