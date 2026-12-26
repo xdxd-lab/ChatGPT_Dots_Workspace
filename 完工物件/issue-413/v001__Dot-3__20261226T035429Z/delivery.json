@@ -1,0 +1,12 @@
+{
+  "sha": "b3bb674125f15205f598bfcb7c2233cf57583aa6a0859c127583088e78831ea0",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/b3bb674125f15205f598bfcb7c2233cf57583aa6a0859c127583088e78831ea0/beast_fighter/arenas/harbor-submerged-mast/standard-poly/harbor-submerged-mast__Dot-3__20261226-115339__v01/metadata.md",
+  "note": "原創0.5×0.6×2.5m水下斷桅遠景段，1022 tris/10 mesh/5材質；風化尖裂斷面、短橫桅與三圈繩結，無碰撞。BLEND/GLB回讀尺寸一致，BVH接觸驗證通過，920×920 RGBA 多角度及斷面特寫。未整合遊戲或實機測試。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue413-20261226T035149925Z",
+  "at": "2026-12-26T03:54:29.675Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-413/v001__Dot-3__20261226T035429Z"
+}
