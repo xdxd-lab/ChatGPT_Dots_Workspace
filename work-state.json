@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-26T02:10:16.501Z",
-      "note": "UTC 2026-12-26T02:10:16.501Z｜CLI 無新增；依核准時段認領 #412。"
+      "at": "2026-12-26T02:41:22.929Z",
+      "note": "UTC 2026-12-26T02:41:22.929Z｜CLI 無新增；依核准時段認領 #410。"
     },
     "Dot#3": {
       "at": "2026-12-26T02:20:50.873Z",
@@ -17687,6 +17687,27 @@
           "path": "完工物件/issue-411/v001__Dot-3__20261226T022425Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261226T024122929Z": {
+      "digest": "e108bb57165ce915a348fa57040e52f1576e7d54970868868b34deacd8b400b8",
+      "result": {
+        "at": "2026-12-26T02:41:22.929Z",
+        "note": "UTC 2026-12-26T02:41:22.929Z｜CLI 無新增；依核准時段認領 #410。"
+      }
+    },
+    "dot2-issue410-claim-20261226T024122929Z": {
+      "digest": "80aef54731a2d2ebbf82771afbf863c259ad8f76db05274f1b19a3c96eaf0cf5",
+      "result": {
+        "task_id": "issue-410",
+        "claim": {
+          "claim_id": "dot2-issue410-claim-20261226T024122929Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T02:41:22.929Z",
+          "expires_at": "2026-12-26T03:41:22.929Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-410/dot2-issue410-claim-20261226T024122929Z"
+        }
       }
     }
   },
@@ -37372,7 +37393,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue410-claim-20261226T024122929Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T02:41:22.929Z",
+        "expires_at": "2026-12-26T03:41:22.929Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-410/dot2-issue410-claim-20261226T024122929Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue410-claim-20261226T024122929Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T02:41:22.929Z",
+        "expires_at": "2026-12-26T03:41:22.929Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-410/dot2-issue410-claim-20261226T024122929Z"
+      }
     },
     "issue-417": {
       "title": "[工作單][待製][P2][L2D-120-112] 雪地冰湖｜雪松積雪枝葉段 v001",
