@@ -17887,6 +17887,34 @@
           "work_branch": "work/issue-414/dot2-issue414-claim-20261226T034443468Z"
         }
       }
+    },
+    "dot2-issue414-complete-20261226T035001578Z": {
+      "digest": "349df9417732d3c21fe9bc77f392c6660cec3b999bc6161c22c0561ebf92b10c",
+      "result": {
+        "task_id": "issue-414",
+        "claim_id": "dot2-issue414-claim-20261226T034443468Z",
+        "artifact": {
+          "sha": "629f228c367c57854ae41f2dd4eb02b90cd4070b85962e534be01552cf6ffda3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/629f228c367c57854ae41f2dd4eb02b90cd4070b85962e534be01552cf6ffda3/beast_fighter/arenas/harbor-coral-silhouette/standard-poly/harbor-coral-silhouette__Dot-2__20261226-114443__v01",
+          "note": "14 files verified; 828/1050 visual triangles; 1×0.55×0.5m; five muted PBR materials (sRGB HSV saturation <25%), all y≤0, 1230/1230 reserved positive-Y vertical rays clear; one mesh, no collider. Blend/GLB and four RGBA previews pass. Actual arena placement and FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue414-claim-20261226T034443468Z",
+          "at": "2026-12-26T03:50:01.578Z"
+        },
+        "delivery": {
+          "sha": "629f228c367c57854ae41f2dd4eb02b90cd4070b85962e534be01552cf6ffda3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/629f228c367c57854ae41f2dd4eb02b90cd4070b85962e534be01552cf6ffda3/beast_fighter/arenas/harbor-coral-silhouette/standard-poly/harbor-coral-silhouette__Dot-2__20261226-114443__v01",
+          "note": "14 files verified; 828/1050 visual triangles; 1×0.55×0.5m; five muted PBR materials (sRGB HSV saturation <25%), all y≤0, 1230/1230 reserved positive-Y vertical rays clear; one mesh, no collider. Blend/GLB and four RGBA previews pass. Actual arena placement and FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue414-claim-20261226T034443468Z",
+          "at": "2026-12-26T03:50:01.578Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-414/v001__Dot-2__20261226T035001578Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -37768,16 +37796,8 @@
       "resource_key": "3d_assets/beast_fighter/arenas/harbor-coral-silhouette",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot2-issue414-claim-20261226T034443468Z",
-        "member": "Dot#2",
-        "claimed_at": "2026-12-26T03:44:43.468Z",
-        "expires_at": "2026-12-26T04:44:43.468Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-414/dot2-issue414-claim-20261226T034443468Z"
-      },
       "original_claim": {
         "claim_id": "dot2-issue414-claim-20261226T034443468Z",
         "member": "Dot#2",
@@ -37785,6 +37805,39 @@
         "expires_at": "2026-12-26T04:44:43.468Z",
         "mode": "exclusive",
         "work_branch": "work/issue-414/dot2-issue414-claim-20261226T034443468Z"
+      },
+      "deliveries": [
+        {
+          "sha": "629f228c367c57854ae41f2dd4eb02b90cd4070b85962e534be01552cf6ffda3",
+          "url": "https://github.com/xdxd-lab/3D_Assets/tree/629f228c367c57854ae41f2dd4eb02b90cd4070b85962e534be01552cf6ffda3/beast_fighter/arenas/harbor-coral-silhouette/standard-poly/harbor-coral-silhouette__Dot-2__20261226-114443__v01",
+          "note": "14 files verified; 828/1050 visual triangles; 1×0.55×0.5m; five muted PBR materials (sRGB HSV saturation <25%), all y≤0, 1230/1230 reserved positive-Y vertical rays clear; one mesh, no collider. Blend/GLB and four RGBA previews pass. Actual arena placement and FPS not tested.",
+          "member": "Dot#2",
+          "claim_id": "dot2-issue414-claim-20261226T034443468Z",
+          "at": "2026-12-26T03:50:01.578Z",
+          "version": "v001",
+          "author": "Dot-2",
+          "late": false,
+          "path": "完工物件/issue-414/v001__Dot-2__20261226T035001578Z"
+        }
+      ],
+      "claim_history": {
+        "dot2-issue414-claim-20261226T034443468Z": {
+          "claim_id": "dot2-issue414-claim-20261226T034443468Z",
+          "member": "Dot#2",
+          "claimed_at": "2026-12-26T03:44:43.468Z",
+          "expires_at": "2026-12-26T04:44:43.468Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-414/dot2-issue414-claim-20261226T034443468Z",
+          "completed_at": "2026-12-26T03:50:01.578Z"
+        }
+      },
+      "completion": {
+        "sha": "629f228c367c57854ae41f2dd4eb02b90cd4070b85962e534be01552cf6ffda3",
+        "url": "https://github.com/xdxd-lab/3D_Assets/tree/629f228c367c57854ae41f2dd4eb02b90cd4070b85962e534be01552cf6ffda3/beast_fighter/arenas/harbor-coral-silhouette/standard-poly/harbor-coral-silhouette__Dot-2__20261226-114443__v01",
+        "note": "14 files verified; 828/1050 visual triangles; 1×0.55×0.5m; five muted PBR materials (sRGB HSV saturation <25%), all y≤0, 1230/1230 reserved positive-Y vertical rays clear; one mesh, no collider. Blend/GLB and four RGBA previews pass. Actual arena placement and FPS not tested.",
+        "member": "Dot#2",
+        "claim_id": "dot2-issue414-claim-20261226T034443468Z",
+        "at": "2026-12-26T03:50:01.578Z"
       }
     },
     "issue-413": {
