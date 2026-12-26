@@ -1,0 +1,12 @@
+{
+  "sha": "f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655",
+  "url": "https://github.com/xdxd-lab/3D_Assets/blob/f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655/beast_fighter/arenas/bamboo-stage-brass-inlay/standard-poly/bamboo-stage-brass-inlay__Dot-3__20261226-122243__v01/metadata.md",
+  "note": "原創1×1×0.04m戲臺木板黃銅嵌條，236 tris/4材質，獨立12tri方盒碰撞候選；768×768原創周期木紋。BLEND/GLB回讀、四種格式62500平面射線驗證，高度誤差≤0.0121µm，四邊拼接吻合；920×920 RGBA 四圖。未整合遊戲或實機測試。",
+  "member": "Dot#3",
+  "claim_id": "dot3-issue419-20261226T042024968Z",
+  "at": "2026-12-26T04:23:38.099Z",
+  "version": "v001",
+  "author": "Dot-3",
+  "late": false,
+  "path": "完工物件/issue-419/v001__Dot-3__20261226T042338Z"
+}

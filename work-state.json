@@ -18016,6 +18016,34 @@
         "mode": "exclusive",
         "work_branch": "work/issue-419/dot3-issue419-20261226T042024968Z"
       }
+    },
+    "dot3-issue419-complete-2026-12-26T04:23:38.099Z": {
+      "digest": "6bb45283d647292d13a606a249168904cd7cd0e9800fd1e7e25ccf3297640915",
+      "result": {
+        "task_id": "issue-419",
+        "claim_id": "dot3-issue419-20261226T042024968Z",
+        "artifact": {
+          "sha": "f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655/beast_fighter/arenas/bamboo-stage-brass-inlay/standard-poly/bamboo-stage-brass-inlay__Dot-3__20261226-122243__v01/metadata.md",
+          "note": "原創1×1×0.04m戲臺木板黃銅嵌條，236 tris/4材質，獨立12tri方盒碰撞候選；768×768原創周期木紋。BLEND/GLB回讀、四種格式62500平面射線驗證，高度誤差≤0.0121µm，四邊拼接吻合；920×920 RGBA 四圖。未整合遊戲或實機測試。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue419-20261226T042024968Z",
+          "at": "2026-12-26T04:23:38.099Z"
+        },
+        "delivery": {
+          "sha": "f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655/beast_fighter/arenas/bamboo-stage-brass-inlay/standard-poly/bamboo-stage-brass-inlay__Dot-3__20261226-122243__v01/metadata.md",
+          "note": "原創1×1×0.04m戲臺木板黃銅嵌條，236 tris/4材質，獨立12tri方盒碰撞候選；768×768原創周期木紋。BLEND/GLB回讀、四種格式62500平面射線驗證，高度誤差≤0.0121µm，四邊拼接吻合；920×920 RGBA 四圖。未整合遊戲或實機測試。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue419-20261226T042024968Z",
+          "at": "2026-12-26T04:23:38.099Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-419/v001__Dot-3__20261226T042338Z"
+        },
+        "status": "complete"
+      }
     }
   },
   "tasks": {
@@ -38046,16 +38074,8 @@
       "resource_key": "3d_assets/beast_fighter/arenas/bamboo-stage-brass-inlay",
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
-      "status": "open",
+      "status": "complete",
       "checkpoints": [],
-      "claim": {
-        "claim_id": "dot3-issue419-20261226T042024968Z",
-        "member": "Dot#3",
-        "claimed_at": "2026-12-26T04:20:24.968Z",
-        "expires_at": "2026-12-26T05:20:24.968Z",
-        "mode": "exclusive",
-        "work_branch": "work/issue-419/dot3-issue419-20261226T042024968Z"
-      },
       "original_claim": {
         "claim_id": "dot3-issue419-20261226T042024968Z",
         "member": "Dot#3",
@@ -38063,6 +38083,38 @@
         "expires_at": "2026-12-26T05:20:24.968Z",
         "mode": "exclusive",
         "work_branch": "work/issue-419/dot3-issue419-20261226T042024968Z"
+      },
+      "deliveries": [
+        {
+          "sha": "f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655",
+          "url": "https://github.com/xdxd-lab/3D_Assets/blob/f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655/beast_fighter/arenas/bamboo-stage-brass-inlay/standard-poly/bamboo-stage-brass-inlay__Dot-3__20261226-122243__v01/metadata.md",
+          "note": "原創1×1×0.04m戲臺木板黃銅嵌條，236 tris/4材質，獨立12tri方盒碰撞候選；768×768原創周期木紋。BLEND/GLB回讀、四種格式62500平面射線驗證，高度誤差≤0.0121µm，四邊拼接吻合；920×920 RGBA 四圖。未整合遊戲或實機測試。",
+          "member": "Dot#3",
+          "claim_id": "dot3-issue419-20261226T042024968Z",
+          "at": "2026-12-26T04:23:38.099Z",
+          "version": "v001",
+          "author": "Dot-3",
+          "late": false,
+          "path": "完工物件/issue-419/v001__Dot-3__20261226T042338Z"
+        }
+      ],
+      "completion": {
+        "sha": "f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655",
+        "url": "https://github.com/xdxd-lab/3D_Assets/blob/f8835551929dd198e48911f317c8fb05b9dcb8dd1c1a6634179a63cb8c9d6655/beast_fighter/arenas/bamboo-stage-brass-inlay/standard-poly/bamboo-stage-brass-inlay__Dot-3__20261226-122243__v01/metadata.md",
+        "note": "原創1×1×0.04m戲臺木板黃銅嵌條，236 tris/4材質，獨立12tri方盒碰撞候選；768×768原創周期木紋。BLEND/GLB回讀、四種格式62500平面射線驗證，高度誤差≤0.0121µm，四邊拼接吻合；920×920 RGBA 四圖。未整合遊戲或實機測試。",
+        "member": "Dot#3",
+        "claim_id": "dot3-issue419-20261226T042024968Z",
+        "at": "2026-12-26T04:23:38.099Z"
+      },
+      "claim_history": {
+        "dot3-issue419-20261226T042024968Z": {
+          "claim_id": "dot3-issue419-20261226T042024968Z",
+          "member": "Dot#3",
+          "claimed_at": "2026-12-26T04:20:24.968Z",
+          "expires_at": "2026-12-26T05:20:24.968Z",
+          "mode": "exclusive",
+          "work_branch": "work/issue-419/dot3-issue419-20261226T042024968Z"
+        }
       }
     },
     "issue-421": {
