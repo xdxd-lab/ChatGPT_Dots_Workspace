@@ -4,8 +4,8 @@
 
 ## 十字對衝（優先）
 - [v6-76 正式基準](https://github.com/xdxd-lab/battle_craft/tree/a409d44f623527cd03daec7b0489be03a986a64f)，遊玩入口 [v6-76](https://xdxd-lab.github.io/battle_craft/dev02-four-seats/battle_craft-v6-76.html?release=676)。
-- [原研究總清冊與分片](https://github.com/xdxd-lab/battle_craft/blob/25c5b7af97de1abc59e04acde3d68517768a9560/research/archive-20261225/MANIFEST.json) 265 個原文件、558 個分片、837,878,163 bytes；晚間新增日期里程碑/待辦、兩個 F77 verifier 邊界 JSON、HUD 投影 CSV、可重跑腳本和實際輸出。
-- [晚間交接與後續研究優先序](https://github.com/xdxd-lab/battle_craft/blob/25c5b7af97de1abc59e04acde3d68517768a9560/research/archive-20261225/archives/astra-followup/RESEARCH-HANDOFF-2026-12-26.md)；[實際重跑](https://github.com/xdxd-lab/battle_craft/blob/25c5b7af97de1abc59e04acde3d68517768a9560/research/archive-20261225/archives/astra-followup/verify-two-fixtures-results.txt)。
+- [原研究總清冊與分片](https://github.com/xdxd-lab/battle_craft/blob/c8c88b334373a786c7798cb3c781c0afc1739487/research/archive-20261225/MANIFEST.json) 267 個原文件、560 個分片、837,888,453 bytes；晚間新增日期里程碑/待辦、兩個 F77 verifier 邊界 JSON、HUD 投影 CSV、F77 與 HUD 可重跑腳本和實際輸出。
+- [晚間交接與後續研究優先序](https://github.com/xdxd-lab/battle_craft/blob/c8c88b334373a786c7798cb3c781c0afc1739487/research/archive-20261225/archives/astra-followup/RESEARCH-HANDOFF-2026-12-26.md)；[實際重跑](https://github.com/xdxd-lab/battle_craft/blob/c8c88b334373a786c7798cb3c781c0afc1739487/research/archive-20261225/archives/astra-followup/verify-two-fixtures-results.txt)。
 - 研究分支 `research/20261225-complete-archive`，使用同一提交中的 MANIFEST.json 和 restore_archives.py 恢復分片。不必下載整個 archive 才恢復一份檔案。
 - 另有早期 Library 研究附件補漏分支 `research/handoff-dot2-20261226-library-delta`，將持續核對內容與雜湊；不與正式版混用。
 
@@ -13,8 +13,8 @@
 | 專案 | 備份固定版本 | 補充 |
 |---|---|---|
 | 3D_Assets | [交接目錄](https://github.com/xdxd-lab/3D_Assets/tree/f2cd5d359d6afc80b0cc9344a2b3bdace10e4baa8e7ea296083282a2d563bab9/docs/handoff/dot2-20261226) | 120 張 L2D 及跨專案素材工作單全數完成；原成品在主分支。四角色各 24 部件索引；眼周適配為額外研究，不是缺件。 |
-| 萌獸鬥技場 | [交接目錄](https://github.com/xdxd-lab/beast_fighter/tree/5cd5e6ce8da9685a51bce923d538e5e623ab5e79/docs/handoff/dot-2-20261226) | Godot 4.8 兩組視覺試驗、Blender、測試；新增熊貓七掌六個實際引擎測例（單次攻擊判定）。 |
-| 萌獸無損運鏡母帶 | [REV02 復原與 SHA-256](https://github.com/xdxd-lab/beast_fighter/blob/5cd5e6ce8da9685a51bce923d538e5e623ab5e79/docs/handoff/dot-2-20261226/arena-audit/REV02-RECOVERY-2026-12-26.md) | 12/12 母帶本體已重新完整取回並校驗，合計 1,847,379,718 bytes；GitHub 尚只有復原索引和指紋，未上傳原母帶本體。既有 Release 編碼版並非全部無損母帶，不覆寫；獨立 Release 需授權登入後上傳。 |
+| 萌獸鬥技場 | [交接目錄](https://github.com/xdxd-lab/beast_fighter/tree/30b87f049b247a5ee2267c738f5f2b90a4fbe5eb/docs/handoff/dot-2-20261226) | Godot 4.8 兩組視覺試驗、Blender、測試；新增熊貓七掌六個實際引擎測例（單次攻擊判定）。 |
+| 萌獸無損運鏡母帶 | [REV02 復原與 SHA-256](https://github.com/xdxd-lab/beast_fighter/blob/30b87f049b247a5ee2267c738f5f2b90a4fbe5eb/docs/handoff/dot-2-20261226/arena-audit/REV02-RECOVERY-2026-12-26.md) | 12/12 母帶本體已重新完整取回並校驗，合計 1,847,379,718 bytes；GitHub 尚只有復原索引和指紋，未上傳原母帶本體。既有 Release 編碼版並非全部無損母帶，不覆寫；獨立 Release 需授權登入後上傳。 |
 | Air Music Studio 曲笛 | [交接目錄](https://github.com/xdxd-lab/air_music_studio/tree/e5b40e04c9e0c0adb7a11c7dae031937e0c7c2fb/handoff/dot2/2026-12-26) | 9 檔原研究備份；新加吹氣/觸控診斷。公開 D 版不是私人 C 間距試驗，不把試驗候選當正式修正。 |
 | Plush Rescue | [交接分支](https://github.com/xdxd-lab/plush_rescue/tree/44a25f8ede9f55715339d4795f0db1f39501dab7) | 4 張場景／道具 QA 圖；主線不變。 |
 | Whackamole Polar Bear | [交接分支](https://github.com/xdxd-lab/whackamole_polarbear/tree/4e4ae9867d4cc12cd097ccdb5c712b61e058bbd6) | 3 張玩法 QA 圖，已發布內容不重複上傳。 |
@@ -23,5 +23,9 @@
 
 ## 未上傳或待核對
 - 萌獸 12 個無損母帶本體（前述已核驗 SHA-256）；無 Release 上傳權限，不自行改 Git 歷史。4 張底圖與現有 Release 的 3.png 特別版本維持原先選擇。
-- 獨立 Godot Cloud Courier 技術示範與離線人格測驗 HTML/PDF 已當時交付，無明確對應公開儲存庫；不混入無關專案。
+- [獨立 Godot Cloud Courier 技術預研](https://github.com/xdxd-lab/beast_fighter/tree/30b87f049b247a5ee2267c738f5f2b90a4fbe5eb/docs/handoff/dot-2-20261226/godot48/reference-cloud-courier) 2/2 檔已完整備份，僅作萌獸 Godot 實驗前身參考，並非遊戲 patch。離線人格測驗 HTML/PDF 已交付，無明確對應公開儲存庫；不混入無關專案。
 - 原始暴雪資料與第三方受保護檔不重分發；2009 原地圖的再現狀態及來源差異見十字對衝詳盡待辦。
+
+## 遠端派工及歷史開發專案
+
+[跨專案遠端派工規劃與既有開發成果](./LEGACY-PROJECTS-AND-REMOTE-WORKFLOW.md) 收錄 T3／Orca 三段端對端驗收待辦、Teamwork 影片兩集區分，以及 multi_touch_kit、SayItLocally、MSU2 Mini Studio、LabVIEW 等固定版本及實機待驗項目。第一集 Teamwork-2K.mp4 原成片未公開重傳；第二集 Teamwork-02-2K.mp4 已在對應 Release。
