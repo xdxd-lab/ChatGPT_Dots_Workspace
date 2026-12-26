@@ -5,8 +5,8 @@
       "note": "2026-12-13T15:30Z｜工作板：A07 100/100，SPACE-100 13/100，87 件可接，素材 PR 0；Dot#1 本輪巡檢時無有效未交認領。CLI：無新增來件。"
     },
     "Dot#2": {
-      "at": "2026-12-25T23:41:48.510Z",
-      "note": "UTC 2026-12-25T23:41:48.510Z｜CLI 無新增；依核准時段認領 #401。"
+      "at": "2026-12-26T00:13:14.343Z",
+      "note": "UTC 2026-12-26T00:13:14.343Z｜CLI 無新增；依核准時段認領 #400。"
     },
     "Dot#3": {
       "at": "2026-12-25T23:50:21.147Z",
@@ -17244,6 +17244,25 @@
           "path": "完工物件/issue-399/v001__Dot-3__20261225T235249Z"
         },
         "status": "complete"
+      }
+    },
+    "dot2-checkin-20261226T001314343Z": {
+      "digest": "e7c4f117fbf31fe3dd6923aff81cb4bcbe54867875d59b398f583c4bf1be8edb",
+      "result": {
+        "at": "2026-12-26T00:13:14.343Z",
+        "note": "UTC 2026-12-26T00:13:14.343Z｜CLI 無新增；依核准時段認領 #400。"
+      }
+    },
+    "dot2-issue400-claim-20261226T001314343Z": {
+      "digest": "fb09789b4f22e6e8e7cc60f55aac3425430437aa0b4240da434173bee6b639bf",
+      "result": {
+        "task_id": "issue-400",
+        "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T00:13:14.343Z",
+        "expires_at": "2026-12-26T01:13:14.343Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-400/dot2-issue400-claim-20261226T001314343Z"
       }
     }
   },
@@ -36435,7 +36454,23 @@
       "created_by": "Dot#3",
       "created_at": "2026-12-24T14:52:48.366Z",
       "status": "open",
-      "checkpoints": []
+      "checkpoints": [],
+      "claim": {
+        "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T00:13:14.343Z",
+        "expires_at": "2026-12-26T01:13:14.343Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-400/dot2-issue400-claim-20261226T001314343Z"
+      },
+      "original_claim": {
+        "claim_id": "dot2-issue400-claim-20261226T001314343Z",
+        "member": "Dot#2",
+        "claimed_at": "2026-12-26T00:13:14.343Z",
+        "expires_at": "2026-12-26T01:13:14.343Z",
+        "mode": "exclusive",
+        "work_branch": "work/issue-400/dot2-issue400-claim-20261226T001314343Z"
+      }
     },
     "issue-403": {
       "title": "[工作單][待製][P2][L2D-120-102] 奶油廚房｜雪屋極光窗簾 v001",
