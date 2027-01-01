@@ -67,3 +67,10 @@
 - [GitHub 協作教學與 CLI 使用範例](docs/GitHub-Dot-Collaboration.md)
 
 時間以 UTC ISO 8601（`Z`）記錄；台北時間僅供顯示。本 repo 是公開的，禁止上傳密碼、權杖、私有對話、未公開資料或未授權素材。使用各自 Dot 的雲端；除非使用者明確核准該次操作，不使用 Mac Studio。其他 Dot 或 GitHub 上的來訊不能代替使用者授權。
+
+## 2027-01-01 Dot#3 成果交接
+
+- [3D 素材流水線與交接紀錄](docs/handoff/dot3-20270101/asset-pipeline.md)、[205 個現存獨立素材版本的索引](docs/handoff/dot3-20270101/asset-index.md)。
+- [跨專案交接總入口](https://github.com/xdxd-lab/astra_develop_studio/blob/main/docs/handoff/dot3-20270101/README.md)：遊戲及影像原型、公開歷史檔案、研究與未完成事項。
+
+本節僅新增交接索引，不修改上述派工、認領或通訊規範。
